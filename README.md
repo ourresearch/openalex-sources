@@ -60,6 +60,7 @@ All run as `python -m jobs.<name>` on one-off dynos. Sync jobs accept `--dry-run
 | `apply_source_curations` | Copy journals' OA corrections from users-api's central curations table (entity `sources`: `is_oa`, `oa_flip_year`; oxjob #1224) into `source_oa_override`, latest per source and field, then re-derive those sources' flags. Correct a journal's OA flag by POSTing a curation, never by editing `source_oa_override` (Jason, 14 Nov 2026: one corrections table). Needs `USERS_API_KEY`: a site curator's key (curation-bot), never an admin one. |
 | `load_ojs_beacon` | **By hand**, yearly when PKP publishes a new Beacon edition (Harvard Dataverse doi:10.7910/DVN/OCZNVY). Full-replace `ojs_beacon_issn` from `data/ojs_beacon/`, then recompute `is_ojs`. |
 | `refresh_source_stats` | Reload `source_works_count` + `source_publication_years` from api.openalex.org/sources (~282K sources, ~1,400 cursor pages, one-transaction TRUNCATE+COPY). Uses `OPENALEX_UI_ADMIN_API_KEY` to run unthrottled. |
+| `conference_retype` | Weekly re-run of the conference rule (oxjob #2494 / #2702): a journal-typed source with >= 100 visible works, >= 90% of them conference papers or abstracts (live API), becomes `conference` when every guard holds (registry still journal; no `excluded` / `reverted` row; no journal-title word in the name; its records don't call themselves journal articles or book items unless the name says proceedings / conference / meeting). The rest are logged `held` in `conference_retype_log` with the reason. Caps: 100 sources / 500K works a run, else none. `--dry-run`. Revert one: the module docstring. |
 | `load_source_list` | **By hand, on request** (no schedule, by decision — oxjob #1205). Full-replace one external source list from a CSV in `data/source_lists/` into `source_list_member`, then `recompute_listed_in`. Run when a maintainer sends a new edition (email / support ticket). |
 
 ## Source lists (`sources.listed_in`)
@@ -135,6 +136,7 @@ Bearer `ADVANCED_SCHEDULER_API_TOKEN`) — no dashboard clicking. Current schedu
 | Mon 06:05 | `ndl_journals` (trigger fba064a3; first run by hand 24 Nov 03:01 UTC, oxjob #2547) |
 | daily 02:00 | `apply_source_curations` (20:00 CT, so a curation posted by then rides that night's End 2 End) |
 | daily 02:10 | `fill_country_from_host` (20:10 CT: a host bound during the day brings its country before the night) |
+| Mon 02:20 | `conference_retype` (Sunday 20:20 CT, so a retype rides that night; trigger 082e03d5, oxjob #2702) |
 | daily 06:00 | `crossref_journals && sync_crossref_journals` |
 | daily 06:30 | `resolve_conflicts` |
 
