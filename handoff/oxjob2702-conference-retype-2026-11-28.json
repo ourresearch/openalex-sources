@@ -1,0 +1,232 @@
+{
+ "oxjob": 2702,
+ "built": "2026-11-28 CT from night 2026-11-28 (openalex_works v18531)",
+ "rule": "#2494: journal-typed, >=100 visible works, >=90% conference-paper/abstract, minus exclusions",
+ "sources": [
+  {
+   "id": 4210204615,
+   "name": "CEUR Workshop Proceedings",
+   "works_1128": 54906
+  },
+  {
+   "id": 4220650861,
+   "name": "INTED proceedings",
+   "works_1128": 21317
+  },
+  {
+   "id": 4220651900,
+   "name": "ICERI proceedings",
+   "works_1128": 20571
+  },
+  {
+   "id": 4306497299,
+   "name": "15th International & 14th European Congress of Endocrinology",
+   "works_1128": 1884
+  },
+  {
+   "id": 4306499598,
+   "name": "58th Annual ESPE Meeting (ESPE 2019)",
+   "works_1128": 1185
+  },
+  {
+   "id": 4306499828,
+   "name": "8th European Congress of Endocrinology incorporating the British Endocrine Societies",
+   "works_1128": 1034
+  },
+  {
+   "id": 4306499590,
+   "name": "57th Annual ESPE",
+   "works_1128": 977
+  },
+  {
+   "id": 4306532036,
+   "name": "The 86th Annual Meeting of the American Association of Physical Anthropologists, New Orleans",
+   "works_1128": 933
+  },
+  {
+   "id": 4306512642,
+   "name": "ICERI2011 Proceedings",
+   "works_1128": 908
+  },
+  {
+   "id": 4306497089,
+   "name": "10th European Congress of Endocrinology",
+   "works_1128": 889
+  },
+  {
+   "id": 4306499579,
+   "name": "55th ESPE Meeting",
+   "works_1128": 866
+  },
+  {
+   "id": 4306497186,
+   "name": "12th European Congress of Endocrinology",
+   "works_1128": 843
+  },
+  {
+   "id": 4306499568,
+   "name": "54th ESPE Meeting (ESPE 2015)",
+   "works_1128": 802
+  },
+  {
+   "id": 4306532033,
+   "name": "The 84th Annual Meeting of the American Association of Physical Anthropologists, St. Louis, MO",
+   "works_1128": 783
+  },
+  {
+   "id": 4306499881,
+   "name": "9th European Congress of Endocrinology",
+   "works_1128": 780
+  },
+  {
+   "id": 4306532035,
+   "name": "The 85th Annual Meeting of the American Association of Physical Anthropologists, Atlanta, GA",
+   "works_1128": 764
+  },
+  {
+   "id": 4306497143,
+   "name": "11th European Congress of Endocrinology",
+   "works_1128": 731
+  },
+  {
+   "id": 4306519517,
+   "name": "Medical Imaging with Deep Learning",
+   "works_1128": 727
+  },
+  {
+   "id": 4306497218,
+   "name": "13th European Congress of Endocrinology",
+   "works_1128": 721
+  },
+  {
+   "id": 4306532038,
+   "name": "The 87th Annual Meeting of the American Association of Physical Anthropologists, Austin, TX",
+   "works_1128": 717
+  },
+  {
+   "id": 4306518315,
+   "name": "Learning for Dynamics and Control",
+   "works_1128": 616
+  },
+  {
+   "id": 4306499560,
+   "name": "53rd ESPE Meeting",
+   "works_1128": 531
+  },
+  {
+   "id": 4306530327,
+   "name": "Society for Endocrinology BES 2009",
+   "works_1128": 464
+  },
+  {
+   "id": 4306530328,
+   "name": "Society for Endocrinology BES 2010",
+   "works_1128": 454
+  },
+  {
+   "id": 4306499604,
+   "name": "59th ESPE Annual Meeting (ESPE 2021 Online)",
+   "works_1128": 451
+  },
+  {
+   "id": 4306530326,
+   "name": "Society for Endocrinology BES 2008",
+   "works_1128": 443
+  },
+  {
+   "id": 4306499566,
+   "name": "54th Annual ESPE",
+   "works_1128": 432
+  },
+  {
+   "id": 4306509781,
+   "name": "ESPE 2014",
+   "works_1128": 425
+  },
+  {
+   "id": 4306530325,
+   "name": "Society for Endocrinology BES",
+   "works_1128": 414
+  },
+  {
+   "id": 4306530329,
+   "name": "Society for Endocrinology BES 2011",
+   "works_1128": 392
+  },
+  {
+   "id": 4306498939,
+   "name": "21st Joint Meeting of the British Endocrine Societies",
+   "works_1128": 361
+  },
+  {
+   "id": 4306499016,
+   "name": "23rd Joint Meeting of the British Endocrine Societies with the European Federation of Endocrine Societies",
+   "works_1128": 349
+  },
+  {
+   "id": 4306532030,
+   "name": "The 82nd Annual Meeting of the American Association of Physical Anthropologists, Knoxville, Tennessee",
+   "works_1128": 305
+  },
+  {
+   "id": 4306499044,
+   "name": "24th Joint Meeting of the British Endocrine Societies",
+   "works_1128": 297
+  },
+  {
+   "id": 4306532028,
+   "name": "The 81st Annual Meeting of the American Association of Physical Anthropologists, Portland, OR",
+   "works_1128": 252
+  },
+  {
+   "id": 4306499577,
+   "name": "55th Annual ESPE",
+   "works_1128": 194
+  },
+  {
+   "id": 4306532039,
+   "name": "The 88th Annual Meeting of the American Association of Physical Anthropologists, Cleveland, Ohio",
+   "works_1128": 194
+  },
+  {
+   "id": 4306497449,
+   "name": "197th Meeting of the Society for Endocrinology",
+   "works_1128": 188
+  },
+  {
+   "id": 4306497427,
+   "name": "195th Meeting of the Society for Endocrinology joint with Diabetes UK and the Growth Factor Group",
+   "works_1128": 153
+  },
+  {
+   "id": 4306497426,
+   "name": "194th Meeting of the Society for Endocrinology and Society for Endocrinology joint with Diabetes UK Endocrinology and Diabetes Day",
+   "works_1128": 145
+  },
+  {
+   "id": 4306497424,
+   "name": "192nd Meeting of the Society for Endocrinology",
+   "works_1128": 143
+  },
+  {
+   "id": 4306509782,
+   "name": "ESPE Abstracts",
+   "works_1128": 141
+  },
+  {
+   "id": 4306507450,
+   "name": "CURAC",
+   "works_1128": 139
+  },
+  {
+   "id": 4306525851,
+   "name": "Research in Microelectronics and Electronics, 2005 PhD",
+   "works_1128": 128
+  },
+  {
+   "id": 4306532040,
+   "name": "The 89th Annual Meeting of the American Association of Physical Anthropologists, Los Angeles, CA",
+   "works_1128": 111
+  }
+ ]
+}
