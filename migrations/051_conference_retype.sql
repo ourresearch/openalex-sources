@@ -1,5 +1,5 @@
 -- 051 conference_retype_log: every decision of jobs/conference_retype (oxjob #2702), which re-runs #2494's rule weekly
--- (journal-typed source, >= 100 visible works, >= 90% conference papers / abstracts -> type conference).
+-- (journal-typed source, >= 100 visible works, >= 90 percent conference papers / abstracts -> type conference).
 -- 'retyped' and 'held' rows are the job's; 'excluded' and 'reverted' rows are hand decisions that keep the job off a
 -- source for good. Seeded with the 34 real journals, book series and held sources #2494 and #2702 read by hand.
 -- Down: DROP TABLE conference_retype_log;
