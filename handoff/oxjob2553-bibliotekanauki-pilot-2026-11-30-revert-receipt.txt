@@ -1,0 +1,65 @@
+PAUSED 2v8bh655lqbbdk6qbze1 set 277 S2764669602
+PAUSED 4of7ld3qf69z4eatvaf4 set 373 S2764669602
+PAUSED 9g73phosizz7enmkndbc set 1193 S4210201658
+PAUSED lz4jjch0cv6g0anykege set 207 S4306522812
+PAUSED cqauuuomopkdwdqu4m31 set 1194 S47857099
+PAUSED t4n5ofmt3z0bbsizh2y8 set 297 S4210223152
+PAUSED 8jmka3pfipga35abyrc4 set 315 S4306503848
+BN ready_to_run rows after: 5
+COMMITTED
+{
+ "execute": true,
+ "job": 2553,
+ "paused": [
+  {
+   "id": "2v8bh655lqbbdk6qbze1",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "277",
+   "source_id": "2764669602",
+   "most_recent_date_harvested": null
+  },
+  {
+   "id": "4of7ld3qf69z4eatvaf4",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "373",
+   "source_id": "2764669602",
+   "most_recent_date_harvested": null
+  },
+  {
+   "id": "9g73phosizz7enmkndbc",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "1193",
+   "source_id": "4210201658",
+   "most_recent_date_harvested": null
+  },
+  {
+   "id": "lz4jjch0cv6g0anykege",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "207",
+   "source_id": "4306522812",
+   "most_recent_date_harvested": null
+  },
+  {
+   "id": "cqauuuomopkdwdqu4m31",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "1194",
+   "source_id": "47857099",
+   "most_recent_date_harvested": null
+  },
+  {
+   "id": "t4n5ofmt3z0bbsizh2y8",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "297",
+   "source_id": "4210223152",
+   "most_recent_date_harvested": null
+  },
+  {
+   "id": "8jmka3pfipga35abyrc4",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "315",
+   "source_id": "4306503848",
+   "most_recent_date_harvested": null
+  }
+ ],
+ "bn_ready_rows_after": 5
+}
