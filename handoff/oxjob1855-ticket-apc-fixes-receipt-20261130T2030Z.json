@@ -1,0 +1,161 @@
+{
+ "run_at": "2026-11-30T20:30:05.792841+00:00",
+ "execute": true,
+ "job": "oxjob #1855, ZD 28445 + ZD 28499",
+ "sources": [
+  {
+   "id": 63591620,
+   "note": "ZD 28445 RuR: diamond since 2026, EUR 250 + VAT 2021-2025 (rur.oekom.de/index.php/rur/about; Wayback 2024; DOAJ 1869-4179 has_apc false)",
+   "decision": "write",
+   "before": {
+    "id": 63591620,
+    "display_name": "Raumforschung und Raumordnung / Spatial Research and Planning",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 2760,
+    "apc_prices": [
+     {
+      "price": 2760,
+      "currency": "USD"
+     },
+     {
+      "price": 2240,
+      "currency": "EUR"
+     },
+     {
+      "price": 1890,
+      "currency": "GBP"
+     }
+    ],
+    "apc_usd_by_year": {
+     "2019": 2760
+    },
+    "apc_prices_by_year": {
+     "2019": [
+      {
+       "price": 2760,
+       "currency": "USD"
+      },
+      {
+       "price": 2240,
+       "currency": "EUR"
+      },
+      {
+       "price": 1890,
+       "currency": "GBP"
+      }
+     ]
+    }
+   },
+   "after": {
+    "id": 63591620,
+    "display_name": "Raumforschung und Raumordnung / Spatial Research and Planning",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 0,
+    "apc_prices": [
+     {
+      "price": 0,
+      "currency": "USD"
+     }
+    ],
+    "apc_usd_by_year": {
+     "2019": 2760,
+     "2021": 296,
+     "2022": 263,
+     "2023": 270,
+     "2024": 271,
+     "2025": 282,
+     "2026": 0
+    },
+    "apc_prices_by_year": {
+     "2019": [
+      {
+       "price": 2760,
+       "currency": "USD"
+      },
+      {
+       "price": 2240,
+       "currency": "EUR"
+      },
+      {
+       "price": 1890,
+       "currency": "GBP"
+      }
+     ],
+     "2021": [
+      {
+       "price": 250,
+       "currency": "EUR"
+      }
+     ],
+     "2022": [
+      {
+       "price": 250,
+       "currency": "EUR"
+      }
+     ],
+     "2023": [
+      {
+       "price": 250,
+       "currency": "EUR"
+      }
+     ],
+     "2024": [
+      {
+       "price": 250,
+       "currency": "EUR"
+      }
+     ],
+     "2025": [
+      {
+       "price": 250,
+       "currency": "EUR"
+      }
+     ],
+     "2026": [
+      {
+       "price": 0,
+       "currency": "USD"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 4210169493,
+   "note": "ZD 28499 BRAIN: Open Access Fee EUR 1,200 (brain.edusoft.ro/index.php/brain/about/submissions, Author Fees); USD at ECB 27 Nov 2026 1.0957",
+   "decision": "write",
+   "before": {
+    "id": 4210169493,
+    "display_name": "BRAIN BROAD RESEARCH IN ARTIFICIAL INTELLIGENCE AND NEUROSCIENCE",
+    "is_oa": true,
+    "is_in_doaj": false,
+    "apc_usd": 161,
+    "apc_prices": [
+     {
+      "price": 150,
+      "currency": "EUR"
+     }
+    ],
+    "apc_usd_by_year": null,
+    "apc_prices_by_year": null
+   },
+   "after": {
+    "id": 4210169493,
+    "display_name": "BRAIN BROAD RESEARCH IN ARTIFICIAL INTELLIGENCE AND NEUROSCIENCE",
+    "is_oa": true,
+    "is_in_doaj": false,
+    "apc_usd": 1315,
+    "apc_prices": [
+     {
+      "price": 1200,
+      "currency": "EUR"
+     }
+    ],
+    "apc_usd_by_year": null,
+    "apc_prices_by_year": null
+   }
+  }
+ ]
+}

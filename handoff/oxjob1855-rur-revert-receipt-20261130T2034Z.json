@@ -1,0 +1,119 @@
+{
+ "run_at": "2026-11-30T20:34:10.553931+00:00",
+ "execute": true,
+ "job": "oxjob #1855 RuR S63591620 revert",
+ "before": {
+  "id": 63591620,
+  "display_name": "Raumforschung und Raumordnung / Spatial Research and Planning",
+  "is_oa": true,
+  "is_in_doaj": true,
+  "apc_usd": 0,
+  "apc_prices": [
+   {
+    "price": 0,
+    "currency": "USD"
+   }
+  ],
+  "apc_usd_by_year": {
+   "2019": 2760,
+   "2021": 296,
+   "2022": 263,
+   "2023": 270,
+   "2024": 271,
+   "2025": 282,
+   "2026": 0
+  },
+  "apc_prices_by_year": {
+   "2019": [
+    {
+     "price": 2760,
+     "currency": "USD"
+    },
+    {
+     "price": 2240,
+     "currency": "EUR"
+    },
+    {
+     "price": 1890,
+     "currency": "GBP"
+    }
+   ],
+   "2021": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    }
+   ],
+   "2022": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    }
+   ],
+   "2023": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    }
+   ],
+   "2024": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    }
+   ],
+   "2025": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    }
+   ],
+   "2026": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ]
+  }
+ },
+ "after": {
+  "id": 63591620,
+  "display_name": "Raumforschung und Raumordnung / Spatial Research and Planning",
+  "is_oa": true,
+  "is_in_doaj": true,
+  "apc_usd": 2760,
+  "apc_prices": [
+   {
+    "price": 2760,
+    "currency": "USD"
+   },
+   {
+    "price": 2240,
+    "currency": "EUR"
+   },
+   {
+    "price": 1890,
+    "currency": "GBP"
+   }
+  ],
+  "apc_usd_by_year": {
+   "2019": 2760
+  },
+  "apc_prices_by_year": {
+   "2019": [
+    {
+     "price": 2760,
+     "currency": "USD"
+    },
+    {
+     "price": 2240,
+     "currency": "EUR"
+    },
+    {
+     "price": 1890,
+     "currency": "GBP"
+    }
+   ]
+  }
+ }
+}

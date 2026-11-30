@@ -1,0 +1,19 @@
+{
+ "run_at": "2026-11-30T20:27:25.889673+00:00",
+ "execute": true,
+ "job": "oxjob #1855 is_oa NULL repair before the APC writes",
+ "before": [
+  {
+   "id": 7407155374,
+   "display_name": "Mimar Sinan Fine Arts University Institutional Repository",
+   "type": "repository",
+   "is_oa": null
+  }
+ ],
+ "after": [
+  {
+   "id": 7407155374,
+   "is_oa": false
+  }
+ ]
+}
