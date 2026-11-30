@@ -1,0 +1,120 @@
+TEMPLATE i4koy7u1a37pd6b90zib: {'pmh_url': 'https://bibliotekanauki.pl/api/oai/articles', 'pmh_set': '1221', 'metadata_prefix': 'oai_dc', 'green_scrape': 'True', 'is_journal_host': 'True', 'in_walden': 'True', 'ready_to_run': 'True', 'status': 'active', 'source_id': '7407089961'}
+BN rows before: 5 [['i4koy7u1a37pd6b90zib', '1221', 'active', '7407089961'], ['wup6x0juvh7oj85q68fg', '495', 'active', '7407089959'], ['zsx76ehkvpof3ee2qpp6', '593', 'active', '7407089960'], ['r1i186p94oj51auc8p9d', '65150', 'active', '7407089963'], ['v44aql3qmxmq7x8d1emt', '66268', 'active', '7407089962']]
+REGISTERED 2v8bh655lqbbdk6qbze1 https://bibliotekanauki.pl/api/oai/articles [set 277] -> S2764669602 'Geomatics and Environmental Engineering' (Geodezja / Akademia Gorniczo-Hutnicza (filed under GaEE))
+REGISTERED 4of7ld3qf69z4eatvaf4 https://bibliotekanauki.pl/api/oai/articles [set 373] -> S2764669602 'Geomatics and Environmental Engineering' (Geomatics and Environmental Engineering)
+REGISTERED 9g73phosizz7enmkndbc https://bibliotekanauki.pl/api/oai/articles [set 1193] -> S4210201658 'Zeszyty Problemowe Postępów Nauk Rolniczych' (Zeszyty Problemowe Postepow Nauk Rolniczych)
+REGISTERED lz4jjch0cv6g0anykege https://bibliotekanauki.pl/api/oai/articles [set 207] -> S4306522812 'Pomiary Automatyka Kontrola' (Pomiary Automatyka Kontrola)
+REGISTERED cqauuuomopkdwdqu4m31 https://bibliotekanauki.pl/api/oai/articles [set 1194] -> S47857099 'Sylwan' (Sylwan)
+REGISTERED t4n5ofmt3z0bbsizh2y8 https://bibliotekanauki.pl/api/oai/articles [set 297] -> S4210223152 'Agricultural Engineering/Inżynieria Rolnicza' (Inzynieria Rolnicza / Agricultural Engineering)
+REGISTERED 8jmka3pfipga35abyrc4 https://bibliotekanauki.pl/api/oai/articles [set 315] -> S4306503848 'Autobusy : technika, eksploatacja, systemy transportowe' (Autobusy: technika, eksploatacja, systemy transportowe)
+COMMITTED
+RECEIPT
+{
+ "run_at": "2026-11-30T20:43:40.747825+00:00",
+ "execute": true,
+ "job": 2553,
+ "ticket": 5210,
+ "wave": "pilot",
+ "template": {
+  "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+  "pmh_set": "1221",
+  "metadata_prefix": "oai_dc",
+  "green_scrape": "True",
+  "is_journal_host": "True",
+  "in_walden": "True",
+  "ready_to_run": "True",
+  "status": "active",
+  "source_id": "7407089961"
+ },
+ "endpoints": [
+  {
+   "endpoint_id": "2v8bh655lqbbdk6qbze1",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "277",
+   "source_id": 2764669602,
+   "source_name": "Geomatics and Environmental Engineering",
+   "journal": "Geodezja / Akademia Gorniczo-Hutnicza (filed under GaEE)"
+  },
+  {
+   "endpoint_id": "4of7ld3qf69z4eatvaf4",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "373",
+   "source_id": 2764669602,
+   "source_name": "Geomatics and Environmental Engineering",
+   "journal": "Geomatics and Environmental Engineering"
+  },
+  {
+   "endpoint_id": "9g73phosizz7enmkndbc",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "1193",
+   "source_id": 4210201658,
+   "source_name": "Zeszyty Problemowe Postępów Nauk Rolniczych",
+   "journal": "Zeszyty Problemowe Postepow Nauk Rolniczych"
+  },
+  {
+   "endpoint_id": "lz4jjch0cv6g0anykege",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "207",
+   "source_id": 4306522812,
+   "source_name": "Pomiary Automatyka Kontrola",
+   "journal": "Pomiary Automatyka Kontrola"
+  },
+  {
+   "endpoint_id": "cqauuuomopkdwdqu4m31",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "1194",
+   "source_id": 47857099,
+   "source_name": "Sylwan",
+   "journal": "Sylwan"
+  },
+  {
+   "endpoint_id": "t4n5ofmt3z0bbsizh2y8",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "297",
+   "source_id": 4210223152,
+   "source_name": "Agricultural Engineering/Inżynieria Rolnicza",
+   "journal": "Inzynieria Rolnicza / Agricultural Engineering"
+  },
+  {
+   "endpoint_id": "8jmka3pfipga35abyrc4",
+   "pmh_url": "https://bibliotekanauki.pl/api/oai/articles",
+   "pmh_set": "315",
+   "source_id": 4306503848,
+   "source_name": "Autobusy : technika, eksploatacja, systemy transportowe",
+   "journal": "Autobusy: technika, eksploatacja, systemy transportowe"
+  }
+ ],
+ "skipped": [],
+ "bn_rows_before": [
+  [
+   "i4koy7u1a37pd6b90zib",
+   "1221",
+   "active",
+   "7407089961"
+  ],
+  [
+   "wup6x0juvh7oj85q68fg",
+   "495",
+   "active",
+   "7407089959"
+  ],
+  [
+   "zsx76ehkvpof3ee2qpp6",
+   "593",
+   "active",
+   "7407089960"
+  ],
+  [
+   "r1i186p94oj51auc8p9d",
+   "65150",
+   "active",
+   "7407089963"
+  ],
+  [
+   "v44aql3qmxmq7x8d1emt",
+   "66268",
+   "active",
+   "7407089962"
+  ]
+ ]
+}
