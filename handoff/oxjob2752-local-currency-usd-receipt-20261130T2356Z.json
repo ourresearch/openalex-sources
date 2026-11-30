@@ -1,0 +1,3912 @@
+{
+ "run_at": "2026-11-30T23:55:57.422957+00:00",
+ "execute": true,
+ "job": "oxjob #2752 local-currency fees to USD 30 Nov",
+ "filled": [
+  {
+   "id": 2739194844,
+   "name": "Pakistan Armed Forces Medical Journal",
+   "fee": 61,
+   "prices": [
+    {
+     "price": 17000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://pafmj.org/index.php/PAFMJ/information/authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 7000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210190322,
+   "name": "Uzhhorod National University Herald Series Law",
+   "fee": 33,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://visnyk-pravo.uzhnu.edu.ua/Publication_fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210172087,
+   "name": "Business Inform",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "http://www.business-inform.net/publication-conditions/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210232517,
+   "name": "Analytical and Comparative Jurisprudence",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://app-journal.in.ua/en/requirements-for-publication",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764614051,
+   "name": "HEALTH SCIENCES AND DISEASE",
+   "fee": 200,
+   "prices": [
+    {
+     "price": 120000,
+     "currency": "XAF"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://www.hsd-fmsb.org/index.php/hsd/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 120000,
+     "currency": "XAF"
+    }
+   ]
+  },
+  {
+   "id": 4210177612,
+   "name": "Municipal economy of cities",
+   "fee": 8,
+   "prices": [
+    {
+     "price": 350,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://khg.kname.edu.ua/index.php/khg/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 350,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210188618,
+   "name": "Системи обробки інформації",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://journal-hnups.com.ua/index.php/soi",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2765058559,
+   "name": "Majallah-i dānishgāh-i ̒ulūm-i pizishkī-i Māzandarān/Journal of Mazandaran University of Medical Sciences",
+   "fee": 9,
+   "prices": [
+    {
+     "price": 15000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jmums.mazums.ac.ir/page/73/Financial-Policies",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210192839,
+   "name": "Grani",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "http://grani.org.ua/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210239197,
+   "name": "Microbes and Infectious Diseases /Microbes and Infectious Diseases",
+   "fee": 64,
+   "prices": [
+    {
+     "price": 3500,
+     "currency": "EGP"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "http://web.archive.org/web/20251206192025/https://mid.journals.ekb.eg/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1200,
+     "currency": "EGP"
+    }
+   ]
+  },
+  {
+   "id": 4210233393,
+   "name": "Medicni perspektivi",
+   "fee": 33,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://medpers.dmu.edu.ua/en/instructions-for-authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764703235,
+   "name": "Ibn AL- Haitham Journal For Pure and Applied Science",
+   "fee": 83,
+   "prices": [
+    {
+     "price": 125000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jih.uobaghdad.edu.iq/index.php/j/FeesforPublication",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 125000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 2739425949,
+   "name": "Ekonomika poljoprivrede",
+   "fee": 233,
+   "prices": [
+    {
+     "price": 25000,
+     "currency": "RSD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "page_match",
+   "evidence": "http://www.ea.bg.ac.rs/index.php/EA/Journal_Policies",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 15000,
+     "currency": "RSD"
+    }
+   ]
+  },
+  {
+   "id": 142815329,
+   "name": "Journal of Medical Biochemistry",
+   "fee": 1307,
+   "prices": [
+    {
+     "price": 1200,
+     "currency": "EUR"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://scindeks.ceon.rs/PublicationPolicy.aspx?issn=1452-8258&lang=en",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 58000,
+     "currency": "RSD"
+    }
+   ]
+  },
+  {
+   "id": 4210178442,
+   "name": "Modern Economics",
+   "fee": 28,
+   "prices": [
+    {
+     "price": 1250,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://modecon.mnau.edu.ua/services/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 300,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210228136,
+   "name": "Journal of College of Education for Women",
+   "fee": 99,
+   "prices": [
+    {
+     "price": 150000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jcoeduw.uobaghdad.edu.iq/index.php/journal/libraryFiles/downloadPublic/33",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210238812,
+   "name": "Epistemological Studies in Philosophy Social and Political Sciences",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://web.archive.org/web/20260731210553/https://visnukpfs.dp.ua/index.php/PFS/apcs",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210199022,
+   "name": "Філософія та політологія в контексті сучасної культури",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://web.archive.org/web/20260802010849/https://fip.dp.ua/index.php/FIP/apcs",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2755217492,
+   "name": "Farmatsevtychnyi zhurnal",
+   "fee": 36,
+   "prices": [
+    {
+     "price": 1600,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://web.archive.org/web/20260731205054/https://pharmj.org.ua/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1600,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210177468,
+   "name": "Anales/Anales AFA",
+   "fee": 18,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "ARS"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://anales.fisica.org.ar/index.php/analesafa/announcement/view/47",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "ARS"
+    }
+   ]
+  },
+  {
+   "id": 2736668738,
+   "name": "Mehran University Research Journal of Engineering and Technology",
+   "fee": 72,
+   "prices": [
+    {
+     "price": 20000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://web.archive.org/web/20261016233639/https://murjet.muet.edu.pk/index.php/home/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 10000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210204799,
+   "name": "Food Science and Technology",
+   "fee": 12,
+   "prices": [
+    {
+     "price": 20000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://fsct.modares.ac.ir/page_3.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210232211,
+   "name": "Socioloski pregled",
+   "fee": 93,
+   "prices": [
+    {
+     "price": 10000,
+     "currency": "RSD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://scindeks.ceon.rs/PublicationPolicy.aspx?issn=0085-6320&lang=en",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000,
+     "currency": "RSD"
+    }
+   ]
+  },
+  {
+   "id": 2765039711,
+   "name": "Scientific Journal of Rehabilitation Medicine",
+   "fee": 1,
+   "prices": [
+    {
+     "price": 2500000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://medrehab.sbmu.ac.ir/page_9.html?lang=fa",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2500000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210182258,
+   "name": "Aerospace technic and technology",
+   "fee": 13,
+   "prices": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://nti.khai.edu/ojs/index.php/aktt/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210216301,
+   "name": "Al-Rafidain dental journal/Maǧallaẗ al-rāfidayn li-ṭibb al-asnān",
+   "fee": 66,
+   "prices": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://rden.uomosul.edu.iq/index.php/rden/ArticleProcessingChargesAPC",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 2764378167,
+   "name": "THE PROBLEMS OF ECONOMY",
+   "fee": 33,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "http://www.problecon.com/publication-conditions/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210184305,
+   "name": "Наука і техніка Повітряних Сил Збройних Сил України",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://journal-hnups.com.ua/index.php/nitps/procedure",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764568527,
+   "name": "Reproductive Endocrinology",
+   "fee": 333,
+   "prices": [
+    {
+     "price": 15000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://reproduct-endo.com/fees",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 10500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2765077965,
+   "name": "Kosin Medical Journal",
+   "fee": 225,
+   "prices": [
+    {
+     "price": 300000,
+     "currency": "KRW"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://www.kosinmedj.org/authors/processing_charge.php",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 300000,
+     "currency": "KPW"
+    }
+   ]
+  },
+  {
+   "id": 4210190542,
+   "name": "Journal of the Bangladesh Agricultural University",
+   "fee": 32,
+   "prices": [
+    {
+     "price": 4000,
+     "currency": "BDT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://jbau.bau.edu.bd/index.php/home/instructions-for-authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "BDT"
+    }
+   ]
+  },
+  {
+   "id": 2764399167,
+   "name": "Iraqi Journal of Pharmaceutical Sciences",
+   "fee": 165,
+   "prices": [
+    {
+     "price": 250000,
+     "currency": "IQD"
+    },
+    {
+     "price": 200,
+     "currency": "USD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://bijps.uobaghdad.edu.iq/index.php/bijps/Charges",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 250000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210183960,
+   "name": "Pravo - teorija i praksa",
+   "fee": 233,
+   "prices": [
+    {
+     "price": 25000,
+     "currency": "RSD"
+    },
+    {
+     "price": 250,
+     "currency": "EUR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://casopis.pravni-fakultet.edu.rs/index.php/ltp/Article_processing_charge",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 15000,
+     "currency": "RSD"
+    }
+   ]
+  },
+  {
+   "id": 4210219435,
+   "name": "Iraqi Journal of Chemical and Petroleum Engineering",
+   "fee": 50,
+   "prices": [
+    {
+     "price": 75000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ijcpe.uobaghdad.edu.iq/index.php/ijcpe/Article_Processing_Charge",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 75000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210196361,
+   "name": "Ukrainian Dental Almanac",
+   "fee": 218,
+   "prices": [
+    {
+     "price": 9820,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://web.archive.org/web/20260805191200/https://dental-almanac.org/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 530,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764845740,
+   "name": "Eurasian Chemico-Technological Journal",
+   "fee": 546,
+   "prices": [
+    {
+     "price": 250000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ect-journal.kz/index.php/ectj/APC",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 120000,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 2764437501,
+   "name": "Iranian Journal of Veterinary Medicine",
+   "fee": 12,
+   "prices": [
+    {
+     "price": 20000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ijvm.ut.ac.ir/page_242.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 4000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210209200,
+   "name": "Pakistan Journal of Ophthalmology",
+   "fee": 36,
+   "prices": [
+    {
+     "price": 10000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://pjo.org.pk/index.php/pjo/polices",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 10000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 2764534236,
+   "name": "Khyber Medical University Journal",
+   "fee": 90,
+   "prices": [
+    {
+     "price": 25000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://www.kmuj.kmu.edu.pk/article-processing-charges",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 2764595397,
+   "name": "Iranian Journal of Microbiology",
+   "fee": 40,
+   "prices": [
+    {
+     "price": 70000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ijm.tums.ac.ir/index.php/ijm/publication_fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    },
+    {
+     "price": 150,
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "id": 2739249997,
+   "name": "ARID ZONE JOURNAL OF ENGINEERING TECHNOLOGY AND ENVIRONMENT",
+   "fee": 29,
+   "prices": [
+    {
+     "price": 40000,
+     "currency": "NGN"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://www.azojete.com.ng/index.php/azojete/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 35000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "id": 4210178283,
+   "name": "Physical and Mathematical Education",
+   "fee": 26,
+   "prices": [
+    {
+     "price": 1150,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://fmo-journal.org/index.php/fmo/fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 900,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210197411,
+   "name": "Kirkuk University Journal-Scientific Studies",
+   "fee": 66,
+   "prices": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://kujss.uokirkuk.edu.iq/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 2764430216,
+   "name": "Nigeria Agricultural Journal",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 30000,
+     "currency": "NGN"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://web.archive.org/web/20251221230413/https://www.ajol.info/index.php/naj/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 20000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "id": 4210225734,
+   "name": "Basrah Journal of Surgery",
+   "fee": 50,
+   "prices": [
+    {
+     "price": 75000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://bjsrg.uobasrah.edu.iq/page_1059.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 75000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210167972,
+   "name": "Journal of Biotechnology Research Center",
+   "fee": 83,
+   "prices": [
+    {
+     "price": 125000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://www.jobrc.org/index.php/jobrc/publication_fees",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 75000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210182454,
+   "name": "AL-Kindy College Medical Journal",
+   "fee": 99,
+   "prices": [
+    {
+     "price": 150000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jkmc.uobaghdad.edu.iq/index.php/MEDICAL/fees",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210168059,
+   "name": "The Journal Of Psychological Science",
+   "fee": 37,
+   "prices": [
+    {
+     "price": 65000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://psychologicalscience.ir/page/12/About-the-Journal",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 27000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764909843,
+   "name": "Medical Informatics and Engineering",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://web.archive.org/web/20260610233651/https://ojs.tdmu.edu.ua/index.php/here/ArticleProcessingCharges",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210203253,
+   "name": "Journal of Oriental Studies",
+   "fee": 131,
+   "prices": [
+    {
+     "price": 60000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://bulletin-orientalism.kaznu.kz/index.php/1-vostok/en/information/authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210188991,
+   "name": "Salmand",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://salmandj.uswr.ac.ir/page.php?slct_pg_id=85&sid=1&slc_lang=en",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 10000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210234465,
+   "name": "The Journal of Almaty Technological University",
+   "fee": 55,
+   "prices": [
+    {
+     "price": 25000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://www.vestnik-atu.kz/jour/about/editorialPolicies",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 6500,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210170749,
+   "name": "BULLETIN OF THE KARAGANDA UNIVERSITY-MATHEMATICS",
+   "fee": 327,
+   "prices": [
+    {
+     "price": 150000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://mts.buketov.edu.kz/mathematics-vestnik/fees",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 20000,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210204632,
+   "name": "Фармацевтичний часопис",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "http://web.archive.org/web/20260207233734/https://ojs.tdmu.edu.ua/index.php/pharm-chas/fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1800,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210219635,
+   "name": "Psychological Prospects Journal",
+   "fee": 36,
+   "prices": [
+    {
+     "price": 1600,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://psychoprospects.vnu.edu.ua/index.php/psychoprospects/en/Costandservice",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 900,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210224614,
+   "name": "The Educational Discourse a collection of scientific papers",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://www.journal-discourse.com/for-authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210239596,
+   "name": "Advanced Information Systems",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://ais.khpi.edu.ua/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210176747,
+   "name": "Економіка управління та адміністрування",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "https://ema.ztu.edu.ua/authorguidelines",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210227326,
+   "name": "Scientific bulletin of South Ukrainian National Pedagogical University named after K D Ushynsky",
+   "fee": 31,
+   "prices": [
+    {
+     "price": 1400,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://nv.pdpu.edu.ua/Info/Index/8d8416bd-c87e-4327-b8a7-ee54d28b390f",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210212880,
+   "name": "Zemleustrìj kadastr ì monìtorìng zemelʹ",
+   "fee": 33,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://journals.nubip.edu.ua/index.php/Zemleustriy/uk/Charges",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210204003,
+   "name": "Alfred Nobel University Journal of Philoligy",
+   "fee": 89,
+   "prices": [
+    {
+     "price": 4000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://phil.duan.edu.ua/index.php/en/submission-guidelines-for-authors/authors-guidelines",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 200,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210194977,
+   "name": "HUE UNIVERSITY JOURNAL OF SCIENCE NATURAL SCIENCE",
+   "fee": 77,
+   "prices": [
+    {
+     "price": 2000000,
+     "currency": "VND"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jos.hueuni.edu.vn/index.php/hujos-ns/apc",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "VND"
+    }
+   ]
+  },
+  {
+   "id": 4210182589,
+   "name": "Journal of actual problems of jurisprudence",
+   "fee": 131,
+   "prices": [
+    {
+     "price": 60000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://bulletin-law.kaznu.kz/index.php/journal/kk/information/authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210193603,
+   "name": "The Bulletin of Yaroslav Mudryi National Law University Series Philosophy philosophies of law political science sociology",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://fil.nlu.edu.ua/publication_fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210188543,
+   "name": "Збірник наукових праць Національної академії Державної прикордонної служби України Серія військові та технічні науки",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://periodica.nadpsu.edu.ua/index.php/military_tech/fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764612405,
+   "name": "Chemical Bulletin of Kazakh National University",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 5000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "https://bulletin.chemistry.kz/index.php/kaznu/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210231676,
+   "name": "Актуальні питання педіатрії акушерства та гінекології",
+   "fee": 33,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "https://web.archive.org/web/20260619170503/https://ojs.tdmu.edu.ua/index.php/act-pit-pediatr/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764943602,
+   "name": "Al-Nahrain Journal for Engineering Sciences",
+   "fee": 198,
+   "prices": [
+    {
+     "price": 300000,
+     "currency": "IQD"
+    },
+    {
+     "price": 100,
+     "currency": "USD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://nahje.com/nahje/apc",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 75000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210184618,
+   "name": "Reproductive health of woman",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://repro-health.com.ua/fees",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210234034,
+   "name": "Journal of University Medical & Dental College",
+   "fee": 101,
+   "prices": [
+    {
+     "price": 28000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://jumdc.com/index.php/jumdc/guidelines",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 7000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210192590,
+   "name": "Development of Management and Entrepreneurship Methods on Transport (ONMU)",
+   "fee": 13,
+   "prices": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://www.daemmt.odesa.ua/index.php/daemmt/apc",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210216338,
+   "name": "Business Ethics and Leadership",
+   "fee": 1089,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "EUR"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://armgpublishing.com/journals/bel/article-processing-charge/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210174196,
+   "name": "Bulletin of Alfred Nobel University Series Pedagogy and Psychology",
+   "fee": 33,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://pedpsy.duan.edu.ua/index.php/en/journal-policy/article-processing-charge",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 200,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210228937,
+   "name": "Scientific research journal of Health System Research",
+   "fee": 1,
+   "prices": [
+    {
+     "price": 2000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://hsr.mui.ac.ir/page/120/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764762542,
+   "name": "Iraqi journal of Medical Sciences",
+   "fee": 79,
+   "prices": [
+    {
+     "price": 120000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://iraqijms.net/index.php/jms/publication-charge-policy",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210202773,
+   "name": "The Animal Biology",
+   "fee": 33,
+   "prices": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://aminbiol.com.ua/index.php/for-authors/author-s-fees",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210220700,
+   "name": "Технічна інженерія",
+   "fee": 7,
+   "prices": [
+    {
+     "price": 300,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://ten.ztu.edu.ua/guidelines",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 300,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210201670,
+   "name": "Recent Contributions to Physics",
+   "fee": 131,
+   "prices": [
+    {
+     "price": 60000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://bph.kaznu.kz/index.php/zhuzhu/en/information/authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 2739309173,
+   "name": "Journal of Crop production and processing",
+   "fee": 1,
+   "prices": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "http://jcpp.iut.ac.ir/index.php?slc_lang=fa&sid=1",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4306532317,
+   "name": "The Journal of Economic Research & Business Administration",
+   "fee": 131,
+   "prices": [
+    {
+     "price": 60000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://be.kaznu.kz/index.php/math/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210167869,
+   "name": "SocioEconomic Challenges",
+   "fee": 218,
+   "prices": [
+    {
+     "price": 200,
+     "currency": "EUR"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://armgpublishing.com/journals/sec/article-processing-charge/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210178251,
+   "name": "The Journal of Psychology and Sociology",
+   "fee": 131,
+   "prices": [
+    {
+     "price": 60000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://bulletin-psysoc.kaznu.kz/index.php/1-psy/ru/information/authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210183789,
+   "name": "geographical researches quarterly journal",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://georesearch.ir/page/173/Publishing-Fees-Statement",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 8000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210206724,
+   "name": "Міжнародні відносини суспільні комунікації та регіональні студії",
+   "fee": 49,
+   "prices": [
+    {
+     "price": 2200,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://relint.vnu.edu.ua/index.php/relint/uk/service",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1540,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210229537,
+   "name": "Annals of the College of Medicine Mosul/Annals of the College of Medecine",
+   "fee": 83,
+   "prices": [
+    {
+     "price": 125000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://mmed.uomosul.edu.iq/index.php/mmed/med-7",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 125000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210175925,
+   "name": "Collection of Research Papers Problems of Modern Psychology",
+   "fee": 56,
+   "prices": [
+    {
+     "price": 2500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://problemps.kpnu.edu.ua/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210168144,
+   "name": "Iraqi Journal of Market Research and Consumer Protection",
+   "fee": 83,
+   "prices": [
+    {
+     "price": 125000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jmracpc.uobaghdad.edu.iq/index.php/IJMRCP/IJMRCP",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 125000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210186287,
+   "name": "Kurdistan Journal of Applied Research",
+   "fee": 99,
+   "prices": [
+    {
+     "price": 150000,
+     "currency": "IQD"
+    },
+    {
+     "price": 115,
+     "currency": "USD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://kjar.spu.edu.iq/index.php/kjar/ForAuthors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 250000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210180468,
+   "name": "passer",
+   "fee": 165,
+   "prices": [
+    {
+     "price": 250000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://passer.garmian.edu.krd/journal/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 150000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210225260,
+   "name": "Public Administration and Regional Development",
+   "fee": 31,
+   "prices": [
+    {
+     "price": 1400,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://pard.mk.ua/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 800,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210221142,
+   "name": "Management and Entrepreneurship Trends of Development",
+   "fee": 39,
+   "prices": [
+    {
+     "price": 1750,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://management.znu.edu.ua/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 400,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764698611,
+   "name": "Anthropological Measurements of Philosophical Research",
+   "fee": 87,
+   "prices": [
+    {
+     "price": 3900,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ampr.ust.edu.ua/payment",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3751,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2737451246,
+   "name": "Pizhūhishhā-yi ̒ulum-i dāmī-i Īrān",
+   "fee": 3,
+   "prices": [
+    {
+     "price": 6000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ijasr.um.ac.ir/journal/about?lang=fa",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764942333,
+   "name": "Caspian journal of environmental sciences",
+   "fee": 4,
+   "prices": [
+    {
+     "price": 7000000,
+     "currency": "IRR"
+    },
+    {
+     "price": 250,
+     "currency": "USD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://cjes.guilan.ac.ir/journal/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2500000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210208774,
+   "name": "Journal of Mathematics Mechanics and Computer Science",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 5000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "page_match",
+   "evidence": "https://bm.kaznu.kz/index.php/kaznu/en/information/authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 2764357534,
+   "name": "Gomal Journal of Medical Sciences",
+   "fee": 109,
+   "prices": [
+    {
+     "price": 30000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://www.gjms.com.pk/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 8000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210230953,
+   "name": "Agroindustrial science",
+   "fee": 65,
+   "prices": [
+    {
+     "price": 65,
+     "currency": "USD"
+    }
+   ],
+   "usd_from": "usd",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://revistas.unitru.edu.pe/index.php/agroindscience/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 200,
+     "currency": "PEN"
+    }
+   ]
+  },
+  {
+   "id": 4210183122,
+   "name": "Technical and technological aspects of development and testing of new machinery and technologies for agriculture of Ukraine",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://tta.org.ua/payment_information",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2737207500,
+   "name": "Сторінки історії",
+   "fee": 7,
+   "prices": [
+    {
+     "price": 300,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://historypages.kpi.ua/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 300,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210211626,
+   "name": "The economy strategy and practice",
+   "fee": 218,
+   "prices": [
+    {
+     "price": 100000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://esp.ieconom.kz/jour/about/editorialPolicies",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 30000,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210219032,
+   "name": "Astronomical School’s Report",
+   "fee": 13,
+   "prices": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "https://astro.kai.edu.ua/author/instructions.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210169780,
+   "name": "Babcock University Medical Journal",
+   "fee": 110,
+   "prices": [
+    {
+     "price": 150000,
+     "currency": "NGN"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://bumj.babcock.edu.ng/index.php/bumj/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 45000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "id": 4210237153,
+   "name": "International relations and international law Journal",
+   "fee": 131,
+   "prices": [
+    {
+     "price": 60000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://bulletin-ir-law.kaznu.kz/index.php/1-mo/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210238210,
+   "name": "Bulletin of National Technical University KhPI Series System Analysis Control and Information Technologies",
+   "fee": 13,
+   "prices": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://samit.khpi.edu.ua/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 600,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764918579,
+   "name": "Research journal of pharmacognosy",
+   "fee": 23,
+   "prices": [
+    {
+     "price": 40000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://www.rjpharmacognosy.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764353554,
+   "name": "Būm/shināsī-i kishāvarzī",
+   "fee": 3,
+   "prices": [
+    {
+     "price": 6000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://agry.um.ac.ir/journal/process?lang=fa",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4306501387,
+   "name": "Al-Idah | Shaykh Zayed Islamic Centre University of Peshawar",
+   "fee": 54,
+   "prices": [
+    {
+     "price": 15000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://web.archive.org/web/20260911151830/http://www.al-idah.pk/index.php/al-idah/articleProcessingPolicy",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 8000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 2737960338,
+   "name": "Nigerian Journal of Technological Development",
+   "fee": 74,
+   "prices": [
+    {
+     "price": 100000,
+     "currency": "NGN"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://njtd.com.ng/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 25000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "id": 4210211938,
+   "name": "Pizhūhish/hā-yi rūstāyī",
+   "fee": 2,
+   "prices": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://jrur.ut.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764383098,
+   "name": "Middle East journal of cancer",
+   "fee": 5,
+   "prices": [
+    {
+     "price": 9000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "page_match",
+   "evidence": "https://mejc.sums.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 9000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210196363,
+   "name": "Fundamental and applied agriculture",
+   "fee": 32,
+   "prices": [
+    {
+     "price": 4000,
+     "currency": "BDT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://f2ffoundation.org/faa/index.php/home/payment-information",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 4000,
+     "currency": "BDT"
+    }
+   ]
+  },
+  {
+   "id": 2738109194,
+   "name": "Majallah-i ̒ulum-i bāghbānī",
+   "fee": 1,
+   "prices": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://jhs.um.ac.ir/journal/about?lang=fa",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210196490,
+   "name": "Journal of arthropod-borne diseases",
+   "fee": 7,
+   "prices": [
+    {
+     "price": 12000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jad.tums.ac.ir/index.php/jad/publication_fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 6000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210178646,
+   "name": "Economic Herald of SHEI USUCT",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 750,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://ek-visnik.dp.ua/uk/redaktsijni-zbory-ta-dzherela-finansuvannia-zhurnalu/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 350,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210185259,
+   "name": "Proceedings of the NTUU “Igor Sikorsky KPI” Series Chemical engineering ecology and resource saving",
+   "fee": 7,
+   "prices": [
+    {
+     "price": 300,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://chemengine.kpi.ua/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 300,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210176455,
+   "name": "Scientific and informational bulletin of Ivano-Frankivsk University of Law named after King Danylo Halytskyi",
+   "fee": 27,
+   "prices": [
+    {
+     "price": 1200,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://visnyk.iful.edu.ua/paying/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 800,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210214810,
+   "name": "Printing and Publishing",
+   "fee": 18,
+   "prices": [
+    {
+     "price": 800,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "https://web.archive.org/web/20260731213103/https://pvs.uad.lviv.ua/en/fee/",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 800,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764740768,
+   "name": "Egyptian Journal of Genetics and Cytology",
+   "fee": 14,
+   "prices": [
+    {
+     "price": 750,
+     "currency": "EGP"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "https://journal.esg.net.eg/index.php/EJGC/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 750,
+     "currency": "EGP"
+    }
+   ]
+  },
+  {
+   "id": 4210175671,
+   "name": "Egyptian Academic Journal of Biological Sciences. G, Microbiology",
+   "fee": 18,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "EGP"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://web.archive.org/web/20251202014121/https://eajbsg.journals.ekb.eg/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000,
+     "currency": "EGP"
+    }
+   ]
+  },
+  {
+   "id": 4210176925,
+   "name": "Bulletin of Uman National University of Horticulture",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://visnyk-unaus.udau.edu.ua/avtoram.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210215609,
+   "name": "Economics ecology socium",
+   "fee": 4,
+   "prices": [
+    {
+     "price": 200,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://ees-journal.com/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 200,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210181684,
+   "name": "Microsystems Electronics and Acoustics",
+   "fee": 28,
+   "prices": [
+    {
+     "price": 1270,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://elc.kpi.ua/payment",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 400,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210234656,
+   "name": "The Medical and Ecological Problems",
+   "fee": 11,
+   "prices": [
+    {
+     "price": 490,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://web.archive.org/web/20260831164841/https://ecomed-journal.org/index.php/journal/editorial-policies",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 490,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210178138,
+   "name": "Career and Organizational Counseling",
+   "fee": 4,
+   "prices": [
+    {
+     "price": 6500000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jcoc.sbu.ac.ir/journal/authors.note?lang=en",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2739328360,
+   "name": "Iranian Journal of Applied Ecology",
+   "fee": 2,
+   "prices": [
+    {
+     "price": 4000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://ijae.iut.ac.ir/files/site1/files/%D9%87%D8%B2%DB%8C%D9%86%D9%87.pdf",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210210204,
+   "name": "Āṯār al-rāfidayn",
+   "fee": 76,
+   "prices": [
+    {
+     "price": 115000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://athar.uomosul.edu.iq/index.php/athar/Article-Processing-Charges",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 115000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210206672,
+   "name": "Iraqi Journal for Computers and Informatics",
+   "fee": 66,
+   "prices": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://ijci.uoitc.edu.iq/index.php/ijci/submit_instructions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 40000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210210979,
+   "name": "Cybernetics and Computer Technologies",
+   "fee": 31,
+   "prices": [
+    {
+     "price": 1400,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://cctech.org.ua/ua/dlya-avtoriv-mnu",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1400,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210190232,
+   "name": "Academic Review",
+   "fee": 8,
+   "prices": [
+    {
+     "price": 350,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "http://acadrev.duan.edu.ua/index.php/en/journal-policy/article-processing-charge",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 350,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210184853,
+   "name": "Kanem Journal of Medical Sciences",
+   "fee": 15,
+   "prices": [
+    {
+     "price": 20000,
+     "currency": "NGN"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://kjmsmedicaljournal.com/files/KJMS_Guide_to_Athours.pdf",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 20000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "id": 4210171660,
+   "name": "The Journal of New Critical Arabic Literature",
+   "fee": 2,
+   "prices": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://mcal.yazd.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210238668,
+   "name": "Scientific Messenger of LNU of Veterinary Medicine and Biotechnologies",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "page_match",
+   "evidence": "https://web.archive.org/web/20261016005908/https://nvlvet.com.ua/index.php/food",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210234669,
+   "name": "UHD Journal of Science and Technology",
+   "fee": 99,
+   "prices": [
+    {
+     "price": 150000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://journals.uhd.edu.iq/index.php/uhdjst/information/authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210231802,
+   "name": "Oditor - casopis za Menadzment finansije i pravo",
+   "fee": 466,
+   "prices": [
+    {
+     "price": 50000,
+     "currency": "RSD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://oditor.rs/index.php/oditor/Authors_guidelines",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 18000,
+     "currency": "RSD"
+    }
+   ]
+  },
+  {
+   "id": 2738726982,
+   "name": "Journal of Innovative Science Education",
+   "fee": 27,
+   "prices": [
+    {
+     "price": 500000,
+     "currency": "IDR"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://journal.unnes.ac.id/journals/jise/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "IDR"
+    }
+   ]
+  },
+  {
+   "id": 2764488323,
+   "name": "Iranian journal of veterinary surgery",
+   "fee": 9,
+   "prices": [
+    {
+     "price": 15000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://www.ivsajournals.com/page_283.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 15000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4306515301,
+   "name": "Māshīn/hā-yi kishāvarzī/Māshīn/hā-yi kishāvarzī",
+   "fee": 4,
+   "prices": [
+    {
+     "price": 7000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jame.um.ac.ir/journal/about?lang=fa",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210219344,
+   "name": "Sulaimani Journal for Engineering Sciences",
+   "fee": 165,
+   "prices": [
+    {
+     "price": 250000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://web.archive.org/web/20260621102623/https://sjes.univsul.edu.iq/apc",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 150000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210170115,
+   "name": "Herald of Kiev Institute of Business and Technology",
+   "fee": 24,
+   "prices": [
+    {
+     "price": 1100,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://herald.kibit.edu.ua/index.php/visnyk/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1400,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210224564,
+   "name": "Mathematical Researches",
+   "fee": 3,
+   "prices": [
+    {
+     "price": 6000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://mmr.khu.ac.ir/p_guide-for-authors",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 6000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2738318526,
+   "name": "Jiaoyu kexue yanjiu qikan",
+   "fee": 98,
+   "prices": [
+    {
+     "price": 3000,
+     "currency": "TWD"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://jories.ntnu.edu.tw/jres/Graphic.aspx?loc=en&ItemId=15",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000,
+     "currency": "TWD"
+    }
+   ]
+  },
+  {
+   "id": 4210236742,
+   "name": "Ukrainian Interventional Neuroradiology and Surgery",
+   "fee": 67,
+   "prices": [
+    {
+     "price": 3000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://web.archive.org/web/20260831164225/https://enj.org.ua/index.php/journal/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2000,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210201664,
+   "name": "Lesya Ukrainka Eastern European National University Scientific Bulletin Series Biological Sciences",
+   "fee": 19,
+   "prices": [
+    {
+     "price": 850,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://journalbio.vnu.edu.ua/index.php/bio/service",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 850,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 2764477960,
+   "name": "Journal of Medical Ethics and History of Medicine",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jmehm.tums.ac.ir/index.php/jmehm/publication_fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210222697,
+   "name": "Teaching languages at higher institutions",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 1000,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://periodicals.karazin.ua/language_teaching/payment",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210185457,
+   "name": "Iraqi Journal of Information & Communications Technology",
+   "fee": 66,
+   "prices": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ijict.edu.iq/index.php/ijict/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 100000,
+     "currency": "IQD"
+    }
+   ]
+  },
+  {
+   "id": 4210182881,
+   "name": "Європейський вектор економічного розвитку",
+   "fee": 8,
+   "prices": [
+    {
+     "price": 350,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://eurodev.duan.edu.ua/index.php/en/journal-policy/article-processing-charge",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 350,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4306502637,
+   "name": "‏‫‬‭Taḥqīqāt-i kārburdī dar zabān-i ingilisī/Taḥqīqāt-i kārburdī dar zabān-i ingilisī",
+   "fee": 5,
+   "prices": [
+    {
+     "price": 8700000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://are.ui.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2500000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210220143,
+   "name": "البصيرة",
+   "fee": 47,
+   "prices": [
+    {
+     "price": 13000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://albasirah.numl.edu.pk/index.php/alb/Fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 13000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 2739336329,
+   "name": "Majallah-i ḥifāẓat-i giyāhān",
+   "fee": 3,
+   "prices": [
+    {
+     "price": 6000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jpp.um.ac.ir/journal/about?lang=fa",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210214800,
+   "name": "Sestrinska rec",
+   "fee": 19,
+   "prices": [
+    {
+     "price": 2000,
+     "currency": "RSD"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://scindeks.ceon.rs/PublicationPolicy.aspx?issn=0354-8422&lang=en",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5,
+     "currency": "EUR"
+    },
+    {
+     "price": 480,
+     "currency": "RSD"
+    }
+   ]
+  },
+  {
+   "id": 2765058914,
+   "name": "Jughrāfiyā va barnāmah/rīzī-i muhīṭī/Jughrāfiyā va barnāmah/rīzī-i muhīṭī",
+   "fee": 3,
+   "prices": [
+    {
+     "price": 5000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://gep.ui.ac.ir/journal/about?lang=fa",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764961975,
+   "name": "ARYA atherosclerosis",
+   "fee": 23,
+   "prices": [
+    {
+     "price": 40000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://arya.mui.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3500000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210203150,
+   "name": "Constitutional Legal Academic Studies",
+   "fee": 9,
+   "prices": [
+    {
+     "price": 400,
+     "currency": "UAH"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://konstlegalstudies.com.ua/vimogi-dlya-publikatsiyi",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 400,
+     "currency": "UAH"
+    }
+   ]
+  },
+  {
+   "id": 4210182417,
+   "name": "Research in Sport Management & Motor Behavior",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jrsm.khu.ac.ir/page_67.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 4000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210177276,
+   "name": "Iranian Journal of Finance",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "http://www.ijfifsa.ir/page_1271.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 8300000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2736438156,
+   "name": "Majallah-i iqtiṣād va tusi̒ah-i kishāvarzī",
+   "fee": 1,
+   "prices": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://jead.um.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 1000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210191571,
+   "name": "DARYAFT",
+   "fee": 47,
+   "prices": [
+    {
+     "price": 13000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://daryaft.numl.edu.pk/index.php/daryaft/navigationMenu/daryaftpolicy",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 13000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210202843,
+   "name": "Journal of Critical Inquiry",
+   "fee": 72,
+   "prices": [
+    {
+     "price": 20000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jci.numl.edu.pk/index.php/jci/PublicationPolicyPayments",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 20000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210223872,
+   "name": "Journal of Research in Social Sciences",
+   "fee": 72,
+   "prices": [
+    {
+     "price": 20000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jrss.numl.edu.pk/index.php/jrss/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 20000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210240050,
+   "name": "Journal of Current Biomedical Reports",
+   "fee": 9,
+   "prices": [
+    {
+     "price": 15000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jcbior.com/index.php/JCBioR/APC",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 10000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210224964,
+   "name": "NUML International Journal of Business & Management",
+   "fee": 72,
+   "prices": [
+    {
+     "price": 20000,
+     "currency": "PKR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://nijbm.numl.edu.pk/index.php/BM/Submissions/Fee",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 20000,
+     "currency": "PKR"
+    }
+   ]
+  },
+  {
+   "id": 4210167788,
+   "name": "Odrzivi razvoj",
+   "fee": 545,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "EUR"
+    }
+   ],
+   "usd_from": "ecb_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://scindeks.ceon.rs/PublicationPolicy.aspx?issn=2683-3654&lang=en",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 12000,
+     "currency": "RSD"
+    }
+   ]
+  },
+  {
+   "id": 61296223,
+   "name": "International journal of fertility and sterility.",
+   "fee": 22,
+   "prices": [
+    {
+     "price": 39000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://www.ijfs.ir/page_103.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 12000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4306534208,
+   "name": "Veterinary research forum",
+   "fee": 9,
+   "prices": [
+    {
+     "price": 15000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://vrf.iranjournals.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764958996,
+   "name": "Caspian journal of internal medicine",
+   "fee": 1200,
+   "prices": [
+    {
+     "price": 1200,
+     "currency": "USD"
+    },
+    {
+     "price": 40000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "usd",
+   "basis": "doaj",
+   "price_support": "page_match",
+   "evidence": "http://caspjim.com/page/21/Submission-Instruction",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 5000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210202126,
+   "name": "Journal of Urban Planning and Architecture",
+   "fee": 53,
+   "prices": [
+    {
+     "price": 3500,
+     "currency": "AFN"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://jupa.journal.af/index.php/jupa/about/submissions",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3500,
+     "currency": "AFN"
+    }
+   ]
+  },
+  {
+   "id": 2764713738,
+   "name": "Avicenna journal of phytomedicine",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ajp.mums.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210229717,
+   "name": "Journal of dentistry",
+   "fee": 23,
+   "prices": [
+    {
+     "price": 40000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://fid.tums.ac.ir/index.php/fid/publication_fees",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 10000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764369919,
+   "name": "Journal of dentistry",
+   "fee": 5,
+   "prices": [
+    {
+     "price": 9000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "registry_kept",
+   "evidence": "https://dentjods.sums.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 9000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2764842989,
+   "name": "Iranian journal of applied language studies./Iranian journal of applied  language studies",
+   "fee": 3,
+   "prices": [
+    {
+     "price": 5000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://ijals.usb.ac.ir/journal/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2739210737,
+   "name": "Majallah-i ḥuqūq-i taṭbīqī",
+   "fee": 3,
+   "prices": [
+    {
+     "price": 6000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jcl.ut.ac.ir/journal/authors.note",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 2000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 2738580712,
+   "name": "Rāhburdhā-yi āmūzish dar ̒ulūm-i pizishkī",
+   "fee": 7,
+   "prices": [
+    {
+     "price": 12500000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "http://edcbmj.ir/page/78/payment-instruction",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 3000000,
+     "currency": "IRR"
+    }
+   ]
+  },
+  {
+   "id": 4210215091,
+   "name": "Bulletin of the Karaganda University Chemistry series",
+   "fee": 218,
+   "prices": [
+    {
+     "price": 100000,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "two_readers",
+   "evidence": "https://ejc.buketov.edu.kz/ejc/standards8",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 15000,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210189917,
+   "name": "Interdisciplinary Approaches to Medicine",
+   "fee": 1,
+   "prices": [
+    {
+     "price": 500,
+     "currency": "KZT"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "registry_needs_page",
+   "price_support": "registry_kept",
+   "evidence": "https://appmed.kaznu.kz/index.php/medicine/about",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 500,
+     "currency": "KZT"
+    }
+   ]
+  },
+  {
+   "id": 4210190246,
+   "name": "Research in Sport Medicine and Technology",
+   "fee": 17,
+   "prices": [
+    {
+     "price": 30000000,
+     "currency": "IRR"
+    }
+   ],
+   "usd_from": "exchangerate-api_2026-11-30",
+   "basis": "doaj",
+   "price_support": "two_readers",
+   "evidence": "https://jsmt.khu.ac.ir/page_64.html",
+   "apc_usd_before": null,
+   "apc_prices_before": [
+    {
+     "price": 4000000,
+     "currency": "IRR"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}
