@@ -1,0 +1,63 @@
+{
+ "run_at": "2026-11-30T20:27:23.314275+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 1496,
+ "before": {
+  "endpoints_on_host": [],
+  "CVPR2026": {
+   "source": {
+    "id": 4210176548,
+    "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "type": "conference",
+    "homepage_url": null,
+    "is_oa": false
+   },
+   "endpoints_on_source": []
+  },
+  "CVPR2026W": {
+   "source": {
+    "id": 4363607748,
+    "display_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+    "type": "conference",
+    "homepage_url": null,
+    "is_oa": false
+   },
+   "endpoints_on_source": []
+  }
+ },
+ "actions": [
+  "REGISTERED endpoint lh4zcxxkt7ljxqasdi1m https://openaccess.thecvf.com/ set cvpr2026 -> S4210176548 (CVPR2026) is_journal_host false, ready_to_run false (files, not harvest)",
+  "REGISTERED endpoint n8dbf8v56y5e8tvdgst6 https://openaccess.thecvf.com/ set cvpr2026w -> S4363607748 (CVPR2026W) is_journal_host false, ready_to_run false (files, not harvest)",
+  "COMMITTED"
+ ],
+ "after": {
+  "endpoints": [
+   {
+    "id": "lh4zcxxkt7ljxqasdi1m",
+    "pmh_url": "https://openaccess.thecvf.com/",
+    "pmh_set": "cvpr2026",
+    "source_id": 4210176548,
+    "ready_to_run": false,
+    "in_walden": true,
+    "status": "active",
+    "is_journal_host": false,
+    "green_scrape": false
+   },
+   {
+    "id": "n8dbf8v56y5e8tvdgst6",
+    "pmh_url": "https://openaccess.thecvf.com/",
+    "pmh_set": "cvpr2026w",
+    "source_id": 4363607748,
+    "ready_to_run": false,
+    "in_walden": true,
+    "status": "active",
+    "is_journal_host": false,
+    "green_scrape": false
+   }
+  ]
+ },
+ "revert": [
+  "DELETE FROM oai_pmh_endpoint WHERE id IN ('lh4zcxxkt7ljxqasdi1m', 'n8dbf8v56y5e8tvdgst6') AND pmh_url = 'https://openaccess.thecvf.com/';"
+ ]
+}
