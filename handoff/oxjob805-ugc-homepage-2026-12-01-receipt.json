@@ -1,0 +1,1 @@
+{"run_at": "2026-12-01T22:10:55.296124+00:00", "execute": true, "revert_of": null, "job": "oxjob #805 (support factory problem worker, Revista UGC homepage)", "changed": {"S7407065485": {"tickets": [25991], "homepage_url": ["https://universidadugc.edu.mx/ojs/index.php/rugc", "https://revistacientifica.ugc.mx/index.php/rugc"]}}, "skipped": {}}
