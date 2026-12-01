@@ -401,7 +401,6 @@ source_id,country_code,host_id,host_name,display_name
 4306400737,IN,https://openalex.org/I204743663,University of Mysore,MyPrints@UOM (Mysore University Library)
 4306400739,CZ,https://openalex.org/I44504214,Czech Technical University in Prague,Cvut DSpace (Czech Technical University)
 4306400741,FR,https://openalex.org/I90183372,Université de Lorraine,Publications Et Travaux Academiques de Lorraine (Universite de Lorraine)
-4306400751,US,https://openalex.org/I592451,Indiana University,Artifact (Indiana University)
 4306400757,US,https://openalex.org/I205783295,Cornell University,eCommons (Cornell University)
 4306400758,GB,https://openalex.org/I141816643,Natural Environment Research Council,NERC Open Research Archive (Natural Environment Research Council)
 4306400759,ID,https://openalex.org/I4210114028,Atma Jaya University Yogyakarta,"Justitia et Pax (Atma Jaya University, Yogyakarta)"
@@ -470,7 +469,6 @@ source_id,country_code,host_id,host_name,display_name
 4306400870,US,https://openalex.org/I592451,Indiana University,IN Harmony: Sheet Music from Indiana (Indiana University)
 4306400871,CA,https://openalex.org/I60158472,Concordia University,Spectrum Research Repository (Concordia University)
 4306400874,DE,https://openalex.org/I89864525,Universität Trier,University writing server (University of Trier)
-4306400876,US,https://openalex.org/I136199984,Harvard University,IRA International Journal of Education and Multidisciplinary Studies (Harvard University)
 4306400877,US,https://openalex.org/I162577319,The University of Texas at Dallas,Exeley (Exeley)
 4306400884,GB,https://openalex.org/I150545354,The Tavistock and Portman NHS Foundation Trust,Staff Publications Online (The Tavistock and Portman)
 4306400885,US,https://openalex.org/I150149174,Mercer University,Mercer University Libraries (Mercer University)
@@ -496,7 +494,6 @@ source_id,country_code,host_id,host_name,display_name
 4306400923,DE,https://openalex.org/I39343248,Humboldt-Universität zu Berlin,edoc Publication server (Humboldt University of Berlin)
 4306400926,CO,https://openalex.org/I3133242944,Universidad de Boyacá,Designia (Universidad de Boyacá)
 4306400929,US,https://openalex.org/I76835614,University of Missouri,MOspace Institutional Repository (University of Missouri)
-4306400932,CH,https://openalex.org/I4210155768,Geneva Centre for Security Sector Governance,Stability (Centre for Security Governance)
 4306400933,PL,https://openalex.org/I4210094198,University Clinical Hospital In Bialystok,The Repository of University in Bialystok (University in Bialystok)
 4306400934,UA,https://openalex.org/I4210100610,Vinnytsia National Technical University,Repository of Vinnytsia National Technical University (Vinnytsia National Technical University)
 4306400936,US,https://openalex.org/I170201317,University of Pittsburgh,Pitt Political Review (University of Pittsburgh)
@@ -686,7 +683,6 @@ source_id,country_code,host_id,host_name,display_name
 4306401270,GB,https://openalex.org/I165678365,University of Greater Manchester,UBIR (University of Greater Manchester)
 4306401272,JP,https://openalex.org/I158123994,Toyo University,Toyo University Repository for Academic Resources (Toyo University)
 4306401273,US,https://openalex.org/I2799848540,Center for Open Science,EarthArXiv (OSF Preprints)
-4306401277,US,https://openalex.org/I136199984,Harvard University,International Journal of Applied Sciences (Harvard University)
 4306401279,ES,https://openalex.org/I55952717,Universitat Rovira i Virgili,Repositori institucional URV (Universitat Rovira i Virgili)
 4306401281,CH,https://openalex.org/I202697423,University of Zurich,Zurich Open Repository and Archive (University of Zurich)
 4306401282,US,https://openalex.org/I170201317,University of Pittsburgh,PhilSci-Archive (University of Pittsburgh)
@@ -1038,7 +1034,6 @@ source_id,country_code,host_id,host_name,display_name
 4306401944,BR,https://openalex.org/I130442723,Universidade Federal do Rio Grande do Sul,Archives of the Faculty of Veterinary Medicine UFRGS (Federal University of Rio Grande do Sul)
 4306401946,IN,https://openalex.org/I20497027,Cochin University of Science and Technology,Dyuthi Digital Repository (Cochin University of Science and Technology)
 4306401948,DE,https://openalex.org/I4577782,Technische Universität Berlin,Deposit Once (Technische Universität Berlin)
-4306401950,US,https://openalex.org/I4210157861,Harvard Stem Cell Institute,Institute of Research Advances (Harvard University)
 4306401954,BE,https://openalex.org/I99464096,KU Leuven,Lirias (KU Leuven)
 4306401955,ID,https://openalex.org/I2608206482,Universitas Ahmad Dahlan,Selamat Datang di Repository UAD (Universitas Ahmad Dahlan)
 4306401957,US,https://openalex.org/I188538660,University of Colorado Boulder,CU Scholar (University of Colorado Boulder)
@@ -1072,7 +1067,6 @@ source_id,country_code,host_id,host_name,display_name
 4306401999,AT,https://openalex.org/I143397708,Innsbruck Medical University,Digital Library of the University of Innsbruck (University of Innsbruck)
 4306402002,CA,https://openalex.org/I28638086,Vancouver Island University,VIUSpace (Vancouver Island University Library)
 4306402003,GB,https://openalex.org/I119474363,Canterbury Christ Church University,Create (Canterbury Christ Church University)
-4306402004,NL,https://openalex.org/I4210139482,euroCRIS,euroCRIS DSpace CRIS digital repository (The International Organisation for Research Information)
 4306402007,IT,https://openalex.org/I4210137406,Conservatorio di Musica Francesco Cilea,Bollettino del CILEA (CILEA)
 4306402008,ID,https://openalex.org/I187494767,Universitas Syiah Kuala,Electronic theses and dissertations (Syiah Kuala University)
 4306402011,CH,https://openalex.org/I4210129390,OST - Ostschweizer Fachhochschule,HSR (HSR University of Applied Sciences Rapperswil)
@@ -1121,7 +1115,6 @@ source_id,country_code,host_id,host_name,display_name
 4306402087,DE,https://openalex.org/I195893171,Zuse Institute Berlin,OPUS 4 (Zuse Institute Berlin)
 4306402088,US,https://openalex.org/I100538780,Wesleyan University,WesScholar (Wesleyan University)
 4306402089,HU,https://openalex.org/I132735039,University of Debrecen,University of Debrecen Electronic Archive (University of Debrecen)
-4306402090,CH,https://openalex.org/I4210128224,Médecins Sans Frontières,Medecins Sans Frontieres Field Research (Medecins Sans Frontieres)
 4306402092,ES,https://openalex.org/I4210096350,Spanish Agency for International Development Cooperation,La Biblioteca Digital AECID (BIDA) (Spanish Agency for International Development Cooperation)
 4306402096,PL,https://openalex.org/I864159182,University of Silesia in Katowice,Logopedia Silesiana (University of Silesia Press)
 4306402102,RS,https://openalex.org/I4400009023,University of Belgrade - Faculty of Architecture,"RAF (Faculty of Architecture, University of Belgrade)"
@@ -1171,7 +1164,6 @@ source_id,country_code,host_id,host_name,display_name
 4306402179,CA,https://openalex.org/I52353378,Laurentian University,Lu Zone Ul (Laurentian University)
 4306402181,DE,https://openalex.org/I196349391,Universität Ulm,DBIS EPub (University of Ulm)
 4306402185,UA,https://openalex.org/I4210106508,Borys Grinchenko Kyiv Metropolitan University,Borys Grinchenko Kyiv University Institutional repository (Borys Grinchenko Kyiv University)
-4306402186,FJ,https://openalex.org/I44666525,University of the South Pacific,University of the South Pacific Electronic Research Repository (The University of the South Pacific)
 4306402189,CA,https://openalex.org/I66890659,Saint Mary's University,Saint Mary's University Institutional Repository (Saint Mary's University)
 4306402190,ID,https://openalex.org/I4210105059,Universitas Muhammadiyah Malang,Kalamatika Jurnal Pendidikan Matematika (Universitas Muhammadiyah)
 4306402192,US,https://openalex.org/I53618229,Wheaton College - Massachusetts,Wheaton College Digital Repository (Wheaton College (MA))
@@ -1289,7 +1281,6 @@ source_id,country_code,host_id,host_name,display_name
 4306402402,US,https://openalex.org/I122411786,California Institute of Technology,CaltechTHESIS (California Institute of Technology)
 4306402406,SI,https://openalex.org/I153976015,University of Ljubljana,ePrints.FRI Faculty of Computer and Information Science (University of Ljubljana)
 4306402411,GB,https://openalex.org/I73417466,Coventry University,Pure (Coventry University)
-4306402413,PT,https://openalex.org/I4405252790,Cogitatio Press,Social Inclusion (Cogitatio Press)
 4306402414,AU,https://openalex.org/I129604602,The University of Sydney,The Sydney eScholarship Repository (The University of Sydney)
 4306402415,CU,https://openalex.org/I186414734,University of Pinar del Río,"Mendive. Revista de Educación (Universidad de Pinar del Río ""Hermanos Saíz Montes de Oca"")"
 4306402418,FI,https://openalex.org/I175532246,University of Eastern Finland,UEF eRepo (University of Eastern Finland)
@@ -1463,7 +1454,6 @@ source_id,country_code,host_id,host_name,display_name
 4306520244,US,https://openalex.org/I4210087078,Phoenix Bioinformatics,MorphoBank datasets
 4306525798,PE,https://openalex.org/I3130590570,Universidad Nacional de San Agustin de Arequipa,Repositorio Institucional - UNS
 4308707206,US,https://openalex.org/I157725225,University of Illinois Urbana-Champaign,"Library Union Catalog of Bavaria, Berlin and Brandenburg (B3Kat Repository)"
-4363604084,US,https://openalex.org/I4387153780,Inter-university Consortium for Political and Social Research,ICPSR Data Holdings
 4363604770,KE,https://openalex.org/I4210129448,African Population and Health Research Center,Datasets
 4363607694,US,https://openalex.org/I145311948,Johns Hopkins University,Johns Hopkins Research Data Repository
 4377196100,MX,https://openalex.org/I179647637,Universidad Autónoma del Estado de México,Redalyc (Universidad Autónoma del Estado de México)
@@ -2240,7 +2230,6 @@ source_id,country_code,host_id,host_name,display_name
 7407051078,BE,https://openalex.org/I198448160,Royal Belgian Institute for Space Aeronomy,Royal Belgian Institute for Space Aeronomy
 7407051079,FR,https://openalex.org/I4210103046,CIRED,CIRED
 7407051081,NL,https://openalex.org/I4399598357,4TU.ResearchData,4TU.ResearchData
-7407051086,NL,https://openalex.org/I31761138,ISRIC - World Soil Information,ISRIC - World Soil Information
 7407051088,NL,https://openalex.org/I1309140791,Royal Netherlands Meteorological Institute,KNMI Data Platform
 7407051090,NL,https://openalex.org/I4210161616,Maastro Clinic,MAASTRO Clinic
 7407051091,BE,https://openalex.org/I2801223450,Institute of Natural Sciences,Royal Belgian Institute of Natural Sciences
