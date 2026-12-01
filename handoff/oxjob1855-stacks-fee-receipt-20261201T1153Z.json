@@ -1,0 +1,37 @@
+{
+ "run_at": "2026-12-01T11:53:12.917366+00:00",
+ "execute": true,
+ "job": "oxjob #1855, ZD 28416 Stacks Journal fee",
+ "sources": [
+  {
+   "id": 4404660718,
+   "note": "ZD 28416 Stacks Journal: single article submission fee USD 399 (stacksjournal.org/editorial-policies/, 'gold Open Access model, funded through Article Submission Fees'); D32: a sourced fee makes it gold",
+   "decision": "write",
+   "before": {
+    "id": 4404660718,
+    "display_name": "Stacks Journal",
+    "is_oa": true,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "apc_prices": null,
+    "apc_usd_by_year": null,
+    "apc_prices_by_year": null
+   },
+   "after": {
+    "id": 4404660718,
+    "display_name": "Stacks Journal",
+    "is_oa": true,
+    "is_in_doaj": false,
+    "apc_usd": 399,
+    "apc_prices": [
+     {
+      "price": 399,
+      "currency": "USD"
+     }
+    ],
+    "apc_usd_by_year": null,
+    "apc_prices_by_year": null
+   }
+  }
+ ]
+}
