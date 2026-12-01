@@ -1,0 +1,156 @@
+{
+ "run_at": "2026-12-01T21:56:35.044864+00:00",
+ "execute": true,
+ "job": 1899,
+ "approved": "support factory #2254 (Jason 2026-11-15 yes); D12 2026-11-17 (RULINGS.md § 3 Publishers)",
+ "manifest": "/Users/jasonpriem/ox/oxjobs/archived/sources-missing-publisher-link/work/registry_manifest_1178_2026-12-01.json",
+ "before": {
+  "4306463111": {
+   "id": "4306463111",
+   "display_name": "Documenta Universitaria eBooks",
+   "type": "ebook platform",
+   "issn_l": null,
+   "issns": null,
+   "alternate_titles": "[]",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Documenta Universitaria",
+   "publisher_id": null,
+   "institution_id": null,
+   "homepage_url": null,
+   "country": null,
+   "country_code": null,
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": "[]",
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": "[]",
+   "societies": "[]",
+   "is_society_journal": null,
+   "is_oa": "False",
+   "is_in_doaj": "False",
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": "False",
+   "is_ojs": "False",
+   "is_oa_high_oa_rate": "False",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": "False",
+   "is_preprint_repository": "False",
+   "created_date": "2022-10-17 00:00:00+00:00",
+   "updated_date": "2022-10-17 00:00:00+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": null,
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null,
+   "_issns": [],
+   "_endpoints": []
+  },
+  "4404673879": {
+   "id": "4404673879",
+   "display_name": "Fundus.",
+   "type": "journal",
+   "issn_l": "2938-5296",
+   "issns": "['2938-5296']",
+   "alternate_titles": "['Fundus (Girona)']",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Museu Arqueològic de Banyoles",
+   "publisher_id": null,
+   "institution_id": null,
+   "homepage_url": "https://www.documentauniversitaria.media/fundus/index.php/fundus/index",
+   "country": "Spain",
+   "country_code": "ES",
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": "[]",
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": null,
+   "societies": null,
+   "is_society_journal": null,
+   "is_oa": "True",
+   "is_in_doaj": "True",
+   "is_in_doaj_start_year": "2024",
+   "doaj_license": "cc-by",
+   "is_in_scielo": "False",
+   "is_ojs": "True",
+   "is_oa_high_oa_rate": "False",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": "False",
+   "is_preprint_repository": "False",
+   "created_date": "2024-11-25 20:54:53.966554+00:00",
+   "updated_date": "2026-09-29 17:56:04.618133+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": "['doaj', 'erih-plus']",
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null,
+   "_issns": [
+    "2938-5296"
+   ],
+   "_endpoints": []
+  }
+ },
+ "actions": [
+  "UPDATE S4404673879 (tickets [4383]): publisher_id None -> 4404685486, publisher 'Museu Arqueològic de Banyoles' -> 'Documenta Universitaria'",
+  "UPDATE S4306463111 (tickets []): publisher_id None -> 4404685486, publisher 'Documenta Universitaria' -> 'Documenta Universitaria'",
+  "entries 2 + merges 0: changed 2, skipped 0",
+  "COMMITTED"
+ ],
+ "decisions": {
+  "S4404673879": {
+   "publisher_id": [
+    null,
+    4404685486
+   ]
+  },
+  "S4306463111": {
+   "publisher_id": [
+    null,
+    4404685486
+   ]
+  }
+ },
+ "skipped": {},
+ "after": {
+  "4306463111": {
+   "id": "4306463111",
+   "display_name": "Documenta Universitaria eBooks",
+   "type": "ebook platform",
+   "issn_l": null,
+   "issns": null,
+   "publisher_id": "4404685486",
+   "publisher": "Documenta Universitaria",
+   "institution_id": null,
+   "homepage_url": null,
+   "alternate_titles": "[]"
+  },
+  "4404673879": {
+   "id": "4404673879",
+   "display_name": "Fundus.",
+   "type": "journal",
+   "issn_l": "2938-5296",
+   "issns": "['2938-5296']",
+   "publisher_id": "4404685486",
+   "publisher": "Documenta Universitaria",
+   "institution_id": null,
+   "homepage_url": "https://www.documentauniversitaria.media/fundus/index.php/fundus/index",
+   "alternate_titles": "['Fundus (Girona)']"
+  }
+ },
+ "changed": [
+  "S4404673879",
+  "S4306463111"
+ ]
+}

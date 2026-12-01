@@ -1,0 +1,55 @@
+{
+ "built": "2026-12-01 14:41 CT, off-desk support problem worker (#2363 via #2263), run-2121a7e32bfc48f7; before-values = live API 1 Dec 14:36-14:41 CT",
+ "job": 1178,
+ "script": "handoff/oxjob1899-ticket-batch-2026-12-01.py (in openalex-sources, committed 9f8772f, run by desk 1 Dec 07:04 CT), reused unchanged: it reads 'minted' from this manifest, so the new P passes its 'hosts > 0' check. Its receipt says job 1899 (hard-coded); this manifest is #1178's.",
+ "rule": "Hosts: RULINGS § 3 Publishers (D12): the publisher that registers the DOIs (Crossref member 18525) and that the journal's site names; D43 (30 Nov): both agree here. Kyle's #1899 co-publisher rule 6: the one the journal names or its Crossref registrant (both, here).",
+ "minted": [
+  4404685486
+ ],
+ "merges": [],
+ "publisher_mints": [
+  "d12_mint_package_2026-12-01.json (this job's work/): P4404685486 Documenta Universitaria, ES"
+ ],
+ "works_restamp": 547,
+ "works_restamp_note": "host change only: Fundus 19 + Documenta Universitaria eBooks 528",
+ "entries": [
+  {
+   "entry": "S4404673879",
+   "source_id": 4404673879,
+   "tickets": [
+    4383
+   ],
+   "type": "journal",
+   "expect_name": "Fundus.",
+   "before": {
+    "publisher_id": null
+   },
+   "set": {
+    "publisher_id": 4404685486,
+    "publisher": "Documenta Universitaria"
+   },
+   "why": "ZD 4383: Fundus (ISSN 2938-5296) shows no publisher; its editor asks for Documenta Universitaria",
+   "witness": "Crossref member 18525 'Edicions A Peticio' (Girona) registers all its DOIs (prefix 10.33115); the journal's about page names Documenta Universitaria among its publishers; documentauniversitaria.com is owned by Edicions A Peticio, SL (CIF B17741240, Girona). D12.",
+   "works": 19,
+   "check": "https://api.openalex.org/sources/S4404673879?select=id,display_name,host_organization,host_organization_name"
+  },
+  {
+   "entry": "S4306463111",
+   "source_id": 4306463111,
+   "tickets": [],
+   "type": "ebook platform",
+   "expect_name": "Documenta Universitaria eBooks",
+   "before": {
+    "publisher_id": null
+   },
+   "set": {
+    "publisher_id": 4404685486,
+    "publisher": "Documenta Universitaria"
+   },
+   "why": "found along the way (#1178): the publisher's own book platform, same Crossref member, no host",
+   "witness": "528 works, all but 4 with DOIs 10.33115/b/... or /c/...; Crossref deposits by member 18525 name publisher 'Documenta Universitaria' (10.33115/b/9788499847528 -> documentauniversitaria.media/omp/index.php/du/catalog/book/381)",
+   "works": 528,
+   "check": "https://api.openalex.org/sources/S4306463111?select=id,display_name,host_organization,host_organization_name"
+  }
+ ]
+}
