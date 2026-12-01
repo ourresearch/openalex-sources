@@ -1,0 +1,35 @@
+{
+ "run_at": "2026-12-01T21:53:55.403395+00:00",
+ "execute": true,
+ "job": 1193,
+ "approved": "support factory #2254 (Jason 2026-11-15 yes); per-ticket source record fix (#1899 manifest rules); RULINGS § 3 upstream/witness",
+ "tickets": [
+  21929
+ ],
+ "before": {
+  "2764668310": {
+   "id": "2764668310",
+   "display_name": "Population & Sociétés",
+   "type": "journal",
+   "publisher_id": "4310311450",
+   "institution_id": null,
+   "homepage_url": "https://www.ined.fr/fr/publications/population-et-societes",
+   "issn_l": "0184-7783"
+  }
+ },
+ "actions": [
+  "HOMEPAGE 2764668310 https://www.ined.fr/fr/publications/population-et-societes -> https://www.ined.fr/fr/collection-publication/population-societes",
+  "COMMITTED"
+ ],
+ "after": {
+  "2764668310": {
+   "id": "2764668310",
+   "display_name": "Population & Sociétés",
+   "type": "journal",
+   "publisher_id": "4310311450",
+   "institution_id": null,
+   "homepage_url": "https://www.ined.fr/fr/collection-publication/population-societes",
+   "issn_l": "0184-7783"
+  }
+ }
+}
