@@ -1,0 +1,71 @@
+{
+ "written": "off-desk problem worker 1 Dec 2026 (oxjob #1776, run-63a6382181c54e15)",
+ "run_at": "2026-12-02T21:51:59.122889+00:00",
+ "execute": true,
+ "job": 1776,
+ "approved": "card D5 ruling (RULINGS § 3 Coverage, 16 Nov 2026); hosts D12 (17 Nov) and D43 (30 Nov)",
+ "actions": [
+  "MINTED S7407155449 journal 'Journal of Environmental and Bioanalytical Electrochemistry' ['3092-6262', '3150-4256'] issn_l 3092-6262 host publisher P4404679334 alt ['J. Environ. Bioanal. Electrochem.'] (ZD 23665)",
+  "HOST S4210217968 'Journal of Chemical Reviews': publisher_id NULL -> 4404679334",
+  "listed_in rows changed 0",
+  "COMMITTED"
+ ],
+ "minted": [
+  {
+   "source_id": 7407155449,
+   "row": {
+    "id": 7407155449,
+    "display_name": "Journal of Environmental and Bioanalytical Electrochemistry",
+    "type": "journal",
+    "issn_l": "3092-6262",
+    "issns": [
+     "3092-6262",
+     "3150-4256"
+    ],
+    "publisher": "Sami Publishing Company",
+    "publisher_id": 4404679334,
+    "institution_id": null,
+    "homepage_url": "https://jebe.samipubco.com/",
+    "country_code": "IR",
+    "country": "Iran, Islamic Republic of",
+    "is_oa": false,
+    "alternate_titles": [
+     "J. Environ. Bioanal. Electrochem."
+    ]
+   },
+   "source_issn": [
+    [
+     "3092-6262",
+     true
+    ],
+    [
+     "3150-4256",
+     false
+    ]
+   ],
+   "ticket": 23665
+  }
+ ],
+ "host": {
+  "source_id": 4210217968,
+  "before": {
+   "id": 4210217968,
+   "display_name": "Journal of Chemical Reviews",
+   "publisher": "Sami Publishing Company",
+   "publisher_id": null,
+   "institution_id": null
+  },
+  "after": {
+   "id": 4210217968,
+   "display_name": "Journal of Chemical Reviews",
+   "publisher": "Sami Publishing Company",
+   "publisher_id": 4404679334,
+   "institution_id": null
+  }
+ },
+ "revert": [
+  "DELETE FROM source_issn WHERE source_id = 7407155449;",
+  "DELETE FROM sources WHERE id = 7407155449;",
+  "UPDATE sources SET publisher_id = NULL, updated_date = now() WHERE id = 4210217968;  (only if the HOST line above changed it)"
+ ]
+}
