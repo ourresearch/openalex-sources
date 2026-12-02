@@ -27,6 +27,9 @@ from db import engine
 from sources_lib import recompute_is_oa, recompute_is_ojs
 
 PUBLISHER_OA_RULE = "^(mdpi|academic journals|edorium journals)"
+# A run that would flip is_oa on more sources than this stops before writing: on 30 Nov this job flipped 672 sources
+# (746 with the DOAJ job) unannounced (oxjob #1224). A bigger change is a deliberate run with --max-flips and a pre-clear.
+MAX_FLIPS = 200
 
 
 # The new flags per source, as a CTE ``flags`` (no temp table: the registry's
@@ -120,12 +123,15 @@ def apply(conn, dry_run=False, source_ids=None):
     """), params).rowcount
 
 
-def run(dry_run=False):
+def run(dry_run=False, max_flips=MAX_FLIPS):
     with engine.begin() as conn:
         apply(conn, dry_run)
         if dry_run:
             return
         oa = recompute_is_oa(conn)
+        if oa > max_flips:   # raising here rolls the whole transaction back: nothing is written
+            raise SystemExit(f"REFUSED: is_oa would change on {oa} sources (more than {max_flips}); nothing written. "
+                             f"Check the dry run, then rerun with --max-flips {oa} and a pre-clear.")
         ojs = recompute_is_ojs(conn)
     print(f"applied (DONE); is_oa recomputed on {oa}; is_ojs on {ojs}", flush=True)
 
@@ -133,8 +139,10 @@ def run(dry_run=False):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--max-flips", type=int, default=MAX_FLIPS,
+                    help=f"refuse (roll back) when is_oa would change on more sources than this (default {MAX_FLIPS})")
     args = ap.parse_args()
-    run(dry_run=args.dry_run)
+    run(dry_run=args.dry_run, max_flips=args.max_flips)
 
 
 if __name__ == "__main__":
