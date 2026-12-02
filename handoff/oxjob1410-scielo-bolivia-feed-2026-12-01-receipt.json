@@ -1,0 +1,47 @@
+{
+ "run_at": "2026-12-02T21:50:08.851457+00:00",
+ "execute": true,
+ "job": 1410,
+ "tickets": [
+  25736
+ ],
+ "why": "reversible registry row, revert written; same pattern as the SciELO Colombia/Spain/Brazil feeds (oxjob #1410)",
+ "template": {
+  "pmh_url": "http://scielo.org.co/oai/scielo-oai.php",
+  "pmh_set": null,
+  "metadata_prefix": "oai_dc",
+  "green_scrape": true,
+  "is_journal_host": false,
+  "in_walden": true,
+  "ready_to_run": true,
+  "status": "active",
+  "source_id": 7407064115
+ },
+ "source": {
+  "id": 7407155446,
+  "display_name": "SciELO Bolivia - Scientific Electronic Library Online",
+  "type": "repository",
+  "homepage_url": "http://www.scielo.org.bo/",
+  "country_code": "BO",
+  "is_oa": false
+ },
+ "minted_source": true,
+ "endpoint": {
+  "id": "k58tdummtaphqn33ghn2",
+  "pmh_url": "http://www.scielo.org.bo/oai/scielo-oai.php",
+  "pmh_set": null,
+  "status": "active",
+  "source_id": 7407155446,
+  "is_journal_host": false,
+  "metadata_prefix": "oai_dc",
+  "ready_to_run": true,
+  "in_walden": true,
+  "green_scrape": true,
+  "most_recent_date_harvested": "2015-06-21 00:00:00"
+ },
+ "revert": [
+  "DELETE FROM oai_pmh_endpoint WHERE id = 'k58tdummtaphqn33ghn2';  -- before the first harvest",
+  "DELETE FROM sources WHERE id = 7407155446;  -- only if nothing else is bound to it",
+  "after a harvest: UPDATE oai_pmh_endpoint SET status = 'inactive' WHERE id = 'k58tdummtaphqn33ghn2'; plus location_denylist rows by endpoint"
+ ]
+}
