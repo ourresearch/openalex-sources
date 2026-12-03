@@ -1,0 +1,156 @@
+{
+ "run_at": "2026-12-03T23:55:12.223187+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 1899,
+ "tickets": [
+  27175
+ ],
+ "approved_by": "oxjob #1899 under standing authority (reversible registry edit; bar: 100% of the endpoint's locations carry the IU Indianapolis OAI namespace; the repository's own request on ZD 27175)",
+ "before": {
+  "endpoint": {
+   "id": "6ad02870b003b57b4b1",
+   "pmh_url": "http://scholarworks.iupui.edu/oai/request",
+   "pmh_set": null,
+   "source_id": 4306400987,
+   "status": "active",
+   "is_journal_host": false
+  },
+  "old_source": {
+   "id": 4306400987,
+   "display_name": "IUScholarWorks (Indiana University)",
+   "type": "repository",
+   "issn_l": null,
+   "issns": null,
+   "datacite_ids": [],
+   "publisher": "Indiana University",
+   "publisher_id": null,
+   "institution_id": 592451,
+   "homepage_url": null,
+   "country_code": "US",
+   "is_oa": false,
+   "alternate_titles": [],
+   "updated_date": "2026-12-01 03:19:50.056334+00:00"
+  },
+  "target": {
+   "id": 4306402593,
+   "display_name": "Purdue University Indianapolis (Indiana University)",
+   "type": "repository",
+   "issn_l": null,
+   "issns": null,
+   "datacite_ids": [],
+   "publisher": "Indiana University",
+   "publisher_id": null,
+   "institution_id": 592451,
+   "homepage_url": null,
+   "country_code": "US",
+   "is_oa": false,
+   "alternate_titles": [],
+   "updated_date": "2026-12-01 03:19:50.056334+00:00"
+  },
+  "old_source_endpoints": {
+   "6ad02870b003b57b4b1": "http://scholarworks.iupui.edu/oai/request",
+   "ee9a2f2e726c182cb8a": "http://scholarworks.iu.edu/dspace-oai/request"
+  },
+  "target_endpoints": {
+   "diwvguqxqjfwsvun4hru": "https://scholarworks.iupui.edu/oai/request"
+  }
+ },
+ "actions": [
+  "S4306402593 renamed 'Purdue University Indianapolis (Indiana University)' -> 'IU Indianapolis ScholarWorks' (I4388446366, https://scholarworks.indianapolis.iu.edu/)",
+  "6ad02870b003b57b4b1 (http://scholarworks.iupui.edu/oai/request) S4306400987 'IUScholarWorks (Indiana University)' -> S4306402593 'IU Indianapolis ScholarWorks'",
+  "after: 6ad02870b003b57b4b1 http://scholarworks.iupui.edu/oai/request -> S4306402593 'IU Indianapolis ScholarWorks' I4388446366",
+  "after: diwvguqxqjfwsvun4hru https://scholarworks.iupui.edu/oai/request -> S4306402593 'IU Indianapolis ScholarWorks' I4388446366",
+  "after: ee9a2f2e726c182cb8a http://scholarworks.iu.edu/dspace-oai/request -> S4306400987 'IUScholarWorks (Indiana University)' I592451",
+  "COMMITTED"
+ ],
+ "after": {
+  "endpoints": [
+   {
+    "id": "6ad02870b003b57b4b1",
+    "pmh_url": "http://scholarworks.iupui.edu/oai/request",
+    "source_id": 4306402593,
+    "display_name": "IU Indianapolis ScholarWorks",
+    "institution_id": 4388446366
+   },
+   {
+    "id": "diwvguqxqjfwsvun4hru",
+    "pmh_url": "https://scholarworks.iupui.edu/oai/request",
+    "source_id": 4306402593,
+    "display_name": "IU Indianapolis ScholarWorks",
+    "institution_id": 4388446366
+   },
+   {
+    "id": "ee9a2f2e726c182cb8a",
+    "pmh_url": "http://scholarworks.iu.edu/dspace-oai/request",
+    "source_id": 4306400987,
+    "display_name": "IUScholarWorks (Indiana University)",
+    "institution_id": 592451
+   }
+  ],
+  "sources": [
+   {
+    "id": 4306400987,
+    "display_name": "IUScholarWorks (Indiana University)",
+    "type": "repository",
+    "issn_l": null,
+    "issns": null,
+    "datacite_ids": [],
+    "publisher": "Indiana University",
+    "publisher_id": null,
+    "institution_id": 592451,
+    "homepage_url": null,
+    "country_code": "US",
+    "is_oa": false,
+    "alternate_titles": [],
+    "updated_date": "2026-12-01 03:19:50.056334+00:00"
+   },
+   {
+    "id": 4306402593,
+    "display_name": "IU Indianapolis ScholarWorks",
+    "type": "repository",
+    "issn_l": null,
+    "issns": null,
+    "datacite_ids": [],
+    "publisher": "Indiana University Indianapolis",
+    "publisher_id": null,
+    "institution_id": 4388446366,
+    "homepage_url": "https://scholarworks.indianapolis.iu.edu/",
+    "country_code": "US",
+    "is_oa": false,
+    "alternate_titles": [],
+    "updated_date": "2026-12-03 23:55:12.928425+00:00"
+   }
+  ]
+ },
+ "moves": [
+  {
+   "endpoint": "6ad02870b003b57b4b1",
+   "pmh_url": "http://scholarworks.iupui.edu/oai/request",
+   "old_source": 4306400987,
+   "new_source": 4306402593
+  }
+ ],
+ "renames": [
+  {
+   "source": 4306402593,
+   "before": {
+    "display_name": "Purdue University Indianapolis (Indiana University)",
+    "institution_id": 592451,
+    "homepage_url": null,
+    "country_code": "US",
+    "publisher": "Indiana University"
+   },
+   "after": {
+    "display_name": "IU Indianapolis ScholarWorks",
+    "institution_id": 4388446366,
+    "homepage_url": "https://scholarworks.indianapolis.iu.edu/",
+    "country_code": "US",
+    "publisher": "Indiana University Indianapolis"
+   }
+  }
+ ],
+ "revert": [
+  "run_registry.py handoff/oxjob1899-iu-indianapolis-2026-12-03.py --revert --execute (guarded, one transaction; reads this receipt, or the -pending one if the final write never happened)"
+ ]
+}
