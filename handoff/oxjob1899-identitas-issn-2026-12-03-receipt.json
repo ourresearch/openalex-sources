@@ -1,0 +1,148 @@
+{
+ "job": 1899,
+ "ticket": 28450,
+ "started_at": "2026-12-03T12:11:34.348123+00:00",
+ "execute": true,
+ "status": "EXECUTED",
+ "revert": "BEGIN; INSERT INTO source_issn (source_id, issn, is_issn_l) VALUES (7407055833, '3123-6731', FALSE); UPDATE sources SET issns = (SELECT array_agg(issn ORDER BY is_issn_l DESC, issn) FROM source_issn WHERE source_id = 7407055833), updated_date = now() WHERE id = 7407055833; COMMIT;",
+ "crossref_live": {
+  "title": "Jurnal Identitas",
+  "issn": [
+   "3025-5759",
+   "3123-6693"
+  ]
+ },
+ "before": {
+  "sources": {
+   "id": "7407055833",
+   "display_name": "Jurnal Identitas",
+   "type": "journal",
+   "issn_l": "3025-5759",
+   "issns": "['3025-5759', '3123-6693', '3123-6731']",
+   "alternate_titles": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Institut Kewarganegaraan Indonesia",
+   "publisher_id": "4404685017",
+   "institution_id": null,
+   "homepage_url": "https://jurnalidentitas.id/index.php/jid",
+   "country": "Indonesia",
+   "country_code": "ID",
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": "[]",
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": null,
+   "societies": null,
+   "is_society_journal": null,
+   "is_oa": "False",
+   "is_in_doaj": "False",
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": "False",
+   "is_ojs": "True",
+   "is_oa_high_oa_rate": "False",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": null,
+   "is_preprint_repository": "False",
+   "created_date": null,
+   "updated_date": "2026-11-27 11:01:28.223924+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": null,
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null
+  },
+  "source_issn": [
+   {
+    "source_id": 7407055833,
+    "issn": "3025-5759",
+    "is_issn_l": true
+   },
+   {
+    "source_id": 7407055833,
+    "issn": "3123-6693",
+    "is_issn_l": false
+   },
+   {
+    "source_id": 7407055833,
+    "issn": "3123-6731",
+    "is_issn_l": false
+   }
+  ]
+ },
+ "after": {
+  "sources": {
+   "id": "7407055833",
+   "display_name": "Jurnal Identitas",
+   "type": "journal",
+   "issn_l": "3025-5759",
+   "issns": "['3025-5759', '3123-6693']",
+   "alternate_titles": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Institut Kewarganegaraan Indonesia",
+   "publisher_id": "4404685017",
+   "institution_id": null,
+   "homepage_url": "https://jurnalidentitas.id/index.php/jid",
+   "country": "Indonesia",
+   "country_code": "ID",
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": "[]",
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": null,
+   "societies": null,
+   "is_society_journal": null,
+   "is_oa": "False",
+   "is_in_doaj": "False",
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": "False",
+   "is_ojs": "True",
+   "is_oa_high_oa_rate": "False",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": null,
+   "is_preprint_repository": "False",
+   "created_date": null,
+   "updated_date": "2026-12-03 12:11:35.806382+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": null,
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null
+  },
+  "source_issn": [
+   {
+    "source_id": 7407055833,
+    "issn": "3025-5759",
+    "is_issn_l": true
+   },
+   {
+    "source_id": 7407055833,
+    "issn": "3123-6693",
+    "is_issn_l": false
+   }
+  ]
+ },
+ "changed_columns": {
+  "issns": [
+   "['3025-5759', '3123-6693', '3123-6731']",
+   "['3025-5759', '3123-6693']"
+  ],
+  "updated_date": [
+   "2026-11-27 11:01:28.223924+00:00",
+   "2026-12-03 12:11:35.806382+00:00"
+  ]
+ }
+}
