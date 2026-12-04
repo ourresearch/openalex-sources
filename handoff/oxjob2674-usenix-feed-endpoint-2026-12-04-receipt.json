@@ -1,0 +1,49 @@
+{
+ "run_at": "2026-12-04T12:45:32.940145+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 2674,
+ "before": {
+  "source": {
+   "id": 4306421123,
+   "display_name": "USENIX Security Symposium",
+   "type": "conference",
+   "homepage_url": null,
+   "is_oa": false
+  },
+  "endpoints_on_source": [],
+  "endpoints_on_host": []
+ },
+ "actions": [
+  "REGISTERED endpoint lnawi0afpj4siqsb4ob6 https://www.usenix.org/ set usenixsecurity -> S4306421123 is_journal_host true, ready_to_run false (files, not harvest)",
+  "S4306421123 homepage_url NULL -> https://www.usenix.org/conferences/byname/108",
+  "COMMITTED"
+ ],
+ "after": {
+  "endpoint": [
+   {
+    "id": "lnawi0afpj4siqsb4ob6",
+    "pmh_url": "https://www.usenix.org/",
+    "pmh_set": "usenixsecurity",
+    "source_id": 4306421123,
+    "ready_to_run": false,
+    "in_walden": true,
+    "status": "active",
+    "is_journal_host": true,
+    "green_scrape": false
+   }
+  ],
+  "source": [
+   {
+    "id": 4306421123,
+    "display_name": "USENIX Security Symposium",
+    "homepage_url": "https://www.usenix.org/conferences/byname/108"
+   }
+  ]
+ },
+ "revert": [
+  "DELETE FROM oai_pmh_endpoint WHERE id = 'lnawi0afpj4siqsb4ob6' AND source_id = 4306421123;",
+  "UPDATE sources SET homepage_url = NULL WHERE id = 4306421123 AND homepage_url = 'https://www.usenix.org/conferences/byname/108';"
+ ],
+ "homepage_set": true
+}
