@@ -1,0 +1,554 @@
+{
+ "job": 2600,
+ "run_at": "2026-12-04T21:48:41.554309+00:00",
+ "execute": true,
+ "minted": [
+  {
+   "source_id": 7407155568,
+   "name": "Gedrag & Organisatie (suspected hijacked)",
+   "real_source_id": "S33002895",
+   "real_name": "Gedrag & Organisatie",
+   "locations_to_move": 593,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566 (some DOIs now 53084 'Unmaintained records')",
+     "hosts": [
+      "lemma-tijdschriften.nl",
+      "drive.google.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://doi.org/10.37896/gor33.02/160"
+   ]
+  },
+  {
+   "source_id": 7407155569,
+   "name": "Journal of Xidian University (suspected hijacked)",
+   "real_source_id": "S4210223468",
+   "real_name": "Journal of Xidian University",
+   "locations_to_move": 2541,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566",
+     "hosts": [
+      "drive.google.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://api.crossref.org/works/10.37896/jxu14.7/174"
+   ]
+  },
+  {
+   "source_id": 7407155570,
+   "name": "Ymer (suspected hijacked)",
+   "real_source_id": "S4210183410",
+   "real_name": "Ymer",
+   "locations_to_move": 848,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566",
+     "hosts": [
+      "ymerdigital.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://ymerdigital.com/"
+   ]
+  },
+  {
+   "source_id": 7407155571,
+   "name": "The Strad (suspected hijacked)",
+   "real_source_id": "S1011389943",
+   "real_name": "The Strad",
+   "locations_to_move": 823,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566 (some now 53084)",
+     "hosts": [
+      "drive.google.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://doi.org/10.37896/sr7.8/063"
+   ]
+  },
+  {
+   "source_id": 7407155572,
+   "name": "ADALYA (suspected hijacked)",
+   "real_source_id": "S191504488",
+   "real_name": "ADALYA",
+   "locations_to_move": 491,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566",
+     "hosts": [
+      "drive.google.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://api.crossref.org/works/10.37896/aj9.4/028"
+   ]
+  },
+  {
+   "source_id": 7407155573,
+   "name": "Journal of Xi'an University of Architecture & Technology (suspected hijacked)",
+   "real_source_id": "S2764397758",
+   "real_name": "Journal of Xi'an University of Architecture & Technology",
+   "locations_to_move": 293,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566",
+     "hosts": [
+      "xajzkjdx.cn"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://doi.org/10.37896/jxat12.03/452"
+   ]
+  },
+  {
+   "source_id": 7407155574,
+   "name": "Computing Techniques for Geophysical and Geochemical Exploration (suspected hijacked)",
+   "real_source_id": "S2764469536",
+   "real_name": "Computing Techniques for Geophysical and Geochemical Exploration",
+   "locations_to_move": 3,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566",
+     "hosts": [
+      "www.druckhaus-hofmann.de"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://www.druckhaus-hofmann.de/"
+   ]
+  },
+  {
+   "source_id": 7407155575,
+   "name": "Proteus (suspected hijacked)",
+   "real_source_id": "S179110269",
+   "real_name": "PROTEUS JOURNAL",
+   "locations_to_move": 3,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566",
+     "hosts": [
+      "app.box.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://api.crossref.org/works/10.37896/pj11.06/001"
+   ]
+  },
+  {
+   "source_id": 7407155576,
+   "name": "Waffen- und Kostümkunde (suspected hijacked)",
+   "real_source_id": "S996151688",
+   "real_name": "WAFFEN-UND KOSTUMKUNDE JOURNAL",
+   "locations_to_move": 3,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.37896"
+     ],
+     "crossref_member": "24566",
+     "hosts": [
+      "www.druckhaus-hofmann.de"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://www.druckhaus-hofmann.de/"
+   ]
+  },
+  {
+   "source_id": 7407155577,
+   "name": "Journal of Research on the Lepidoptera (suspected hijacked)",
+   "real_source_id": "S4210217801",
+   "real_name": "Journal of Research on the Lepidoptera",
+   "locations_to_move": 290,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.36872"
+     ],
+     "crossref_member": "pirate's DOIs now held by BHL (member 33859), redirected to BHL's notice; plus 10 MAG copies of the pirate works",
+     "hosts": [
+      "blog.biodiversitylibrary.org (notice)"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://blog.biodiversitylibrary.org/2022/10/journal-of-research-on-lepidoptera.html"
+   ]
+  },
+  {
+   "source_id": 7407155578,
+   "name": "Telematique (suspected hijacked)",
+   "real_source_id": "S7407054005",
+   "real_name": "Telematique",
+   "locations_to_move": 6,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.52783"
+     ],
+     "crossref_member": "30593 'Science Research Society'",
+     "hosts": [
+      "provinciajournal.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://provinciajournal.com/"
+   ]
+  },
+  {
+   "source_id": 7407155579,
+   "name": "Central European Management Journal (suspected hijacked)",
+   "real_source_id": "S4210197709",
+   "real_name": "Central European Management Journal",
+   "locations_to_move": 531,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.57030/23364890"
+     ],
+     "crossref_member": "36537 'Influential Scholarly Research Publication' (Indore)",
+     "hosts": [
+      "journals.kozminski.cem-j.org",
+      "journals.kozminski.cem-j.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://doi.org/10.57030/23364890.cemj.30.4.36"
+   ]
+  },
+  {
+   "source_id": 7407155580,
+   "name": "Acta Scientiae (suspected hijacked)",
+   "real_source_id": "S4210223866",
+   "real_name": "Acta Scientiae",
+   "locations_to_move": 41,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.57030"
+     ],
+     "crossref_member": "36537",
+     "hosts": [
+      "www.periodicos.ulbra.org"
+     ]
+    }
+   ],
+   "witnesses": [
+    "http://www.periodicos.ulbra.org/"
+   ]
+  },
+  {
+   "source_id": 7407155581,
+   "name": "Shipbuilding (suspected hijacked)",
+   "real_source_id": "S4210192156",
+   "real_name": "Shipbuilding",
+   "locations_to_move": 5,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.57030"
+     ],
+     "crossref_member": "36537",
+     "hosts": [
+      "cn-shipbuilding.org (dead)"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://web.archive.org/web/2024*/cn-shipbuilding.org"
+   ]
+  },
+  {
+   "source_id": 7407155582,
+   "name": "Journal of Research Administration (suspected hijacked)",
+   "real_source_id": "S2765013392",
+   "real_name": "Journal of Research Administration",
+   "locations_to_move": 2043,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.53555 (3 DOIs, journalra.org)"
+     ],
+     "crossref_member": "31492 for the 10.53555 DOIs (the same member deposits AJBR's 10.53555 DOIs, ruled a sale for AJBR)",
+     "hosts": [
+      "journlra.org",
+      "journalra.org (now redirects to a gambling site)"
+     ],
+     "feed_endpoint": "jre5pmtbtntjxr9jp7ae (retired 27 Nov by #2482; OAI ids oai:ojs2.journalra.org, so journlra.org and journalra.org are one OJS install)"
+    },
+    {
+     "doi_prefixes": [
+      "10.68089"
+     ],
+     "crossref_member": "57868",
+     "hosts": [
+      "journal-administration.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://journlra.org/index.php/jra/issue/archive",
+    "https://journal-administration.com/"
+   ]
+  },
+  {
+   "source_id": 7407155583,
+   "name": "Sylwan (suspected hijacked)",
+   "real_source_id": "S47857099",
+   "real_name": "Sylwan",
+   "locations_to_move": 51,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "sylwan.ibles.org"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://sylwan.ibles.org/"
+   ]
+  },
+  {
+   "source_id": 7407155584,
+   "name": "Baltica (suspected hijacked)",
+   "real_source_id": "S186143862",
+   "real_name": "Baltica",
+   "locations_to_move": 88,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "balticajournal.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://balticajournal.com/"
+   ]
+  },
+  {
+   "source_id": 7407155585,
+   "name": "Boreal environment research (suspected hijacked)",
+   "real_source_id": "S28315859",
+   "real_name": "Boreal environment research",
+   "locations_to_move": 8,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "borenv.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://borenv.com/"
+   ]
+  },
+  {
+   "source_id": 7407155586,
+   "name": "Polish Polar Research (suspected hijacked)",
+   "real_source_id": "S67295124",
+   "real_name": "Polish Polar Research",
+   "locations_to_move": 6,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "polishpolar.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://polishpolar.com/"
+   ]
+  },
+  {
+   "source_id": 7407155587,
+   "name": "Preslia (suspected hijacked)",
+   "real_source_id": "S63092396",
+   "real_name": "Preslia",
+   "locations_to_move": 13,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "presliajournal.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://presliajournal.com/"
+   ]
+  },
+  {
+   "source_id": 7407155588,
+   "name": "Scandia Tidskrift för historisk forskning (suspected hijacked)",
+   "real_source_id": "S180721857",
+   "real_name": "Scandia Tidskrift för historisk forskning",
+   "locations_to_move": 7,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "scandia.lub.lu-se.org"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://scandia.lub.lu-se.org/"
+   ]
+  },
+  {
+   "source_id": 7407155589,
+   "name": "Deutsche Lebensmittel-Rundschau (suspected hijacked)",
+   "real_source_id": "S101276479",
+   "real_name": "Deutsche Lebensmittel-Rundschau",
+   "locations_to_move": 31,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "dlr-journal.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://dlr-journal.com/"
+   ]
+  },
+  {
+   "source_id": 7407155590,
+   "name": "Natural history (suspected hijacked)",
+   "real_source_id": "S44416711",
+   "real_name": "Natural history",
+   "locations_to_move": 10,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "naturalhistory-mag.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://naturalhistory-mag.com/"
+   ]
+  },
+  {
+   "source_id": 7407155591,
+   "name": "Ciência e Técnica Vitivinícola (suspected hijacked)",
+   "real_source_id": "S976417185",
+   "real_name": "Ciência e técnica vitivinícola/Ciência e técnica vitivinícola",
+   "locations_to_move": 4,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.59879"
+     ],
+     "crossref_member": "39340 'Sylwan' (Warszawa)",
+     "hosts": [
+      "ciencia-e-tecnica.org"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://ciencia-e-tecnica.org/"
+   ]
+  }
+ ],
+ "actions": [
+  "MINTED S7407155568 'Gedrag & Organisatie (suspected hijacked)' (copy of S33002895 'Gedrag & Organisatie'; 593 locations to move)",
+  "MINTED S7407155569 'Journal of Xidian University (suspected hijacked)' (copy of S4210223468 'Journal of Xidian University'; 2541 locations to move)",
+  "MINTED S7407155570 'Ymer (suspected hijacked)' (copy of S4210183410 'Ymer'; 848 locations to move)",
+  "MINTED S7407155571 'The Strad (suspected hijacked)' (copy of S1011389943 'The Strad'; 823 locations to move)",
+  "MINTED S7407155572 'ADALYA (suspected hijacked)' (copy of S191504488 'ADALYA'; 491 locations to move)",
+  "MINTED S7407155573 \"Journal of Xi'an University of Architecture & Technology (suspected hijacked)\" (copy of S2764397758 \"Journal of Xi'an University of Architecture & Technology\"; 293 locations to move)",
+  "MINTED S7407155574 'Computing Techniques for Geophysical and Geochemical Exploration (suspected hijacked)' (copy of S2764469536 'Computing Techniques for Geophysical and Geochemical Exploration'; 3 locations to move)",
+  "MINTED S7407155575 'Proteus (suspected hijacked)' (copy of S179110269 'PROTEUS JOURNAL'; 3 locations to move)",
+  "MINTED S7407155576 'Waffen- und Kostümkunde (suspected hijacked)' (copy of S996151688 'WAFFEN-UND KOSTUMKUNDE JOURNAL'; 3 locations to move)",
+  "MINTED S7407155577 'Journal of Research on the Lepidoptera (suspected hijacked)' (copy of S4210217801 'Journal of Research on the Lepidoptera'; 290 locations to move)",
+  "MINTED S7407155578 'Telematique (suspected hijacked)' (copy of S7407054005 'Telematique'; 6 locations to move)",
+  "MINTED S7407155579 'Central European Management Journal (suspected hijacked)' (copy of S4210197709 'Central European Management Journal'; 531 locations to move)",
+  "MINTED S7407155580 'Acta Scientiae (suspected hijacked)' (copy of S4210223866 'Acta Scientiae'; 41 locations to move)",
+  "MINTED S7407155581 'Shipbuilding (suspected hijacked)' (copy of S4210192156 'Shipbuilding'; 5 locations to move)",
+  "MINTED S7407155582 'Journal of Research Administration (suspected hijacked)' (copy of S2765013392 'Journal of Research Administration'; 2043 locations to move)",
+  "MINTED S7407155583 'Sylwan (suspected hijacked)' (copy of S47857099 'Sylwan'; 51 locations to move)",
+  "MINTED S7407155584 'Baltica (suspected hijacked)' (copy of S186143862 'Baltica'; 88 locations to move)",
+  "MINTED S7407155585 'Boreal environment research (suspected hijacked)' (copy of S28315859 'Boreal environment research'; 8 locations to move)",
+  "MINTED S7407155586 'Polish Polar Research (suspected hijacked)' (copy of S67295124 'Polish Polar Research'; 6 locations to move)",
+  "MINTED S7407155587 'Preslia (suspected hijacked)' (copy of S63092396 'Preslia'; 13 locations to move)",
+  "MINTED S7407155588 'Scandia Tidskrift för historisk forskning (suspected hijacked)' (copy of S180721857 'Scandia Tidskrift för historisk forskning'; 7 locations to move)",
+  "MINTED S7407155589 'Deutsche Lebensmittel-Rundschau (suspected hijacked)' (copy of S101276479 'Deutsche Lebensmittel-Rundschau'; 31 locations to move)",
+  "MINTED S7407155590 'Natural history (suspected hijacked)' (copy of S44416711 'Natural history'; 10 locations to move)",
+  "MINTED S7407155591 'Ciência e Técnica Vitivinícola (suspected hijacked)' (copy of S976417185 'Ciência e técnica vitivinícola/Ciência e técnica vitivinícola'; 4 locations to move)",
+  "24 clone sources minted",
+  "COMMITTED"
+ ],
+ "revert": "DELETE FROM sources WHERE id IN (7407155568, 7407155569, 7407155570, 7407155571, 7407155572, 7407155573, 7407155574, 7407155575, 7407155576, 7407155577, 7407155578, 7407155579, 7407155580, 7407155581, 7407155582, 7407155583, 7407155584, 7407155585, 7407155586, 7407155587, 7407155588, 7407155589, 7407155590, 7407155591) AND is_suspected_hijacked;"
+}
