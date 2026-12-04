@@ -1,0 +1,79 @@
+{
+ "run_at": "2026-12-04T19:11:51.101345+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 2046,
+ "tickets": [
+  28540
+ ],
+ "approved_by": "Casey, 4 Dec 2026 ~13:10 CT (via Chief of staff): rename + homepage for Newcastle's new repository",
+ "before": {
+  "source": {
+   "id": 4306402485,
+   "display_name": "Newcastle University ePrints (Newcastle Univesity)",
+   "type": "repository",
+   "issn_l": null,
+   "issns": null,
+   "datacite_ids": [
+    "figshare.ncl"
+   ],
+   "publisher": "Newcastle Univesity",
+   "publisher_id": null,
+   "institution_id": 84884186,
+   "homepage_url": null,
+   "country_code": "GB",
+   "is_oa": false,
+   "alternate_titles": [
+    "Newcastle University"
+   ],
+   "updated_date": "2026-12-01 03:19:50.056334+00:00"
+  },
+  "endpoints": {
+   "bat7kjmq3jvy3bqwnkle": "https://api.figshare.com/v2/oai"
+  }
+ },
+ "actions": [
+  "S4306402485 'Newcastle University ePrints (Newcastle Univesity)' -> 'Newcastle University research repository', homepage https://outputs.ncl.ac.uk/, publisher 'Newcastle University'",
+  "COMMITTED"
+ ],
+ "after": {
+  "source": {
+   "id": 4306402485,
+   "display_name": "Newcastle University research repository",
+   "type": "repository",
+   "issn_l": null,
+   "issns": null,
+   "datacite_ids": [
+    "figshare.ncl"
+   ],
+   "publisher": "Newcastle University",
+   "publisher_id": null,
+   "institution_id": 84884186,
+   "homepage_url": "https://outputs.ncl.ac.uk/",
+   "country_code": "GB",
+   "is_oa": false,
+   "alternate_titles": [
+    "Newcastle University"
+   ],
+   "updated_date": "2026-12-04 19:11:51.749723+00:00"
+  }
+ },
+ "renames": [
+  {
+   "source": 4306402485,
+   "before": {
+    "display_name": "Newcastle University ePrints (Newcastle Univesity)",
+    "homepage_url": null,
+    "publisher": "Newcastle Univesity"
+   },
+   "after": {
+    "display_name": "Newcastle University research repository",
+    "homepage_url": "https://outputs.ncl.ac.uk/",
+    "publisher": "Newcastle University"
+   }
+  }
+ ],
+ "revert": [
+  "run_registry.py handoff/oxjob2046-newcastle-rename-2026-12-04.py --revert --execute"
+ ]
+}
