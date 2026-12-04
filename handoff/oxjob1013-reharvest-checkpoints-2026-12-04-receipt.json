@@ -1,0 +1,409 @@
+{
+    "run_at": "2026-12-04T13:30:42.020071+00:00",
+    "execute": true,
+    "job": 1013,
+    "tickets": [
+        28307,
+        23778
+    ],
+    "wave": 1,
+    "set": [
+        {
+            "endpoint_id": "7319a19689eea74c487",
+            "source_id": 4306401133,
+            "host": "ir.dut.ac.za",
+            "missing": 373,
+            "before": {
+                "pmh_url": "http://ir.dut.ac.za:8080/server/oai/request",
+                "source_id": "4306401133",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-25 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "6",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-25 00:00:00' WHERE id = '7319a19689eea74c487'"
+        },
+        {
+            "endpoint_id": "d7e90d109ef8b372006",
+            "source_id": 4306400366,
+            "host": "repository.ut.edu.co",
+            "missing": 316,
+            "before": {
+                "pmh_url": "http://repository.ut.edu.co/server/oai/request",
+                "source_id": "4306400366",
+                "status": "active",
+                "most_recent_date_harvested": "2025-11-18 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "3",
+                "last_health_status": "success",
+                "error": "Error harvesting records: RetryError[<Future at 0x766b305f25f0 state=finished raised ReadTimeout>]"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2025-11-18 00:00:00' WHERE id = 'd7e90d109ef8b372006'"
+        },
+        {
+            "endpoint_id": "mzxxru3cmcp6j5r6tgxj",
+            "source_id": 7407055278,
+            "host": "repositorio.fucsalud.edu.co",
+            "missing": 200,
+            "before": {
+                "pmh_url": "https://repositorio.fucsalud.edu.co/server/oai/request",
+                "source_id": "7407055278",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-04 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "6",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-04 00:00:00' WHERE id = 'mzxxru3cmcp6j5r6tgxj'"
+        },
+        {
+            "endpoint_id": "db52996f3300693a514",
+            "source_id": 4306400022,
+            "host": "repositorio.ismt.pt",
+            "missing": 197,
+            "before": {
+                "pmh_url": "https://repositorio.ismt.pt/server/oai/request",
+                "source_id": "4306400022",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-01 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "1",
+                "last_health_status": "success",
+                "error": "Error harvesting records: Failed to harvest after 3 retries"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-01 00:00:00' WHERE id = 'db52996f3300693a514'"
+        },
+        {
+            "endpoint_id": "kp69d68w7qtggbma6ftj",
+            "source_id": 7407055451,
+            "host": "repository.uncw.edu",
+            "missing": 171,
+            "before": {
+                "pmh_url": "https://repository.uncw.edu/server/oai/request",
+                "source_id": "7407055451",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-22 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "1",
+                "last_health_status": "success",
+                "error": "Error harvesting records: RetryError[<Future at 0x711d1be2a470 state=finished raised HTTPError>]"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-22 00:00:00' WHERE id = 'kp69d68w7qtggbma6ftj'"
+        },
+        {
+            "endpoint_id": "wte4pfwvwwknyq8pczbh",
+            "source_id": 7407055455,
+            "host": "open-science.canada.ca",
+            "missing": 163,
+            "before": {
+                "pmh_url": "https://open-science.canada.ca/server/oai/request",
+                "source_id": "7407055455",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-03 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "3",
+                "last_health_status": "success",
+                "error": "Error harvesting records: RetryError[<Future at 0x7640c8318160 state=finished raised HTTPError>]"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-03 00:00:00' WHERE id = 'wte4pfwvwwknyq8pczbh'"
+        },
+        {
+            "endpoint_id": "npng8ddtxmmq4osaib4q",
+            "source_id": 7407063270,
+            "host": "proforis.phsg.ch",
+            "missing": 150,
+            "before": {
+                "pmh_url": "https://proforis.phsg.ch/server/oai/request",
+                "source_id": "7407063270",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-04 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "7",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-04 00:00:00' WHERE id = 'npng8ddtxmmq4osaib4q'"
+        },
+        {
+            "endpoint_id": "mtlfpapo4fakseenvrjc",
+            "source_id": 4306401270,
+            "host": "eu04.alma.exlibrisgroup.com",
+            "missing": 119,
+            "before": {
+                "pmh_url": "https://eu04.alma.exlibrisgroup.com/view/oai/44UOBO_INST/request",
+                "source_id": "4306401270",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-03 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "2",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-03 00:00:00' WHERE id = 'mtlfpapo4fakseenvrjc'"
+        },
+        {
+            "endpoint_id": "tf39qnc3qnot6cywxsdz",
+            "source_id": 7407063266,
+            "host": "repository.difu.de",
+            "missing": 111,
+            "before": {
+                "pmh_url": "https://repository.difu.de/server/oai/request",
+                "source_id": "7407063266",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-18 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "1",
+                "last_health_status": "success",
+                "error": "Error harvesting records: HTTPSConnectionPool(host='repository.difu.de', port=443): Read timed out. (read timeout=30)"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-18 00:00:00' WHERE id = 'tf39qnc3qnot6cywxsdz'"
+        },
+        {
+            "endpoint_id": "phpah89xsyq9dwwdyszc",
+            "source_id": 7407055374,
+            "host": "www.genderopen.de",
+            "missing": 88,
+            "before": {
+                "pmh_url": "https://www.genderopen.de/oai/request",
+                "source_id": "7407055374",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-02 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "1",
+                "last_health_status": "success",
+                "error": "Error harvesting records: 500 Server Error: 500 for url: https://www.genderopen.de/server/oai/request?metadataPrefix=oai_dc&from=2026-11-19T00:00:00Z&until=2026-11-24T00:00:00Z&verb=ListRecords"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-02 00:00:00' WHERE id = 'phpah89xsyq9dwwdyszc'"
+        },
+        {
+            "endpoint_id": "kugtp755sa8djvcapceh",
+            "source_id": 7407064534,
+            "host": "scholarlyworks.ra.ac.ae",
+            "missing": 84,
+            "before": {
+                "pmh_url": "https://scholarlyworks.ra.ac.ae/server/oai/request",
+                "source_id": "7407064534",
+                "status": "active",
+                "most_recent_date_harvested": "2026-07-06 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "2",
+                "last_health_status": "success",
+                "error": "Error harvesting records: HTTPSConnectionPool(host='scholarlyworks.ra.ac.ae', port=443): Read timed out. (read timeout=30)"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-07-06 00:00:00' WHERE id = 'kugtp755sa8djvcapceh'"
+        },
+        {
+            "endpoint_id": "3y6pexxawqlysurazohd",
+            "source_id": 7407064435,
+            "host": "trentu.scholaris.ca",
+            "missing": 71,
+            "before": {
+                "pmh_url": "https://trentu.scholaris.ca/server/oai/request",
+                "source_id": "7407064435",
+                "status": "active",
+                "most_recent_date_harvested": "2026-08-17 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "1",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-08-17 00:00:00' WHERE id = '3y6pexxawqlysurazohd'"
+        },
+        {
+            "endpoint_id": "umcncu6vpkxxelncszet",
+            "source_id": 7407063283,
+            "host": "repository.ust.edu.ye",
+            "missing": 69,
+            "before": {
+                "pmh_url": "https://repository.ust.edu.ye/server/oai/request",
+                "source_id": "7407063283",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-02 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "119",
+                "last_health_status": "success",
+                "error": "Error harvesting records: HTTPSConnectionPool(host='repository.ust.edu.ye', port=443): Max retries exceeded with url: /server/oai/request?metadataPrefix=oai_dc&until=2026-10-13&from=2026-08-04&verb=ListRecords (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997)')))"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-02 00:00:00' WHERE id = 'umcncu6vpkxxelncszet'"
+        },
+        {
+            "endpoint_id": "mpid3pagzimsshugdjf6",
+            "source_id": 7407055235,
+            "host": "repositorio.ecci.edu.co",
+            "missing": 68,
+            "before": {
+                "pmh_url": "https://repositorio.ecci.edu.co/server/oai/request",
+                "source_id": "7407055235",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-27 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "2",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-27 00:00:00' WHERE id = 'mpid3pagzimsshugdjf6'"
+        },
+        {
+            "endpoint_id": "css5xyhdsxd4u8ov4nu8",
+            "source_id": 7407055435,
+            "host": "repository.uniagraria.edu.co",
+            "missing": 62,
+            "before": {
+                "pmh_url": "https://repository.uniagraria.edu.co/server/oai/request",
+                "source_id": "7407055435",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-20 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "3",
+                "last_health_status": "success",
+                "error": "Error harvesting records: RetryError[<Future at 0x7da1986f5b70 state=finished raised ReadTimeout>]"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-20 00:00:00' WHERE id = 'css5xyhdsxd4u8ov4nu8'"
+        },
+        {
+            "endpoint_id": "obkyjleh98b9msttxtnf",
+            "source_id": 7407055317,
+            "host": "dspace.aztidata.es",
+            "missing": 52,
+            "before": {
+                "pmh_url": "https://dspace.aztidata.es/oai/request",
+                "source_id": "7407055317",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-03 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "0",
+                "last_health_status": "success",
+                "error": "Error harvesting records: 404 Client Error: Not Found for url: https://dspace.aztidata.es/oai/request?metadataPrefix=oai_dc&until=2026-11-01&from=2026-07-23&verb=ListRecords"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-03 00:00:00' WHERE id = 'obkyjleh98b9msttxtnf'"
+        },
+        {
+            "endpoint_id": "nlphbcc9sehopa5biakd",
+            "source_id": 7407055131,
+            "host": "iasc.hiberniacollege.com",
+            "missing": 37,
+            "before": {
+                "pmh_url": "https://iasc.hiberniacollege.com/oai/request",
+                "source_id": "7407055131",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-12 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "7",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-12 00:00:00' WHERE id = 'nlphbcc9sehopa5biakd'"
+        },
+        {
+            "endpoint_id": "cva37km5ovypz7aba8xe",
+            "source_id": 7407055183,
+            "host": "omorika.sfb.bg.ac.rs",
+            "missing": 31,
+            "before": {
+                "pmh_url": "https://omorika.sfb.bg.ac.rs/oai/openaire",
+                "source_id": "7407055183",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-03 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "29",
+                "last_health_status": "success",
+                "error": "Error harvesting records: RetryError[<Future at 0x7ed12c68c7f0 state=finished raised ProxyError>]"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-03 00:00:00' WHERE id = 'cva37km5ovypz7aba8xe'"
+        },
+        {
+            "endpoint_id": "k2ne3mfqfntqormjnkny",
+            "source_id": 4306402590,
+            "host": "mta.scholaris.ca",
+            "missing": 27,
+            "before": {
+                "pmh_url": "https://mta.scholaris.ca/server/oai/request",
+                "source_id": "4306402590",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-04 00:00:00",
+                "last_harvest_started": "2025-03-29 05:46:34.724573",
+                "last_harvest_finished": "2025-03-17 04:10:45.053783",
+                "last_record_count": "25",
+                "last_health_status": "success",
+                "error": "Error harvesting records: Invalid XML response: <!DOCTYPE html><html data-critters-container=\"\" lang=\"en\"><head>\n  <meta charset=\"UTF-8\">\n  <base hr"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-04 00:00:00' WHERE id = 'k2ne3mfqfntqormjnkny'"
+        },
+        {
+            "endpoint_id": "3b98684bacaa9a7c0e8",
+            "source_id": 4306400056,
+            "host": "ifosslr.org",
+            "missing": 13,
+            "before": {
+                "pmh_url": "http://ifosslr.org/index.php/ifosslr/oai",
+                "source_id": "4306400056",
+                "status": "active",
+                "most_recent_date_harvested": "2021-07-13 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "3",
+                "last_health_status": "success",
+                "error": "error in get_pmh_input_record: error in get_pmh_input_record: HTTPError 500 Server Error: Internal Server Error for url: https://www.jolts.world/index.php/jolts/oai?metadataPrefix=oai_dc&from=2009-07-09&until=2009-07-16&verb=ListRecords calling https://www.jolts.world/index.php/jolts/oai?metadataPrefix=oai_dc&from=2009-07-09&until=2009-07-16&verb=ListRecords"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2021-07-13 00:00:00' WHERE id = '3b98684bacaa9a7c0e8'"
+        },
+        {
+            "endpoint_id": "agokymyfmgr9nc7sxdd3",
+            "source_id": 7407061969,
+            "host": "ojs.weizenbaum-institut.de",
+            "missing": 7,
+            "before": {
+                "pmh_url": "https://ojs.weizenbaum-institut.de/index.php/wjds/oai",
+                "source_id": "7407061969",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-02 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "1",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-02 00:00:00' WHERE id = 'agokymyfmgr9nc7sxdd3'"
+        },
+        {
+            "endpoint_id": "pwtkq7gphstxfd4qbvx9",
+            "source_id": 7407055293,
+            "host": "reliam.ensam.eu",
+            "missing": 3,
+            "before": {
+                "pmh_url": "https://reliam.ensam.eu/server/oai/request",
+                "source_id": "7407055293",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-24 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "1",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-24 00:00:00' WHERE id = 'pwtkq7gphstxfd4qbvx9'"
+        }
+    ],
+    "skipped": []
+}
