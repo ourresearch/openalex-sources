@@ -1,0 +1,42 @@
+{
+ "written": "off-desk lane 5 Dec 2026 (oxjob #2999, run-b84798d08a9f4460)",
+ "run_at": "2026-12-05T22:01:24.939807+00:00",
+ "execute": true,
+ "job": 2999,
+ "approved": "card D5 ruling (oxjob #2254 RULINGS, 16 Nov 2026)",
+ "actions": [
+  "S7407155685 publisher_id NULL -> 4310314689 (Editura Sitech): 1 row(s)",
+  "MINTED S7407155685 journal 'Close Relationships' ['3153-3507'] publisher 'Editura Sitech' P4310314689 (ZD 29219)",
+  "listed_in rows changed 0",
+  "COMMITTED"
+ ],
+ "minted": [
+  {
+   "source_id": 7407155685,
+   "row": {
+    "id": 7407155685,
+    "display_name": "Close Relationships",
+    "type": "journal",
+    "issn_l": "3153-3507",
+    "publisher": "Editura Sitech",
+    "publisher_id": 4310314689,
+    "institution_id": null,
+    "homepage_url": "https://closerelationships.eu/index.php/home",
+    "country_code": "RO",
+    "is_oa": false,
+    "alternate_titles": null
+   },
+   "source_issn": [
+    [
+     "3153-3507",
+     true
+    ]
+   ],
+   "ticket": 29219
+  }
+ ],
+ "revert": [
+  "DELETE FROM source_issn WHERE source_id = 7407155685;",
+  "DELETE FROM sources WHERE id = 7407155685;"
+ ]
+}
