@@ -1,0 +1,3 @@
+MINTED 7407155679 'zbMATH Open' (repository, I158675288); REGISTERED endpoint zbmath_open -> 7407155679
+COMMITTED
+RECEIPT {"run_at": "2026-12-05T10:20:17.766817+00:00", "execute": true, "source_id": 7407155679, "endpoint_id": "zbmath_open"}
