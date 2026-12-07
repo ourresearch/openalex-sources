@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Power System Technology (suspected hijacked)",
+  "real_source_id": "S2764649243",
+  "operations": [
+   {
+    "doi_prefixes": ["10.52783"],
+    "crossref_member": "30593 'Science Research Society' (also runs the Telematique copy, S7407155578)",
+    "hosts": ["powertechjournal.com", "pst-journal.org"]
+   }
+  ],
+  "witnesses": [
+   "https://doi.org/10.52783/pst.1189",
+   "https://api.crossref.org/journals/1000-3673",
+   "https://doi.org/10.13335/j.1000-3673.pst.2026.0001"
+  ],
+  "locations": 706,
+  "keys": ["pst-10.52783"],
+  "ticket": "ZD 28894"
+ }
+]

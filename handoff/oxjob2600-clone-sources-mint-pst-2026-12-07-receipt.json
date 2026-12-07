@@ -1,0 +1,37 @@
+{
+ "job": 2600,
+ "run_at": "2026-12-07T16:38:43.741860+00:00",
+ "execute": true,
+ "minted": [
+  {
+   "source_id": 7407156661,
+   "name": "Power System Technology (suspected hijacked)",
+   "real_source_id": "S2764649243",
+   "real_name": "Power System Technology",
+   "locations_to_move": 706,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.52783"
+     ],
+     "crossref_member": "30593 'Science Research Society' (also runs the Telematique copy, S7407155578)",
+     "hosts": [
+      "powertechjournal.com",
+      "pst-journal.org"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://doi.org/10.52783/pst.1189",
+    "https://api.crossref.org/journals/1000-3673",
+    "https://doi.org/10.13335/j.1000-3673.pst.2026.0001"
+   ]
+  }
+ ],
+ "actions": [
+  "MINTED S7407156661 'Power System Technology (suspected hijacked)' (copy of S2764649243 'Power System Technology'; 706 locations to move)",
+  "1 clone sources minted",
+  "COMMITTED"
+ ],
+ "revert": "DELETE FROM sources WHERE id IN (7407156661) AND is_suspected_hijacked;"
+}
