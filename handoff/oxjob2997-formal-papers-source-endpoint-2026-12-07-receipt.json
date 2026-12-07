@@ -1,0 +1,43 @@
+{
+ "run_at": "2026-12-07T14:19:44.992030+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 2997,
+ "before": {
+  "sources_naming_it": [],
+  "endpoints_on_host": []
+ },
+ "actions": [
+  "MINTED S7407156659 'Formal Papers' (repository, publisher Google DeepMind, institution I4210090411, homepage https://github.com/google-deepmind/formal-papers)",
+  "REGISTERED endpoint tgqj0vawuto674hpfrwn https://github.com/google-deepmind/formal-papers -> S7407156659 not a journal host, ready_to_run false (files, not harvest)",
+  "COMMITTED"
+ ],
+ "after": {
+  "source": [
+   {
+    "id": 7407156659,
+    "display_name": "Formal Papers",
+    "type": "repository",
+    "publisher": "Google DeepMind",
+    "institution_id": 4210090411,
+    "homepage_url": "https://github.com/google-deepmind/formal-papers",
+    "country_code": "GB",
+    "alternate_titles": null,
+    "is_oa": false
+   }
+  ],
+  "endpoint": [
+   {
+    "id": "tgqj0vawuto674hpfrwn",
+    "pmh_url": "https://github.com/google-deepmind/formal-papers",
+    "source_id": 7407156659,
+    "ready_to_run": false,
+    "in_walden": true,
+    "status": "active",
+    "is_journal_host": false,
+    "green_scrape": false
+   }
+  ]
+ },
+ "source_id": 7407156659
+}
