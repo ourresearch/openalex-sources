@@ -1,0 +1,37 @@
+{
+ "run_at": "2026-12-08T07:05:19.902938+00:00",
+ "execute": true,
+ "before": {
+  "7407155085": {
+   "id": 7407155085,
+   "display_name": "International Journal of Justice and Police Sciences",
+   "apc_usd": null,
+   "apc_prices": null,
+   "is_oa": true,
+   "is_in_doaj": null,
+   "publisher_id": null,
+   "institution_id": 4405253450
+  }
+ },
+ "after": {
+  "7407155085": {
+   "id": 7407155085,
+   "display_name": "International Journal of Justice and Police Sciences",
+   "apc_usd": 450,
+   "apc_prices": [
+    {
+     "price": 450,
+     "currency": "USD"
+    }
+   ],
+   "is_oa": true,
+   "is_in_doaj": null,
+   "publisher_id": null,
+   "institution_id": 4405253450
+  }
+ },
+ "actions": [
+  "UPDATE sources 7407155085: apc_usd None -> 450, apc_prices None -> [{'price': 450, 'currency': 'USD'}]  (ZD 28024 IJJPS: APC USD 75-450 by author country, list price USD 450 (justicepolicejournal.com/fees.html))",
+  "written 1 of 1; is_oa unchanged"
+ ]
+}
