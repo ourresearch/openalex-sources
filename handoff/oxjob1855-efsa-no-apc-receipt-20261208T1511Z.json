@@ -1,0 +1,204 @@
+{
+ "run_at": "2026-12-08T15:11:03.379827+00:00",
+ "job": "oxjob #1855, ZD 29413",
+ "id": 2738498342,
+ "note": "ZD 29413 EFSA Journal: no author APC in any year (Aims and Scope: publishes only EFSA's own outputs, 'neither accepts nor commissions third party content'; editor: funded from the EU budget; DOAJ has_apc false)",
+ "decision": "write: registry 8 Dec (mirror v674)",
+ "before": {
+  "id": 2738498342,
+  "display_name": "EFSA Journal",
+  "is_oa": true,
+  "is_in_doaj": true,
+  "apc_usd": 2400,
+  "apc_prices": [
+   {
+    "price": 2400,
+    "currency": "USD"
+   },
+   {
+    "price": 2200,
+    "currency": "EUR"
+   },
+   {
+    "price": 1600,
+    "currency": "GBP"
+   }
+  ],
+  "apc_usd_by_year": {
+   "2019": 2400,
+   "2020": 2400,
+   "2021": 2400,
+   "2022": 2400,
+   "2023": 2400,
+   "2024": 2400,
+   "2025": 2400
+  },
+  "apc_prices_by_year": {
+   "2019": [
+    {
+     "price": 2400,
+     "currency": "USD"
+    },
+    {
+     "price": 2200,
+     "currency": "EUR"
+    },
+    {
+     "price": 1600,
+     "currency": "GBP"
+    }
+   ],
+   "2020": [
+    {
+     "price": 2400,
+     "currency": "USD"
+    },
+    {
+     "price": 2200,
+     "currency": "EUR"
+    },
+    {
+     "price": 1600,
+     "currency": "GBP"
+    }
+   ],
+   "2021": [
+    {
+     "price": 2400,
+     "currency": "USD"
+    },
+    {
+     "price": 2200,
+     "currency": "EUR"
+    },
+    {
+     "price": 1600,
+     "currency": "GBP"
+    }
+   ],
+   "2022": [
+    {
+     "price": 2400,
+     "currency": "USD"
+    },
+    {
+     "price": 2200,
+     "currency": "EUR"
+    },
+    {
+     "price": 1600,
+     "currency": "GBP"
+    }
+   ],
+   "2023": [
+    {
+     "price": 2400,
+     "currency": "USD"
+    },
+    {
+     "price": 2200,
+     "currency": "EUR"
+    },
+    {
+     "price": 1600,
+     "currency": "GBP"
+    }
+   ],
+   "2024": [
+    {
+     "price": 2400,
+     "currency": "USD"
+    },
+    {
+     "price": 2200,
+     "currency": "EUR"
+    },
+    {
+     "price": 1600,
+     "currency": "GBP"
+    }
+   ],
+   "2025": [
+    {
+     "price": 2400,
+     "currency": "USD"
+    },
+    {
+     "price": 2200,
+     "currency": "EUR"
+    },
+    {
+     "price": 1600,
+     "currency": "GBP"
+    }
+   ]
+  }
+ },
+ "after": {
+  "id": 2738498342,
+  "display_name": "EFSA Journal",
+  "is_oa": true,
+  "is_in_doaj": true,
+  "apc_usd": 0,
+  "apc_prices": [
+   {
+    "price": 0,
+    "currency": "USD"
+   }
+  ],
+  "apc_usd_by_year": {
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0
+  },
+  "apc_prices_by_year": {
+   "2019": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2020": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2021": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2022": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2023": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2024": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2025": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ]
+  }
+ },
+ "execute": true
+}
