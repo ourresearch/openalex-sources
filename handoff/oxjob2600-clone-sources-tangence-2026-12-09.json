@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Tangence (suspected hijacked)",
+  "real_source_id": "S4210196906",
+  "operations": [
+   {
+    "doi_prefixes": ["10.52783"],
+    "crossref_member": "30593 'Science Research Society' (also runs the Telematique S7407155578 and Power System Technology S7407156661 copies)",
+    "hosts": ["revuetangence.com", "eksplorium.com"]
+   }
+  ],
+  "witnesses": [
+   "https://doi.org/10.52783/tangence.40",
+   "https://api.crossref.org/works/10.52783/tangence.40",
+   "https://api.crossref.org/journals/1189-4563",
+   "https://www.erudit.org/en/journals/tce/"
+  ],
+  "locations": 56,
+  "keys": ["tangence-10.52783"],
+  "ticket": "owner's email to Kyle (no Zendesk ticket)"
+ }
+]

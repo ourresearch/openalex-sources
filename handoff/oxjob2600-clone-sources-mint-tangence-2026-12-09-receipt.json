@@ -1,0 +1,38 @@
+{
+ "job": 2600,
+ "run_at": "2026-12-09T20:20:41.200696+00:00",
+ "execute": true,
+ "minted": [
+  {
+   "source_id": 7407161099,
+   "name": "Tangence (suspected hijacked)",
+   "real_source_id": "S4210196906",
+   "real_name": "Tangence",
+   "locations_to_move": 56,
+   "operations": [
+    {
+     "doi_prefixes": [
+      "10.52783"
+     ],
+     "crossref_member": "30593 'Science Research Society' (also runs the Telematique S7407155578 and Power System Technology S7407156661 copies)",
+     "hosts": [
+      "revuetangence.com",
+      "eksplorium.com"
+     ]
+    }
+   ],
+   "witnesses": [
+    "https://doi.org/10.52783/tangence.40",
+    "https://api.crossref.org/works/10.52783/tangence.40",
+    "https://api.crossref.org/journals/1189-4563",
+    "https://www.erudit.org/en/journals/tce/"
+   ]
+  }
+ ],
+ "actions": [
+  "MINTED S7407161099 'Tangence (suspected hijacked)' (copy of S4210196906 'Tangence'; 56 locations to move)",
+  "1 clone sources minted",
+  "COMMITTED"
+ ],
+ "revert": "DELETE FROM sources WHERE id IN (7407161099) AND is_suspected_hijacked;"
+}
