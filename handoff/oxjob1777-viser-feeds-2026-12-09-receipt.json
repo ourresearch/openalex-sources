@@ -1,0 +1,55 @@
+{
+    "run_at": "2026-12-09T11:24:10.282574+00:00",
+    "execute": true,
+    "manifest": "--json oxjob1777-viser",
+    "minted": [],
+    "updated": [
+        {
+            "source_id": 4210184443,
+            "name": "Research and Application of Materials Science",
+            "issns_added": []
+        },
+        {
+            "source_id": 4210170225,
+            "name": "Mechanical Engineering Science",
+            "issns_added": []
+        },
+        {
+            "source_id": 5407045061,
+            "name": "Journal of South Architecture",
+            "issns_added": []
+        }
+    ],
+    "endpoints": [
+        {
+            "endpoint_id": "n5tt0h866ldali5acb1a",
+            "source_id": 4210184443,
+            "pmh_url": "https://journals.viserdata.com/index.php/index/oai",
+            "pmh_set": "rams"
+        },
+        {
+            "endpoint_id": "baemlx5s49jzmy3ip9wl",
+            "source_id": 4210170225,
+            "pmh_url": "https://journals.viserdata.com/index.php/index/oai",
+            "pmh_set": "mes"
+        },
+        {
+            "endpoint_id": "2qy7cl48w65c5usywdt3",
+            "source_id": 5407045061,
+            "pmh_url": "https://journals.viserdata.com/index.php/index/oai",
+            "pmh_set": "jsa"
+        }
+    ],
+    "held": [],
+    "refused": [],
+    "actions": [
+        "EXISTING 4210184443 'Research and Application of Materials Science': ISSNs added []",
+        "  REGISTERED endpoint n5tt0h866ldali5acb1a https://journals.viserdata.com/index.php/index/oai [rams] -> 4210184443 journal_host (6 other rows on the host, none overlapping); harvest it now with: heroku run:detached -a openalex-ingest -- python repositories.py --endpoint-id n5tt0h866ldali5acb1a",
+        "EXISTING 4210170225 'Mechanical Engineering Science': ISSNs added []",
+        "  REGISTERED endpoint baemlx5s49jzmy3ip9wl https://journals.viserdata.com/index.php/index/oai [mes] -> 4210170225 journal_host (7 other rows on the host, none overlapping); harvest it now with: heroku run:detached -a openalex-ingest -- python repositories.py --endpoint-id baemlx5s49jzmy3ip9wl",
+        "EXISTING 5407045061 'Journal of South Architecture': ISSNs added []",
+        "  REGISTERED endpoint 2qy7cl48w65c5usywdt3 https://journals.viserdata.com/index.php/index/oai [jsa] -> 5407045061 journal_host (8 other rows on the host, none overlapping); harvest it now with: heroku run:detached -a openalex-ingest -- python repositories.py --endpoint-id 2qy7cl48w65c5usywdt3",
+        "minted 0, existing 3, endpoints 3, held 0, refused 0; listed_in rows changed 15",
+        "COMMITTED"
+    ]
+}
