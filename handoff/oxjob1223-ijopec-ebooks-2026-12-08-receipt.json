@@ -1,0 +1,44 @@
+{
+ "run_at": "2026-12-09T11:59:27.329683+00:00",
+ "execute": true,
+ "job": 1223,
+ "approved": "support factory #2254 (Jason 2026-11-15 yes); #1528 book rule (Jason 2026-10-03); D5 2026-11-16 (RULINGS.md § 3)",
+ "tickets": [
+  26192
+ ],
+ "row": {
+  "display_name": "IJOPEC Publication eBooks",
+  "type": "ebook platform",
+  "publisher": "IJOPEC Publication",
+  "institution_id": 4405287625,
+  "homepage_url": "https://www.ijopec.co.uk/",
+  "country_code": "GB",
+  "country": "United Kingdom",
+  "alternate_titles": [
+   "IJOPEC Publication Limited eBooks"
+  ]
+ },
+ "checks": {
+  "cudes_country": "United Kingdom",
+  "duplicates": []
+ },
+ "minted": {
+  "id": 7407161093,
+  "display_name": "IJOPEC Publication eBooks",
+  "type": "ebook platform",
+  "publisher": "IJOPEC Publication",
+  "publisher_id": null,
+  "institution_id": 4405287625,
+  "homepage_url": "https://www.ijopec.co.uk/",
+  "country_code": "GB",
+  "country": "United Kingdom",
+  "alternate_titles": [
+   "IJOPEC Publication Limited eBooks"
+  ],
+  "is_oa": false
+ },
+ "actions": [
+  "MINTED S7407161093 'IJOPEC Publication eBooks' type 'ebook platform' host I4405287625 (tickets [26192])",
+  "COMMITTED"
+ ]
+}
