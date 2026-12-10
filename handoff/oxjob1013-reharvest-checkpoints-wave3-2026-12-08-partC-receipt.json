@@ -1,0 +1,65 @@
+{
+ "run_at": "2026-12-10T18:43:05.041929+00:00",
+ "execute": true,
+ "job": 1013,
+ "tickets": [],
+ "wave": 3,
+ "part": "C",
+ "set": [
+  {
+   "endpoint_id": "7xztnyxjckrm9psuhf9n",
+   "source_id": 4306402521,
+   "host": "conservancy.umn.edu",
+   "missing": 3971,
+   "before": {
+    "pmh_url": "https://conservancy.umn.edu/server/oai/request",
+    "source_id": "4306402521",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-10 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": null,
+    "last_record_count": "10",
+    "last_health_status": "success",
+    "error": null
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-10 00:00:00' WHERE id = '7xztnyxjckrm9psuhf9n'"
+  },
+  {
+   "endpoint_id": "26e7c3329bf6daa5d69",
+   "source_id": 4306400014,
+   "host": "qspace.qu.edu.qa",
+   "missing": 1522,
+   "before": {
+    "pmh_url": "https://qspace.qu.edu.qa/oai/request",
+    "source_id": "4306400014",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-10 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": "2024-11-06 06:23:59.401097",
+    "last_record_count": "429",
+    "last_health_status": "success",
+    "error": null
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-10 00:00:00' WHERE id = '26e7c3329bf6daa5d69'"
+  },
+  {
+   "endpoint_id": "77e9b36b23aabf3b857",
+   "source_id": 4377196618,
+   "host": "edoc.ub.uni-muenchen.de",
+   "missing": 6,
+   "before": {
+    "pmh_url": "http://edoc.ub.uni-muenchen.de/perl/oai2",
+    "source_id": "4377196618",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-09 00:00:00",
+    "last_harvest_started": "2025-03-29 04:43:50.674055",
+    "last_harvest_finished": "2025-03-29 04:43:53.340439",
+    "last_record_count": "7",
+    "last_health_status": "success",
+    "error": "Error harvesting records: Failed to harvest after 3 retries"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-09 00:00:00' WHERE id = '77e9b36b23aabf3b857'"
+  }
+ ],
+ "skipped": []
+}
