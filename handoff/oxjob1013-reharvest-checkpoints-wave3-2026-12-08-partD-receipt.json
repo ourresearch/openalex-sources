@@ -1,0 +1,83 @@
+{
+ "run_at": "2026-12-11T18:56:06.725524+00:00",
+ "execute": true,
+ "job": 1013,
+ "tickets": [],
+ "wave": 3,
+ "part": "D",
+ "set": [
+  {
+   "endpoint_id": "btwoq3ae5b6mtiaplqe2",
+   "source_id": 7407055352,
+   "host": "push-zb.helmholtz-munich.de",
+   "missing": 3380,
+   "before": {
+    "pmh_url": "https://push-zb.helmholtz-munich.de/oai2",
+    "source_id": "7407055352",
+    "status": "active",
+    "most_recent_date_harvested": "2026-11-09 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": null,
+    "last_record_count": "0",
+    "last_health_status": "success",
+    "error": "Error harvesting records: Failed to harvest after 3 retries"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-09 00:00:00' WHERE id = 'btwoq3ae5b6mtiaplqe2'"
+  },
+  {
+   "endpoint_id": "03d275bd3ff03d48da7",
+   "source_id": 4406922243,
+   "host": "dspace.kntu.kr.ua",
+   "missing": 867,
+   "before": {
+    "pmh_url": "http://dspace.kntu.kr.ua/server/oai/request",
+    "source_id": "4406922243",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-06 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": null,
+    "last_record_count": "12",
+    "last_health_status": "success",
+    "error": "Error harvesting records: RetryError[<Future at 0x764cd03cf8b0 state=finished raised ReadTimeout>]"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-06 00:00:00' WHERE id = '03d275bd3ff03d48da7'"
+  },
+  {
+   "endpoint_id": "cc7husce4ncyvrdcdtyz",
+   "source_id": 4306401778,
+   "host": "dspace.lib.cranfield.ac.uk",
+   "missing": 490,
+   "before": {
+    "pmh_url": "https://dspace.lib.cranfield.ac.uk/server/oai/request",
+    "source_id": "4306401778",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-11 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": null,
+    "last_record_count": "18",
+    "last_health_status": "success",
+    "error": "Error harvesting records: RetryError[<Future at 0x776f85ba3ca0 state=finished raised HTTPError>]"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-11 00:00:00' WHERE id = 'cc7husce4ncyvrdcdtyz'"
+  },
+  {
+   "endpoint_id": "57bc39ececc376af960",
+   "source_id": 4377196483,
+   "host": "scholarworks.gvsu.edu",
+   "missing": 28,
+   "before": {
+    "pmh_url": "http://scholarworks.gvsu.edu/do/oai/",
+    "source_id": "4377196483",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-11 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": "2024-10-31 18:55:07.017431",
+    "last_record_count": "8",
+    "last_health_status": "success",
+    "error": "Error harvesting records: RetryError[<Future at 0x7b2b0818be20 state=finished raised ReadTimeout>]"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-11 00:00:00' WHERE id = '57bc39ececc376af960'"
+  }
+ ],
+ "skipped": []
+}
