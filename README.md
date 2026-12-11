@@ -181,7 +181,7 @@ Bearer `ADVANCED_SCHEDULER_API_TOKEN`) — no dashboard clicking. Current schedu
 | Mon 05:45 | `doaj --mint` |
 | Mon 05:55 | `apply_oa_flags` |
 | Mon 06:05 | `ndl_journals` (trigger fba064a3; first run by hand 24 Nov 03:01 UTC, oxjob #2547) |
-| Mon 06:20 | `watch_datasets run` (trigger TRIGGER_ID_PENDING; oxjob #3308) |
+| Mon 06:20 | `watch_datasets run` (trigger 6ed60ae6; Basic dyno; oxjob #3308) |
 | 1st of month 07:15 | `mirabel` (trigger c1bcf54e; first run by hand 30 Nov 17:25 UTC: 55,553 accesses, 43,331 tied; moving walls change each January, monthly keeps the load on Mir@bel light; oxjob #2598) |
 | daily 02:00 | `apply_source_curations` (20:00 CT, so a curation posted by then rides that night's End 2 End) |
 | daily 02:10 | `fill_country_from_host` (20:10 CT: a host bound during the day brings its country before the night) |
