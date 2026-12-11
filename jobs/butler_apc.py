@@ -64,6 +64,28 @@ value (v2's 505 USD-less rows are unpriced complex-fee rows, empty in every
 currency), so the job counts-and-skips such rows (counter no_usd_needs_fx)
 rather than shipping an FX table it can't exercise.
 
+CORRECTED LAYOUT (Dataverse version 2.0 of doi:10.7910/DVN/AZ985C, released
+2026-12-11; oxjob #3308). The maintainers restored the original/converted flags
+from v1 and corrected them (correction_log.tab), and split apc_source into
+source_type / source_id / source_url. parse_file() detects this layout by its
+source_id column and then TRUSTS THE FILE'S OWN FLAGS for every row: the v1
+reference would now undo their corrections (e.g. Elsevier 2019 journals listed
+in EUR that v1 had recorded as USD). On the 36,503 legacy rows the file's flags
+and the v1 reference agree on 35,637; 763 of the 866 others are logged
+corrections and the remaining 103 are all-zero rows (published as USD 0 either
+way). The v1 reference and conversion rates are not needed for this layout.
+
+DELTA MODE (--base-file; what jobs/watch_datasets runs; oxjob #3308). A plain
+re-apply rewrites every covered source, which would undo APC corrections made
+in the registry since the last load (oxjobs #1855, #188: price lists for 2026,
+no-fee journals, per-year fixes). Delta mode is a three-way merge instead: the
+loader builds its output from the version loaded last (base) and from the new
+version, and writes a value only where the new version changed it AND the
+registry still holds what the last load wrote. A value the registry has
+changed since is kept and counted as a conflict. Per year for the two
+by-year maps; as one pair for apc_usd + apc_prices. The receipt holds the
+before/after of every changed field; --revert restores it (compare-and-swap).
+
 --dry-run is fully read-only and safe BEFORE migration 020: the file is
 parsed in memory (bronze is neither required nor written), matching runs
 against live registry reads, and the report covers parsed rows, match
@@ -76,6 +98,10 @@ counters, dicts built, and sample gold output.
       --v1-reference-file APCdataset-annualAPCs_Published-v1.txt \
       --conversion-rates-file scholcommlab_apc_dataset_2019_2025_conversion_rates.tab \
       [--dry-run] [--skip-fetch]
+  python -m jobs.butler_apc --file <new version> --dataset-version butler_v2-dataverse-2.0 \
+      --base-file <version loaded last> --v1-reference-file ... --conversion-rates-file ... \
+      [--dry-run] [--receipt receipt.json]
+  python -m jobs.butler_apc --revert receipt.json [--dry-run]
 """
 import argparse
 import csv
@@ -388,7 +414,7 @@ def parse_row(row):
     }
 
 
-def parse_row_v2(row, v1_reference=None, conversion_rates=None):
+def parse_row_v2(row, v1_reference=None, conversion_rates=None, trust_flags=False):
     """One v2-layout row -> the same staging dict shape as parse_row.
     APC_provided is derived (any price present = yes); APC_order stays NULL
     (v2 resolved mid-year transitions upstream). The file's issn_l column is
@@ -426,7 +452,7 @@ def parse_row_v2(row, v1_reference=None, conversion_rates=None):
     source_data_version = (
         int(raw_source_data_version) if raw_source_data_version else None
     )
-    if source_data_version == 1:
+    if source_data_version == 1 and not trust_flags:
         if v1_reference is None:
             raise RuntimeError(
                 "v2 contains legacy data_version=1 rows; "
@@ -465,7 +491,22 @@ def parse_row_v2(row, v1_reference=None, conversion_rates=None):
         current_original = flag == "original" and (
             cur in conversion_sources or float(val).is_integer()
         )
-        if source_data_version == 1:
+        if trust_flags:
+            # Corrected layout (module doc): the file's flags are restored and
+            # corrected upstream, so they decide for legacy rows too.
+            # A cell that names ITSELF as its source is original (one AUD row);
+            # a cell converted from another currency is not, even when a third
+            # cell was in turn converted from it (GBP -> USD -> AUD chains).
+            own_source = re.search(r"converted\s*from\s*([A-Za-z]{3})", flag, re.IGNORECASE)
+            self_sourced = bool(own_source) and own_source.group(1).upper() == cur
+            historical_original = flag == "original" or self_sourced
+            if flag == "original":
+                historical_basis = "v2_corrected_flag"
+            elif self_sourced:
+                historical_basis = "v2_corrected_conversion_source"
+            else:
+                historical_basis = "v2_corrected_converted"
+        elif source_data_version == 1:
             historical_original = cur in historical_currencies
             historical_basis = (
                 legacy_basis if historical_original
@@ -521,7 +562,8 @@ def parse_row_v2(row, v1_reference=None, conversion_rates=None):
         "apc_date": apc_date,
         "prices": json.dumps(prices) if prices else None,
         "price_usd": price_usd,
-        "apc_source": (row.get("apc_source") or "").strip() or None,
+        # corrected layout: apc_source became source_type / source_id / source_url
+        "apc_source": (row.get("apc_source") or row.get("source_id") or "").strip() or None,
         "source_record_id": (
             int(row["record_id"]) if (row.get("record_id") or "").strip() else None
         ),
@@ -543,7 +585,11 @@ def parse_file(
         # (the .tab re-export is tab). Detect both, per file.
         reader = csv.DictReader(f, delimiter="\t" if "\t" in header else ",")
         fields = set(reader.fieldnames or [])
-        if "issn1" in fields:
+        if "issn1" in fields and "source_id" in fields and "apc_source" not in fields:
+            # corrected layout (Dataverse 2.0+): the file's own flags are trusted
+            row_parser = lambda row: parse_row_v2(row, trust_flags=True)
+            is_v2 = True
+        elif "issn1" in fields:
             if not v1_reference_file:
                 raise RuntimeError(
                     "v2 parsing requires --v1-reference-file because its "
@@ -899,6 +945,220 @@ def apply(dataset_version, rows=None, dry_run=False):
     return counts
 
 
+# --------------------------------------------------------------------------
+# Delta mode (module doc): three-way merge of base load / new version / registry
+# --------------------------------------------------------------------------
+GOLD_FIELDS = ("apc_usd_by_year", "apc_prices_by_year", "apc_usd", "apc_prices")
+YEAR_FIELDS = ("apc_usd_by_year", "apc_prices_by_year")
+
+
+def _canon(value):
+    """Comparable form: Decimal/float 2390.0 == int 2390, price lists unordered."""
+    if isinstance(value, Decimal):
+        value = float(value)
+    if isinstance(value, bool) or value is None or isinstance(value, str):
+        return value
+    if isinstance(value, float):
+        return int(value) if value.is_integer() else round(value, 4)
+    if isinstance(value, int):
+        return value
+    if isinstance(value, dict):
+        return {str(k): _canon(v) for k, v in sorted(value.items(), key=lambda kv: str(kv[0]))}
+    if isinstance(value, (list, tuple)):
+        items = [_canon(v) for v in value]
+        return sorted(items, key=lambda v: json.dumps(v, sort_keys=True))
+    return value
+
+
+def _same(a, b):
+    return json.dumps(_canon(a), sort_keys=True) == json.dumps(_canon(b), sort_keys=True)
+
+
+def source_outputs(conn, rows):
+    """What a plain apply would write per source for these rows:
+    {source_id: {the four gold fields, "stale": history-only}}, match counters."""
+    validate_historical_audit(rows)
+    dataset_max_year = max(r["apc_year"] for r in rows)
+    dataset_is_stale = dataset_max_year < date.today().year - 1
+    per_source, _issues, counts = match_rows(conn, rows)
+    out = {}
+    for sid, srows in per_source.items():
+        by_year, current, prices, prices_by_year = build_usd_by_year(srows, counts)
+        if not by_year:
+            counts["no_priced_rows"] += 1
+            continue
+        out[sid] = {
+            "apc_usd_by_year": by_year,
+            "apc_prices_by_year": prices_by_year or None,
+            "apc_usd": current,
+            "apc_prices": prices,
+            "stale": dataset_is_stale or (
+                max(int(y) for y in by_year) < dataset_max_year - RECENCY_WINDOW),
+        }
+    return out, counts
+
+
+def merge_source(current, base, new):
+    """One source: -> (after {field: value}, conflicts [dict]).
+
+    current = the registry's four gold fields; base / new = source_outputs
+    entries (None when that version has nothing for the source)."""
+    after = {f: current.get(f) for f in GOLD_FIELDS}
+    conflicts = []
+    for field in YEAR_FIELDS:
+        cur = dict(current.get(field) or {})
+        b = (base or {}).get(field) or {}
+        n = (new or {}).get(field) or {}
+        merged = dict(cur)
+        for year in sorted(set(b) | set(n)):
+            bv, nv, cv = b.get(year), n.get(year), cur.get(year)
+            if _same(nv, bv) or _same(cv, nv):
+                continue
+            if _same(cv, bv):
+                if nv is None:
+                    merged.pop(year, None)
+                else:
+                    merged[year] = nv
+            else:
+                conflicts.append({"field": field, "year": year,
+                                  "registry": cv, "loaded": bv, "new": nv})
+        if not _same(merged, cur):
+            after[field] = {y: merged[y] for y in sorted(merged)} or None
+    if new and not new["stale"]:
+        n_pair = (new["apc_usd"], new["apc_prices"])
+        c_pair = (current.get("apc_usd"), current.get("apc_prices"))
+        base_wrote = bool(base) and not base["stale"]
+        b_pair = (base["apc_usd"], base["apc_prices"]) if base_wrote else None
+        if (base_wrote and _same(n_pair, b_pair)) or _same(c_pair, n_pair):
+            pass
+        elif (base_wrote and _same(c_pair, b_pair)) or (
+                not base_wrote and c_pair == (None, None)):
+            after["apc_usd"], after["apc_prices"] = n_pair
+        else:
+            conflicts.append({"field": "apc_usd+apc_prices", "registry": list(c_pair),
+                              "loaded": list(b_pair) if b_pair else None,
+                              "new": list(n_pair)})
+    return after, conflicts
+
+
+def plan_delta(conn, new_rows, base_rows=None, base_outputs=None):
+    """Read-only. -> {"changes": [{id, before, after}], "conflicts": [...],
+    "counts": {...}}; before/after carry only the fields that change.
+    Pass base_outputs (source_outputs of the base rows) to keep only one
+    version's rows in memory at a time."""
+    new, new_counts = source_outputs(conn, new_rows)
+    base = base_outputs if base_outputs is not None else source_outputs(conn, base_rows)[0]
+    ids = sorted(set(new) | set(base))
+    current = {}
+    for r in conn.execute(text(
+            "SELECT s.id, s.apc_usd_by_year, s.apc_prices_by_year, s.apc_usd, "
+            "s.apc_prices, COALESCE(w.works_count, 0) AS works "
+            "FROM sources s LEFT JOIN source_works_count w ON w.source_id = s.id "
+            "WHERE s.id = ANY(:ids)"), {"ids": ids}):
+        current[r.id] = dict(r._mapping)
+    counts = Counter({f"match_{k}": v for k, v in new_counts.items()})
+    counts["sources_in_new"] = len(new)
+    counts["sources_in_base"] = len(base)
+    counts["sources_only_in_base"] = len(set(base) - set(new))
+    counts["sources_only_in_new"] = len(set(new) - set(base))
+    changes, conflicts = [], []
+    for sid in ids:
+        cur = current.get(sid)
+        if cur is None:
+            counts["source_missing_in_registry"] += 1
+            continue
+        after, source_conflicts = merge_source(cur, base.get(sid), new.get(sid))
+        changed = [f for f in GOLD_FIELDS if not _same(after[f], cur.get(f))]
+        if source_conflicts:
+            counts["sources_with_kept_registry_values"] += 1
+            counts["kept_registry_values"] += len(source_conflicts)
+            conflicts.extend({"id": sid, **c} for c in source_conflicts)
+        if not changed:
+            continue
+        counts["sources_changed"] += 1
+        counts["works_on_changed_sources"] += int(cur["works"] or 0)
+        for f in changed:
+            counts[f"changed_{f}"] += 1
+        changes.append({
+            "id": sid,
+            "before": {f: _canon(cur.get(f)) for f in changed},
+            "after": {f: _canon(after[f]) for f in changed},
+        })
+    counts["share_of_sources_changed"] = (
+        round(counts["sources_changed"] / len(new), 4) if new else 0)
+    return {"changes": changes, "conflicts": conflicts, "counts": dict(counts)}
+
+
+def _write_fields(conn, source_id, values):
+    sets, params = [], {"id": source_id}
+    for field, value in values.items():
+        if field not in GOLD_FIELDS:
+            raise RuntimeError(f"unexpected field in receipt: {field!r}")
+        if field == "apc_usd":
+            sets.append("apc_usd = :apc_usd")
+            params["apc_usd"] = value
+        else:
+            sets.append(f"{field} = CAST(:{field} AS jsonb)")
+            params[field] = None if value is None else json.dumps(value)
+    conn.execute(text(
+        f"UPDATE sources SET {', '.join(sets)}, updated_date = now() WHERE id = :id"), params)
+
+
+def apply_delta(conn, plan):
+    """Write a plan_delta plan on the caller's transaction. -> receipt dict."""
+    for change in plan["changes"]:
+        _write_fields(conn, change["id"], change["after"])
+    return {"job": "butler_apc", "changes": plan["changes"],
+            "kept_registry_values": len(plan["conflicts"]), "counts": plan["counts"]}
+
+
+def revert_delta(conn, receipt, dry_run=False):
+    """Restore a receipt's `before` values. Compare-and-swap: a field the
+    registry has changed since the load is left alone and counted."""
+    counts = Counter()
+    ids = [c["id"] for c in receipt["changes"]]
+    current = {r.id: dict(r._mapping) for r in conn.execute(text(
+        "SELECT id, apc_usd_by_year, apc_prices_by_year, apc_usd, apc_prices "
+        "FROM sources WHERE id = ANY(:ids)"), {"ids": ids})}
+    for change in receipt["changes"]:
+        cur = current.get(change["id"])
+        if cur is None:
+            counts["source_missing"] += 1
+            continue
+        restore = {f: change["before"][f] for f in change["after"]
+                   if _same(cur.get(f), change["after"][f])}
+        counts["fields_changed_since_kept"] += len(change["after"]) - len(restore)
+        if not restore:
+            continue
+        counts["sources_reverted"] += 1
+        if not dry_run:
+            _write_fields(conn, change["id"], restore)
+    return dict(counts)
+
+
+def run_delta(dataset_version, new_rows, base_rows, dry_run=False, receipt_path=None):
+    with engine.begin() as conn:
+        plan = plan_delta(conn, new_rows, base_rows)
+        print(f"[{dataset_version}] delta: {plan['counts']}", flush=True)
+        for c in plan["conflicts"][:20]:
+            print(f"  kept registry value: {json.dumps(c, ensure_ascii=False)}")
+        if dry_run:
+            print("dry-run (NO WRITES)", flush=True)
+            return plan
+        receipt = apply_delta(conn, plan)
+    stage(new_rows, dataset_version)
+    receipt["dataset_version"] = dataset_version
+    if receipt_path:
+        with open(receipt_path, "w", encoding="utf-8") as f:
+            json.dump(receipt, f, ensure_ascii=False)
+    print("RECEIPT " + json.dumps({
+        "job": "butler_apc", "dataset_version": dataset_version,
+        "sources_changed": len(receipt["changes"]),
+        "kept_registry_values": receipt["kept_registry_values"],
+        "receipt_file": receipt_path}), flush=True)
+    return receipt
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", help="path to the Butler annual APCs tab-delimited file")
@@ -917,7 +1177,29 @@ def main():
     ap.add_argument("--dry-run", action="store_true",
                     help="read-only: parse + match + build, write nothing")
     ap.add_argument("--skip-fetch", action="store_true", help="apply from existing staging")
+    ap.add_argument("--base-file",
+                    help=("delta mode: the version loaded last; write only what the "
+                          "new version changed and the registry has not (module doc)"))
+    ap.add_argument("--receipt", help="delta mode: write the full receipt (before/after) here")
+    ap.add_argument("--revert", metavar="RECEIPT", help="restore a delta receipt's before values")
     args = ap.parse_args()
+    if args.revert:
+        with open(args.revert, encoding="utf-8") as f:
+            receipt = json.load(f)
+        with engine.begin() as conn:
+            counts = revert_delta(conn, receipt, dry_run=args.dry_run)
+        print(f"revert{' (dry run)' if args.dry_run else ''}: {counts}", flush=True)
+        return
+    if args.base_file:
+        if not args.file:
+            ap.error("--base-file needs --file")
+        kw = dict(v1_reference_file=args.v1_reference_file,
+                  conversion_rates_file=args.conversion_rates_file)
+        new_rows = parse_file(args.file, args.dataset_version, **kw)
+        base_rows = parse_file(args.base_file, "base", **kw)
+        run_delta(args.dataset_version, new_rows, base_rows,
+                  dry_run=args.dry_run, receipt_path=args.receipt)
+        return
     rows = None
     if not args.skip_fetch:
         if not args.file:

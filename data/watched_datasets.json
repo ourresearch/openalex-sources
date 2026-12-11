@@ -1,0 +1,184 @@
+{
+  "_about": "Outside datasets jobs/watch_datasets watches for new versions (oxjob #3308). See that module's docstring. baseline = the version loaded before the watcher existed; bounds are maxima (max_) or minima (min_) on the loader's dry-run measures; a version outside them is held for a person.",
+  "datasets": [
+    {
+      "key": "scholcommlab-apc",
+      "title": "ScholCommLab APC dataset",
+      "host": "dataverse",
+      "server": "https://dataverse.harvard.edu",
+      "persistent_id": "doi:10.7910/DVN/AZ985C",
+      "maintainer": "Scholarly Communications Lab (Matthias, Butler, Haustein et al.)",
+      "loader": "butler_apc",
+      "auto_apply": true,
+      "feeds": "sources.apc_usd_by_year, apc_prices_by_year, apc_usd, apc_prices (oxjobs #571, #1855)",
+      "loader_args": {
+        "dataset_version_prefix": "butler_v2",
+        "v1_reference": {
+          "name": "APCdataset-annualAPCs_Published-v1.txt",
+          "url": "https://dataverse.harvard.edu/api/access/datafile/10272826",
+          "checksum": "md5:4461c89a7fc9884d6b1ee24e4f89e5f7",
+          "why": "Butler v1 (doi:10.7910/DVN/CR1MMV): needed only to parse Dataverse version 1.0 of this dataset, whose currency flags were corrupted"
+        }
+      },
+      "files": {
+        "data": {
+          "match": "apc_dataset_\\d{4}_\\d{4}(-\\d+)?\\.(tab|csv|tsv|txt)$",
+          "columns": [
+            "record_id",
+            "unique_id",
+            "publisher",
+            "issn1",
+            "issn2",
+            "issn_l",
+            "journal",
+            "oa_status",
+            "type_of_fee",
+            "apc_usd",
+            "apc_usd_originalORconverted",
+            "apc_gbp",
+            "apc_gbp_originalORconverted",
+            "apc_eur",
+            "apc_eur_originalORconverted",
+            "apc_aud",
+            "apc_aud_originalORconverted",
+            "apc_jpy",
+            "apc_jpy_originalORconverted",
+            "apc_cad",
+            "apc_cad_originalORconverted",
+            "apc_chf",
+            "apc_chf_originalORconverted",
+            "apc_text",
+            "apc_date",
+            "apc_year",
+            "source_type",
+            "source_id",
+            "source_url",
+            "collector",
+            "comment",
+            "data_version"
+          ]
+        },
+        "conversion_rates": {
+          "match": "conversion_rates",
+          "columns": [
+            "Year",
+            "Source_Currency",
+            "To_AUD",
+            "To_CAD",
+            "To_CHF",
+            "To_EUR",
+            "To_GBP",
+            "To_JPY",
+            "To_USD"
+          ]
+        },
+        "correction_log": {
+          "match": "correction_log",
+          "required": false,
+          "columns": [
+            "record_id",
+            "column",
+            "old_value",
+            "new_value",
+            "reason"
+          ]
+        }
+      },
+      "bounds": {
+        "min_rows": 60000,
+        "max_row_count_change_share": 0.05,
+        "max_share_of_sources_changed": 0.1,
+        "max_works_on_changed_sources": 7500000,
+        "max_unlogged_change_share": 0.05
+      },
+      "bounds_why": "7.5M works is the size above which a works re-stamp needs a Guardrails call (oxjob #571 log, 23 Aug 2026). A release that changes more than a tenth of the journals is a correction release: a person reads the summary first.",
+      "baseline": {
+        "version": "1.0",
+        "released": "2026-08-14T11:01:38Z",
+        "note": "loaded by hand 20 Aug 2026 (oxjob #571, openalex-sources 0367afa); phase 2 on 26 Aug (7269525)"
+      }
+    },
+    {
+      "key": "pkp-beacon",
+      "title": "PKP Beacon (OJS journals)",
+      "host": "dataverse",
+      "server": "https://dataverse.harvard.edu",
+      "persistent_id": "doi:10.7910/DVN/OCZNVY",
+      "maintainer": "Public Knowledge Project",
+      "loader": "ojs_beacon",
+      "auto_apply": true,
+      "feeds": "ojs_beacon_issn -> sources.is_ojs (oxjob #1424). New-journal mints from the Beacon stay by hand (jobs/ojs_beacon candidates / mint, oxjob #1426).",
+      "files": {
+        "data": {
+          "match": "^beacon\\.(csv|tab|tsv)$",
+          "year_in_column_names": true,
+          "columns": [
+            "context_name",
+            "issn",
+            "oai_url",
+            "application",
+            "country",
+            "region",
+            "total_record_count",
+            "record_count_2025",
+            "earliest_datestamp",
+            "repository_name",
+            "set_spec",
+            "stats_id",
+            "best_doaj_url",
+            "last_completed_update",
+            "first_beacon",
+            "last_beacon",
+            "last_oai_response",
+            "unresponsive_endpoint",
+            "unresponsive_context"
+          ]
+        }
+      },
+      "bounds": {
+        "min_journals": 60000,
+        "max_share_of_is_ojs_changed": 0.15,
+        "max_share_of_is_ojs_lost": 0.03
+      },
+      "baseline": {
+        "version": "7.0",
+        "released": "2026-07-18T18:27:16Z",
+        "note": "loaded by hand as data/ojs_beacon/ojs-beacon-2026-07-18.csv (oxjob #1424)"
+      }
+    },
+    {
+      "key": "cwts-core",
+      "title": "CWTS core sources (Leiden Ranking Open Edition)",
+      "host": "zenodo",
+      "server": "https://zenodo.org",
+      "persistent_id": "10.5281/zenodo.10949670",
+      "maintainer": "CWTS, Leiden University (Nees Jan van Eck)",
+      "loader": null,
+      "auto_apply": false,
+      "feeds": "sources.is_core -> listed_in 'cwts-core' (oxjobs #1205, #2478)",
+      "note": "watch only. The edition is a 4.9 GB zip; the load re-stamps about 8.6M works, so it needs a Guardrails pre-clear and runs from a registry handoff script after the night publishes (copy handoff/cwts-core-2026aug-2026-11-20.py, oxjob #2478).",
+      "baseline": {
+        "version": "23890190",
+        "released": "2026-11-04T09:08:52Z",
+        "note": "2026aug edition, loaded 20 Nov 2026 (oxjob #2478)"
+      }
+    },
+    {
+      "key": "vabb-shw",
+      "title": "VABB-SHW (Flemish SSH journal list)",
+      "host": "zenodo",
+      "server": "https://zenodo.org",
+      "persistent_id": "10.5281/zenodo.1466956",
+      "maintainer": "ECOOM, University of Antwerp",
+      "loader": null,
+      "auto_apply": false,
+      "feeds": "source list 'vabb-shw' (oxjob #1615)",
+      "note": "watch only. ECOOM's Zenodo record stops at edition IX (2020); the list we load is the newer one on ecoom.be (jobs/fetch_source_list vabb-shw, then load_source_list). A new Zenodo edition is a prompt to re-fetch and compare.",
+      "baseline": {
+        "version": "3606338",
+        "released": "2020-01-16T14:47:21Z",
+        "note": "edition IX; not the edition loaded (ecoom.be version 15, 2026-10-09)"
+      }
+    }
+  ]
+}

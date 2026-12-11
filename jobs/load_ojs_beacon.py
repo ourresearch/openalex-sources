@@ -1,9 +1,11 @@
 """Load (or reload) the PKP Beacon's OJS journal ISSNs into ojs_beacon_issn and
 recompute sources.is_ojs (oxjob #1424).
 
-BY HAND, when PKP publishes a new Beacon edition (yearly, Harvard Dataverse
-doi:10.7910/DVN/OCZNVY). Convert it to the CSV shape below (the builder is
-build_csv.py in oxjob #1424), drop it in data/ojs_beacon/, and run this once.
+Since oxjob #3308 (Dec 2026) jobs/watch_datasets runs this each time PKP posts a
+new Beacon edition (yearly, Harvard Dataverse doi:10.7910/DVN/OCZNVY): it builds
+the CSV below from the Beacon file and applies it when the change is inside the
+bounds in data/watched_datasets.json. By hand it still works the same way: put a
+CSV in data/ojs_beacon/ and run this once.
 Full replace (TRUNCATE + INSERT, one transaction), then
 sources_lib.recompute_is_ojs(). Idempotent. Touches is_ojs only: not
 source_list, not listed_in, not is_oa.
@@ -61,12 +63,16 @@ def run(csv_path, dry_run=False):
         print(f"sources.is_ojs: {is_ojs_before} -> {is_ojs_after} "
               f"({changed} rows changed: +{gained} / -{lost})")
 
+        stats = {"issns_before": before, "issns_after": len(names), "issns_unmatched": unmatched,
+                 "is_ojs_before": is_ojs_before, "is_ojs_after": is_ojs_after,
+                 "changed": changed, "gained": gained, "lost": lost}
         if dry_run:
             trans.rollback()
             print("DRY RUN — rolled back")
         else:
             trans.commit()
             print("committed")
+        return stats   # read by jobs/watch_datasets (oxjob #3308)
     except Exception:
         trans.rollback()
         raise

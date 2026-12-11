@@ -37,6 +37,7 @@ duplicates, parking everything else for a human.
 | `jstage_journal`, `ojs_journal`, `high_oa_rate_issn` | OA-flag mapping tables, one-time imports from Databricks (2026-07-02); drive `jobs/apply_oa_flags`. `ojs_journal` now feeds only `is_oa_high_oa_rate` (its `is_oa` column); `is_ojs` comes from `ojs_beacon_issn`. Membership in `high_oa_rate_issn` IS the flag (mig. 019 — curator force-excludes were deleted rather than kept as false rows). Not refreshed — slated to be dropped once the registry's own flags fully supersede them. |
 | `ojs_beacon_mint` | Journals minted from the PKP Beacon (`jobs/ojs_beacon mint`, plus the #805/#1417 pilot mints via `scripts/backfill_ojs_beacon_mint`). **Beacon-minted OJS journals are OA by default** (Casey, oxjob #1539): membership is the fifth input to `is_oa_high_oa_rate` in `apply_oa_flags`, and the mint path sets the flag at mint time. walden colours their articles from `is_oa_high_oa_rate` / `is_in_doaj`, never from `sources.is_oa`. Exceptions go in `source_oa_override`. |
 | `ojs_beacon_issn` | ISSNs of journals the PKP Beacon has seen running Open Journal Systems (mig. 043, oxjob #1424). Drives `sources.is_ojs` via `sources_lib.recompute_is_ojs`. Reloaded by hand per Beacon edition (`jobs/load_ojs_beacon`). Not a source list: never in `listed_in`. |
+| `dataset_watch`, `dataset_watch_run` | Memory of `jobs/watch_datasets` (mig. 056, oxjob #3308): per watched outside dataset the version loaded (release time, file checksums) and the version last seen; one run row per new version applied or held, with the dry-run summary and the receipt (the `revert` input). The list of watched datasets itself is `data/watched_datasets.json`. |
 | `source_list`, `source_list_member` | External source lists exposed as `sources.listed_in` (oxjob #1205): list registry (id, maintainer, URL, loaded edition) + ISSN-keyed membership for file-loaded lists. `sources.listed_in` is DERIVED by `sources_lib.recompute_listed_in` = `is_core`→`cwts-core`, `is_in_doaj`→`doaj`, plus active members via `source_issn`. Non-normative: membership only. |
 
 ## Jobs
@@ -60,10 +61,12 @@ All run as `python -m jobs.<name>` on one-off dynos. Sync jobs accept `--dry-run
 | `fill_country_from_host` | Fill a NULL `country_code` from the source's host (publisher, else institution) when >= 3 of the host's other titles carry a country and all carry the same one (oxjobs #2208, #2513), so a journal that gets a host also gets its country. Holds: DOAJ journals, `data/host_country_holds.csv`, a publisher record or institution naming another country, China via a publisher host, works' authors >= 80% from one other country (OpenAlex API). Writes NULLs only, guarded on the host; prints a RECEIPT line; `--revert <receipt.json>`. |
 | `apply_oa_flags` | Recompute `is_oa_high_oa_rate` (mapping tables + `ojs_beacon_mint`), `is_fully_open_in_jstage`, and `is_ojs` from `ojs_beacon_issn`. |
 | `apply_source_curations` | Copy journals' OA corrections from users-api's central curations table (entity `sources`: `is_oa`, `oa_flip_year`; oxjob #1224) into `source_oa_override`, latest per source and field, then re-derive those sources' flags. Correct a journal's OA flag by POSTing a curation, never by editing `source_oa_override` (Jason, 14 Nov 2026: one corrections table). Needs `USERS_API_KEY`: a site curator's key (curation-bot), never an admin one. |
-| `load_ojs_beacon` | **By hand**, yearly when PKP publishes a new Beacon edition (Harvard Dataverse doi:10.7910/DVN/OCZNVY). Full-replace `ojs_beacon_issn` from `data/ojs_beacon/`, then recompute `is_ojs`. |
+| `load_ojs_beacon` | Full-replace `ojs_beacon_issn` from a Beacon CSV, then recompute `is_ojs`. Run by `watch_datasets` when PKP publishes a new Beacon edition (Harvard Dataverse doi:10.7910/DVN/OCZNVY, yearly; by hand until oxjob #3308). Minting new journals from the Beacon stays by hand (`ojs_beacon`). |
+| `butler_apc` | ScholCommLab's APC list prices by year (Harvard Dataverse doi:10.7910/DVN/AZ985C; oxjob #571) -> `apc_usd_by_year`, `apc_prices_by_year`, `apc_usd`, `apc_prices`. Run by `watch_datasets` in delta mode (`--base-file`): it writes only what the new version changed and the registry still holds as last loaded, so APC corrections made in the registry since (oxjobs #1855, #188) are kept and counted. Receipt + `--revert`. |
+| `watch_datasets` | **Weekly.** Asks Harvard Dataverse and Zenodo for the latest version of each dataset in `data/watched_datasets.json`. On a new version: downloads the files it needs (by role, checksum-verified), checks their columns against the registry, runs the loader as a dry run, and applies only when the layout is unchanged and the change is inside the dataset's bounds. Otherwise the version is **held** with the reason, and a person applies it with `run --approve <key>@<version>` (a layout change needs a loader change first). `check` reports versions only; `run --dry-run` writes nothing; `revert --run <id>` undoes one load. One line per new version goes to Slack #bot from Kyle's Mac, or to Sentry on Heroku, where a newly held version also exits 1 (failure email). oxjob #3308. |
 | `refresh_source_stats` | Reload `source_works_count` + `source_publication_years` from api.openalex.org/sources (~282K sources, ~1,400 cursor pages, one-transaction TRUNCATE+COPY). Uses `OPENALEX_UI_ADMIN_API_KEY` to run unthrottled. |
 | `conference_retype` | Weekly re-run of the conference rule (oxjob #2494 / #2702): a journal-typed source with >= 100 visible works, >= 90% of them conference papers or abstracts (live API), becomes `conference` when every guard holds (registry still journal; no `excluded` / `reverted` row; no journal-title word in the name; its records don't call themselves journal articles or book items unless the name says proceedings / conference / meeting). The rest are logged `held` in `conference_retype_log` with the reason. Caps: 100 sources / 500K works a run, else none. `--dry-run`. Revert one: the module docstring. |
-| `load_source_list` | **By hand, on request** (no schedule, by decision — oxjob #1205). Full-replace one external source list from a CSV in `data/source_lists/` into `source_list_member`, then `recompute_listed_in`. Run when a maintainer sends a new edition (email / support ticket). |
+| `load_source_list` | Full-replace one external source list from a CSV in `data/source_lists/` into `source_list_member`, then `recompute_listed_in`. **By hand, on request** for lists on their maintainers' own websites (no schedule, by decision — oxjob #1205): run when a maintainer sends a new edition (email / support ticket). Lists and datasets published on Zenodo or Harvard Dataverse are different since 11 Dec 2026: `watch_datasets` watches them (oxjob #3308, below). |
 
 ## Source lists (`sources.listed_in`)
 
@@ -73,7 +76,9 @@ boolean per list. Lists live in `source_list`; ISSN-keyed membership for lists w
 load from a file lives in `source_list_member`. `recompute_listed_in` is the single
 writer of the column and is called by `jobs/doaj` and `jobs/load_source_list`.
 
-**Updating a list is a manual step, on purpose.** There is no fetch job: the
+**Updating a list from a maintainer's own website is a manual step, on purpose**
+(oxjob #1205). Lists and datasets published on Zenodo or Harvard Dataverse are
+watched instead: see "Watched datasets" below (oxjob #3308). For the rest there is no fetch job: the
 maintainers email a new edition (or it arrives in a support ticket), someone
 converts it to the CSV shape documented in `jobs/load_source_list.py`
 (`name,issns,active,withdrawn_date,withdrawal_reason`), drops it in
@@ -107,6 +112,46 @@ entity (`api.openalex.org/source-lists/<id>`) from `source_list` itself.
 3. **openalex-gui `src/listedIn.js`**: a short label, or the site shows the bare id.
 4. **Help center** `content/data/source-lists.md` Values table (+ `updated:`).
 
+## Watched datasets (`jobs/watch_datasets`, oxjob #3308)
+
+Kyle, 11 Dec 2026, after ScholCommLab posted version 2.0 of their APC dataset and told us by
+email: "i wonder if we should instead set the ingest to watch for new versions posted online and
+automatically draw those?", then "go ahead and make that tool and implement and yes to broader
+coverage of other lists that are on zenodo". That changes #1205's "by hand, no schedule" for
+anything published on Zenodo or Dataverse; lists on maintainers' own websites stay by hand.
+
+The registry is `data/watched_datasets.json` (host, DOI or Zenodo concept id, loader, file roles
+with expected columns, bounds, and `baseline` = the version loaded before the watcher existed):
+
+| key | where | loader | on a new version |
+|---|---|---|---|
+| `scholcommlab-apc` | Dataverse doi:10.7910/DVN/AZ985C | `butler_apc` (delta mode) | applied when the columns are unchanged, under 10% of covered journals change, the changed journals hold under 7.5M works (the Guardrails size), and the file diff agrees with the maintainers' correction log; else held |
+| `pkp-beacon` | Dataverse doi:10.7910/DVN/OCZNVY | `ojs_beacon` (`load_ojs_beacon`) | applied when the columns are unchanged and `is_ojs` moves by under 15% (under 3% lost); else held |
+| `cwts-core` | Zenodo 10.5281/zenodo.10949670 | none (watch only) | always held: a 4.9 GB zip, a Guardrails pre-clear and a registry handoff script (oxjob #2478) |
+| `vabb-shw` | Zenodo 10.5281/zenodo.1466956 | none (watch only) | always held: ECOOM's Zenodo record stops at 2020; the list we load is the newer one on ecoom.be |
+
+```bash
+python -m jobs.watch_datasets check                       # versions only; writes nothing (add --no-db off Heroku)
+python -m jobs.watch_datasets run --dry-run               # download, check, summarise; writes nothing
+heroku run -a openalex-sources --no-tty "python -m jobs.watch_datasets run --dataset scholcommlab-apc --approve scholcommlab-apc@2.0"
+heroku run -a openalex-sources --no-tty "python -m jobs.watch_datasets revert --run <id>"
+```
+
+A hold is not a failure: the summary and the reason are in `dataset_watch_run`, and the weekly
+run stays quiet about that version afterwards. To add a dataset: one entry in the JSON, and a
+loader class in `jobs/watch_datasets.py` only if it should load without a person.
+
+Outside this repo, already automatic: openalex-ingest `ror.py` reads the newest ROR data dump from
+Zenodo's `ror-data` community. openalex-walden loads nothing from Zenodo or Dataverse (checked
+11 Dec 2026: every match there is Zenodo as a repository).
+
+Not watched, because the maintainer publishes on its own site (candidates if they ever move, or
+if we build per-site checks): every `jobs/fetch_source_list` adapter (medline, norway, jufo,
+erih-plus, scielo, latindex, jpps, ki-jl, abdc, tci, sinta, russia, poland, vabb-shw via ecoom.be,
+fnege, tr-dizin, dhet, ft50, utd24, anvur, kci, ccf, fecyt-seal, nbra, publindex, dongbi, ddh via
+its OAI feed), plus doyens and oarl (sent to us by email), NDL (`ndl_journals`) and Mir@bel
+(`mirabel`), which already run on a schedule.
+
 ## Adding a journal from a support ticket (`jobs/add_journal`)
 
 A journal (usually OJS) that asks to be indexed is added by harvesting its own OAI-PMH feed: the
@@ -136,6 +181,7 @@ Bearer `ADVANCED_SCHEDULER_API_TOKEN`) — no dashboard clicking. Current schedu
 | Mon 05:45 | `doaj --mint` |
 | Mon 05:55 | `apply_oa_flags` |
 | Mon 06:05 | `ndl_journals` (trigger fba064a3; first run by hand 24 Nov 03:01 UTC, oxjob #2547) |
+| Mon 06:20 | `watch_datasets run` (trigger TRIGGER_ID_PENDING; oxjob #3308) |
 | 1st of month 07:15 | `mirabel` (trigger c1bcf54e; first run by hand 30 Nov 17:25 UTC: 55,553 accesses, 43,331 tied; moving walls change each January, monthly keeps the load on Mir@bel light; oxjob #2598) |
 | daily 02:00 | `apply_source_curations` (20:00 CT, so a curation posted by then rides that night's End 2 End) |
 | daily 02:10 | `fill_country_from_host` (20:10 CT: a host bound during the day brings its country before the night) |

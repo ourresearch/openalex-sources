@@ -3,6 +3,7 @@ import os
 import unittest
 from collections import Counter, defaultdict
 from datetime import date
+from decimal import Decimal
 from unittest.mock import MagicMock, patch
 
 
@@ -389,3 +390,174 @@ class ApplySafetyTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CorrectedLayoutTests(unittest.TestCase):
+    """Dataverse version 2.0 of the dataset (oxjob #3308): flags trusted, apc_source split."""
+
+    def row(self, **over):
+        row = {
+            "record_id": "7", "unique_id": "3", "publisher": "ELSEVIER", "issn1": "1234-5679",
+            "issn2": "", "issn_l": "", "journal": "J", "oa_status": "Gold OA", "apc_year": "2019",
+            "apc_date": "2019-05-01 00:00:00 UTC", "data_version": "1",
+            "source_type": "publisher price list", "source_id": "V1F_Elsevier_2019", "source_url": "",
+            "apc_usd": "2519.63", "apc_usd_originalORconverted": "converted from EUR",
+            "apc_eur": "2250", "apc_eur_originalORconverted": "original",
+            "apc_gbp": "1973.5", "apc_gbp_originalORconverted": "converted from EUR",
+        }
+        row.update(over)
+        return row
+
+    def test_legacy_row_uses_the_files_own_flags_without_a_v1_reference(self):
+        parsed = apc.parse_row_v2(self.row(), trust_flags=True)
+        prices = {p["currency"]: p for p in json.loads(parsed["prices"])}
+        self.assertTrue(prices["EUR"]["historical_original"])
+        self.assertEqual(prices["EUR"]["historical_original_basis"], "v2_corrected_flag")
+        self.assertFalse(prices["USD"]["historical_original"])
+        self.assertEqual(parsed["price_usd"], 2519.63)
+        self.assertEqual(parsed["apc_source"], "V1F_Elsevier_2019")
+        self.assertEqual(parsed["source_data_version"], 1)
+
+    def test_chained_conversion_source_is_not_original(self):
+        # GBP -> USD -> AUD: USD is named as AUD's source but is itself converted
+        parsed = apc.parse_row_v2(self.row(
+            apc_usd="2712.146831", apc_usd_originalORconverted="converted from GBP",
+            apc_gbp="2150", apc_gbp_originalORconverted="original",
+            apc_aud="4100.5", apc_aud_originalORconverted="converted from USD",
+            apc_eur="", apc_eur_originalORconverted=""), trust_flags=True)
+        originals = {p["currency"] for p in json.loads(parsed["prices"]) if p["historical_original"]}
+        self.assertEqual(originals, {"GBP"})
+        by_year, usd, _, prices_by_year = apc.build_usd_by_year(
+            [dict(parsed, prices=json.loads(parsed["prices"]))], Counter())
+        self.assertEqual((by_year, usd), ({"2019": 2712}, 2712))
+        self.assertEqual(prices_by_year, {"2019": [{"price": 2150, "currency": "GBP"}]})
+
+    def test_self_sourced_cell_is_original(self):
+        parsed = apc.parse_row_v2(self.row(
+            apc_aud="3000", apc_aud_originalORconverted="converted from AUD"), trust_flags=True)
+        prices = {p["currency"]: p for p in json.loads(parsed["prices"])}
+        self.assertTrue(prices["AUD"]["historical_original"])
+
+    def test_parse_file_detects_the_corrected_layout(self):
+        import tempfile
+        columns = list(self.row())
+        with tempfile.NamedTemporaryFile("w", suffix=".tab", delete=False) as f:
+            f.write("\t".join(columns) + "\n")
+            f.write("\t".join(self.row()[c] for c in columns) + "\n")
+        try:
+            with patch.object(apc, "MIN_ROWS_V2", 1):
+                rows = apc.parse_file(f.name, "butler_v2-dataverse-2.0")   # no reference files
+        finally:
+            os.unlink(f.name)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["dataset_version"], "butler_v2-dataverse-2.0")
+
+    def test_first_v2_layout_still_requires_the_v1_reference(self):
+        import tempfile
+        row = self.row()
+        for c in ("source_type", "source_id", "source_url"):
+            row.pop(c)
+        row["apc_source"] = "publisher price list"
+        with tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False) as f:
+            f.write(",".join(row) + "\n" + ",".join(row.values()) + "\n")
+        try:
+            with self.assertRaisesRegex(RuntimeError, "requires --v1-reference-file"):
+                apc.parse_file(f.name, "butler_v2")
+        finally:
+            os.unlink(f.name)
+
+
+class DeltaMergeTests(unittest.TestCase):
+    """Three-way merge: base load / new version / registry (oxjob #3308)."""
+
+    def out(self, by_year, usd=None, prices=None, prices_by_year=None, stale=False):
+        latest = by_year[max(by_year)]
+        return {"apc_usd_by_year": by_year, "apc_prices_by_year": prices_by_year,
+                "apc_usd": latest if usd is None else usd,
+                "apc_prices": prices or [{"price": latest, "currency": "USD"}], "stale": stale}
+
+    def registry(self, out, **over):
+        cur = {f: out[f] for f in apc.GOLD_FIELDS}
+        cur.update(over)
+        return cur
+
+    def test_untouched_registry_takes_the_new_version(self):
+        base = self.out({"2019": 3000, "2025": 2680})
+        new = self.out({"2019": 3360, "2025": 2680})
+        after, conflicts = apc.merge_source(self.registry(base), base, new)
+        self.assertEqual(after["apc_usd_by_year"], {"2019": 3360, "2025": 2680})
+        self.assertEqual(after["apc_usd"], 2680)
+        self.assertEqual(conflicts, [])
+
+    def test_registry_correction_survives_and_is_reported(self):
+        base = self.out({"2022": 3385, "2025": 3590})
+        new = self.out({"2022": 3400, "2025": 3590})
+        # oxjob #1855 style fix: the journal charges nothing, written after the last load
+        cur = self.registry(base, apc_usd_by_year={"2022": 0, "2025": 0}, apc_usd=0,
+                            apc_prices=[{"price": 0, "currency": "USD"}])
+        after, conflicts = apc.merge_source(cur, base, new)
+        self.assertEqual(after["apc_usd_by_year"], {"2022": 0, "2025": 0})
+        self.assertEqual(after["apc_usd"], 0)
+        self.assertEqual([(c["field"], c.get("year")) for c in conflicts], [("apc_usd_by_year", "2022")])
+
+    def test_current_price_set_from_a_2026_list_is_kept_when_the_dataset_changes_2025(self):
+        base = self.out({"2024": 2500, "2025": 2600})
+        new = self.out({"2024": 2500, "2025": 2650})
+        cur = self.registry(base, apc_usd=2800, apc_prices=[{"price": 2800, "currency": "USD"}])
+        after, conflicts = apc.merge_source(cur, base, new)
+        self.assertEqual(after["apc_usd_by_year"]["2025"], 2650)        # history follows the dataset
+        self.assertEqual(after["apc_usd"], 2800)                        # today's price stays curated
+        self.assertEqual(conflicts[0]["field"], "apc_usd+apc_prices")
+
+    def test_year_added_by_hand_is_kept_and_a_withdrawn_year_is_removed(self):
+        base = self.out({"2021": 100, "2022": 110})
+        new = self.out({"2022": 110})
+        cur = self.registry(base, apc_usd_by_year={"2015": 50, "2021": 100, "2022": 110})
+        after, conflicts = apc.merge_source(cur, base, new)
+        self.assertEqual(after["apc_usd_by_year"], {"2015": 50, "2022": 110})
+        self.assertEqual(conflicts, [])
+
+    def test_number_form_and_price_order_are_not_changes(self):
+        base = self.out({"2025": 2680}, prices=[{"price": 2680, "currency": "USD"},
+                                                {"price": 2440, "currency": "EUR"}])
+        cur = self.registry(base, apc_usd=Decimal("2680"), apc_usd_by_year={"2025": 2680.0},
+                            apc_prices=[{"price": 2440, "currency": "EUR"},
+                                        {"price": 2680.0, "currency": "USD"}])
+        after, conflicts = apc.merge_source(cur, base, dict(base))
+        self.assertEqual(conflicts, [])
+        self.assertTrue(all(apc._same(after[f], cur[f]) for f in apc.GOLD_FIELDS))
+
+    def test_history_only_source_never_gets_a_current_price(self):
+        base = self.out({"2019": 100, "2020": 100}, stale=True)
+        new = self.out({"2019": 120, "2020": 100}, stale=True)
+        cur = self.registry(base, apc_usd=None, apc_prices=None)
+        after, conflicts = apc.merge_source(cur, base, new)
+        self.assertEqual(after["apc_usd_by_year"]["2019"], 120)
+        self.assertIsNone(after["apc_usd"])
+
+    def test_newly_covered_source_fills_only_empty_fields(self):
+        new = self.out({"2025": 900})
+        empty = {f: None for f in apc.GOLD_FIELDS}
+        after, _ = apc.merge_source(empty, None, new)
+        self.assertEqual((after["apc_usd"], after["apc_usd_by_year"]), (900, {"2025": 900}))
+        curated = dict(empty, apc_usd=500, apc_prices=[{"price": 500, "currency": "USD"}])
+        after, conflicts = apc.merge_source(curated, None, new)
+        self.assertEqual(after["apc_usd"], 500)
+        self.assertEqual(conflicts[0]["field"], "apc_usd+apc_prices")
+
+    def test_revert_restores_only_fields_still_as_written(self):
+        receipt = {"changes": [
+            {"id": 1, "before": {"apc_usd": 100}, "after": {"apc_usd": 150}},
+            {"id": 2, "before": {"apc_usd": 200}, "after": {"apc_usd": 250}},
+        ]}
+        conn = MagicMock()
+        row = lambda **kw: MagicMock(id=kw["id"], _mapping=kw)
+        conn.execute.return_value = [
+            row(id=1, apc_usd=150, apc_usd_by_year=None, apc_prices_by_year=None, apc_prices=None),
+            row(id=2, apc_usd=999, apc_usd_by_year=None, apc_prices_by_year=None, apc_prices=None),
+        ]
+        counts = apc.revert_delta(conn, receipt)
+        self.assertEqual(counts, {"sources_reverted": 1, "fields_changed_since_kept": 1})
+        writes = [c for c in conn.execute.call_args_list if "UPDATE sources" in str(c.args[0])]
+        self.assertEqual(len(writes), 1)
+        self.assertEqual(writes[0].args[1], {"id": 1, "apc_usd": 100})
