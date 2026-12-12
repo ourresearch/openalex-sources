@@ -1,0 +1,101 @@
+{
+    "run_at": "2026-12-12T18:54:22.894653+00:00",
+    "execute": true,
+    "job": 1013,
+    "tickets": [],
+    "wave": 3,
+    "part": "E",
+    "set": [
+        {
+            "endpoint_id": "f8m7rmoomvckbjgnmuwt",
+            "source_id": 7407064432,
+            "host": "dal.scholaris.ca",
+            "missing": 1567,
+            "before": {
+                "pmh_url": "https://dal.scholaris.ca/server/oai/request",
+                "source_id": "7407064432",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-12 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "23",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-12 00:00:00' WHERE id = 'f8m7rmoomvckbjgnmuwt'"
+        },
+        {
+            "endpoint_id": "7seh2wgyrjfbwrbahfq9",
+            "source_id": 4377196334,
+            "host": "bibliotecadigital.udea.edu.co",
+            "missing": 1327,
+            "before": {
+                "pmh_url": "https://bibliotecadigital.udea.edu.co/server/oai/request",
+                "source_id": "4377196334",
+                "status": "active",
+                "most_recent_date_harvested": "2026-11-09 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "0",
+                "last_health_status": "success",
+                "error": "Error harvesting records: Distinct granularities provided for until and from parameters"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-11-09 00:00:00' WHERE id = '7seh2wgyrjfbwrbahfq9'"
+        },
+        {
+            "endpoint_id": "1a5f2f1f4a7a0f8e8f0",
+            "source_id": 4306400269,
+            "host": "repository.kpi.kharkov.ua",
+            "missing": 754,
+            "before": {
+                "pmh_url": "http://repository.kpi.kharkov.ua/server/oai/request",
+                "source_id": "4306400269",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-12 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "300",
+                "last_health_status": "success",
+                "error": "Error harvesting records: Failed to harvest after 3 retries"
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-12 00:00:00' WHERE id = '1a5f2f1f4a7a0f8e8f0'"
+        },
+        {
+            "endpoint_id": "af2d16b8f910fe6b3df",
+            "source_id": 4406922838,
+            "host": "dspace.nuft.edu.ua",
+            "missing": 463,
+            "before": {
+                "pmh_url": "http://dspace.nuft.edu.ua/server/oai/request",
+                "source_id": "4406922838",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-12 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "427",
+                "last_health_status": "success",
+                "error": null
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-12 00:00:00' WHERE id = 'af2d16b8f910fe6b3df'"
+        },
+        {
+            "endpoint_id": "2628d8c1c3aa81f1d71",
+            "source_id": 4377196404,
+            "host": "repositorio.cepal.org",
+            "missing": 259,
+            "before": {
+                "pmh_url": "http://repositorio.cepal.org/server/oai/request",
+                "source_id": "4377196404",
+                "status": "active",
+                "most_recent_date_harvested": "2026-12-12 00:00:00",
+                "last_harvest_started": null,
+                "last_harvest_finished": null,
+                "last_record_count": "14",
+                "last_health_status": "success",
+                "error": "Error harvesting records: Zyte website ban (blocked) for http://repositorio.cepal.org/server/oai/request?metadataPrefix=oai_dc&from=2026-12-08&until=2026-12-11&verb=ListRecords: {\"type\":\"/download/website-ban\",\"title\":\"Website Ban\",\"status\":520,\"detail\":\"Zyte API could not get a ban-free response in a reasonable time. Please, check your URL query parameters. See https://docs."
+            },
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-12 00:00:00' WHERE id = '2628d8c1c3aa81f1d71'"
+        }
+    ],
+    "skipped": []
+}

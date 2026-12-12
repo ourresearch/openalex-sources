@@ -1,0 +1,24 @@
+{
+    "run_at": "2026-12-12T18:54:26.610283+00:00",
+    "execute": true,
+    "job": 1013,
+    "set": [
+        {
+            "endpoint_id": "03d275bd3ff03d48da7",
+            "source_id": 4406922243,
+            "host": "dspace.kntu.kr.ua",
+            "before": {
+                "pmh_url": "http://dspace.kntu.kr.ua/server/oai/request",
+                "source_id": "4406922243",
+                "status": "active",
+                "most_recent_date_harvested": null,
+                "last_record_count": "20700",
+                "last_health_status": "connection_error",
+                "error": "Error harvesting records: 500 Server Error:  for url: https://dspace.kntu.kr.ua/server/oai/request?resumptionToken=oai_dc////20700&verb=ListRecords"
+            },
+            "after": "2024-02-28",
+            "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = NULL WHERE id = '03d275bd3ff03d48da7'"
+        }
+    ],
+    "skipped": []
+}
