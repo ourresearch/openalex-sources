@@ -1,0 +1,32 @@
+{
+ "job": 3265,
+ "minted": {
+  "drks": {
+   "id": 7407161257,
+   "display_name": "German Clinical Trials Register (DRKS)",
+   "type": "repository",
+   "homepage_url": "https://drks.de",
+   "alternate_titles": [
+    "Deutsches Register Klinischer Studien",
+    "DRKS"
+   ],
+   "country_code": "DE",
+   "is_oa": false
+  },
+  "humres": {
+   "id": 7407161258,
+   "display_name": "HumRes (Human Research Switzerland)",
+   "type": "repository",
+   "homepage_url": "https://www.humanforschung-schweiz.ch",
+   "alternate_titles": [
+    "HumRes",
+    "Swiss National Clinical Trials Portal",
+    "SNCTP"
+   ],
+   "country_code": "CH",
+   "is_oa": false
+  }
+ },
+ "reverted": {},
+ "last_run_at": "2026-12-12T22:32:18.662909+00:00"
+}

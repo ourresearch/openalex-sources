@@ -42,9 +42,9 @@ REGISTRIES = {
     "renis": ("Registro Nacional de Investigaciones en Salud (RENIS)", ["RENIS", "ReNIS"],
               "https://sisa.msal.gov.ar/sisa/", "AR", "Argentina", "sisa.msal.gov.ar"),
     "healthcanada": ("Health Canada Clinical Trials Database", ["Base de données sur les essais cliniques de Santé Canada"],
-                     "https://health-products.canada.ca/ctdb-bdec/", "CA", "Canada", "ctdb-bdec"),
-    "tfda": ("Taiwan FDA Drug Clinical Trials", ["Taiwan Drug Clinical Trial Information", "台灣藥物臨床試驗資訊網"],
-             "https://www1.cde.org.tw/ct_taiwan/", "TW", "Taiwan", "ct_taiwan"),
+                     "https://clinical-trials-search.canada.ca/en", "CA", "Canada", "clinical-trials-search.canada.ca"),
+    "tfda": ("Taiwan FDA Drug Clinical Trials", ["台灣藥品臨床試驗現況資料集"],
+             "https://data.gov.tw/dataset/177198", "TW", "Taiwan", "data.gov.tw/dataset/177198"),
 }
 
 
