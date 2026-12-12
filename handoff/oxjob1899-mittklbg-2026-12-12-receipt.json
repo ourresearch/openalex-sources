@@ -1,0 +1,94 @@
+{
+ "run_at": "2026-12-12T17:11:03.767171+00:00",
+ "execute": true,
+ "job": 1899,
+ "approved": "support factory #2254 (Jason 2026-11-15 yes); D12 2026-11-17 and D43 2026-11-30 (RULINGS.md § 3)",
+ "manifest": "/Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/registry_manifest_1899_2026-12-12_mittklbg.json",
+ "before": {
+  "5407053943": {
+   "id": "5407053943",
+   "display_name": "Mitteilungen Klosterneuburg Journal of Viticulture Oenology Pomology and Fruit Processing",
+   "type": "journal",
+   "issn_l": "3061-0621",
+   "issns": "['3061-0621', '3061-063X']",
+   "alternate_titles": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "De Gruyter Poland Sp. z o.o.",
+   "publisher_id": null,
+   "institution_id": null,
+   "homepage_url": null,
+   "country": null,
+   "country_code": null,
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": "[]",
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": null,
+   "societies": null,
+   "is_society_journal": null,
+   "is_oa": "False",
+   "is_in_doaj": "False",
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": "False",
+   "is_ojs": "False",
+   "is_oa_high_oa_rate": "False",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": null,
+   "is_preprint_repository": "False",
+   "created_date": null,
+   "updated_date": "2026-11-11 13:06:10.679764+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": null,
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null,
+   "is_suspected_hijacked": "False",
+   "_issns": [
+    "3061-0621",
+    "3061-063X"
+   ],
+   "_endpoints": []
+  }
+ },
+ "actions": [
+  "UPDATE S5407053943 (tickets [28825]): homepage_url None -> 'https://reference-global.com/journal/MITTKLBG'",
+  "entries 1 + merges 0: changed 1, skipped 0",
+  "COMMITTED"
+ ],
+ "decisions": {
+  "S5407053943": {
+   "homepage_url": [
+    null,
+    "https://reference-global.com/journal/MITTKLBG"
+   ]
+  }
+ },
+ "skipped": {},
+ "after": {
+  "5407053943": {
+   "id": "5407053943",
+   "display_name": "Mitteilungen Klosterneuburg Journal of Viticulture Oenology Pomology and Fruit Processing",
+   "type": "journal",
+   "issn_l": "3061-0621",
+   "issns": "['3061-0621', '3061-063X']",
+   "publisher_id": null,
+   "publisher": "De Gruyter Poland Sp. z o.o.",
+   "institution_id": null,
+   "homepage_url": "https://reference-global.com/journal/MITTKLBG",
+   "alternate_titles": null,
+   "country_code": null,
+   "apc_usd": null,
+   "apc_prices": null
+  }
+ },
+ "changed": [
+  "S5407053943"
+ ]
+}
