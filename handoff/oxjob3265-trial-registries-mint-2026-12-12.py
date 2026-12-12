@@ -35,8 +35,8 @@ RECEIPT_PATH = os.path.join(HERE, "oxjob3265-trial-registries-mint-2026-12-12-re
 REGISTRIES = {
     "drks": ("German Clinical Trials Register (DRKS)", ["Deutsches Register Klinischer Studien", "DRKS"],
              "https://drks.de", "DE", "Germany", "drks.de"),
-    "eclaire": ("ECLAIRE", ["Essais cliniques accessibles aux patients", "Répertoire public des essais cliniques"],
-                "https://eclaire.sante.gouv.fr", "FR", "France", "eclaire"),
+    "eclaire": ("ECLAIRE", ["Essais Cliniques Accessibles Interconnectés pour la Recherche ouverts à l'Ecosystème", "API ECLAIRE"],
+                "https://eclaire-api.sante.gouv.fr", "FR", "France", "eclaire-api.sante.gouv.fr"),
     "humres": ("HumRes (Human Research Switzerland)", ["HumRes", "Swiss National Clinical Trials Portal", "SNCTP"],
                "https://www.humanforschung-schweiz.ch", "CH", "Switzerland", "humanforschung-schweiz"),
     "renis": ("Registro Nacional de Investigaciones en Salud (RENIS)", ["RENIS", "ReNIS"],

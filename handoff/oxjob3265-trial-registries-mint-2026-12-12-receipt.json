@@ -25,8 +25,32 @@
    ],
    "country_code": "CH",
    "is_oa": false
+  },
+  "eclaire": {
+   "id": 7407161261,
+   "display_name": "ECLAIRE",
+   "type": "repository",
+   "homepage_url": "https://eclaire-api.sante.gouv.fr",
+   "alternate_titles": [
+    "Essais Cliniques Accessibles Interconnectés pour la Recherche ouverts à l'Ecosystème",
+    "API ECLAIRE"
+   ],
+   "country_code": "FR",
+   "is_oa": false
+  },
+  "renis": {
+   "id": 7407161262,
+   "display_name": "Registro Nacional de Investigaciones en Salud (RENIS)",
+   "type": "repository",
+   "homepage_url": "https://sisa.msal.gov.ar/sisa/",
+   "alternate_titles": [
+    "RENIS",
+    "ReNIS"
+   ],
+   "country_code": "AR",
+   "is_oa": false
   }
  },
  "reverted": {},
- "last_run_at": "2026-12-12T22:32:18.662909+00:00"
+ "last_run_at": "2026-12-12T23:10:18.420296+00:00"
 }
