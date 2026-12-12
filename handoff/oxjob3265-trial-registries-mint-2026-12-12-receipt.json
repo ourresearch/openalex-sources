@@ -49,8 +49,30 @@
    ],
    "country_code": "AR",
    "is_oa": false
+  },
+  "healthcanada": {
+   "id": 7407161263,
+   "display_name": "Health Canada Clinical Trials Database",
+   "type": "repository",
+   "homepage_url": "https://clinical-trials-search.canada.ca/en",
+   "alternate_titles": [
+    "Base de données sur les essais cliniques de Santé Canada"
+   ],
+   "country_code": "CA",
+   "is_oa": false
+  },
+  "tfda": {
+   "id": 7407161264,
+   "display_name": "Taiwan FDA Drug Clinical Trials",
+   "type": "repository",
+   "homepage_url": "https://data.gov.tw/dataset/177198",
+   "alternate_titles": [
+    "台灣藥品臨床試驗現況資料集"
+   ],
+   "country_code": "TW",
+   "is_oa": false
   }
  },
  "reverted": {},
- "last_run_at": "2026-12-12T23:10:18.420296+00:00"
+ "last_run_at": "2026-12-12T23:13:55.064478+00:00"
 }
