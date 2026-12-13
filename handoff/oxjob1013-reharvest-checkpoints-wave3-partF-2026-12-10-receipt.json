@@ -1,0 +1,65 @@
+{
+ "run_at": "2026-12-13T18:54:04.762756+00:00",
+ "execute": true,
+ "job": 1013,
+ "tickets": [],
+ "wave": 3,
+ "part": "F",
+ "set": [
+  {
+   "endpoint_id": "f825014788f0c7d6034",
+   "source_id": 4377196575,
+   "host": "dspace.onu.edu.ua",
+   "missing": 2738,
+   "before": {
+    "pmh_url": "http://dspace.onu.edu.ua:8080/server/oai/request",
+    "source_id": "4377196575",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-13 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": null,
+    "last_record_count": "31",
+    "last_health_status": "success",
+    "error": "Error harvesting records: Failed to harvest after 3 retries"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-13 00:00:00' WHERE id = 'f825014788f0c7d6034'"
+  },
+  {
+   "endpoint_id": "87189bf3082c4c49d5b",
+   "source_id": 4306400739,
+   "host": "dspace.cvut.cz",
+   "missing": 2013,
+   "before": {
+    "pmh_url": "http://dspace.cvut.cz/server/oai/request",
+    "source_id": "4306400739",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-13 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": null,
+    "last_record_count": "9",
+    "last_health_status": "success",
+    "error": "Error harvesting records: Failed to harvest after 3 retries"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-13 00:00:00' WHERE id = '87189bf3082c4c49d5b'"
+  },
+  {
+   "endpoint_id": "dbq38wticpjscxuomh54",
+   "source_id": 7407064745,
+   "host": "repozytorium.uw.edu.pl",
+   "missing": 19196,
+   "before": {
+    "pmh_url": "https://repozytorium.uw.edu.pl/server/oai/request",
+    "source_id": "7407064745",
+    "status": "active",
+    "most_recent_date_harvested": "2026-12-13 00:00:00",
+    "last_harvest_started": null,
+    "last_harvest_finished": null,
+    "last_record_count": "313",
+    "last_health_status": "success",
+    "error": "Error harvesting records: HTTPSConnectionPool(host='repozytorium.uw.edu.pl', port=443): Read timed out. (read timeout=30)"
+   },
+   "revert": "UPDATE oai_pmh_endpoint SET most_recent_date_harvested = '2026-12-13 00:00:00' WHERE id = 'dbq38wticpjscxuomh54'"
+  }
+ ],
+ "skipped": []
+}
