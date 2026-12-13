@@ -1,0 +1,533 @@
+{
+ "run_at": "2026-12-13T11:41:46.978449+00:00",
+ "execute": true,
+ "job": 2380,
+ "minted": [
+  {
+   "key": "tesiunam",
+   "id": 7407161467,
+   "display_name": "Tesis Digitales, Dirección General de Bibliotecas (Universidad Nacional Autónoma de México)",
+   "institution_id": 8961855,
+   "homepage_url": "https://ru.dgb.unam.mx/",
+   "country_code": "MX"
+  },
+  {
+   "key": "bdjur",
+   "id": 7407161468,
+   "display_name": "BDJur (Superior Tribunal de Justiça)",
+   "institution_id": null,
+   "homepage_url": "https://bdjur.stj.jus.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufmg",
+   "id": 7407161469,
+   "display_name": "Repositório Institucional da UFMG (Universidade Federal de Minas Gerais)",
+   "institution_id": 110200422,
+   "homepage_url": "https://repositorio.ufmg.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "alice",
+   "id": 7407161470,
+   "display_name": "Alice (Embrapa)",
+   "institution_id": 199691007,
+   "homepage_url": "https://www.alice.cnptia.embrapa.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufc",
+   "id": 7407161471,
+   "display_name": "Repositório Institucional da Universidade Federal do Ceará (UFC)",
+   "institution_id": 243754102,
+   "homepage_url": "https://repositorio.ufc.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufscar",
+   "id": 7407161472,
+   "display_name": "Repositório Institucional da UFSCar (Universidade Federal de São Carlos)",
+   "institution_id": 177909021,
+   "homepage_url": "https://repositorio.ufscar.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufv",
+   "id": 7407161473,
+   "display_name": "LOCUS Repositório Institucional da UFV (Universidade Federal de Viçosa)",
+   "institution_id": 146165071,
+   "homepage_url": "https://locus.ufv.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufpe",
+   "id": 7407161474,
+   "display_name": "Repositório Institucional da UFPE (Universidade Federal de Pernambuco)",
+   "institution_id": 25112270,
+   "homepage_url": "https://repositorio.ufpe.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufba",
+   "id": 7407161475,
+   "display_name": "Repositório Institucional da UFBA (Universidade Federal da Bahia)",
+   "institution_id": 126158947,
+   "homepage_url": "https://repositorio.ufba.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "fgv",
+   "id": 7407161476,
+   "display_name": "FGV Repositório Digital (Fundação Getulio Vargas)",
+   "institution_id": 44202434,
+   "homepage_url": "https://repositorio.fgv.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufla",
+   "id": 7407161477,
+   "display_name": "Repositório Institucional da UFLA (Universidade Federal de Lavras)",
+   "institution_id": 1315085146,
+   "homepage_url": "https://repositorio.ufla.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufg",
+   "id": 7407161478,
+   "display_name": "Repositório Institucional da UFG (Universidade Federal de Goiás)",
+   "institution_id": 68106152,
+   "homepage_url": "https://repositorio.bc.ufg.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufsm",
+   "id": 7407161479,
+   "display_name": "Manancial - Repositório Digital da UFSM (Universidade Federal de Santa Maria)",
+   "institution_id": 33501960,
+   "homepage_url": "https://repositorio.ufsm.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "uece",
+   "id": 7407161480,
+   "display_name": "Repositório Institucional da UECE (Universidade Estadual do Ceará)",
+   "institution_id": 102939073,
+   "homepage_url": "https://siduece.uece.br/siduece/",
+   "country_code": "BR"
+  },
+  {
+   "key": "uerj",
+   "id": 7407161481,
+   "display_name": "Biblioteca Digital de Teses e Dissertações da UERJ (Universidade do Estado do Rio de Janeiro)",
+   "institution_id": 40034438,
+   "homepage_url": "https://www.bdtd.uerj.br:8443/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufpb",
+   "id": 7407161482,
+   "display_name": "Repositório Institucional da UFPB (Universidade Federal da Paraíba)",
+   "institution_id": 169045520,
+   "homepage_url": "https://repositorio.ufpb.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "maxwell",
+   "id": 7407161483,
+   "display_name": "Maxwell (Pontifícia Universidade Católica do Rio de Janeiro)",
+   "institution_id": 2699952,
+   "homepage_url": "https://www.maxwell.vrac.puc-rio.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "colibri",
+   "id": 7407161484,
+   "display_name": "COLIBRI (Universidad de la República)",
+   "institution_id": 180910786,
+   "homepage_url": "https://www.colibri.udelar.edu.uy/",
+   "country_code": "UY"
+  },
+  {
+   "key": "ufop",
+   "id": 7407161485,
+   "display_name": "Repositório Institucional da UFOP (Universidade Federal de Ouro Preto)",
+   "institution_id": 10824318,
+   "homepage_url": "https://www.repositorio.ufop.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufu",
+   "id": 7407161486,
+   "display_name": "Repositório Institucional da UFU (Universidade Federal de Uberlândia)",
+   "institution_id": 80850581,
+   "homepage_url": "https://repositorio.ufu.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufpa",
+   "id": 7407161487,
+   "display_name": "Repositório Institucional da UFPA (Universidade Federal do Pará)",
+   "institution_id": 59606676,
+   "homepage_url": "https://repositorio.ufpa.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufcg",
+   "id": 7407161488,
+   "display_name": "Repositório Institucional da UFCG (Universidade Federal de Campina Grande)",
+   "institution_id": 41455075,
+   "homepage_url": "https://dspace.sti.ufcg.edu.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufjf",
+   "id": 7407161489,
+   "display_name": "Repositório Institucional da UFJF (Universidade Federal de Juiz de Fora)",
+   "institution_id": 101100930,
+   "homepage_url": "https://repositorio.ufjf.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ipea",
+   "id": 7407161490,
+   "display_name": "Repositório do Conhecimento do Ipea (Instituto de Pesquisa Econômica Aplicada)",
+   "institution_id": 3131024195,
+   "homepage_url": "https://repositorio.ipea.gov.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "udesc",
+   "id": 7407161491,
+   "display_name": "Repositório Institucional da UDESC (Universidade do Estado de Santa Catarina)",
+   "institution_id": 164790352,
+   "homepage_url": "https://repositorio.udesc.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "pucrs_tede",
+   "id": 7407161492,
+   "display_name": "Biblioteca Digital de Teses e Dissertações da PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul)",
+   "institution_id": 45643870,
+   "homepage_url": "https://tede2.pucrs.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "flacso",
+   "id": 7407161493,
+   "display_name": "Repositorio Digital FLACSO Ecuador (Facultad Latinoamericana de Ciencias Sociales)",
+   "institution_id": 4210121451,
+   "homepage_url": "https://repositorio.flacsoandes.edu.ec/",
+   "country_code": "EC"
+  },
+  {
+   "key": "uff",
+   "id": 7407161494,
+   "display_name": "Repositório Institucional da Universidade Federal Fluminense (RIUFF)",
+   "institution_id": 161127581,
+   "homepage_url": "https://app.uff.br/riuff/",
+   "country_code": "BR"
+  },
+  {
+   "key": "uel",
+   "id": 7407161495,
+   "display_name": "Repositório Institucional da UEL (Universidade Estadual de Londrina)",
+   "institution_id": 127110123,
+   "homepage_url": "https://repositorio.uel.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "uc",
+   "id": 7407161496,
+   "display_name": "Repositorio UC (Pontificia Universidad Católica de Chile)",
+   "institution_id": 162148367,
+   "homepage_url": "https://repositorio.uc.cl/",
+   "country_code": "CL"
+  },
+  {
+   "key": "rigeo",
+   "id": 7407161497,
+   "display_name": "RIGeo - Repositório Institucional de Geociências (Serviço Geológico do Brasil)",
+   "institution_id": 4210159454,
+   "homepage_url": "https://rigeo.sgb.gov.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "furg",
+   "id": 7407161498,
+   "display_name": "Repositório Institucional da FURG (Universidade Federal do Rio Grande)",
+   "institution_id": 126460647,
+   "homepage_url": "https://repositorio.furg.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ffyl",
+   "id": 7407161499,
+   "display_name": "Repositorio Athenea Digital FFYL (Universidad Nacional Autónoma de México)",
+   "institution_id": 8961855,
+   "homepage_url": "http://ru.atheneadigital.filos.unam.mx/",
+   "country_code": "MX"
+  },
+  {
+   "key": "unioeste",
+   "id": 7407161500,
+   "display_name": "Biblioteca Digital de Teses e Dissertações da UNIOESTE (Universidade Estadual do Oeste do Paraná)",
+   "institution_id": 193876067,
+   "homepage_url": "https://tede.unioeste.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "unisinos",
+   "id": 7407161501,
+   "display_name": "Repositório Digital da Biblioteca da Unisinos (Universidade do Vale do Rio dos Sinos)",
+   "institution_id": 61722147,
+   "homepage_url": "https://www.repositorio.jesuita.org.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "unicesumar",
+   "id": 7407161502,
+   "display_name": "Repositório Digital Unicesumar (Universidade Cesumar)",
+   "institution_id": 3018588415,
+   "homepage_url": "https://rdu.unicesumar.edu.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "mackenzie",
+   "id": 7407161503,
+   "display_name": "Repositório Digital do Mackenzie (Universidade Presbiteriana Mackenzie)",
+   "institution_id": 18167132,
+   "homepage_url": "https://dspace.mackenzie.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ufms",
+   "id": 7407161504,
+   "display_name": "Repositório Institucional da UFMS (Universidade Federal de Mato Grosso do Sul)",
+   "institution_id": 122558511,
+   "homepage_url": "https://repositorio.ufms.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "pucminas",
+   "id": 7407161505,
+   "display_name": "Biblioteca Digital de Teses e Dissertações da PUC Minas (Pontifícia Universidade Católica de Minas Gerais)",
+   "institution_id": 170935008,
+   "homepage_url": "https://bib.pucminas.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "imarpe",
+   "id": 7407161506,
+   "display_name": "Repositorio Digital IMARPE (Instituto del Mar del Perú)",
+   "institution_id": 4210105401,
+   "homepage_url": "https://repositorio.imarpe.gob.pe/",
+   "country_code": "PE"
+  },
+  {
+   "key": "utpl",
+   "id": 7407161507,
+   "display_name": "Repositorio Institucional UTPL (Universidad Técnica Particular de Loja)",
+   "institution_id": 100205273,
+   "homepage_url": "https://dspace.utpl.edu.ec/",
+   "country_code": "EC"
+  },
+  {
+   "key": "ufrj",
+   "id": 7407161508,
+   "display_name": "Pantheon (Universidade Federal do Rio de Janeiro)",
+   "institution_id": 122140584,
+   "homepage_url": "https://pantheon.ufrj.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "unne",
+   "id": 7407161509,
+   "display_name": "Repositorio Institucional de la Universidad Nacional del Nordeste (UNNE)",
+   "institution_id": 3017690349,
+   "homepage_url": "https://repositorio.unne.edu.ar/",
+   "country_code": "AR"
+  },
+  {
+   "key": "unab",
+   "id": 7407161510,
+   "display_name": "Repositorio Institucional UNAB (Universidad Autónoma de Bucaramanga)",
+   "institution_id": 192928004,
+   "homepage_url": "https://repository.unab.edu.co/",
+   "country_code": "CO"
+  },
+  {
+   "key": "umich",
+   "id": 7407161511,
+   "display_name": "Repositorio Institucional de la Universidad Michoacana de San Nicolás de Hidalgo",
+   "institution_id": 173755004,
+   "homepage_url": "http://bibliotecavirtual.dgb.umich.mx:8083/xmlui/",
+   "country_code": "MX"
+  },
+  {
+   "key": "catie",
+   "id": 7407161512,
+   "display_name": "Repositorio Institucional CATIE (Centro Agronómico Tropical de Investigación y Enseñanza)",
+   "institution_id": 1282913463,
+   "homepage_url": "https://repositorio.catie.ac.cr/",
+   "country_code": "CR"
+  },
+  {
+   "key": "agrosavia",
+   "id": 7407161513,
+   "display_name": "Biblioteca Digital Agropecuaria de Colombia (Agrosavia)",
+   "institution_id": 4210131753,
+   "homepage_url": "https://repository.agrosavia.co/",
+   "country_code": "CO"
+  },
+  {
+   "key": "unifei",
+   "id": 7407161514,
+   "display_name": "Repositório Institucional da UNIFEI (Universidade Federal de Itajubá)",
+   "institution_id": 8165072,
+   "homepage_url": "https://repositorio.unifei.edu.br/",
+   "country_code": "BR"
+  },
+  {
+   "key": "ingemmet",
+   "id": 7407161515,
+   "display_name": "Repositorio Institucional INGEMMET (Instituto Geológico, Minero y Metalúrgico)",
+   "institution_id": 4210120824,
+   "homepage_url": "https://repositorio.ingemmet.gob.pe/",
+   "country_code": "PE"
+  }
+ ],
+ "filled": [
+  {
+   "key": "ucv",
+   "before": {
+    "id": 4306464065,
+    "display_name": "Universidad César Vallejo",
+    "type": "repository",
+    "institution_id": null,
+    "homepage_url": null,
+    "country_code": null,
+    "country": null
+   },
+   "new": {
+    "institution_id": 2802656227,
+    "homepage_url": "https://repositorio.ucv.edu.pe/",
+    "country_code": "PE",
+    "country": "Peru"
+   }
+  },
+  {
+   "key": "uni",
+   "before": {
+    "id": 4306533809,
+    "display_name": "Universidad Nacional de Ingeniería",
+    "type": "repository",
+    "institution_id": null,
+    "homepage_url": null,
+    "country_code": null,
+    "country": null
+   },
+   "new": {
+    "institution_id": 62520931,
+    "homepage_url": "https://repositorio.uni.edu.pe/",
+    "country_code": "PE",
+    "country": "Peru"
+   }
+  },
+  {
+   "key": "une",
+   "before": {
+    "id": 4306533806,
+    "display_name": "Universidad Nacional de Educación Enrique Guzmán y Valle",
+    "type": "repository",
+    "institution_id": null,
+    "homepage_url": null,
+    "country_code": null,
+    "country": null
+   },
+   "new": {
+    "institution_id": 4210139479,
+    "homepage_url": "https://repositorio.une.edu.pe/",
+    "country_code": "PE",
+    "country": "Peru"
+   }
+  },
+  {
+   "key": "unfv",
+   "before": {
+    "id": 4306533830,
+    "display_name": "Universidad Nacional Federico Villarreal",
+    "type": "repository",
+    "institution_id": null,
+    "homepage_url": "http://www.unfv.edu.pe",
+    "country_code": "PE",
+    "country": null
+   },
+   "new": {
+    "institution_id": 115253235
+   }
+  },
+  {
+   "key": "unac",
+   "before": {
+    "id": 4306525791,
+    "display_name": "Repositorio institucional – UNAC",
+    "type": "repository",
+    "institution_id": null,
+    "homepage_url": null,
+    "country_code": null,
+    "country": null
+   },
+   "new": {
+    "institution_id": 3129917895,
+    "homepage_url": "https://repositorio.unac.edu.pe/",
+    "country_code": "PE",
+    "country": "Peru"
+   }
+  },
+  {
+   "key": "unc_pe",
+   "before": {
+    "id": 4306533805,
+    "display_name": "Universidad Nacional de Cajamarca",
+    "type": "repository",
+    "institution_id": null,
+    "homepage_url": null,
+    "country_code": null,
+    "country": null
+   },
+   "new": {
+    "institution_id": 13735046,
+    "homepage_url": "https://repositorio.unc.edu.pe/",
+    "country_code": "PE",
+    "country": "Peru"
+   }
+  }
+ ],
+ "checked": [
+  {
+   "key": "conicet",
+   "id": 4306402455,
+   "display_name": "CONICET Digital (CONICET)"
+  },
+  {
+   "key": "ufpel",
+   "id": 4377196500,
+   "display_name": "UFPEL (Universidade Federal de Pelotas)"
+  },
+  {
+   "key": "tainacan",
+   "id": 4377196379,
+   "display_name": "RIUnB Institutional Repository (University of Brasília)"
+  },
+  {
+   "key": "unr",
+   "id": 4306401888,
+   "display_name": "Repositorio Hipermedial UNR (Universidad Nacional de Rosario)"
+  },
+  {
+   "key": "upc",
+   "id": 4306400390,
+   "display_name": "Repositorio Académico UPC (Universidad Peruana de Ciencias Aplicadas)"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+key	id_hosts	source_id	display_name	institution_id	country	homepage
+ucv	repositorio.ucv.edu.pe	4306464065	Universidad César Vallejo	2802656227	PE	https://repositorio.ucv.edu.pe/
+tesiunam	ru.dgb.unam.mx	mint	Tesis Digitales, Dirección General de Bibliotecas (Universidad Nacional Autónoma de México)	8961855	MX	https://ru.dgb.unam.mx/
+conicet	ri.conicet.gov.ar	4306402455	CONICET Digital (CONICET)			
+bdjur	bdjur.stj.jus.br	mint	BDJur (Superior Tribunal de Justiça)		BR	https://bdjur.stj.jus.br/
+ufmg	repositorio.ufmg.br,bibliotecadigital.ufmg.br	mint	Repositório Institucional da UFMG (Universidade Federal de Minas Gerais)	110200422	BR	https://repositorio.ufmg.br/
+alice	www.alice.cnptia.embrapa.br	mint	Alice (Embrapa)	199691007	BR	https://www.alice.cnptia.embrapa.br/
+ufc	repositorio.ufc.br,www.repositorio.ufc.br	mint	Repositório Institucional da Universidade Federal do Ceará (UFC)	243754102	BR	https://repositorio.ufc.br/
+ufscar	repositorio.ufscar.br	mint	Repositório Institucional da UFSCar (Universidade Federal de São Carlos)	177909021	BR	https://repositorio.ufscar.br/
+ufv	locus.ufv.br	mint	LOCUS Repositório Institucional da UFV (Universidade Federal de Viçosa)	146165071	BR	https://locus.ufv.br/
+ufpe	repositorio.ufpe.br,attena.ufpe.br	mint	Repositório Institucional da UFPE (Universidade Federal de Pernambuco)	25112270	BR	https://repositorio.ufpe.br/
+ufba	repositorio.ufba.br	mint	Repositório Institucional da UFBA (Universidade Federal da Bahia)	126158947	BR	https://repositorio.ufba.br/
+fgv	repositorio.fgv.br	mint	FGV Repositório Digital (Fundação Getulio Vargas)	44202434	BR	https://repositorio.fgv.br/
+ufla	repositorio.ufla.br	mint	Repositório Institucional da UFLA (Universidade Federal de Lavras)	1315085146	BR	https://repositorio.ufla.br/
+ufg	repositorio.bc.ufg.br	mint	Repositório Institucional da UFG (Universidade Federal de Goiás)	68106152	BR	https://repositorio.bc.ufg.br/
+ufsm	repositorio.ufsm.br	mint	Manancial - Repositório Digital da UFSM (Universidade Federal de Santa Maria)	33501960	BR	https://repositorio.ufsm.br/
+uece	uece.br	mint	Repositório Institucional da UECE (Universidade Estadual do Ceará)	102939073	BR	https://siduece.uece.br/siduece/
+uerj	www.bdtd.uerj.br	mint	Biblioteca Digital de Teses e Dissertações da UERJ (Universidade do Estado do Rio de Janeiro)	40034438	BR	https://www.bdtd.uerj.br:8443/
+ufpb	repositorio.ufpb.br	mint	Repositório Institucional da UFPB (Universidade Federal da Paraíba)	169045520	BR	https://repositorio.ufpb.br/
+maxwell	maxwell.puc-rio.br	mint	Maxwell (Pontifícia Universidade Católica do Rio de Janeiro)	2699952	BR	https://www.maxwell.vrac.puc-rio.br/
+colibri	colibri.udelar.edu.uy	mint	COLIBRI (Universidad de la República)	180910786	UY	https://www.colibri.udelar.edu.uy/
+uni	cybertesis.uni.edu.pe	4306533809	Universidad Nacional de Ingeniería	62520931	PE	https://repositorio.uni.edu.pe/
+ufop	repositorio.ufop.br	mint	Repositório Institucional da UFOP (Universidade Federal de Ouro Preto)	10824318	BR	https://www.repositorio.ufop.br/
+ufu	repositorio.ufu.br	mint	Repositório Institucional da UFU (Universidade Federal de Uberlândia)	80850581	BR	https://repositorio.ufu.br/
+ufpa	repositorio.ufpa.br	mint	Repositório Institucional da UFPA (Universidade Federal do Pará)	59606676	BR	https://repositorio.ufpa.br/
+ufcg	dspace.sti.ufcg.edu.br	mint	Repositório Institucional da UFCG (Universidade Federal de Campina Grande)	41455075	BR	https://dspace.sti.ufcg.edu.br/
+ufjf	hermes.cpd.ufjf.br	mint	Repositório Institucional da UFJF (Universidade Federal de Juiz de Fora)	101100930	BR	https://repositorio.ufjf.br/
+ipea	repositorio.ipea.gov.br	mint	Repositório do Conhecimento do Ipea (Instituto de Pesquisa Econômica Aplicada)	3131024195	BR	https://repositorio.ipea.gov.br/
+udesc	repositorio.udesc.br	mint	Repositório Institucional da UDESC (Universidade do Estado de Santa Catarina)	164790352	BR	https://repositorio.udesc.br/
+pucrs_tede	tede2.pucrs.br	mint	Biblioteca Digital de Teses e Dissertações da PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul)	45643870	BR	https://tede2.pucrs.br/
+flacso	repositorio.flacsoandes.edu.ec	mint	Repositorio Digital FLACSO Ecuador (Facultad Latinoamericana de Ciencias Sociales)	4210121451	EC	https://repositorio.flacsoandes.edu.ec/
+uff	app.uff.br	mint	Repositório Institucional da Universidade Federal Fluminense (RIUFF)	161127581	BR	https://app.uff.br/riuff/
+uel	repositorio.uel.br	mint	Repositório Institucional da UEL (Universidade Estadual de Londrina)	127110123	BR	https://repositorio.uel.br/
+uc	repositorio.uc.cl	mint	Repositorio UC (Pontificia Universidad Católica de Chile)	162148367	CL	https://repositorio.uc.cl/
+ufpel	guaiaca.ufpel.edu.br	4377196500	UFPEL (Universidade Federal de Pelotas)			
+tainacan	riunbtainacan.unb.br	4377196379	RIUnB Institutional Repository (University of Brasília)			
+rigeo	rigeo.sgb.gov.br,rigeo.cprm.gov.br	mint	RIGeo - Repositório Institucional de Geociências (Serviço Geológico do Brasil)	4210159454	BR	https://rigeo.sgb.gov.br/
+furg	repositorio.furg.br	mint	Repositório Institucional da FURG (Universidade Federal do Rio Grande)	126460647	BR	https://repositorio.furg.br/
+ffyl	ru.atheneadigital.filos.unam.mx	mint	Repositorio Athenea Digital FFYL (Universidad Nacional Autónoma de México)	8961855	MX	http://ru.atheneadigital.filos.unam.mx/
+unioeste	tede.unioeste.br	mint	Biblioteca Digital de Teses e Dissertações da UNIOESTE (Universidade Estadual do Oeste do Paraná)	193876067	BR	https://tede.unioeste.br/
+unr	rephip.unr.edu.ar	4306401888	Repositorio Hipermedial UNR (Universidad Nacional de Rosario)			
+une	repositorio.une.edu.pe	4306533806	Universidad Nacional de Educación Enrique Guzmán y Valle	4210139479	PE	https://repositorio.une.edu.pe/
+unisinos	www.repositorio.jesuita.org.br	mint	Repositório Digital da Biblioteca da Unisinos (Universidade do Vale do Rio dos Sinos)	61722147	BR	https://www.repositorio.jesuita.org.br/
+unicesumar	rdu.unicesumar.edu.br,ctos-srv-web24	mint	Repositório Digital Unicesumar (Universidade Cesumar)	3018588415	BR	https://rdu.unicesumar.edu.br/
+mackenzie	dspace.mackenzie.br	mint	Repositório Digital do Mackenzie (Universidade Presbiteriana Mackenzie)	18167132	BR	https://dspace.mackenzie.br/
+ufms	repositorio.ufms.br	mint	Repositório Institucional da UFMS (Universidade Federal de Mato Grosso do Sul)	122558511	BR	https://repositorio.ufms.br/
+pucminas	bib.pucminas.br	mint	Biblioteca Digital de Teses e Dissertações da PUC Minas (Pontifícia Universidade Católica de Minas Gerais)	170935008	BR	https://bib.pucminas.br/
+upc	repositorioacademico.upc.edu.pe	4306400390	Repositorio Académico UPC (Universidad Peruana de Ciencias Aplicadas)			
+imarpe	repositorio.imarpe.gob.pe	mint	Repositorio Digital IMARPE (Instituto del Mar del Perú)	4210105401	PE	https://repositorio.imarpe.gob.pe/
+utpl	dspace.utpl.edu.ec	mint	Repositorio Institucional UTPL (Universidad Técnica Particular de Loja)	100205273	EC	https://dspace.utpl.edu.ec/
+ufrj	pantheon.ufrj.br	mint	Pantheon (Universidade Federal do Rio de Janeiro)	122140584	BR	https://pantheon.ufrj.br/
+unne	repositorio.unne.edu.ar	mint	Repositorio Institucional de la Universidad Nacional del Nordeste (UNNE)	3017690349	AR	https://repositorio.unne.edu.ar/
+unfv	repositorio.unfv.edu.pe	4306533830	Universidad Nacional Federico Villarreal	115253235	PE	https://repositorio.unfv.edu.pe/
+unab	repository.unab.edu.co	mint	Repositorio Institucional UNAB (Universidad Autónoma de Bucaramanga)	192928004	CO	https://repository.unab.edu.co/
+umich	bibliotecavirtual.dgb.umich.mx	mint	Repositorio Institucional de la Universidad Michoacana de San Nicolás de Hidalgo	173755004	MX	http://bibliotecavirtual.dgb.umich.mx:8083/xmlui/
+catie	repositorio.catie.ac.cr	mint	Repositorio Institucional CATIE (Centro Agronómico Tropical de Investigación y Enseñanza)	1282913463	CR	https://repositorio.catie.ac.cr/
+unac	repositorio.unac.edu.pe	4306525791	Repositorio institucional – UNAC	3129917895	PE	https://repositorio.unac.edu.pe/
+agrosavia	repository.agrosavia.co	mint	Biblioteca Digital Agropecuaria de Colombia (Agrosavia)	4210131753	CO	https://repository.agrosavia.co/
+unifei	repositorio.unifei.edu.br,almateia.unifei.edu.br	mint	Repositório Institucional da UNIFEI (Universidade Federal de Itajubá)	8165072	BR	https://repositorio.unifei.edu.br/
+unc_pe	repositorio.unc.edu.pe	4306533805	Universidad Nacional de Cajamarca	13735046	PE	https://repositorio.unc.edu.pe/
+ingemmet	repositorio.ingemmet.gob.pe	mint	Repositorio Institucional INGEMMET (Instituto Geológico, Minero y Metalúrgico)	4210120824	PE	https://repositorio.ingemmet.gob.pe/
