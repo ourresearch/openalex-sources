@@ -1,0 +1,150 @@
+[
+ {
+  "revue": 1988,
+  "display_name": "Fédéralisme Régionalisme",
+  "issns": [
+   "1374-3864",
+   "2034-6298"
+  ],
+  "homepage_url": "https://popups.uliege.be/1374-3864/index.php",
+  "country_code": "BE",
+  "publisher": "Université de Liège",
+  "pmh_url": "https://popups.uliege.be/oai/oai2.php",
+  "pmh_set": "1374-3864",
+  "records": 211,
+  "oa_from": 1999
+ },
+ {
+  "revue": 1990,
+  "display_name": "Méthodes et Interdisciplinarité en Sciences humaines",
+  "issns": [
+   "2030-1464",
+   "2030-1456"
+  ],
+  "homepage_url": "https://popups.uliege.be/2030-1456/",
+  "country_code": "BE",
+  "publisher": "Université de Liège",
+  "pmh_url": "https://popups.uliege.be/oai/oai2.php",
+  "pmh_set": "2030-1456",
+  "records": 69,
+  "oa_from": 2008
+ },
+ {
+  "revue": 1992,
+  "display_name": "Dissensus",
+  "issns": [
+   "2031-4973",
+   "2031-4981"
+  ],
+  "homepage_url": "https://popups.uliege.be/2031-4981",
+  "country_code": "BE",
+  "publisher": "Université de Liège",
+  "pmh_url": "https://popups.uliege.be/oai/oai2.php",
+  "pmh_set": "2031-4981",
+  "records": 66,
+  "oa_from": 2008
+ },
+ {
+  "revue": 1998,
+  "display_name": "Revue de la Société liégeoise de Musicologie",
+  "issns": [
+   "1371-6735",
+   "2295-7251"
+  ],
+  "homepage_url": "https://popups.uliege.be/1371-6735/index.php?page=presentation",
+  "country_code": "BE",
+  "publisher": "Université de Liège",
+  "pmh_url": "https://popups.uliege.be/oai/oai2.php",
+  "pmh_set": "1371-6735",
+  "records": 698,
+  "oa_from": 1972
+ },
+ {
+  "revue": 2012,
+  "display_name": "Alliage",
+  "issns": [
+   "1144-5645",
+   "1777-5515"
+  ],
+  "homepage_url": "https://epi-revel.univ-cotedazur.fr/publication/alliage",
+  "country_code": "FR",
+  "publisher": "Université Côte d'Azur",
+  "pmh_url": "https://epi-revel.univ-cotedazur.fr/oai-pmh-repository/request",
+  "pmh_set": "40",
+  "records": 279,
+  "oa_from": 1989
+ },
+ {
+  "revue": 2031,
+  "display_name": "Mémoires de la Société Royale des Sciences de Liège",
+  "issns": [
+   "0369-1799"
+  ],
+  "homepage_url": "https://popups.uliege.be/0369-1799",
+  "country_code": "BE",
+  "publisher": "Société Royale des Sciences de Liège",
+  "pmh_url": "https://popups.uliege.be/oai/oai2.php",
+  "pmh_set": "0369-1799",
+  "records": 13,
+  "oa_from": 1843
+ },
+ {
+  "revue": 3993,
+  "display_name": "Cycnos",
+  "issns": [
+   "0992-1893",
+   "1765-3118"
+  ],
+  "homepage_url": "https://epi-revel.univ-cotedazur.fr/publication/cycnos",
+  "country_code": "FR",
+  "publisher": null,
+  "pmh_url": "https://epi-revel.univ-cotedazur.fr/oai-pmh-repository/request",
+  "pmh_set": "76",
+  "records": 890,
+  "oa_from": 1984
+ },
+ {
+  "revue": 5076,
+  "display_name": "Carnets du LARHRA",
+  "issns": [
+   "2260-7633",
+   "2648-1782"
+  ],
+  "homepage_url": "https://publications-prairial.fr/larhra/",
+  "country_code": "FR",
+  "publisher": null,
+  "pmh_url": "https://publications-prairial.fr/oai/",
+  "pmh_set": "journals:larhra",
+  "records": 239,
+  "oa_from": 2016
+ },
+ {
+  "revue": 15608,
+  "display_name": "Eigensinn : études rusées sur lieux communs",
+  "issns": [
+   "2795-8892",
+   "2795-8906"
+  ],
+  "homepage_url": "https://popups.uliege.be/2795-8892/",
+  "country_code": "BE",
+  "publisher": "Presses universitaires de Liège",
+  "pmh_url": "https://popups.uliege.be/oai/oai2.php",
+  "pmh_set": "2795-8892",
+  "records": 31,
+  "oa_from": 2022
+ },
+ {
+  "revue": 26039,
+  "display_name": "Cahier des jeunes chercheurs du LIRCES",
+  "issns": [
+   "3129-6300"
+  ],
+  "homepage_url": "https://epi-revel.univ-cotedazur.fr/publication/doctorales.lirces",
+  "country_code": "FR",
+  "publisher": "Université Côte d'Azur",
+  "pmh_url": "https://epi-revel.univ-cotedazur.fr/oai-pmh-repository/request",
+  "pmh_set": "1798",
+  "records": 12,
+  "oa_from": 2026
+ }
+]
