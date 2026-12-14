@@ -1,0 +1,73 @@
+{
+ "run_at": "2026-12-14T11:02:08.401735+00:00",
+ "execute": true,
+ "job": 2380,
+ "minted": [
+  {
+   "key": "redinedredde",
+   "id": 7407161577,
+   "display_name": "REDINED (Red de Información Educativa)",
+   "institution_id": 4387152696,
+   "homepage_url": "https://redined.educacion.gob.es/",
+   "country_code": "ES"
+  },
+  {
+   "key": "scipediaopen",
+   "id": 7407161578,
+   "display_name": "Scipedia",
+   "institution_id": 4210127182,
+   "homepage_url": "https://www.scipedia.com/",
+   "country_code": "ES"
+  },
+  {
+   "key": "20.500.12123",
+   "id": 7407161579,
+   "display_name": "INTA Digital (Instituto Nacional de Tecnología Agropecuaria)",
+   "institution_id": 4210153948,
+   "homepage_url": "https://repositorio.inta.gob.ar/",
+   "country_code": "AR"
+  },
+  {
+   "key": "ricscm______",
+   "id": 7407161580,
+   "display_name": "Repositorio Institucional de la Consejería de Sanidad de la Comunidad de Madrid",
+   "institution_id": 4210139293,
+   "homepage_url": "https://repositoriosaludmadrid.es/",
+   "country_code": "ES"
+  },
+  {
+   "key": "redug",
+   "id": 7407161581,
+   "display_name": "Repositorio Institucional de la Universidad de Guayaquil",
+   "institution_id": 2405095,
+   "homepage_url": "https://repositorio.ug.edu.ec/",
+   "country_code": "EC"
+  },
+  {
+   "key": "repisalud___",
+   "id": 7407161582,
+   "display_name": "REPISALUD (Instituto de Salud Carlos III)",
+   "institution_id": 2801357902,
+   "homepage_url": "https://repisalud.isciii.es/",
+   "country_code": "ES"
+  },
+  {
+   "key": "rediumh_____",
+   "id": 7407161583,
+   "display_name": "RediUMH (Universidad Miguel Hernández de Elche)",
+   "institution_id": 111262870,
+   "homepage_url": "https://dspace.umh.es/",
+   "country_code": "ES"
+  },
+  {
+   "key": "brújula_____",
+   "id": 7407161584,
+   "display_name": "Brújula (Universidad Loyola Andalucía)",
+   "institution_id": 243381257,
+   "homepage_url": "https://repositorio.uloyola.es/",
+   "country_code": "ES"
+  }
+ ],
+ "filled": [],
+ "checked": []
+}
