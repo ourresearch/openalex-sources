@@ -77,8 +77,13 @@ def main():
     if not args.no_reconcile:
         # keep sources.issn_l equal to the table's ISSN-L wherever the source owns it (repoint only;
         # adopting a missing ISSN is never automatic). Aborts, writing nothing, past its change guard.
-        from jobs.reconcile_issn_l import run
+        from jobs.reconcile_issn_l import run, run_siblings
         run(engine, apply=True)
+        # free sibling ISSNs (oxjob #3432): counted after each reload, written only from a vetted pairs file
+        try:
+            run_siblings(engine, frozenset(), apply=False)
+        except Exception as e:  # a count only: never fail the reload over it
+            print(f"reconcile_issn_l siblings count failed: {e}", flush=True)
 
 
 if __name__ == "__main__":
