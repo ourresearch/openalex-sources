@@ -24,7 +24,7 @@ import json
 import os
 import re
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 from sqlalchemy import text
 
@@ -95,6 +95,49 @@ def clean_control_chars(s, decode_mojibake=True):
         t = "".join(_CP1252_PUNCT.get(ord(c), c) for c in t)
         t = _CTRL.sub(lambda m: " " if m.group() in "\t\n\r\x0b\x0c" else "", t)
     return " ".join(t.split())
+
+
+_APOSTROPHES = "'\u2019\u2018\u02bc`\u00b4"
+
+
+def _letters_and_gaps(name):
+    """(letters, gaps) of a name, casefolded whole and in NFC ('Straße' and 'STRASSE' have the same letters):
+    letters = its letters and digits, a combining mark kept with the letter it directly follows; gaps = the runs of
+    other characters around them, every apostrophe form written as ' (U+02BC too, which Unicode calls a letter);
+    len(gaps) == len(letters) + 1 (the ends included)."""
+    s = unicodedata.normalize("NFC", unicodedata.normalize("NFC", name or "").casefold())
+    letters, gaps, cur = [], [], []
+    for c in s:
+        if c in _APOSTROPHES:
+            cur.append("'")
+        elif c.isalnum():
+            letters.append(c)
+            gaps.append("".join(cur))
+            cur = []
+        elif unicodedata.category(c).startswith("M") and letters and not cur:
+            letters[-1] += c
+        else:
+            cur.append(c)
+    gaps.append("".join(cur))
+    return letters, gaps
+
+
+def _marks(gap):
+    """The punctuation marks in a gap, spaces left out."""
+    return Counter(c for c in gap if not c.isspace())
+
+
+def loses_punctuation(feed_name, our_name):
+    """True when `feed_name` has our name's letters and digits (in NFC, in any case) but lacks a punctuation mark we
+    print, at that place between them (oxjob #3431). Crossref's /journals list strips titles ('Alzheimer s &
+    Dementia' for "Alzheimer's & Dementia"), so from that feed such a name is a stripped copy, not a rename. Compared
+    gap by gap, so a swap ('Women s Health.' for "Women's Health") counts as a loss; a name with other letters is a
+    rename (False), and so is one that only adds marks."""
+    fl, fg = _letters_and_gaps(feed_name)
+    ol, og = _letters_and_gaps(our_name)
+    if not ol or fl != ol:
+        return False
+    return any(_marks(o) - _marks(f) for o, f in zip(og, fg))
 
 
 def normalize_name(name):
@@ -403,11 +446,14 @@ def mint_source(conn, ctx, display_name, source_type="journal", issns=(),
 
 
 def enrich_journal(conn, ctx, sid, issns=(), display_name=None, publisher=None,
-                   crossref_id=None, homepage_url=None, country_code=None, country=None):
+                   crossref_id=None, homepage_url=None, country_code=None, country=None,
+                   keep_punctuation=False, counts=None):
     """Feed-refresh of an ISSN-matched journal: attach missing ISSNs, refresh
     display_name unless curator-overridden (guts parity), fill publisher when we
     have no resolved publisher, fill crossref_id. homepage_url and country_code
     (with country) are fill-only: set when the source has none, never overwritten.
+    keep_punctuation (a feed that strips punctuation: Crossref's /journals list, oxjob #3431): a display_name with
+    our letters that lacks a mark we print (loses_punctuation) leaves ours as it is; counted in `counts` when given.
     Returns 'updated'/'unchanged'."""
     display_name, publisher = clean_control_chars(display_name), clean_control_chars(publisher)
     existing = {r[0] for r in conn.execute(
@@ -420,7 +466,11 @@ def enrich_journal(conn, ctx, sid, issns=(), display_name=None, publisher=None,
 
     updates = {}
     if display_name and row.override_timestamp is None and display_name != row.display_name:
-        updates["display_name"] = display_name
+        if keep_punctuation and loses_punctuation(display_name, row.display_name):
+            if counts is not None:
+                counts["name_kept_punctuation"] = counts.get("name_kept_punctuation", 0) + 1
+        else:
+            updates["display_name"] = display_name
     if publisher and row.publisher_id is None and not row.publisher:
         updates["publisher"] = publisher
     if crossref_id and not row.crossref_id:

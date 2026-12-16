@@ -8,6 +8,10 @@ add_missing_journals): the fully-matched majority ('unchanged') is skipped witho
 touching the DB, so we only write actual mints/enrichments. --dry-run reports the
 classification with no writes and no id minting. Crossref rows never name-link:
 the context is built without the name index, so no-match rows mint directly.
+
+Crossref's /journals titles come with their punctuation stripped ('Alzheimer s & Dementia', oxjob #3431), so a
+refresh never takes one that lacks a mark the registry prints (sources_lib.loses_punctuation; counted on its own
+line after the outcome summary). A title that only adds marks, or has other letters, still refreshes.
 """
 import argparse
 from collections import Counter
@@ -37,6 +41,7 @@ def run(dry_run=False, limit=None, batch=500):
     print(f"{len(staged)} staged journals; {len(ctx.issn_to_sid)} known ISSNs; dry_run={dry_run}")
 
     counts = Counter()
+    kept = Counter()  # names kept with their punctuation (oxjob #3431): a note, not an outcome
     conn = engine.connect()
     trans = conn.begin()
     written = 0
@@ -52,8 +57,9 @@ def run(dry_run=False, limit=None, batch=500):
                 continue
             kind, val = match_source(conn, ctx, issns, row.title, "crossref")
             if kind == "issn":
+                # Crossref's /journals list strips punctuation: its title never strips ours (oxjob #3431)
                 enrich_journal(conn, ctx, val, issns, display_name=row.title,
-                               publisher=row.publisher)
+                               publisher=row.publisher, keep_punctuation=True, counts=kept)
             elif kind == "issn_multi":
                 park_multi_match(conn, "crossref", issns, val, row.title)
             else:  # 'none' -- no name fallback for crossref
@@ -76,6 +82,8 @@ def run(dry_run=False, limit=None, batch=500):
         apply_scielo_flag()
         check_moved_journals()
     print("outcome summary:", dict(counts))
+    print(f"names kept with their punctuation (Crossref's title lacks a mark ours prints): "
+          f"{kept['name_kept_punctuation']}")
     return counts
 
 
