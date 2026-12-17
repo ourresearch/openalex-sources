@@ -1,0 +1,9563 @@
+{
+ "run_at": "2026-12-17T22:01:54.965261+00:00",
+ "execute": true,
+ "job": "oxjob #1855 publisher 2026 list prices, pricelists 2026 part 4 (SN held titles) (ZD 28578)",
+ "written": [
+  {
+   "id": 5407042915,
+   "name": "BMC Artificial Intelligence",
+   "list": "sn_foa",
+   "apc_usd_before": 1990,
+   "apc_prices_before": [
+    {
+     "price": 1690,
+     "currency": "EUR"
+    },
+    {
+     "price": 1490,
+     "currency": "GBP"
+    },
+    {
+     "price": 1990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 2090,
+   "apc_prices": [
+    {
+     "price": 1790,
+     "currency": "EUR"
+    },
+    {
+     "price": 1590,
+     "currency": "GBP"
+    },
+    {
+     "price": 2090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210224676,
+   "name": "Discover Mental Health",
+   "list": "sn_foa",
+   "apc_usd_before": 1490,
+   "apc_prices_before": [
+    {
+     "price": 1490,
+     "currency": "USD"
+    },
+    {
+     "price": 1140,
+     "currency": "EUR"
+    },
+    {
+     "price": 990,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 1790,
+   "apc_prices": [
+    {
+     "price": 1790,
+     "currency": "USD"
+    },
+    {
+     "price": 1490,
+     "currency": "EUR"
+    },
+    {
+     "price": 1290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210223834,
+   "name": "Discover Social Science and Health",
+   "list": "sn_foa",
+   "apc_usd_before": 1490,
+   "apc_prices_before": [
+    {
+     "price": 1490,
+     "currency": "USD"
+    },
+    {
+     "price": 1140,
+     "currency": "EUR"
+    },
+    {
+     "price": 990,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 1790,
+   "apc_prices": [
+    {
+     "price": 1790,
+     "currency": "USD"
+    },
+    {
+     "price": 1490,
+     "currency": "EUR"
+    },
+    {
+     "price": 1290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210179043,
+   "name": "Discover Sustainability",
+   "list": "sn_foa",
+   "apc_usd_before": 1390,
+   "apc_prices_before": [
+    {
+     "price": 1390,
+     "currency": "USD"
+    },
+    {
+     "price": 1090,
+     "currency": "EUR"
+    },
+    {
+     "price": 990,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 1790,
+   "apc_prices": [
+    {
+     "price": 1790,
+     "currency": "USD"
+    },
+    {
+     "price": 1490,
+     "currency": "EUR"
+    },
+    {
+     "price": 1290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 35920007,
+   "name": "EURASIP Journal on Advances in Signal Processing",
+   "list": "sn_foa",
+   "apc_usd_before": 1790,
+   "apc_prices_before": [
+    {
+     "price": 1790,
+     "currency": "USD"
+    },
+    {
+     "price": 1490,
+     "currency": "EUR"
+    },
+    {
+     "price": 1240,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 2090,
+   "apc_prices": [
+    {
+     "price": 2090,
+     "currency": "USD"
+    },
+    {
+     "price": 1790,
+     "currency": "EUR"
+    },
+    {
+     "price": 1490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 153767265,
+   "name": "EURASIP Journal on Image and Video Processing",
+   "list": "sn_foa",
+   "apc_usd_before": 1790,
+   "apc_prices_before": [
+    {
+     "price": 1790,
+     "currency": "USD"
+    },
+    {
+     "price": 1490,
+     "currency": "EUR"
+    },
+    {
+     "price": 1190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 2090,
+   "apc_prices": [
+    {
+     "price": 2090,
+     "currency": "USD"
+    },
+    {
+     "price": 1790,
+     "currency": "EUR"
+    },
+    {
+     "price": 1490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 82675988,
+   "name": "EURASIP Journal on Wireless Communications and Networking",
+   "list": "sn_foa",
+   "apc_usd_before": 1790,
+   "apc_prices_before": [
+    {
+     "price": 1790,
+     "currency": "USD"
+    },
+    {
+     "price": 1490,
+     "currency": "EUR"
+    },
+    {
+     "price": 1240,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 2190,
+   "apc_prices": [
+    {
+     "price": 2190,
+     "currency": "USD"
+    },
+    {
+     "price": 1890,
+     "currency": "EUR"
+    },
+    {
+     "price": 1590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 106956883,
+   "name": "European Transport Research Review",
+   "list": "sn_foa",
+   "apc_usd_before": 1990,
+   "apc_prices_before": [
+    {
+     "price": 1990,
+     "currency": "USD"
+    },
+    {
+     "price": 1690,
+     "currency": "EUR"
+    },
+    {
+     "price": 1340,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 1990,
+   "apc_prices": [
+    {
+     "price": 1990,
+     "currency": "USD"
+    },
+    {
+     "price": 1690,
+     "currency": "EUR"
+    },
+    {
+     "price": 1490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2739050901,
+   "name": "Microsystems & Nanoengineering",
+   "list": "sn_foa",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "USD"
+    },
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3790,
+   "apc_prices": [
+    {
+     "price": 3790,
+     "currency": "USD"
+    },
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210227457,
+   "name": "Molecular Biomedicine",
+   "list": "sn_foa",
+   "apc_usd_before": 2590,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "USD"
+    },
+    {
+     "price": 2190,
+     "currency": "EUR"
+    },
+    {
+     "price": 1890,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 2990,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2494786546,
+   "name": "Smart Learning Environments",
+   "list": "sn_foa",
+   "apc_usd_before": 1810,
+   "apc_prices_before": [
+    {
+     "price": 1340,
+     "currency": "EUR"
+    },
+    {
+     "price": 1190,
+     "currency": "GBP"
+    },
+    {
+     "price": 1810,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 2090,
+   "apc_prices": [
+    {
+     "price": 1490,
+     "currency": "EUR"
+    },
+    {
+     "price": 1290,
+     "currency": "GBP"
+    },
+    {
+     "price": 2090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 158543658,
+   "name": "Acta Geochimica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210181236,
+   "name": "Acta Geodaetica et Geophysica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 3490,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 12965339,
+   "name": "Acta Mathematica Academiae Scientiarum Hungaricae",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 63270775,
+   "name": "Advances in Atmospheric Sciences",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 3690,
+     "currency": "USD"
+    },
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 5511528,
+   "name": "Analysis Mathematica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 164884734,
+   "name": "Annals of Telecommunications",
+   "list": "sn_hyb",
+   "apc_usd_before": 2890,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "USD"
+    },
+    {
+     "price": 2290,
+     "currency": "EUR"
+    },
+    {
+     "price": 1990,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 57607574,
+   "name": "Applied mathematics/Applied Mathematics. A Journal of Chinese Universities/Gao-xiao yingyong shuxue xuebao",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 47032817,
+   "name": "Archiv für Pathologische Anatomie und Physiologie und für Klinische Medicin",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 4790,
+     "currency": "USD"
+    },
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 4990,
+     "currency": "USD"
+    },
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210175904,
+   "name": "Astrodynamics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 3990,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 4090,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 176204532,
+   "name": "BDJ",
+   "list": "sn_hyb",
+   "apc_usd_before": 5190,
+   "apc_prices_before": [
+    {
+     "price": 5190,
+     "currency": "USD"
+    },
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 5490,
+   "apc_prices": [
+    {
+     "price": 5490,
+     "currency": "USD"
+    },
+    {
+     "price": 4390,
+     "currency": "EUR"
+    },
+    {
+     "price": 3690,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2764879589,
+   "name": "Bioethics News",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210189402,
+   "name": "Biologia Futura",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 3490,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 3590,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2756093218,
+   "name": "Bratislavské lekárske listy/Bratislava medical journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 3690,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 153850590,
+   "name": "Building Simulation",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 4090,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4290,
+   "apc_prices": [
+    {
+     "price": 4290,
+     "currency": "USD"
+    },
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 128296271,
+   "name": "Cell Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 5190,
+   "apc_prices_before": [
+    {
+     "price": 5190,
+     "currency": "USD"
+    },
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 5190,
+   "apc_prices": [
+    {
+     "price": 5190,
+     "currency": "USD"
+    },
+    {
+     "price": 4390,
+     "currency": "EUR"
+    },
+    {
+     "price": 3790,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 193753855,
+   "name": "Cereal Research Communications",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 188105879,
+   "name": "Chinese Geographical Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 85153969,
+   "name": "Community Ecology",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "USD"
+    },
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 44783556,
+   "name": "Die Naturwissenschaften",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 161526671,
+   "name": "ERA Forum",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 109852484,
+   "name": "Empirical Software Engineering",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 187999568,
+   "name": "Employee Responsibilities and Rights Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 53004546,
+   "name": "Endocrine Pathology",
+   "list": "sn_hyb",
+   "apc_usd_before": 5090,
+   "apc_prices_before": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3190,
+     "currency": "GBP"
+    },
+    {
+     "price": 5090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5290,
+   "apc_prices": [
+    {
+     "price": 4190,
+     "currency": "EUR"
+    },
+    {
+     "price": 3290,
+     "currency": "GBP"
+    },
+    {
+     "price": 5290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 133853345,
+   "name": "Energy Efficiency",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 20365629,
+   "name": "Energy Systems",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 89333158,
+   "name": "Engineering With Computers",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210177033,
+   "name": "English Teaching & Learning",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210180758,
+   "name": "Entrepreneurship Education",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 155209994,
+   "name": "Environment Development and Sustainability",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 162280541,
+   "name": "Environment Systems & Decisions",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 175181960,
+   "name": "Environmental Biology of Fishes",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 88719806,
+   "name": "Environmental Chemistry Letters",
+   "list": "sn_hyb",
+   "apc_usd_before": 5190,
+   "apc_prices_before": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3190,
+     "currency": "GBP"
+    },
+    {
+     "price": 5190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5390,
+   "apc_prices": [
+    {
+     "price": 4190,
+     "currency": "EUR"
+    },
+    {
+     "price": 3290,
+     "currency": "GBP"
+    },
+    {
+     "price": 5390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764896919,
+   "name": "Environmental Economics and Policy Studies",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 56619941,
+   "name": "Environmental Fluid Mechanics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 191946630,
+   "name": "Environmental Geochemistry and Health",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 131852149,
+   "name": "Environmental Management",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4290,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 145020830,
+   "name": "Environmental Modeling & Assessment",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 11732831,
+   "name": "Environmental Monitoring and Assessment",
+   "list": "sn_hyb",
+   "apc_usd_before": 4190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4490,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764608354,
+   "name": "Environmental Processes",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 87561820,
+   "name": "Environmental Science and Pollution Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 4190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4390,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210176631,
+   "name": "Environmental Sustainability",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 43170165,
+   "name": "Environmental and Ecological Statistics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 86125002,
+   "name": "Environmental and Resource Economics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 63151042,
+   "name": "Erkenntnis",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 112874639,
+   "name": "Esophagus",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 109872917,
+   "name": "Estuaries and Coasts",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 103146128,
+   "name": "Ethical Theory and Moral Practice",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 13096939,
+   "name": "Ethics and Information Technology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 159217112,
+   "name": "Ethik in der Medizin",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 149191589,
+   "name": "Euphytica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210174907,
+   "name": "Euro-Mediterranean Journal for Environmental Integration",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764805351,
+   "name": "European Actuarial Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210214888,
+   "name": "European Archives of Paediatric Dentistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 105662685,
+   "name": "European Archives of Psychiatry and Clinical Neuroscience",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5090,
+   "apc_prices": [
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3190,
+     "currency": "GBP"
+    },
+    {
+     "price": 5090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 9871798,
+   "name": "European Business Organization Law Review",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 159275680,
+   "name": "European Child & Adolescent Psychiatry",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 169454776,
+   "name": "European Food Research and Technology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 24649050,
+   "name": "European Geriatric Medicine",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764495318,
+   "name": "European Journal for Philosophy of Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210173889,
+   "name": "European Journal for Security Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 205145379,
+   "name": "European Journal of Applied Physiology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4390,
+   "apc_prices_before": [
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4590,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 130127385,
+   "name": "European Journal of Clinical Microbiology & Infectious Diseases",
+   "list": "sn_hyb",
+   "apc_usd_before": 4590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4790,
+   "apc_prices": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 126770807,
+   "name": "European Journal of Clinical Nutrition",
+   "list": "sn_hyb",
+   "apc_usd_before": 5190,
+   "apc_prices_before": [
+    {
+     "price": 4190,
+     "currency": "EUR"
+    },
+    {
+     "price": 3590,
+     "currency": "GBP"
+    },
+    {
+     "price": 5190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5390,
+   "apc_prices": [
+    {
+     "price": 4390,
+     "currency": "EUR"
+    },
+    {
+     "price": 3690,
+     "currency": "GBP"
+    },
+    {
+     "price": 5390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 31780008,
+   "name": "European Journal of Clinical Pharmacology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4890,
+   "apc_prices_before": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5090,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3190,
+     "currency": "GBP"
+    },
+    {
+     "price": 5090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 48690275,
+   "name": "European Journal of Epidemiology",
+   "list": "sn_hyb",
+   "apc_usd_before": 5490,
+   "apc_prices_before": [
+    {
+     "price": 4390,
+     "currency": "EUR"
+    },
+    {
+     "price": 3690,
+     "currency": "GBP"
+    },
+    {
+     "price": 5490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5690,
+   "apc_prices": [
+    {
+     "price": 4590,
+     "currency": "EUR"
+    },
+    {
+     "price": 3790,
+     "currency": "GBP"
+    },
+    {
+     "price": 5690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 71976930,
+   "name": "European Journal of Forest Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 121703463,
+   "name": "European Journal of Human Genetics",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 37173775,
+   "name": "European Journal of Law and Economics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210211152,
+   "name": "European Journal of Mathematics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 191349260,
+   "name": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "list": "sn_hyb",
+   "apc_usd_before": 5190,
+   "apc_prices_before": [
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3490,
+     "currency": "GBP"
+    },
+    {
+     "price": 5190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5390,
+   "apc_prices": [
+    {
+     "price": 4290,
+     "currency": "EUR"
+    },
+    {
+     "price": 3590,
+     "currency": "GBP"
+    },
+    {
+     "price": 5390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 54672533,
+   "name": "European Journal of Orthopaedic Surgery & Traumatology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4290,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 48201647,
+   "name": "European Journal of Pediatrics",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 29946585,
+   "name": "European Journal of Plant Pathology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 98906439,
+   "name": "European Journal of Plastic Surgery",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 125186969,
+   "name": "European Journal of Psychology of Education",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 90626604,
+   "name": "European Journal of Trauma and Emergency Surgery",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 195743144,
+   "name": "European Journal of Wildlife Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 4190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4490,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 61428987,
+   "name": "European Journal of Wood and Wood Products",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 146174905,
+   "name": "European Journal on Criminal Policy and Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4819472,
+   "name": "European Radiology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4390,
+   "apc_prices_before": [
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4590,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 100227592,
+   "name": "European Spine Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 4390,
+   "apc_prices_before": [
+    {
+     "price": 3390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4590,
+   "apc_prices": [
+    {
+     "price": 3490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 207236353,
+   "name": "Evidence-Based Dentistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 4690,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4690,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3290,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 198828251,
+   "name": "Evolutionary Biology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 172494440,
+   "name": "Evolutionary Ecology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 182392644,
+   "name": "Evolutionary Intelligence",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764424815,
+   "name": "Evolutionary Psychological Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 202254422,
+   "name": "Evolving Systems",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 170977379,
+   "name": "Experimental Astronomy",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 45281609,
+   "name": "Experimental Brain Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 164098111,
+   "name": "Experimental Mechanics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3690,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3790,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 194443205,
+   "name": "Experimental Techniques",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 150156781,
+   "name": "Experimental and Applied Acarology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3690,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3790,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210182905,
+   "name": "Experimental and Computational Multiphase Flow",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 138356703,
+   "name": "Experiments in Fluids",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210194204,
+   "name": "Exposure and Health",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 120391282,
+   "name": "Extremes",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 195642041,
+   "name": "Extremophiles",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 167047176,
+   "name": "Eye",
+   "list": "sn_hyb",
+   "apc_usd_before": 5290,
+   "apc_prices_before": [
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3590,
+     "currency": "GBP"
+    },
+    {
+     "price": 5290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5490,
+   "apc_prices": [
+    {
+     "price": 4290,
+     "currency": "EUR"
+    },
+    {
+     "price": 3690,
+     "currency": "GBP"
+    },
+    {
+     "price": 5490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 197058623,
+   "name": "Facies",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 206167392,
+   "name": "Familial Cancer",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 74983385,
+   "name": "Feminist Legal Studies",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 190936833,
+   "name": "Few-Body Systems",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 60519989,
+   "name": "Fibers and Polymers",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 172526255,
+   "name": "Finance and Stochastics",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    },
+    {
+     "price": 2990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210231290,
+   "name": "Financial markets and portfolio management",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 93646482,
+   "name": "Fire Technology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 188633547,
+   "name": "Fish Physiology and Biochemistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 109884595,
+   "name": "Fisheries Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 124739764,
+   "name": "Flexible Services and Manufacturing Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210200752,
+   "name": "Flow Turbulence and Combustion",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 54078964,
+   "name": "Folia Geobotanica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 68090309,
+   "name": "Folia Microbiologica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 190445914,
+   "name": "Food Analytical Methods",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 161704871,
+   "name": "Food Biophysics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 161939520,
+   "name": "Food Engineering Reviews",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5090,
+   "apc_prices": [
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3290,
+     "currency": "GBP"
+    },
+    {
+     "price": 5090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210188688,
+   "name": "Food Ethics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 73449225,
+   "name": "Food Security",
+   "list": "sn_hyb",
+   "apc_usd_before": 4190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4490,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 181365921,
+   "name": "Food and Bioprocess Technology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4390,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 13638121,
+   "name": "Food and Environmental Virology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4690,
+   "apc_prices_before": [
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4690,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 26588707,
+   "name": "Forensic Science Medicine and Pathology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4390,
+   "apc_prices_before": [
+    {
+     "price": 3390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4590,
+   "apc_prices": [
+    {
+     "price": 3490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 17753527,
+   "name": "Forensic Toxicology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4690,
+   "apc_prices_before": [
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4690,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 177859656,
+   "name": "Forest Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 3845260,
+   "name": "Formal Methods in System Design",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2489769,
+   "name": "Forum der Psychoanalyse",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 20055979,
+   "name": "Foundations of Chemistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 151639445,
+   "name": "Foundations of Computational Mathematics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 16904162,
+   "name": "Foundations of Physics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 137799894,
+   "name": "Foundations of Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 113036218,
+   "name": "Fractional Calculus and Applied Analysis",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 40476008,
+   "name": "French Politics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210231404,
+   "name": "Frontiers of Computer Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3350,
+   "apc_prices": [
+    {
+     "price": 2740,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3350,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210180727,
+   "name": "Frontiers of Earth Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764754586,
+   "name": "Frontiers of Materials Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210187124,
+   "name": "Fudan Journal of the Humanities and Social Sciences",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 205083708,
+   "name": "Functional & Integrative Genomics",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4290,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 93986401,
+   "name": "Fuzzy Optimization and Decision Making",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 110753411,
+   "name": "GEM - International Journal on Geomathematics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 173595373,
+   "name": "GPS Solutions",
+   "list": "sn_hyb",
+   "apc_usd_before": 4190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4390,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 145569942,
+   "name": "Gastric Cancer",
+   "list": "sn_hyb",
+   "apc_usd_before": 5490,
+   "apc_prices_before": [
+    {
+     "price": 4190,
+     "currency": "EUR"
+    },
+    {
+     "price": 3590,
+     "currency": "GBP"
+    },
+    {
+     "price": 5490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5690,
+   "apc_prices": [
+    {
+     "price": 4390,
+     "currency": "EUR"
+    },
+    {
+     "price": 3690,
+     "currency": "GBP"
+    },
+    {
+     "price": 5690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 187416585,
+   "name": "Gefässchirurgie",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 65405509,
+   "name": "Gene Therapy",
+   "list": "sn_hyb",
+   "apc_usd_before": 5590,
+   "apc_prices_before": [
+    {
+     "price": 4490,
+     "currency": "EUR"
+    },
+    {
+     "price": 3790,
+     "currency": "GBP"
+    },
+    {
+     "price": 5590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5790,
+   "apc_prices": [
+    {
+     "price": 4690,
+     "currency": "EUR"
+    },
+    {
+     "price": 3890,
+     "currency": "GBP"
+    },
+    {
+     "price": 5790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 146652483,
+   "name": "General Relativity and Gravitation",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210208447,
+   "name": "General Thoracic and Cardiovascular Surgery",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 47930974,
+   "name": "Genetic Programming and Evolvable Machines",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    },
+    {
+     "price": 2990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 96567077,
+   "name": "Genetic Resources and Crop Evolution",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4290,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 13880985,
+   "name": "Genetica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 43369960,
+   "name": "Geo-Marine Letters",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210168194,
+   "name": "GeoInformatica",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 123313652,
+   "name": "GeoJournal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 166478399,
+   "name": "Geoheritage",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 201224749,
+   "name": "Geometriae Dedicata",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    },
+    {
+     "price": 2990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 84214272,
+   "name": "Geometric and Functional Analysis",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 145408228,
+   "name": "Geosciences Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 202628778,
+   "name": "Geotechnical and Geological Engineering",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210211542,
+   "name": "German Journal of Exercise and Sport Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210237251,
+   "name": "GeroScience",
+   "list": "sn_hyb",
+   "apc_usd_before": 4490,
+   "apc_prices_before": [
+    {
+     "price": 3490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4690,
+   "apc_prices": [
+    {
+     "price": 3590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764879640,
+   "name": "Global Journal of Flexible Systems Management",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4387287567,
+   "name": "Global Philosophy",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210169212,
+   "name": "Global Public Policy and Governance",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210194935,
+   "name": "Global Social Welfare",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210206578,
+   "name": "Global Surgical Education - Journal of the Association for Surgical Education",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 3923916,
+   "name": "Glycoconjugate Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 93410275,
+   "name": "Graefe s Archive for Clinical and Experimental Ophthalmology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 192049192,
+   "name": "Granular Matter",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4387278594,
+   "name": "Graphene and 2D Materials",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 186126824,
+   "name": "Graphs and Combinatorics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 149709236,
+   "name": "Group Decision and Negotiation",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 18466612,
+   "name": "Grundwasser",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 5407042888,
+   "name": "Gynäkologie in der Praxis",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210177927,
+   "name": "Gynäkologische Endokrinologie",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 108723051,
+   "name": "HEC Forum",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210205328,
+   "name": "HMD Praxis der Wirtschaftsinformatik",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210218853,
+   "name": "HORMONES",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 159153988,
+   "name": "Hague Journal on the Rule of Law",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 190615092,
+   "name": "Head and Neck Pathology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 59475652,
+   "name": "Health Care Management Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    },
+    {
+     "price": 2990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210178793,
+   "name": "Health Information Science and Systems",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 24290265,
+   "name": "Health Services and Outcomes Research Methodology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210182064,
+   "name": "Health and Technology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 82077098,
+   "name": "Heart Failure Reviews",
+   "list": "sn_hyb",
+   "apc_usd_before": 4890,
+   "apc_prices_before": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5090,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3190,
+     "currency": "GBP"
+    },
+    {
+     "price": 5090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 66479284,
+   "name": "Heart and Vessels",
+   "list": "sn_hyb",
+   "apc_usd_before": 4190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4390,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 29537273,
+   "name": "Heat and Mass Transfer",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 207549788,
+   "name": "HeilberufeScience",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 94180312,
+   "name": "Hepatology International",
+   "list": "sn_hyb",
+   "apc_usd_before": 4990,
+   "apc_prices_before": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5290,
+   "apc_prices": [
+    {
+     "price": 4090,
+     "currency": "EUR"
+    },
+    {
+     "price": 3290,
+     "currency": "GBP"
+    },
+    {
+     "price": 5290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 99462834,
+   "name": "Heredity",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4390,
+   "apc_prices": [
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 3182,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 126530969,
+   "name": "Hernia",
+   "list": "sn_hyb",
+   "apc_usd_before": 4590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4790,
+   "apc_prices": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 154908413,
+   "name": "Herz",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 115697578,
+   "name": "Herzschrittmachertherapie + Elektrophysiologie",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210189893,
+   "name": "High Blood Pressure & Cardiovascular Prevention",
+   "list": "sn_hyb",
+   "apc_usd_before": 4290,
+   "apc_prices_before": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4490,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210175574,
+   "name": "High Entropy Alloys & Materials",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4387286479,
+   "name": "High Temperature Corrosion of Materials",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4290,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    },
+    {
+     "price": 4290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 94908168,
+   "name": "Higher Education",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 95227037,
+   "name": "Higher Education Policy",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3790,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 78725770,
+   "name": "Histochemistry and Cell Biology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4690,
+   "apc_prices_before": [
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4690,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 112292781,
+   "name": "Historical Archaeology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 138712653,
+   "name": "Homo Oeconomicus",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 47343090,
+   "name": "Horticulture Environment and Biotechnology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210220156,
+   "name": "Human Arenas",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 82712235,
+   "name": "Human Ecology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 67524285,
+   "name": "Human Nature",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 31204768,
+   "name": "Human Rights Review",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    },
+    {
+     "price": 2990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 39973823,
+   "name": "Human Studies",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210236751,
+   "name": "Human-Intelligent Systems Integration",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210202791,
+   "name": "Humanistic Management Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 71495573,
+   "name": "Husserl Studies",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210238371,
+   "name": "Hydrobiologia",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 163378907,
+   "name": "Hydrogeology Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 67902008,
+   "name": "Hypertension Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 4990,
+   "apc_prices_before": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 5190,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3190,
+     "currency": "GBP"
+    },
+    {
+     "price": 5190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 1002663397,
+   "name": "IIC - International Review of Intellectual Property and Competition Law",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 199382812,
+   "name": "Ichthyological Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 3690,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3790,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 62103174,
+   "name": "Immunogenetics",
+   "list": "sn_hyb",
+   "apc_usd_before": 4590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4790,
+   "apc_prices": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 70378559,
+   "name": "Immunologic Research",
+   "list": "sn_hyb",
+   "apc_usd_before": 4390,
+   "apc_prices_before": [
+    {
+     "price": 3690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4590,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210215659,
+   "name": "In Silico Pharmacology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3590,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 97150082,
+   "name": "In Vitro Cellular & Developmental Biology - Animal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210197991,
+   "name": "In vitro models",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4190,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    },
+    {
+     "price": 4190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2765032997,
+   "name": "Indian Economic Review",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210197792,
+   "name": "Indian Journal of Clinical Biochemistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 187649232,
+   "name": "Indian Journal of Gastroenterology",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764358939,
+   "name": "Indian Journal of Gynecologic Oncology",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    },
+    {
+     "price": 4990,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 26070724,
+   "name": "Indian Journal of Orthopaedics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 195338471,
+   "name": "Indian Journal of Physics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3290,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 2764985970,
+   "name": "Indian geotechnical journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    },
+    {
+     "price": 3090,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    },
+    {
+     "price": 3190,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 171267539,
+   "name": "International Journal of Artificial Intelligence in Education",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 1382107,
+   "name": "Israel Journal of Mathematics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 67718071,
+   "name": "Journal d'Analyse Mathématique",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210239277,
+   "name": "Journal of Central South University",
+   "list": "sn_hyb",
+   "apc_usd_before": 3890,
+   "apc_prices_before": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3990,
+   "apc_prices": [
+    {
+     "price": 3990,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2500698275,
+   "name": "Journal of Flow Chemistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "USD"
+    },
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 49345018,
+   "name": "Journal of Geographical Sciences",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2764345705,
+   "name": "Journal of International Migration and Integration / Revue de l integration et de la migration internationale",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 36154601,
+   "name": "Journal of Mountain Science",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 102063886,
+   "name": "Journal of Ocean University of China",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "USD"
+    },
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210178101,
+   "name": "Journal of Oceanology and Limnology",
+   "list": "sn_hyb",
+   "apc_usd_before": 2990,
+   "apc_prices_before": [
+    {
+     "price": 2990,
+     "currency": "USD"
+    },
+    {
+     "price": 2390,
+     "currency": "EUR"
+    },
+    {
+     "price": 2090,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3090,
+   "apc_prices": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210230864,
+   "name": "Journal of Planar Chromatography – Modern TLC",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 63023845,
+   "name": "Journal of Radioanalytical and Nuclear Chemistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 58867329,
+   "name": "Journal of Thermal Analysis and Calorimetry",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 47715536,
+   "name": "Journal of Zhejiang University SCIENCE B",
+   "list": "sn_hyb",
+   "apc_usd_before": 4490,
+   "apc_prices_before": [
+    {
+     "price": 4490,
+     "currency": "USD"
+    },
+    {
+     "price": 3490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4690,
+   "apc_prices": [
+    {
+     "price": 4690,
+     "currency": "USD"
+    },
+    {
+     "price": 3590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210215848,
+   "name": "Journal of Zhejiang University. Science A",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 3690,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 19730638,
+   "name": "Journal of materials research/Pratt's guide to venture capital sources",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 3490,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 3490,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2739451318,
+   "name": "MAST. Maritime studies/Maritime studies",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 3490,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 55806205,
+   "name": "MRS Bulletin",
+   "list": "sn_hyb",
+   "apc_usd_before": 3490,
+   "apc_prices_before": [
+    {
+     "price": 3490,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 3490,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210179293,
+   "name": "Metamedicine",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 115206073,
+   "name": "Neohelicon",
+   "list": "sn_hyb",
+   "apc_usd_before": 3290,
+   "apc_prices_before": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3390,
+   "apc_prices": [
+    {
+     "price": 3390,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 13102784,
+   "name": "Oriental Pharmacy and Experimental Medicine",
+   "list": "sn_hyb",
+   "apc_usd_before": 4090,
+   "apc_prices_before": [
+    {
+     "price": 4090,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 141502683,
+   "name": "Paläontologische Zeitschrift",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 12699048,
+   "name": "Patient",
+   "list": "sn_hyb",
+   "apc_usd_before": 4990,
+   "apc_prices_before": [
+    {
+     "price": 4990,
+     "currency": "USD"
+    },
+    {
+     "price": 3890,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 5190,
+   "apc_prices": [
+    {
+     "price": 5190,
+     "currency": "USD"
+    },
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3190,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 167175129,
+   "name": "Reaction Kinetics Mechanisms and Catalysis",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 3990,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 4090,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 147836164,
+   "name": "Science China Chemistry",
+   "list": "sn_hyb",
+   "apc_usd_before": 4590,
+   "apc_prices_before": [
+    {
+     "price": 4590,
+     "currency": "USD"
+    },
+    {
+     "price": 3590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4790,
+   "apc_prices": [
+    {
+     "price": 4790,
+     "currency": "USD"
+    },
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 203062545,
+   "name": "Science China Earth Sciences",
+   "list": "sn_hyb",
+   "apc_usd_before": 3990,
+   "apc_prices_before": [
+    {
+     "price": 3990,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4090,
+   "apc_prices": [
+    {
+     "price": 4090,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210218743,
+   "name": "Science China Information Sciences",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 45795350,
+   "name": "Science China Life Sciences",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2764782236,
+   "name": "Science China Materials",
+   "list": "sn_hyb",
+   "apc_usd_before": 4790,
+   "apc_prices_before": [
+    {
+     "price": 4790,
+     "currency": "USD"
+    },
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 4990,
+   "apc_prices": [
+    {
+     "price": 4990,
+     "currency": "USD"
+    },
+    {
+     "price": 3990,
+     "currency": "EUR"
+    },
+    {
+     "price": 3090,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 18344391,
+   "name": "Science China Mathematics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210185936,
+   "name": "Science China Physics Mechanics and Astronomy",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "USD"
+    },
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 3690,
+     "currency": "USD"
+    },
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 162583102,
+   "name": "Science China Technological Sciences",
+   "list": "sn_hyb",
+   "apc_usd_before": 3090,
+   "apc_prices_before": [
+    {
+     "price": 3090,
+     "currency": "USD"
+    },
+    {
+     "price": 2490,
+     "currency": "EUR"
+    },
+    {
+     "price": 2190,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3190,
+   "apc_prices": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 148561398,
+   "name": "Scientometrics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210176820,
+   "name": "Soil Ecology Letters",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 3790,
+     "currency": "USD"
+    },
+    {
+     "price": 3090,
+     "currency": "EUR"
+    },
+    {
+     "price": 2690,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 3190,
+     "currency": "EUR"
+    },
+    {
+     "price": 2790,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 191919004,
+   "name": "The EPMA Journal",
+   "list": "sn_hyb",
+   "apc_usd_before": 4590,
+   "apc_prices_before": [
+    {
+     "price": 3590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2890,
+     "currency": "GBP"
+    },
+    {
+     "price": 4590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 4790,
+   "apc_prices": [
+    {
+     "price": 3790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2990,
+     "currency": "GBP"
+    },
+    {
+     "price": 4790,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 34211650,
+   "name": "The European Physical Journal E",
+   "list": "sn_hyb",
+   "apc_usd_before": 3590,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3590,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3690,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3690,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 90284741,
+   "name": "The Indian Journal of Pediatrics",
+   "list": "sn_hyb",
+   "apc_usd_before": 3790,
+   "apc_prices_before": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3790,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3890,
+   "apc_prices": [
+    {
+     "price": 2990,
+     "currency": "EUR"
+    },
+    {
+     "price": 2590,
+     "currency": "GBP"
+    },
+    {
+     "price": 3890,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 4210211469,
+   "name": "ZDM",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210223161,
+   "name": "hautnah",
+   "list": "sn_hyb",
+   "apc_usd_before": 3390,
+   "apc_prices_before": [
+    {
+     "price": 2790,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    },
+    {
+     "price": 3390,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 3490,
+   "apc_prices": [
+    {
+     "price": 2890,
+     "currency": "EUR"
+    },
+    {
+     "price": 2490,
+     "currency": "GBP"
+    },
+    {
+     "price": 3490,
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "id": 5520343,
+   "name": "postmedieval a journal of medieval cultural studies",
+   "list": "sn_hyb",
+   "apc_usd_before": 3190,
+   "apc_prices_before": [
+    {
+     "price": 3190,
+     "currency": "USD"
+    },
+    {
+     "price": 2590,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "apc_usd": 3290,
+   "apc_prices": [
+    {
+     "price": 3290,
+     "currency": "USD"
+    },
+    {
+     "price": 2690,
+     "currency": "EUR"
+    },
+    {
+     "price": 2390,
+     "currency": "GBP"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}
