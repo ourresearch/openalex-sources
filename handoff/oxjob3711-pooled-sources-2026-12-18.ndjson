@@ -1,0 +1,498 @@
+{"action": "mint", "bib": "000000012402", "pool": 4306543133, "display_name": "人文論集 (早稲田大学法学会)", "alternate_titles": ["人文論集"], "issns": ["0441-4225"], "publisher": "早稲田大学法学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000039411", "pool": 4306555809, "display_name": "研究集録 (日本教育大学協会養護教諭部会)", "alternate_titles": ["研究集録"], "issns": ["0289-4114", "0289-4122"], "publisher": "日本教育大学協会養護教諭部会", "country_code": "JP"}
+{"action": "mint", "bib": "000000027861", "pool": 4306543126, "display_name": "人文科学論集 (明治大学経営学部人文科学研究室)", "alternate_titles": ["人文科学論集"], "issns": ["0389-6021"], "publisher": "明治大学経営学部人文科学研究室", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000003160", "pool": 4306543371}
+{"action": "tie pool", "bib": "000000021693", "pool": 4306559577}
+{"action": "mint", "bib": "000000006375", "pool": 4306556733, "display_name": "経済月報 (十六総合研究所)", "alternate_titles": ["Economic monthly report", "経済月報"], "issns": [], "publisher": "十六総合研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000059749", "pool": 4306546308}
+{"action": "mint", "bib": "000000012400", "pool": 4306543133, "display_name": "人文論集 (兵庫県立大学神戸商科キャンパス学術研究会)", "alternate_titles": ["Journal of cultural science", "人文論集"], "issns": ["0454-1081"], "publisher": "兵庫県立大学神戸商科キャンパス学術研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000009103148", "pool": 4306558141, "display_name": "言語文化論叢 (『言語文化論叢』の会)", "alternate_titles": ["言語文化論叢"], "issns": [], "publisher": "『言語文化論叢』の会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000085654", "pool": 4306543299}
+{"action": "mint", "bib": "000003534944", "pool": 4306549619, "display_name": "教育実践総合センター研究紀要 (奈良教育大学教育学部附属教育実践総合センター)", "alternate_titles": ["Bulletin of Center for Educational Research and Development", "教育実践総合センター研究紀要"], "issns": ["1347-6971"], "publisher": "奈良教育大学教育学部附属教育実践総合センター", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000024389", "pool": 4306553030}
+{"action": "tie pool", "bib": "000000012881", "pool": 4306549511}
+{"action": "mint", "bib": "000000008451", "pool": 4306545928, "display_name": "国文学 (関西大学国文学会)", "alternate_titles": ["国文学"], "issns": ["0389-8628"], "publisher": "関西大学国文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000008431933", "pool": 4306559057, "display_name": "都市政策研究 (首都大学東京都市教養学部都市政策コース)", "alternate_titles": ["Journal of urban policy studies", "都市政策研究"], "issns": ["1881-8145"], "publisher": "首都大学東京都市教養学部都市政策コース", "country_code": "JP"}
+{"action": "mint", "bib": "000000066093", "pool": 4306555792, "display_name": "研究紀要 (静岡県立大学短期大学部)", "alternate_titles": ["Annual report of University of Shizuoka, Junior College", "研究紀要"], "issns": ["0914-7810"], "publisher": "静岡県立大学短期大学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000016950", "pool": 4306552573}
+{"action": "mint", "bib": "000000031221", "pool": 4306558143, "display_name": "言語文化論集 (筑波大学現代語・現代文化学系)", "alternate_titles": ["言語文化論集"], "issns": ["0386-7765"], "publisher": "筑波大学現代語・現代文化学系", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000040806", "pool": 4306556733}
+{"action": "mint", "bib": "000000002139", "pool": 4306557660, "display_name": "英米文学 (立教大学文学部英米文学専修)", "alternate_titles": ["英米文学"], "issns": ["0387-6764"], "publisher": "立教大学文学部英米文学専修", "country_code": "JP"}
+{"action": "mint", "bib": "000000020842", "pool": 4306543299, "display_name": "仏語仏文学研究 (中央大学仏語仏文学研究会)", "alternate_titles": ["Bulletin d'études françaises de l'Université Chuo", "仏語仏文学研究"], "issns": ["0286-5920"], "publisher": "中央大学仏語仏文学研究会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000069895", "pool": 4306552081}
+{"action": "mint", "bib": "000008207778", "pool": 4306555792, "display_name": "研究紀要 (常磐会学園大学)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "常磐会学園大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000105452", "pool": 4306553063, "display_name": "比較文化研究 (鶴見大学比較文化研究所)", "alternate_titles": ["比較文化研究"], "issns": ["1344-6770"], "publisher": "鶴見大学比較文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000040854", "pool": 4306549088, "display_name": "情報科学研究 (日本大学商学部情報科学研究所)", "alternate_titles": ["Information science studies", "情報科学研究"], "issns": ["0910-0563"], "publisher": "日本大学商学部情報科学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "026597863", "pool": 4306546303, "display_name": "地域社会研究 (別府大学地域社会研究センター)", "alternate_titles": ["地域社会研究"], "issns": [], "publisher": "別府大学地域社会研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000091388", "pool": 4306553063, "display_name": "比較文化研究 (久留米大学比較文化研究所)", "alternate_titles": ["比較文化研究"], "issns": ["1340-346X"], "publisher": "久留米大学比較文化研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000037954", "pool": 4306549604}
+{"action": "tie pool", "bib": "000000027105", "pool": 4306551005}
+{"action": "mint", "bib": "000000094821", "pool": 4306548330, "display_name": "年報 (東北大学大学教育研究センター)", "alternate_titles": ["Annual report of Research Center for Higher Education Tohoku University", "年報"], "issns": ["1341-2183"], "publisher": "東北大学大学教育研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000010498", "pool": 4306555910, "display_name": "社会科学論集 : 九州大学教養部社会科学研究室紀要", "alternate_titles": [], "issns": ["0286-7788"], "publisher": "九州大学教養部社会科学研究室", "country_code": "JP"}
+{"action": "mint", "bib": "000000100982", "pool": 4306556634, "display_name": "紀要 (神戸市看護大学短期大学部)", "alternate_titles": ["紀要"], "issns": ["1342-8209"], "publisher": "神戸市看護大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000038110", "pool": 4306558132, "display_name": "言語文化 (明治学院大学言語文化研究所)", "alternate_titles": ["言語文化"], "issns": ["0288-1195"], "publisher": "明治学院大学言語文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000106362", "pool": 4306555792, "display_name": "研究紀要 (「読み」の授業研究会)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "「読み」の授業研究会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000010004675", "pool": 4306520226}
+{"action": "mint", "bib": "000000088160", "pool": 4306558260, "display_name": "調査月報 (みやぎん経済研究所)", "alternate_titles": ["調査月報"], "issns": [], "publisher": "みやぎん経済研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000106361", "pool": 4306543195}
+{"action": "mint", "bib": "000000021695", "pool": 4306559577, "display_name": "防災 (全国防災協会)", "alternate_titles": ["防災"], "issns": [], "publisher": "全国防災協会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000007126", "pool": 4306558132}
+{"action": "mint", "bib": "000000026003", "pool": 4306545697, "display_name": "商経論集 (沖縄国際大学商経学部)", "alternate_titles": ["商経論集"], "issns": ["0288-7673"], "publisher": "沖縄国際大学商経学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000012371", "pool": 4306531167}
+{"action": "mint", "bib": "000000162176", "pool": 4306556634, "display_name": "紀要 (愛知江南短期大学)", "alternate_titles": ["Bulletin of Aichi Konan College", "紀要"], "issns": ["1346-0927"], "publisher": "愛知江南短期大学", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000008453", "pool": 4306545928}
+{"action": "mint", "bib": "000000092297", "pool": 4306555792, "display_name": "研究紀要 (宇都宮短期大学音楽科)", "alternate_titles": ["Bulletin of Utsunomiya Junior College", "研究紀要"], "issns": ["1880-4497"], "publisher": "宇都宮短期大学音楽科", "country_code": "JP"}
+{"action": "mint", "bib": "000000015573", "pool": 4306545605, "display_name": "哲学 (日本哲学会)", "alternate_titles": ["哲学"], "issns": ["0387-3358"], "publisher": "日本哲学会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000032165", "pool": 4306543678}
+{"action": "mint", "bib": "000000006508", "pool": 4306556759, "display_name": "経済論集 (大東文化大学経済学会)", "alternate_titles": ["Economic journal", "経済論集"], "issns": [], "publisher": "大東文化大学経済学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000002459", "pool": 4306558260, "display_name": "調査月報 (大蔵省大臣官房)", "alternate_titles": ["調査月報"], "issns": [], "publisher": "大蔵省大臣官房", "country_code": "JP"}
+{"action": "mint", "bib": "028909856", "pool": 4306555792, "display_name": "研究紀要 (福井県教育総合研究所)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "福井県教育総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000008298240", "pool": 4306558260, "display_name": "調査月報 (百十四経済研究所)", "alternate_titles": ["調査月報"], "issns": [], "publisher": "百十四経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000104272", "pool": 4306546290, "display_name": "地域政策研究 (地方自治研究機構)", "alternate_titles": ["地域政策研究"], "issns": [], "publisher": "地方自治研究機構", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000051928", "pool": 4306558256}
+{"action": "mint", "bib": "000000410781", "pool": 4306555792, "display_name": "研究紀要 (鹿児島国際大学短期大学部)", "alternate_titles": ["Research bulletin", "研究紀要"], "issns": ["1347-295X"], "publisher": "鹿児島国際大学短期大学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000005442", "pool": 4306555799}
+{"action": "mint", "bib": "000007290635", "pool": 4306555757, "display_name": "研究報告 (栃木県産業技術センター)", "alternate_titles": ["研究報告"], "issns": ["1349-2608"], "publisher": "栃木県産業技術センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000002131", "pool": 4306557653, "display_name": "英文学論叢 (京都女子大学文学部英語文化コミュニケーション学科)", "alternate_titles": ["English literature review", "英文学論叢"], "issns": ["0286-1674"], "publisher": "京都女子大学文学部英語文化コミュニケーション学科", "country_code": "JP"}
+{"action": "mint", "bib": "000000012398", "pool": 4306543132, "display_name": "人文論究 (北海道教育大学函館人文学会)", "alternate_titles": ["Journal of the Society of Liberal Arts", "人文論究"], "issns": ["0446-804X"], "publisher": "北海道教育大学函館人文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000092073", "pool": 4306555792, "display_name": "研究紀要 (奈良県教育委員会)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "奈良県教育委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000042723", "pool": 4306545624, "display_name": "哲学論集 (上智大学哲学会)", "alternate_titles": ["Proceedings of Sophia Society of Philosophy", "哲学論集"], "issns": ["0911-3495", "0911-3509"], "publisher": "上智大学哲学会", "country_code": "JP"}
+{"action": "mint", "bib": "000011188630", "pool": 4306555792, "display_name": "研究紀要 (北海道立教育研究所附属理科教育センター)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "北海道立教育研究所附属理科教育センター", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000006247", "pool": 4306556695}
+{"action": "mint", "bib": "000000091604", "pool": 4306558138, "display_name": "言語文化研究 (徳島大学総合科学部)", "alternate_titles": ["Journal of language and literature", "言語文化研究"], "issns": ["1340-5632"], "publisher": "徳島大学総合科学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000082893", "pool": 4306549920}
+{"action": "mint", "bib": "000000028683", "pool": 4306558138, "display_name": "言語文化研究 (広島大学総合科学部)", "alternate_titles": ["言語文化研究"], "issns": ["0385-1494"], "publisher": "広島大学総合科学部", "country_code": "JP"}
+{"action": "mint", "bib": "000010621717", "pool": 4306556634, "display_name": "紀要 (国際教育研究所紀要編集委員会)", "alternate_titles": ["紀要"], "issns": ["1884-6548"], "publisher": "国際教育研究所紀要編集委員会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000098411", "pool": 4306556805}
+{"action": "mint", "bib": "000007897181", "pool": 4306546308, "display_name": "地域総合研究 (松本大学)", "alternate_titles": ["地域総合研究"], "issns": [], "publisher": "松本大学", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000082342", "pool": 4306558131}
+{"action": "mint", "bib": "000000161663", "pool": 4306556634, "display_name": "紀要 (日本総合文化研究会)", "alternate_titles": ["The JAIAS journal", "紀要"], "issns": ["1345-7632"], "publisher": "日本総合文化研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000062246", "pool": 4306555792, "display_name": "研究紀要 (京都女子大学宗教・文化研究所)", "alternate_titles": ["Journal of the Institute of Religion and Culture", "研究紀要"], "issns": ["0914-9988"], "publisher": "京都女子大学宗教・文化研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000036111", "pool": 4306558143}
+{"action": "mint", "bib": "000007839007", "pool": 4306549551, "display_name": "教師教育研究 (岐阜大学教育学部)", "alternate_titles": ["教師教育研究"], "issns": ["1882-7462"], "publisher": "岐阜大学教育学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000097807", "pool": 4306557669, "display_name": "英語英文学研究 (東京家政大学人文学部英語コミュニケーション学科)", "alternate_titles": ["Studies in English language and literature", "英語英文学研究"], "issns": ["1341-9129"], "publisher": "東京家政大学人文学部英語コミュニケーション学科", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000006380", "pool": 4306556739}
+{"action": "tie pool", "bib": "000000049973", "pool": 4306558229}
+{"action": "mint", "bib": "000000025587", "pool": 4306556634, "display_name": "紀要 (郡山女子大学)", "alternate_titles": ["Bulletin of Koriyama Women's University", "紀要"], "issns": ["1341-5840"], "publisher": "郡山女子大学", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000100911", "pool": 4306546349}
+{"action": "mint", "bib": "000000010495", "pool": 4306555910, "display_name": "社会科学論集 (愛知教育大学教育学部地域社会システム講座)", "alternate_titles": ["The review of social sciences", "社会科学論集"], "issns": ["0288-5778"], "publisher": "愛知教育大学教育学部地域社会システム講座", "country_code": "JP"}
+{"action": "mint", "bib": "000000018921", "pool": 4306551005, "display_name": "日本文学研究 (大東文化大学日本文学会)", "alternate_titles": ["日本文学研究"], "issns": ["0386-2070"], "publisher": "大東文化大学日本文学会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000006211", "pool": 4306556685}
+{"action": "mint", "bib": "000000002141", "pool": 4306557660, "display_name": "英米文学 : 研究と鑑賞", "alternate_titles": [], "issns": ["0286-9853"], "publisher": "大阪府立大学英米文学研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000091847", "pool": 4306549613, "display_name": "教育実践研究 (福岡教育大学教育実践研究指導センター)", "alternate_titles": ["Bulletin of the Research and Guidance Center for Teaching Practice", "教育実践研究"], "issns": ["1348-0774"], "publisher": "福岡教育大学教育実践研究指導センター", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000011224", "pool": 4306545697}
+{"action": "mint", "bib": "000000015985", "pool": 4306549920, "display_name": "ドイツ文学論集 (神戸大学ドイツ文学論集刊行会)", "alternate_titles": ["Beiträge zur Germanistik", "ドイツ文学論集"], "issns": ["0289-1646"], "publisher": "神戸大学ドイツ文学論集刊行会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000104802", "pool": 4306546290}
+{"action": "mint", "bib": "000007431950", "pool": 4306555792, "display_name": "研究紀要 (福島学院大学)", "alternate_titles": ["Summary study reports", "研究紀要"], "issns": ["1349-5909"], "publisher": "福島学院大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000002137", "pool": 4306557660, "display_name": "英米文学 (関西学院大学英米文学会)", "alternate_titles": ["英米文学"], "issns": ["0424-6853"], "publisher": "関西学院大学英米文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000027833", "pool": 4306558138, "display_name": "言語文化研究 (大阪大学大学院人文学研究科言語文化学専攻・外国学専攻・日本学専攻応用日本語コース)", "alternate_titles": ["Studies in language and culture", "言語文化研究"], "issns": ["0387-4478"], "publisher": "大阪大学大学院人文学研究科言語文化学専攻・外国学専攻・日本学専攻応用日本語コース", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000021197", "pool": 4306549972}
+{"action": "mint", "bib": "000000021653", "pool": 4306553697, "display_name": "法学論集 (鹿児島大学法学会)", "alternate_titles": ["Hogaku ronshu of Kagoshima University", "法学論集"], "issns": ["0389-0813"], "publisher": "鹿児島大学法学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000105326", "pool": 4306558133, "display_name": "言語と文化 (岩手県立大学言語文化教育研究センター)", "alternate_titles": ["言語と文化"], "issns": ["1347-5967"], "publisher": "岩手県立大学言語文化教育研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000101150", "pool": 4306558141, "display_name": "言語文化論叢 (東京工業大学外国語研究教育センター)", "alternate_titles": ["Word and act", "言語文化論叢"], "issns": ["1342-758X"], "publisher": "東京工業大学外国語研究教育センター", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000023310", "pool": 4306559173}
+{"action": "mint", "bib": "000000064220", "pool": 4306556634, "display_name": "紀要 : studies in law and politics", "alternate_titles": [], "issns": ["0911-3134"], "publisher": "秋田経済法科大学法学部法律政治研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000413250", "pool": 4306558138, "display_name": "言語文化研究 (聖徳大学大学院言語文化学会)", "alternate_titles": ["言語文化研究"], "issns": ["1347-4987"], "publisher": "聖徳大学大学院言語文化学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000417702", "pool": 4306546291, "display_name": "地域文化研究 (比較文化研究会)", "alternate_titles": ["地域文化研究"], "issns": ["2187-2309"], "publisher": "比較文化研究会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000007682816", "pool": 4306549613}
+{"action": "mint", "bib": "000000083922", "pool": 4306555792, "display_name": "研究紀要 (鹿児島県総合教育センター)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "鹿児島県総合教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000019921", "pool": 4306553063, "display_name": "比較文化研究 (東京大学教養学部比較文学比較文化研究室)", "alternate_titles": ["比較文化研究"], "issns": ["0439-1357"], "publisher": "東京大学教養学部比較文学比較文化研究室", "country_code": "JP"}
+{"action": "mint", "bib": "000000106964", "pool": 4306558133, "display_name": "言語と文化 : 愛知大学語学教育研究室紀要", "alternate_titles": ["Language and culture : bulletin of Institute for Language Education"], "issns": ["1345-1642"], "publisher": "愛知大学語学教育研究室", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000015588", "pool": 4306545624}
+{"action": "mint", "bib": "000000023034", "pool": 4306556759, "display_name": "経済論集 (明治学院大学経済学会)", "alternate_titles": ["経済論集"], "issns": [], "publisher": "明治学院大学経済学会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000021063", "pool": 4306549848}
+{"action": "mint", "bib": "000004334526", "pool": 4306543222, "display_name": "人間科学研究 (日本大学生物資源科学部)", "alternate_titles": ["人間科学研究"], "issns": ["1349-063X"], "publisher": "日本大学生物資源科学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000105889", "pool": 4306520226, "display_name": "第一生命経済研レポート", "alternate_titles": ["Monthly report"], "issns": [], "publisher": "第一生命経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000004357362", "pool": 4306556634, "display_name": "紀要 (山口大学留学生センター)", "alternate_titles": ["紀要"], "issns": [], "publisher": "山口大学留学生センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000079315", "pool": 4306557620, "display_name": "藝術学研究", "alternate_titles": [], "issns": ["0919-2220"], "publisher": "明治学院大学藝術学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000027463", "pool": 4306546556, "display_name": "外国文学研究 : 広島大学教養部紀要", "alternate_titles": [], "issns": ["0435-0324"], "publisher": "広島大学教養部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000014481", "pool": 4306558270}
+{"action": "mint", "bib": "000010017277", "pool": 4306555792, "display_name": "研究紀要 (小池学園)", "alternate_titles": ["研究紀要"], "issns": ["1883-7050"], "publisher": "小池学園", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000108654", "pool": 4306543198}
+{"action": "mint", "bib": "000000036942", "pool": 4306556634, "display_name": "紀要 (三島学園女子大学)", "alternate_titles": ["紀要"], "issns": ["0385-4175"], "publisher": "三島学園女子大学", "country_code": "JP"}
+{"action": "mint", "bib": "024785642", "pool": 4306548330, "display_name": "年報 (飯島藤十郎記念食品科学振興財団)", "alternate_titles": ["年報"], "issns": ["2188-0662"], "publisher": "飯島藤十郎記念食品科学振興財団", "country_code": "JP"}
+{"action": "mint", "bib": "000007601673", "pool": 4306557882, "display_name": "表現文化研究 (新潟大学大学院現代社会文化研究科)", "alternate_titles": ["表現文化研究"], "issns": ["1349-8576"], "publisher": "新潟大学大学院現代社会文化研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000000071619", "pool": 4306556759, "display_name": "経済論集 (愛知大学経済学会)", "alternate_titles": ["Aichi University journal of economics", "経済論集"], "issns": ["0916-5681"], "publisher": "愛知大学経済学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000064605", "pool": 4306556634, "display_name": "紀要 (四国英語教育学会)", "alternate_titles": ["紀要"], "issns": ["0914-5850"], "publisher": "四国英語教育学会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000003224", "pool": 4306546556}
+{"action": "mint", "bib": "000010822177", "pool": 4306555792, "display_name": "研究紀要 (仙台高等専門学校名取キャンパス)", "alternate_titles": ["研究紀要"], "issns": ["2424-0974"], "publisher": "仙台高等専門学校名取キャンパス", "country_code": "JP"}
+{"action": "mint", "bib": "000000103744", "pool": 4306543221, "display_name": "人間科学 : 琉球大学人文社会学部人間社会学科紀要", "alternate_titles": ["Human sciences : bulletin of the Faculty of Humanities and Social Sciences, University of the Ryukyus, Department of Sociology and Human Sciences"], "issns": ["1343-4896"], "publisher": "琉球大学人文社会学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000075302", "pool": 4306493598}
+{"action": "mint", "bib": "000004312768", "pool": 4306558132, "display_name": "言語文化 (四国大学附属言語文化研究所)", "alternate_titles": ["Shikoku University, bulletin of the Research Institute of Linguistic Culture", "言語文化"], "issns": ["1348-9941"], "publisher": "四国大学附属言語文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000082326", "pool": 4306556695, "display_name": "経営論集 (文京学院大学総合研究所)", "alternate_titles": ["Business review, Faculty of Business Administration, Bunkyo Gakuin University", "経営論集"], "issns": ["0916-9865"], "publisher": "文京学院大学総合研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000007284", "pool": 4306554837}
+{"action": "mint", "bib": "000009263827", "pool": 4306556634, "display_name": "紀要 (蓮花寺佛教研究所)", "alternate_titles": ["紀要"], "issns": ["1882-8175"], "publisher": "蓮花寺佛教研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000004306189", "pool": 4306543186, "display_name": "人間学研究 (名城大学人間学部)", "alternate_titles": ["人間学研究"], "issns": ["1348-9666"], "publisher": "名城大学人間学部", "country_code": "JP"}
+{"action": "mint", "bib": "000009330342", "pool": 4306548330, "display_name": "年報 (金沢星稜大学総合研究所)", "alternate_titles": ["年報"], "issns": ["1883-289X"], "publisher": "金沢星稜大学総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000007331814", "pool": 4306558133, "display_name": "言語と文化 (法政大学言語・文化センター)", "alternate_titles": ["言語と文化"], "issns": ["1349-4686"], "publisher": "法政大学言語・文化センター", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000012344", "pool": 4306543126}
+{"action": "mint", "bib": "000007447302", "pool": 4306549972, "display_name": "文芸研究 (近畿大学大学院文芸学研究科)", "alternate_titles": ["文芸研究"], "issns": ["2187-7106"], "publisher": "近畿大学大学院文芸学研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000000082045", "pool": 4306555209, "display_name": "産研論集 (札幌大学経営学部附属産業経営研究所)", "alternate_titles": ["産研論集"], "issns": ["0916-9121"], "publisher": "札幌大学経営学部附属産業経営研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000009269835", "pool": 4306543222, "display_name": "人間科学研究 (大阪経済大学人間科学部)", "alternate_titles": ["人間科学研究"], "issns": ["1882-8248"], "publisher": "大阪経済大学人間科学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000005305", "pool": 4306549648}
+{"action": "mint", "bib": "000000015570", "pool": 4306545605, "display_name": "哲学 (広島哲学会)", "alternate_titles": ["The journal of Hiroshima Philosophical Society", "哲学"], "issns": ["0495-2200"], "publisher": "広島哲学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000063768", "pool": 4306556685, "display_name": "経営研究 (愛知学泉大学経営研究所)", "alternate_titles": ["The Gakusen management review", "経営研究"], "issns": ["0914-9392"], "publisher": "愛知学泉大学経営研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000104954", "pool": 4306555757, "display_name": "研究報告 (三重県環境保全事業団)", "alternate_titles": ["研究報告"], "issns": [], "publisher": "三重県環境保全事業団", "country_code": "JP"}
+{"action": "mint", "bib": "000000091278", "pool": 4306556751, "display_name": "経済経営論集 (名古屋経済大学経済・経営研究会)", "alternate_titles": ["Economic and business review", "経済経営論集"], "issns": ["1340-2471"], "publisher": "名古屋経済大学経済・経営研究会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000097036", "pool": 4306555012}
+{"action": "tie pool", "bib": "000000009469", "pool": 4306555209}
+{"action": "mint", "bib": "000000107530", "pool": 4306555892, "display_name": "社会システム研究 (立命館大学社会システム研究所)", "alternate_titles": ["社会システム研究"], "issns": ["1345-1901"], "publisher": "立命館大学社会システム研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000107094", "pool": 4306555757, "display_name": "研究報告 (東京工業大学工学部土木工学科)", "alternate_titles": ["研究報告"], "issns": ["1345-3572"], "publisher": "東京工業大学工学部土木工学科", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000065437", "pool": 4363607293}
+{"action": "mint", "bib": "000008845272", "pool": 4306555792, "display_name": "研究紀要 (白鳳女子短期大学)", "alternate_titles": ["研究紀要"], "issns": ["1882-2894"], "publisher": "白鳳女子短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000004167695", "pool": 4306555792, "display_name": "研究紀要 (志學館大学人間関係学部)", "alternate_titles": ["Research bulletin of the Faculty of Humanities, Shigakukan University", "研究紀要"], "issns": ["1348-6225"], "publisher": "志學館大学人間関係学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000032752", "pool": 4306557669, "display_name": "英語英文学研究 (創価大学英文学会)", "alternate_titles": ["Studies in the English language & literature", "英語英文学研究"], "issns": ["0388-2519"], "publisher": "創価大学英文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000031166", "pool": 4306557660, "display_name": "英米文学 (駒沢大学文学部英米文学科)", "alternate_titles": ["Studies in British & American literature", "英米文学"], "issns": ["0386-7463"], "publisher": "駒沢大学文学部英米文学科", "country_code": "JP"}
+{"action": "mint", "bib": "000000071837", "pool": 4306555792, "display_name": "研究紀要 (由良大和古代文化研究協会)", "alternate_titles": ["研究紀要"], "issns": ["0916-4081"], "publisher": "由良大和古代文化研究協会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000396020", "pool": 4306549619}
+{"action": "tie pool", "bib": "000000101659", "pool": 4306557620}
+{"action": "mint", "bib": "000000047520", "pool": 4306548330, "display_name": "年報 (飯島記念食品科学振興財団)", "alternate_titles": ["年報"], "issns": ["0913-2341", "1346-0625"], "publisher": "飯島記念食品科学振興財団", "country_code": "JP"}
+{"action": "mint", "bib": "000007890843", "pool": 4306549604, "display_name": "教育学論集 (筑波大学大学院人間総合科学研究科教育基礎学専攻)", "alternate_titles": ["The journal of doctoral program in education", "教育学論集"], "issns": [], "publisher": "筑波大学大学院人間総合科学研究科教育基礎学専攻", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000021091", "pool": 4306549905}
+{"action": "mint", "bib": "000000096860", "pool": 4306556634, "display_name": "紀要 (埼玉県立博物館)", "alternate_titles": ["紀要"], "issns": ["0289-9566"], "publisher": "埼玉県立博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000000050551", "pool": 4306549905, "display_name": "文学研究 (聖徳大学短期大学部国語国文学会)", "alternate_titles": ["文学研究"], "issns": ["0913-8552"], "publisher": "聖徳大学短期大学部国語国文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000012882", "pool": 4306549511, "display_name": "政経研究 (政治経済研究所『政経研究』編集委員会)", "alternate_titles": ["Study on politics and economy", "政経研究"], "issns": ["0287-0630"], "publisher": "政治経済研究所『政経研究』編集委員会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000028993", "pool": 4306557653}
+{"action": "mint", "bib": "000010468220", "pool": 4306556606, "display_name": "糖尿病 (医学出版)", "alternate_titles": ["糖尿病"], "issns": [], "publisher": "医学出版", "country_code": "JP"}
+{"action": "mint", "bib": "000000028699", "pool": 4306546291, "display_name": "地域文化研究 (広島大学総合科学部)", "alternate_titles": ["地域文化研究"], "issns": ["0385-1451"], "publisher": "広島大学総合科学部", "country_code": "JP"}
+{"action": "mint", "bib": "000008136407", "pool": 4306556759, "display_name": "経済論集 (秋田経済法科大学総合研究センター経済研究所)", "alternate_titles": ["The economic journal of Akita Keizaihoka University", "経済論集"], "issns": ["1881-1973"], "publisher": "秋田経済法科大学総合研究センター経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000004091383", "pool": 4306556634, "display_name": "紀要 (静岡英和学院大学)", "alternate_titles": ["The annual report of academic research", "紀要"], "issns": ["1348-5784"], "publisher": "静岡英和学院大学", "country_code": "JP"}
+{"action": "mint", "bib": "000007547850", "pool": 4306555396, "display_name": "異文化研究 (国際異文化学会)", "alternate_titles": ["The Cross-cultural review", "異文化研究"], "issns": [], "publisher": "国際異文化学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000091699", "pool": 4306555792, "display_name": "研究紀要 (愛知文教女子短期大学)", "alternate_titles": ["Bulletin of Aichi Bunkyo Women's College", "研究紀要"], "issns": ["1340-5225"], "publisher": "愛知文教女子短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000028453", "pool": 4306556759, "display_name": "経済論集 (東洋大学経済研究会)", "alternate_titles": ["The economic review of Toyo University", "経済論集"], "issns": ["0385-0358"], "publisher": "東洋大学経済研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000010972214", "pool": 4306549551, "display_name": "教師教育研究 (福井大学大学院教育学研究科教職開発専攻 (教職大学院) 「教師教育研究」編集委員会)", "alternate_titles": ["Studies in and on teacher education", "教師教育研究"], "issns": ["2185-6834"], "publisher": "福井大学大学院教育学研究科教職開発専攻 (教職大学院) 「教師教育研究」編集委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000066877", "pool": 4306555792, "display_name": "研究紀要 (名古屋文化短期大学)", "alternate_titles": ["研究紀要"], "issns": ["0914-8353"], "publisher": "名古屋文化短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000012909", "pool": 4306549512, "display_name": "政経論叢 (広島大学政経学会)", "alternate_titles": ["政経論叢"], "issns": ["0488-1109"], "publisher": "広島大学政経学会", "country_code": "JP"}
+{"action": "mint", "bib": "000004068377", "pool": 4306556634, "display_name": "紀要 (岡山学院大学)", "alternate_titles": ["紀要"], "issns": ["1348-8112"], "publisher": "岡山学院大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000065166", "pool": 4306556634, "display_name": "紀要 (桜美林短期大学)", "alternate_titles": ["紀要"], "issns": ["0913-154X"], "publisher": "桜美林短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000162871", "pool": 4306556634, "display_name": "紀要 (東京神学大学総合研究所)", "alternate_titles": ["紀要"], "issns": [], "publisher": "東京神学大学総合研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000397135", "pool": 4306557882}
+{"action": "tie pool", "bib": "000000411402", "pool": 4306554863}
+{"action": "mint", "bib": "000000162391", "pool": 4306555757, "display_name": "研究報告 (沖縄県工業技術センター)", "alternate_titles": ["Bulletin of Okinawa Industrial Technology Center", "研究報告"], "issns": [], "publisher": "沖縄県工業技術センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000070312", "pool": 4306555792, "display_name": "研究紀要 (埼玉県立農業教育センター)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "埼玉県立農業教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000098975", "pool": 4306555792, "display_name": "研究紀要 (世界人権問題研究センター)", "alternate_titles": ["研究紀要"], "issns": ["1341-9110"], "publisher": "世界人権問題研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000008292558", "pool": 4306557620, "display_name": "芸術学研究 (京都造形芸術大学芸術学研究室)", "alternate_titles": ["芸術学研究"], "issns": ["1881-4565"], "publisher": "京都造形芸術大学芸術学研究室", "country_code": "JP"}
+{"action": "mint", "bib": "000000107354", "pool": 4306543222, "display_name": "人間科学研究 (大阪大学大学院人間科学研究科)", "alternate_titles": ["人間科学研究"], "issns": ["1345-2975"], "publisher": "大阪大学大学院人間科学研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000000006372", "pool": 4306556733, "display_name": "経済月報 (住友銀行)", "alternate_titles": ["経済月報"], "issns": [], "publisher": "住友銀行", "country_code": "JP"}
+{"action": "mint", "bib": "000009762921", "pool": 4306555775, "display_name": "研究年報 (協同総合研究所)", "alternate_titles": ["研究年報"], "issns": [], "publisher": "協同総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000024386", "pool": 4306553030, "display_name": "歴史研究 (愛知教育大学歴史学会)", "alternate_titles": ["Historical studies in Aichi University of Education", "歴史研究"], "issns": ["0287-9948"], "publisher": "愛知教育大学歴史学会", "country_code": "JP"}
+{"action": "mint", "bib": "000008207931", "pool": 4306555792, "display_name": "研究紀要 (東邦音楽大学)", "alternate_titles": ["Bulletin of Toho College of Music, Toho Junior College of Music", "研究紀要"], "issns": ["1881-6800"], "publisher": "東邦音楽大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000010497", "pool": 4306555910, "display_name": "社会科学論集 : 高知短期大学研究報告", "alternate_titles": [], "issns": ["0389-407X"], "publisher": "高知短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000009255675", "pool": 4306546308, "display_name": "地域総合研究 (獨協大学地域総合研究所)", "alternate_titles": ["地域総合研究"], "issns": ["1882-7861"], "publisher": "獨協大学地域総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000010499", "pool": 4306555910, "display_name": "社会科学論集 (埼玉大学経済学会)", "alternate_titles": ["社会科学論集"], "issns": ["0559-7056"], "publisher": "埼玉大学経済学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000015571", "pool": 4306545605, "display_name": "哲学 (北海道大学哲学会)", "alternate_titles": ["Annals of the Philosophical Society of Hokkaido University", "哲学"], "issns": ["0287-2560"], "publisher": "北海道大学哲学会", "country_code": "JP"}
+{"action": "mint", "bib": "000009747036", "pool": 4306546303, "display_name": "地域社会研究 (弘前大学地域社会研究会)", "alternate_titles": ["地域社会研究"], "issns": ["1883-3691"], "publisher": "弘前大学地域社会研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000010789105", "pool": 4306555792, "display_name": "研究紀要 (高松大学)", "alternate_titles": ["Research bulletin", "研究紀要"], "issns": ["2185-1786"], "publisher": "高松大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000103029", "pool": 4306558133, "display_name": "言語と文化 (関西学院大学言語教育研究センター紀要委員会)", "alternate_titles": ["言語と文化"], "issns": ["1343-8530"], "publisher": "関西学院大学言語教育研究センター紀要委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000409236", "pool": 4306558138, "display_name": "言語文化研究 (静岡県立大学短期大学部静岡言語文化学会)", "alternate_titles": ["Studies in language and literature", "言語文化研究"], "issns": ["1347-1759"], "publisher": "静岡県立大学短期大学部静岡言語文化学会", "country_code": "JP"}
+{"action": "mint", "bib": "000010576086", "pool": 4306554837, "display_name": "現代史研究 (東洋英和女学院大学現代史研究所)", "alternate_titles": ["Contemporary history research", "現代史研究"], "issns": [], "publisher": "東洋英和女学院大学現代史研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000090594", "pool": 4306493849}
+{"action": "tie pool", "bib": "000000100219", "pool": 4306555779}
+{"action": "mint", "bib": "000008548622", "pool": 4306556634, "display_name": "紀要 (埼玉県立歴史と民俗の博物館)", "alternate_titles": ["紀要"], "issns": ["1882-1146"], "publisher": "埼玉県立歴史と民俗の博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000000108185", "pool": 4306555792, "display_name": "研究紀要 (千葉市立郷土博物館)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "千葉市立郷土博物館", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000027836", "pool": 4306546143}
+{"action": "mint", "bib": "000011106863", "pool": 4306556634, "display_name": "紀要 (大分大学大学院福祉社会科学研究科)", "alternate_titles": ["Bulletin of the Graduate School of Social Service Administration, Oita University", "紀要"], "issns": ["2185-9574"], "publisher": "大分大学大学院福祉社会科学研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000000026172", "pool": 4306555792, "display_name": "長岡短期大学研究紀要", "alternate_titles": [], "issns": ["0287-7376"], "publisher": "長岡短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000011073828", "pool": 4306558138, "display_name": "言語文化研究 (言語文化研究所)", "alternate_titles": ["Journal of research on language and culture", "言語文化研究"], "issns": ["2185-8640"], "publisher": "言語文化研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000001059", "pool": 4306549859}
+{"action": "mint", "bib": "000000104500", "pool": 4306555775, "display_name": "名古屋学院大学論集. 言語・文化篇", "alternate_titles": ["Journal of Nagoya Gakuin University. Language and culture"], "issns": ["1344-364X"], "publisher": "名古屋学院大学総合研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000006363", "pool": 4306556751}
+{"action": "tie pool", "bib": "000000027323", "pool": 4306545611}
+{"action": "tie pool", "bib": "000000040701", "pool": 4306543221}
+{"action": "mint", "bib": "000000094224", "pool": 4306546291, "display_name": "地域文化研究 (八戸工業高等専門学校八戸高専地域文化研究センター)", "alternate_titles": ["The Journal of cultural sciences", "地域文化研究"], "issns": ["1349-399X"], "publisher": "八戸工業高等専門学校八戸高専地域文化研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "025419031", "pool": 4306555792, "display_name": "研究紀要 (高知県教育センター)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "高知県教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000083577", "pool": 4306555792, "display_name": "研究紀要 (野村文華財団)", "alternate_titles": ["研究紀要"], "issns": ["0918-4228"], "publisher": "野村文華財団", "country_code": "JP"}
+{"action": "mint", "bib": "000007410092", "pool": 4306546296, "display_name": "地域研究 : JCAS review", "alternate_titles": [], "issns": ["1349-5038"], "publisher": "人間文化研究機構国立民族学博物館地域研究企画交流センター", "country_code": "JP"}
+{"action": "mint", "bib": "000003533237", "pool": 4306556634, "display_name": "紀要 (京都嵯峨芸術大学)", "alternate_titles": ["Bulletin", "紀要"], "issns": ["1347-846X"], "publisher": "京都嵯峨芸術大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000069464", "pool": 4306558282, "display_name": "論集 (印度学宗教学会)", "alternate_titles": ["論集"], "issns": ["0916-2658"], "publisher": "印度学宗教学会", "country_code": "JP"}
+{"action": "mint", "bib": "000004286796", "pool": 4306555792, "display_name": "研究紀要 (大阪成蹊大学現代経営情報学部)", "alternate_titles": ["Bulletin of Osaka Seikei University, Faculty of Modern Management Information", "研究紀要"], "issns": ["1348-9208"], "publisher": "大阪成蹊大学現代経営情報学部", "country_code": "JP"}
+{"action": "mint", "bib": "000007520521", "pool": 4306551547, "display_name": "日本語・日本文化研究 (京都外国語大学留学生別科)", "alternate_titles": ["日本語・日本文化研究"], "issns": [], "publisher": "京都外国語大学留学生別科", "country_code": "JP"}
+{"action": "mint", "bib": "000000095968", "pool": 4306543221, "display_name": "人間科学 (九州大学文学部)", "alternate_titles": ["Human science", "人間科学"], "issns": ["1341-1276"], "publisher": "九州大学文学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000072112", "pool": 4306555792, "display_name": "研究紀要 (全国大学博物館学講座協議会)", "alternate_titles": ["研究紀要"], "issns": ["0916-409X"], "publisher": "全国大学博物館学講座協議会", "country_code": "JP"}
+{"action": "mint", "bib": "000000035032", "pool": 4306555906, "display_name": "社会科学研究 (中京大学先端共同研究機構社会科学研究所)", "alternate_titles": ["社会科学研究"], "issns": ["0285-1407"], "publisher": "中京大学先端共同研究機構社会科学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000082947", "pool": 4306556739, "display_name": "経済研究 (大東文化大学経済研究所)", "alternate_titles": ["Daito Bunka economic review", "経済研究"], "issns": ["0916-4987"], "publisher": "大東文化大学経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "025247929", "pool": 4306555799, "display_name": "研究論叢 (京都外国語大学国際言語平和研究所)", "alternate_titles": ["研究論叢"], "issns": ["2188-7659"], "publisher": "京都外国語大学国際言語平和研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000010335317", "pool": 4306558131, "display_name": "言語教育研究 (清泉女子大学言語教育研究所)", "alternate_titles": ["Studies in language education", "Estudios sobre enseñanza de lenguas", "言語教育研究"], "issns": [], "publisher": "清泉女子大学言語教育研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000004133066", "pool": 4306543208, "display_name": "人間環境学研究 (人間環境学研究会)", "alternate_titles": ["Journal of human environmental studies", "人間環境学研究"], "issns": ["1348-5253"], "publisher": "人間環境学研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000007860096", "pool": 4306546296, "display_name": "地域研究 (沖縄大学地域研究所)", "alternate_titles": ["Regional studies", "地域研究"], "issns": ["1881-2082"], "publisher": "沖縄大学地域研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000412216", "pool": 4306558133, "display_name": "言語と文化 : 大阪府立大学総合科学部言語センター論文集", "alternate_titles": ["Language and culture", "Sprache und Kultur", "Langue et culture", "語言与文化", "언어와 문화", "Язык и культура : Language Center journal, Osaka Prefecture University"], "issns": ["1347-8966"], "publisher": "大阪府立大学", "country_code": "JP"}
+{"action": "mint", "bib": "000004172212", "pool": 4306555892, "display_name": "社会システム研究 (北九州市立大学大学院社会システム研究科)", "alternate_titles": ["社会システム研究"], "issns": ["1881-4069"], "publisher": "北九州市立大学大学院社会システム研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000008528215", "pool": 4306556634, "display_name": "紀要 (埼玉県立川の博物館)", "alternate_titles": ["Bulletins and reports", "紀要"], "issns": ["2433-3794"], "publisher": "埼玉県立川の博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000008446584", "pool": 4306555757, "display_name": "研究報告 (東京都立産業技術研究センター)", "alternate_titles": ["Bulletin of Tokyo Metropolitan Industrial Technology Research Institute", "研究報告"], "issns": ["1881-8676"], "publisher": "東京都立産業技術研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000107873", "pool": 4306555757, "display_name": "研究報告 (滋賀県工業技術総合センター信楽窯業技術試験場)", "alternate_titles": ["Reports of the Industrial Research Center of Shiga Prefecture", "研究報告"], "issns": [], "publisher": "滋賀県工業技術総合センター信楽窯業技術試験場", "country_code": "JP"}
+{"action": "mint", "bib": "000000078477", "pool": 4306555775, "display_name": "研究年報 (産業地質科学研究所)", "alternate_titles": ["研究年報"], "issns": ["1343-7704"], "publisher": "産業地質科学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000070711", "pool": 4306549551, "display_name": "教師教育研究 (全国私立大学教職課程協会編集委員会)", "alternate_titles": ["Studia de doctorum institutione", "International journal of teacher education", "教師教育研究"], "issns": ["0915-3357"], "publisher": "全国私立大学教職課程協会編集委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000068623", "pool": 4306555906, "display_name": "社会科学研究 : 釧路公立大学紀要", "alternate_titles": [], "issns": ["0915-2970"], "publisher": "釧路公立大学", "country_code": "JP"}
+{"action": "mint", "bib": "000007686261", "pool": 4306555775, "display_name": "研究年報 (白梅学園大学白梅学園短期大学教育・福祉研究センター)", "alternate_titles": ["Annual report of the Shiraume Gakuen College Center for Education and Welfare Studies", "研究年報"], "issns": ["1880-1374"], "publisher": "白梅学園大学白梅学園短期大学教育・福祉研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000404789", "pool": 4306556739, "display_name": "経済研究 (九州産業大学大学院経済学研究科)", "alternate_titles": ["経済研究"], "issns": ["1347-0361"], "publisher": "九州産業大学大学院経済学研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000000163965", "pool": 4306556695, "display_name": "経営論集 (大東文化大学経営学会)", "alternate_titles": ["経営論集"], "issns": ["1346-2059"], "publisher": "大東文化大学経営学会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000006336", "pool": 4306556782}
+{"action": "mint", "bib": "000000045249", "pool": 4306559173, "display_name": "野草 (野外植物研究会)", "alternate_titles": ["野草"], "issns": ["0912-2451"], "publisher": "野外植物研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000091977", "pool": 4306555792, "display_name": "研究紀要 (富山県立山博物館)", "alternate_titles": ["Bulletin", "研究紀要"], "issns": ["1343-9642"], "publisher": "富山県立山博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000000104305", "pool": 4306493849, "display_name": "かけはし (国際人財協力機構)", "alternate_titles": ["JITCO journal", "かけはし"], "issns": [], "publisher": "国際人財協力機構", "country_code": "JP"}
+{"action": "mint", "bib": "000004293426", "pool": 4306555809, "display_name": "研究集録 (長崎県高等学校教育研究会地歴・公民部会)", "alternate_titles": ["研究集録"], "issns": [], "publisher": "長崎県高等学校教育研究会地歴・公民部会", "country_code": "JP"}
+{"action": "mint", "bib": "000000098264", "pool": 4306556805, "display_name": "総合政策研究 (中央大学総合政策学部)", "alternate_titles": ["Japanese journal of policy and culture", "総合政策研究"], "issns": ["1341-7827"], "publisher": "中央大学総合政策学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000104318", "pool": 4306558132, "display_name": "言語文化 (同志社大学言語文化学会)", "alternate_titles": ["Doshisha studies in language and culture", "言語文化"], "issns": ["1344-1418"], "publisher": "同志社大学言語文化学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000161977", "pool": 4306555792, "display_name": "研究紀要 (志學館大学文学部)", "alternate_titles": ["研究紀要"], "issns": ["1346-0234"], "publisher": "志學館大学文学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000008463457", "pool": 4306555396}
+{"action": "mint", "bib": "000000161843", "pool": 4306555809, "display_name": "研究集録 (秘書サービス接遇教育学会)", "alternate_titles": ["研究集録"], "issns": ["1345-9465"], "publisher": "秘書サービス接遇教育学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000071587", "pool": 4306558282, "display_name": "論集 (津田塾大学大学院英文学会)", "alternate_titles": ["Tsuda inquiry", "論集"], "issns": ["0915-6798"], "publisher": "津田塾大学大学院英文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000006333", "pool": 4306556782, "display_name": "經濟學研究 (北海道大学大学院経済学研究院)", "alternate_titles": ["Economic Studies", "經濟學研究"], "issns": ["0451-6265"], "publisher": "北海道大学大学院経済学研究院", "country_code": "JP"}
+{"action": "mint", "bib": "000000052004", "pool": 4306555792, "display_name": "研究紀要 (日本大学通信教育部通信教育研究所)", "alternate_titles": ["Journal of Distance Learning Division, Nihon University", "研究紀要"], "issns": ["0914-0220"], "publisher": "日本大学通信教育部通信教育研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000054524", "pool": 4306555757, "display_name": "研究報告 (栃木県食品工業指導所)", "alternate_titles": ["研究報告"], "issns": ["0914-062X"], "publisher": "栃木県食品工業指導所", "country_code": "JP"}
+{"action": "mint", "bib": "000004164388", "pool": 4306555809, "display_name": "研究集録 (神奈川県立総合教育センター)", "alternate_titles": ["研究集録"], "issns": ["1348-4109"], "publisher": "神奈川県立総合教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000107723", "pool": 4306555757, "display_name": "研究報告 (宮崎県工業技術センター)", "alternate_titles": ["Report of Miyazaki Prefectural Industrial Technology Center & Miyazaki Prefectural Food R&D Center", "研究報告"], "issns": ["1345-5974"], "publisher": "宮崎県工業技術センター", "country_code": "JP"}
+{"action": "mint", "bib": "000008545509", "pool": 4306555792, "display_name": "研究紀要 (高山自動車短期大学)", "alternate_titles": ["研究紀要"], "issns": ["1882-1596"], "publisher": "高山自動車短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000008021412", "pool": 4306555803, "display_name": "研究論集 (河合文化教育研究所)", "alternate_titles": ["研究論集"], "issns": [], "publisher": "河合文化教育研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000010066830", "pool": 4306555792, "display_name": "研究紀要 (福井県特別支援教育センター)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "福井県特別支援教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000073383", "pool": 4306555792, "display_name": "研究紀要 (福島工業高等専門学校)", "alternate_titles": ["Research reports, National Institute of Technology, Fukushima College", "研究紀要"], "issns": ["0916-6041"], "publisher": "福島工業高等専門学校", "country_code": "JP"}
+{"action": "mint", "bib": "000000010500", "pool": 4306555910, "display_name": "社会科学論集 (大阪府立大学社会科学研究会)", "alternate_titles": ["社会科学論集"], "issns": ["0288-1349"], "publisher": "大阪府立大学社会科学研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000007623919", "pool": 4306543186, "display_name": "人間学研究 (中部人間学会)", "alternate_titles": ["人間学研究"], "issns": ["1349-9289"], "publisher": "中部人間学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000039044", "pool": 4306555792, "display_name": "研究紀要 (昭和音楽大学)", "alternate_titles": ["研究紀要"], "issns": ["0913-8390"], "publisher": "昭和音楽大学", "country_code": "JP"}
+{"action": "mint", "bib": "000004210286", "pool": 4306554863, "display_name": "現代社会研究 (東洋大学現代社会総合研究所)", "alternate_titles": ["The journal of contemporary social sciences", "現代社会研究"], "issns": ["1348-740X"], "publisher": "東洋大学現代社会総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000036325", "pool": 4306558138, "display_name": "言語文化研究 (松山大学総合研究所)", "alternate_titles": ["言語文化研究"], "issns": ["0286-2093"], "publisher": "松山大学総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000092481", "pool": 4306555792, "display_name": "研究紀要 (東京成徳大学)", "alternate_titles": ["研究紀要"], "issns": ["1340-3702"], "publisher": "東京成徳大学", "country_code": "JP"}
+{"action": "mint", "bib": "000007477970", "pool": 4306543186, "display_name": "人間学研究 : 京都文教大学人間学研究所紀要", "alternate_titles": ["Human studies : bulletin of Institute for Cultural and Human Research, Kyoto Bunkyo University"], "issns": ["1884-3735"], "publisher": "京都文教大学人間学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000388996", "pool": 4306558133, "display_name": "言語と文化 : 東洋大学紀要", "alternate_titles": [], "issns": ["1346-1079"], "publisher": "東洋大学言語文化研究所設置準備委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000024857", "pool": 4306558229, "display_name": "語学研究 (拓殖大学言語文化研究所)", "alternate_titles": ["語学研究"], "issns": ["0286-6714"], "publisher": "拓殖大学言語文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000104973", "pool": 4306556685, "display_name": "経営研究 : 九州産業大学大学院経営学研究科論文集", "alternate_titles": [], "issns": ["1344-4522"], "publisher": "九州産業大学大学院経営学研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000000161352", "pool": 4306555792, "display_name": "研究紀要 (愛知県教育サービスセンター愛知県埋蔵文化財センター)", "alternate_titles": ["研究紀要"], "issns": ["1346-2474"], "publisher": "愛知県教育サービスセンター愛知県埋蔵文化財センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000016951", "pool": 4306552573, "display_name": "東洋文化 (東京大学東洋文化研究所)", "alternate_titles": ["Oriental culture", "東洋文化"], "issns": ["0564-0202"], "publisher": "東京大学東洋文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000107912", "pool": 4306556634, "display_name": "紀要 (大阪府身体障害者更生相談所)", "alternate_titles": ["紀要"], "issns": ["0911-4890"], "publisher": "大阪府身体障害者更生相談所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000031713", "pool": 4306543369}
+{"action": "mint", "bib": "000000089777", "pool": 4306555799, "display_name": "研究論叢 : bulletin of Educational Research Association, Kobe University", "alternate_titles": [], "issns": ["0919-7664"], "publisher": "神戸大学教育学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000403840", "pool": 4306555792, "display_name": "研究紀要 (北海道中央児童相談所)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "北海道中央児童相談所", "country_code": "JP"}
+{"action": "mint", "bib": "000000006368", "pool": 4306556733, "display_name": "経済月報 (内閣府)", "alternate_titles": ["経済月報"], "issns": ["0912-8034"], "publisher": "内閣府", "country_code": "JP"}
+{"action": "mint", "bib": "000000027638", "pool": 4306549928, "display_name": "ドイツ文学研究 : 報告", "alternate_titles": [], "issns": ["0419-5817"], "publisher": "京都大学人間・環境学研究科ドイツ語部会", "country_code": "JP"}
+{"action": "mint", "bib": "000004128497", "pool": 4306546291, "display_name": "地域文化研究 (地域文化研究学会)", "alternate_titles": ["Studies in area culture", "地域文化研究"], "issns": ["1348-5199"], "publisher": "地域文化研究学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000090273", "pool": 4306558133, "display_name": "言語と文化 (東北大学言語文化部)", "alternate_titles": ["言語と文化"], "issns": ["0919-8385"], "publisher": "東北大学言語文化部", "country_code": "JP"}
+{"action": "mint", "bib": "000000163124", "pool": 4306555775, "display_name": "研究年報 (白梅学園短期大学教育・福祉研究センター)", "alternate_titles": ["研究年報"], "issns": ["1346-1885"], "publisher": "白梅学園短期大学教育・福祉研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000091639", "pool": 4306543222, "display_name": "人間科学研究 (神戸大学発達科学部人間科学研究センター)", "alternate_titles": ["人間科学研究"], "issns": ["1340-4474"], "publisher": "神戸大学発達科学部人間科学研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000010232256", "pool": 4306555792, "display_name": "研究紀要 (東京成徳大学人文学部)", "alternate_titles": ["研究紀要"], "issns": ["1340-3702"], "publisher": "東京成徳大学人文学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000063331", "pool": 4306555792, "display_name": "研究紀要 (石川県教育工学研究会)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "石川県教育工学研究会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000073877", "pool": 4306549606}
+{"action": "tie pool", "bib": "000000083715", "pool": 4306546303}
+{"action": "mint", "bib": "000009138015", "pool": 4306556805, "display_name": "総合政策研究 (総合政策研究会)", "alternate_titles": ["総合政策研究"], "issns": [], "publisher": "総合政策研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000014589", "pool": 4306546296, "display_name": "地域研究 (鹿児島経済大学地域経済研究所)", "alternate_titles": ["地域研究"], "issns": ["0385-4531"], "publisher": "鹿児島経済大学地域経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000010028204", "pool": 4306549604, "display_name": "教育学論集 (創価大学教育学部)", "alternate_titles": ["Bulletin of Soka educational studies", "教育学論集"], "issns": [], "publisher": "創価大学教育学部", "country_code": "JP"}
+{"action": "tie pool", "bib": "000007919375", "pool": 4306559057}
+{"action": "mint", "bib": "000000164094", "pool": 4306558260, "display_name": "調査月報 (財務省大臣官房)", "alternate_titles": ["調査月報"], "issns": [], "publisher": "財務省大臣官房", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000104804", "pool": 4306555704}
+{"action": "mint", "bib": "000000090222", "pool": 4306555792, "display_name": "研究紀要 (長野県国語国文学会事務局)", "alternate_titles": ["研究紀要"], "issns": ["1342-4777"], "publisher": "長野県国語国文学会事務局", "country_code": "JP"}
+{"action": "mint", "bib": "000007670834", "pool": 4363607293, "display_name": "Rim : journal of the Asia-Pacific Women's Studies Association", "alternate_titles": [], "issns": [], "publisher": "城西大学ジェンダー・女性学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000050694", "pool": 4306546291, "display_name": "地域文化研究 : 地域文化研究所紀要", "alternate_titles": ["Study of regional culture : journal of the Institute of Regional Culture"], "issns": ["0913-9141"], "publisher": "梅光学院大学地域文化研究所", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000082377", "pool": 4306551547}
+{"action": "mint", "bib": "000000065427", "pool": 4306546143, "display_name": "国際関係学研究 (東京国際大学)", "alternate_titles": ["The study of international relations", "国際関係学研究"], "issns": ["0914-3785"], "publisher": "東京国際大学", "country_code": "JP"}
+{"action": "mint", "bib": "000010180133", "pool": 4306556739, "display_name": "経済研究 (青山学院大学経済研究所)", "alternate_titles": ["経済研究"], "issns": [], "publisher": "青山学院大学経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000037073", "pool": 4306549848, "display_name": "文化學年報", "alternate_titles": [], "issns": ["0286-8105"], "publisher": "神戸大学大学院文化学研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000000108651", "pool": 4306556751, "display_name": "経済経営論集 (名古屋学院大学大学院院生協議会)", "alternate_titles": ["Review of economics & business administration", "経済経営論集"], "issns": ["1345-4064"], "publisher": "名古屋学院大学大学院院生協議会", "country_code": "JP"}
+{"action": "mint", "bib": "000000103180", "pool": 4306556634, "display_name": "紀要 (秋田桂城短期大学)", "alternate_titles": ["紀要"], "issns": ["1343-8514"], "publisher": "秋田桂城短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000007543123", "pool": 4306545696, "display_name": "商経論叢 (九州産業大学商学会)", "alternate_titles": ["Review of commerce and business", "商経論叢"], "issns": ["0286-7842", "1349-7375"], "publisher": "九州産業大学商学会", "country_code": "JP"}
+{"action": "mint", "bib": "000008126720", "pool": 4306555757, "display_name": "研究報告 (奈良県大学人権教育研究協議会)", "alternate_titles": ["研究報告"], "issns": [], "publisher": "奈良県大学人権教育研究協議会", "country_code": "JP"}
+{"action": "mint", "bib": "000000163421", "pool": 4306555775, "display_name": "研究年報 (名古屋学院大学総合研究所)", "alternate_titles": ["Annual report University Research Institute", "研究年報"], "issns": ["1346-101X"], "publisher": "名古屋学院大学総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000038904", "pool": 4306552573, "display_name": "東洋文化 (足利工業大学東洋文化研究会)", "alternate_titles": ["東洋文化"], "issns": ["0288-6359"], "publisher": "足利工業大学東洋文化研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000065163", "pool": 4306556634, "display_name": "紀要 : 桜美林英語英米文学研究", "alternate_titles": [], "issns": ["0386-8516"], "publisher": "桜美林大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000002054", "pool": 4363606187, "display_name": "英語英文学論叢 (九州大学大学院言語文化研究院英語科)", "alternate_titles": ["Studies in English language and literature", "英語英文学論叢"], "issns": ["0422-7891"], "publisher": "九州大学大学院言語文化研究院英語科", "country_code": "JP"}
+{"action": "mint", "bib": "000000106566", "pool": 4306553063, "display_name": "比較文化研究 (比較文化研究会)", "alternate_titles": ["Comparative studies in culture", "比較文化研究"], "issns": [], "publisher": "比較文化研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000008574198", "pool": 4306558141, "display_name": "言語文化論叢 (千葉大学言語教育センター)", "alternate_titles": ["Papers on languages and cultures", "言語文化論叢"], "issns": [], "publisher": "千葉大学言語教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000409507", "pool": 4306555792, "display_name": "研究紀要 (日本福祉図書文献学会)", "alternate_titles": ["研究紀要"], "issns": ["1347-197X"], "publisher": "日本福祉図書文献学会", "country_code": "JP"}
+{"action": "tie pool", "bib": "000000412481", "pool": 4306543208}
+{"action": "mint", "bib": "000000101843", "pool": 4306555775, "display_name": "研究年報 (就実女子大学教養課程)", "alternate_titles": ["研究年報"], "issns": ["1343-2095"], "publisher": "就実女子大学教養課程", "country_code": "JP"}
+{"action": "mint", "bib": "000000010496", "pool": 4306555910, "display_name": "社会科学論集 (名古屋経済大学社会科学研究会)", "alternate_titles": ["社会科学論集"], "issns": ["0287-0452"], "publisher": "名古屋経済大学社会科学研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000085583", "pool": 4306557660, "display_name": "英米文学 (神戸山手女子短期大学英語文化学科)", "alternate_titles": ["英米文学"], "issns": ["0918-9750"], "publisher": "神戸山手女子短期大学英語文化学科", "country_code": "JP"}
+{"action": "mint", "bib": "000000073489", "pool": 4306545928, "display_name": "国文学 (愛知大学国文学研究室)", "alternate_titles": ["国文学"], "issns": [], "publisher": "愛知大学国文学研究室", "country_code": "JP"}
+{"action": "mint", "bib": "000004153304", "pool": 4306555792, "display_name": "研究紀要 (奈良佐保短期大学)", "alternate_titles": ["Bulletin of studies", "研究紀要"], "issns": ["1348-5911"], "publisher": "奈良佐保短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000008050129", "pool": 4306543221, "display_name": "人間科学 : 大阪府立大学紀要", "alternate_titles": ["Human sciences : bulletin of Osaka Prefecture University"], "issns": ["1880-8387"], "publisher": "大阪府立大学人間社会学部人間科学科", "country_code": "JP"}
+{"action": "mint", "bib": "000000107045", "pool": 4306558138, "display_name": "言語文化研究 (宇部短期大学言語文化学会)", "alternate_titles": ["言語文化研究"], "issns": [], "publisher": "宇部短期大学言語文化学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000016953", "pool": 4306552573, "display_name": "東洋文化 : 東洋文化振興会々報", "alternate_titles": [], "issns": ["0289-2162"], "publisher": "東洋文化振興会", "country_code": "JP"}
+{"action": "mint", "bib": "000007520417", "pool": 4306558270, "display_name": "論叢 : 玉川大学経営学部紀要", "alternate_titles": [], "issns": [], "publisher": "玉川大学経営学部", "country_code": "JP"}
+{"action": "mint", "bib": "000004165060", "pool": 4306556634, "display_name": "紀要 (和歌山県立医科大学)", "alternate_titles": ["Bulletin of Wakayama Medical College (Liberal Arts and Sciences) : 和歌山県立医科大学教養部", "紀要"], "issns": ["1348-6691"], "publisher": "和歌山県立医科大学", "country_code": "JP"}
+{"action": "mint", "bib": "000007722447", "pool": 4306543678, "display_name": "健康科学 : 京都大学医学部保健学科紀要", "alternate_titles": ["Health science : annual reports of School of Health Sciences, Faculty of Medicine, Kyoto University"], "issns": ["1880-2826"], "publisher": "京都大学医学部保健学科", "country_code": "JP"}
+{"action": "mint", "bib": "000000044789", "pool": 4306549088, "display_name": "情報科学研究 (関西学院大学情報メディア教育センター)", "alternate_titles": ["情報科学研究"], "issns": ["0912-0939"], "publisher": "関西学院大学情報メディア教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000096812", "pool": 4306555792, "display_name": "研究紀要 (佐賀県立名護屋城博物館)", "alternate_titles": ["研究紀要"], "issns": ["1341-4992"], "publisher": "佐賀県立名護屋城博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000009356577", "pool": 4306558131, "display_name": "言語教育研究 (青山社)", "alternate_titles": ["言語教育研究"], "issns": [], "publisher": "青山社", "country_code": "JP"}
+{"action": "mint", "bib": "000000051297", "pool": 4306557660, "display_name": "英米文学 (京都光華女子大学英語英米文学会)", "alternate_titles": ["Studies in English & American literature", "英米文学"], "issns": ["0914-0158"], "publisher": "京都光華女子大学英語英米文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000162333", "pool": 4306555792, "display_name": "研究紀要 (姫路日ノ本短期大学)", "alternate_titles": ["研究紀要"], "issns": ["1346-0366"], "publisher": "姫路日ノ本短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000086788", "pool": 4306556634, "display_name": "紀要 (三重短期大学生活科学研究会)", "alternate_titles": ["Bulletin", "紀要"], "issns": ["0918-6948"], "publisher": "三重短期大学生活科学研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000103524", "pool": 4306558138, "display_name": "言語文化研究 (日本言語文化学会)", "alternate_titles": ["言語文化研究"], "issns": ["1343-3245"], "publisher": "日本言語文化学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000012343", "pool": 4306543126, "display_name": "人文科学論集 (関西大学出版部)", "alternate_titles": ["人文科学論集"], "issns": [], "publisher": "関西大学出版部", "country_code": "JP"}
+{"action": "mint", "bib": "000000412477", "pool": 4306556634, "display_name": "紀要 (日本橋学館大学)", "alternate_titles": ["紀要"], "issns": ["1348-0154"], "publisher": "日本橋学館大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000011227", "pool": 4306545696, "display_name": "商経論叢 (鹿児島県立短期大学)", "alternate_titles": ["商経論叢"], "issns": ["0288-1160"], "publisher": "鹿児島県立短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000083031", "pool": 4306555792, "display_name": "研究紀要 (東九州女子短期大学)", "alternate_titles": ["研究紀要"], "issns": ["0918-323X"], "publisher": "東九州女子短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "027716719", "pool": 4306555757, "display_name": "研究報告 (島根県技術士会事務局)", "alternate_titles": ["研究報告"], "issns": [], "publisher": "島根県技術士会事務局", "country_code": "JP"}
+{"action": "mint", "bib": "023527736", "pool": 4306555792, "display_name": "研究紀要 (芦屋学園短期大学)", "alternate_titles": ["研究紀要"], "issns": ["2187-056X"], "publisher": "芦屋学園短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000028641", "pool": 4306558282, "display_name": "論集 (三重大学人文学部哲学・思想学系)", "alternate_titles": ["論集"], "issns": ["0385-0706"], "publisher": "三重大学人文学部哲学・思想学系", "country_code": "JP"}
+{"action": "mint", "bib": "000000036617", "pool": 4306549088, "display_name": "情報科学研究 (専修大学情報科学研究所)", "alternate_titles": ["情報科学研究"], "issns": ["0286-6048"], "publisher": "専修大学情報科学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000044757", "pool": 4306555792, "display_name": "研究紀要 : 日本大学歯学部一般教育", "alternate_titles": [], "issns": ["0911-9175"], "publisher": "日本大学歯学部", "country_code": "JP"}
+{"action": "mint", "bib": "000010819110", "pool": 4306555792, "display_name": "研究紀要 (貞静学園短期大学)", "alternate_titles": ["研究紀要"], "issns": ["2185-1573"], "publisher": "貞静学園短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000003980983", "pool": 4306555792, "display_name": "研究紀要 (東九州短期大学)", "alternate_titles": ["Journal of Higashikyushu Junior College", "研究紀要"], "issns": ["1348-0995"], "publisher": "東九州短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000009215242", "pool": 4306555792, "display_name": "研究紀要 (犬山城白帝文庫)", "alternate_titles": ["研究紀要"], "issns": ["2434-9453"], "publisher": "犬山城白帝文庫", "country_code": "JP"}
+{"action": "mint", "bib": "000000102175", "pool": 4306555792, "display_name": "研究紀要 (広島大学教育学部・関係附属学校園共同研究体制)", "alternate_titles": ["研究紀要"], "issns": ["1343-3679"], "publisher": "広島大学教育学部・関係附属学校園共同研究体制", "country_code": "JP"}
+{"action": "mint", "bib": "000009177091", "pool": 4306555757, "display_name": "研究報告 (東京都立皮革技術センター)", "alternate_titles": ["Bulletin of Tokyo Metropolitan Leather Technology Center", "研究報告"], "issns": [], "publisher": "東京都立皮革技術センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000025869", "pool": 4306556685, "display_name": "経営研究 (東洋大学経営学会)", "alternate_titles": ["経営研究"], "issns": [], "publisher": "東洋大学経営学会", "country_code": "JP"}
+{"action": "mint", "bib": "000007643901", "pool": 4306558270, "display_name": "論叢 (関東信越税理士会長野支部)", "alternate_titles": ["論叢"], "issns": [], "publisher": "関東信越税理士会長野支部", "country_code": "JP"}
+{"action": "mint", "bib": "000000034031", "pool": 4306555792, "display_name": "研究紀要 (芦屋カレッヂ学芸学会)", "alternate_titles": ["Ashiya College journal", "研究紀要"], "issns": ["0388-7111"], "publisher": "芦屋カレッヂ学芸学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000063252", "pool": 4306555792, "display_name": "研究紀要 (関西国際大学短期大学部)", "alternate_titles": ["研究紀要"], "issns": ["0918-225X"], "publisher": "関西国際大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000050164", "pool": 4363606187, "display_name": "英語英文学", "alternate_titles": ["Studies in English language and literature"], "issns": ["0913-4522"], "publisher": "文教大学英語英文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000101306", "pool": 4306558141, "display_name": "言語文化論叢 (金沢大学国際基幹教育院外国語教育系)", "alternate_titles": ["Studies of language and culture", "言語文化論叢"], "issns": ["1342-7172"], "publisher": "金沢大学国際基幹教育院外国語教育系", "country_code": "JP"}
+{"action": "mint", "bib": "000000033493", "pool": 4306555775, "display_name": "神奈川大学法学研究所研究年報", "alternate_titles": [], "issns": ["0388-9025"], "publisher": "神奈川大学法学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000101484", "pool": 4306555792, "display_name": "研究紀要 (帝京学園短期大学)", "alternate_titles": ["Bulletin of Teikyo Gakuen Junior College", "研究紀要"], "issns": [], "publisher": "帝京学園短期大学", "country_code": "JP"}
+{"action": "tie pool", "bib": "000007377780", "pool": 4306546669}
+{"action": "mint", "bib": "000000071528", "pool": 4306555792, "display_name": "研究紀要 (愛知教育大学家政教育講座)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "愛知教育大学家政教育講座", "country_code": "JP"}
+{"action": "mint", "bib": "000000108159", "pool": 4306558270, "display_name": "論叢 (秋田経済法科大学短期大学部)", "alternate_titles": ["論叢"], "issns": ["1345-742X"], "publisher": "秋田経済法科大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000024388", "pool": 4306553030, "display_name": "歴史研究 (大阪府立大学)", "alternate_titles": ["歴史研究"], "issns": ["0386-8915"], "publisher": "大阪府立大学", "country_code": "JP"}
+{"action": "mint", "bib": "000010028278", "pool": 4306555910, "display_name": "社会科学論集 (LEC東京リーガルマインド大学LEC社会科学学会)", "alternate_titles": ["社会科学論集"], "issns": ["1883-7433"], "publisher": "LEC東京リーガルマインド大学LEC社会科学学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000080258", "pool": 4306555792, "display_name": "研究紀要 (岡崎女子短期大学)", "alternate_titles": ["Bulletin of Okazaki Women's Junior College", "研究紀要"], "issns": ["0916-8400"], "publisher": "岡崎女子短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000028329", "pool": 4306556695, "display_name": "経営論集 (東洋大学経営学部)", "alternate_titles": ["経営論集"], "issns": ["0286-6439"], "publisher": "東洋大学経営学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000066048", "pool": 4306556634, "display_name": "紀要 (岡山短期大学)", "alternate_titles": ["紀要"], "issns": ["0916-0590"], "publisher": "岡山短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000040785", "pool": 4306543369, "display_name": "会計学研究 (日本大学商学部会計学研究所)", "alternate_titles": ["The study of accounting", "会計学研究"], "issns": ["0910-0555"], "publisher": "日本大学商学部会計学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000008007459", "pool": 4306546669, "display_name": "大学教育 (九州大学大学教育研究センター)", "alternate_titles": ["Kyushu journal of higher education", "大学教育"], "issns": ["1880-7372"], "publisher": "九州大学大学教育研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000409426", "pool": 4306555775, "display_name": "研究年報 (杏林大学付属国際交流研究所)", "alternate_titles": ["研究年報"], "issns": ["1347-1880"], "publisher": "杏林大学付属国際交流研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000103992", "pool": 4306555792, "display_name": "研究紀要 (愛媛県歴史文化博物館)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "愛媛県歴史文化博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000009494804", "pool": 4306556634, "display_name": "紀要 (国立重度知的障害者総合施設のぞみの園)", "alternate_titles": ["紀要"], "issns": [], "publisher": "国立重度知的障害者総合施設のぞみの園", "country_code": "JP"}
+{"action": "mint", "bib": "000007451027", "pool": 4306543222, "display_name": "人間科學研究 (北見工業大学)", "alternate_titles": ["Studies of human science", "人間科學研究"], "issns": ["1349-5526"], "publisher": "北見工業大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000098513", "pool": 4306558282, "display_name": "論集 (青山学院大学青山スタンダード科目・全学共通科目「論集」編集委員会)", "alternate_titles": ["論集"], "issns": ["1342-1719", "1342-1727"], "publisher": "青山学院大学青山スタンダード科目・全学共通科目「論集」編集委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000104796", "pool": 4306556739, "display_name": "経済研究 (東京国際大学)", "alternate_titles": ["Bulletin of political economy", "経済研究"], "issns": ["1344-4352"], "publisher": "東京国際大学", "country_code": "JP"}
+{"action": "mint", "bib": "000009087787", "pool": 4306555792, "display_name": "研究紀要 (和歌山県教育センター学びの丘)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "和歌山県教育センター学びの丘", "country_code": "JP"}
+{"action": "mint", "bib": "000000032993", "pool": 4306556733, "display_name": "経済月報 (紀陽銀行公務営業部)", "alternate_titles": ["経済月報"], "issns": ["1341-0067"], "publisher": "紀陽銀行公務営業部", "country_code": "JP"}
+{"action": "mint", "bib": "000000161616", "pool": 4306556634, "display_name": "紀要 (埼玉県立大学短期大学部)", "alternate_titles": ["紀要"], "issns": ["1345-5036"], "publisher": "埼玉県立大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000101349", "pool": 4306555792, "display_name": "研究紀要 (名古屋柳城短期大学)", "alternate_titles": ["Nagoya Ryujo Junior College annual report of studies", "研究紀要"], "issns": ["1342-7997"], "publisher": "名古屋柳城短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "023758057", "pool": 4306555809, "display_name": "研究集録 (埼玉県高等学校国語科教育研究会)", "alternate_titles": ["研究集録"], "issns": [], "publisher": "埼玉県高等学校国語科教育研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000077857", "pool": 4306556634, "display_name": "紀要 (聖心ウルスラ学園短期大学)", "alternate_titles": ["紀要"], "issns": ["0916-7552"], "publisher": "聖心ウルスラ学園短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000003533479", "pool": 4306558133, "display_name": "言語と文化 (甲南大学国際言語文化センター)", "alternate_titles": ["The journal of the Institute for Language and Culture", "言語と文化"], "issns": ["1347-6610"], "publisher": "甲南大学国際言語文化センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000014588", "pool": 4306546296, "display_name": "地域研究 (立正地理学会)", "alternate_titles": ["Regional studies", "地域研究"], "issns": ["0389-6641"], "publisher": "立正地理学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000101391", "pool": 4306556634, "display_name": "紀要 (成城大学短期大学部)", "alternate_titles": ["紀要"], "issns": ["1343-1595"], "publisher": "成城大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000004078867", "pool": 4306555792, "display_name": "研究紀要 (ひょうご部落解放・人権研究所)", "alternate_titles": ["Research bulletin : the bulletin of Hyogo Buraku Liberation and Human Rights Research Institute", "研究紀要"], "issns": ["1348-4028"], "publisher": "ひょうご部落解放・人権研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000038612", "pool": 4306549088, "display_name": "情報科学研究 (独協大学情報センター)", "alternate_titles": ["情報科学研究"], "issns": ["0288-3600"], "publisher": "独協大学情報センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000029985", "pool": 4306549648, "display_name": "教育方法学研究 (日本教育方法学会)", "alternate_titles": ["Research journal of educational methods : 日本教育方法学会紀要", "教育方法学研究"], "issns": ["0385-9746"], "publisher": "日本教育方法学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000002138", "pool": 4306557660, "display_name": "英米文学 (明治大学英米文学会)", "alternate_titles": ["英米文学"], "issns": [], "publisher": "明治大学英米文学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000021089", "pool": 4306549905, "display_name": "文学研究 (文学研究会)", "alternate_titles": ["文学研究"], "issns": [], "publisher": "文学研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000007653660", "pool": 4306558282, "display_name": "論集 (白鴎大学発達科学部)", "alternate_titles": ["論集"], "issns": ["1880-0289"], "publisher": "白鴎大学発達科学部", "country_code": "JP"}
+{"action": "mint", "bib": "000008412301", "pool": 4306556634, "display_name": "紀要 (名寄市立大学)", "alternate_titles": ["Bulletin of Nayoro City University", "紀要"], "issns": ["1881-7440"], "publisher": "名寄市立大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000076465", "pool": 4306555792, "display_name": "研究紀要 (青森県総合社会教育センター)", "alternate_titles": ["研究紀要"], "issns": ["0917-1509"], "publisher": "青森県総合社会教育センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000105874", "pool": 4306555892, "display_name": "社会システム研究 : 社会システム研究所紀要", "alternate_titles": [], "issns": [], "publisher": "社会システム研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000006370", "pool": 4306556733, "display_name": "経済月報 (三和銀行)", "alternate_titles": ["経済月報"], "issns": ["1343-5167"], "publisher": "三和銀行", "country_code": "JP"}
+{"action": "mint", "bib": "000000105336", "pool": 4306555792, "display_name": "研究紀要 (東京都公文書館)", "alternate_titles": ["研究紀要"], "issns": ["1344-7548"], "publisher": "東京都公文書館", "country_code": "JP"}
+{"action": "mint", "bib": "000000092342", "pool": 4306555775, "display_name": "研究年報 (富士大学地域経済文化研究所)", "alternate_titles": ["The annual report of the Research Institute for the Regional Economy and Culture", "研究年報"], "issns": ["2758-7592"], "publisher": "富士大学地域経済文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000084889", "pool": 4306555757, "display_name": "研究報告 (香川県食品試験場)", "alternate_titles": ["研究報告"], "issns": ["0918-5984"], "publisher": "香川県食品試験場", "country_code": "JP"}
+{"action": "mint", "bib": "000000063770", "pool": 4306555906, "display_name": "社会科学研究 (徳島大学総合科学部)", "alternate_titles": ["Social sciences research, Tokushima University", "社会科学研究"], "issns": ["0914-6377"], "publisher": "徳島大学総合科学部", "country_code": "JP"}
+{"action": "mint", "bib": "000007735978", "pool": 4306556634, "display_name": "紀要 (東北生活文化大学)", "alternate_titles": ["紀要"], "issns": ["1342-5838"], "publisher": "東北生活文化大学", "country_code": "JP"}
+{"action": "mint", "bib": "000004293847", "pool": 4306555792, "display_name": "研究紀要 (びわこ成蹊スポーツ大学図書館)", "alternate_titles": ["Bulletin of Biwako Seikei Sport College", "研究紀要"], "issns": ["1348-9399"], "publisher": "びわこ成蹊スポーツ大学図書館", "country_code": "JP"}
+{"action": "mint", "bib": "000000093369", "pool": 4306558256, "display_name": "調査季報 (住宅金融普及協会)", "alternate_titles": ["調査季報"], "issns": ["1340-7473"], "publisher": "住宅金融普及協会", "country_code": "JP"}
+{"action": "mint", "bib": "000000098275", "pool": 4306556634, "display_name": "紀要 : 椋鳩十・人と文学", "alternate_titles": [], "issns": [], "publisher": "椋鳩十文学記念館", "country_code": "JP"}
+{"action": "mint", "bib": "000008013158", "pool": 4306556634, "display_name": "紀要 (山口大学国際センター)", "alternate_titles": ["紀要"], "issns": [], "publisher": "山口大学国際センター", "country_code": "JP"}
+{"action": "mint", "bib": "028638708", "pool": 4306555792, "display_name": "研究紀要 (九州共立大学学術情報センター)", "alternate_titles": ["研究紀要"], "issns": ["2433-6203"], "publisher": "九州共立大学学術情報センター", "country_code": "JP"}
+{"action": "mint", "bib": "000009085447", "pool": 4306555792, "display_name": "研究紀要 (筑波大学附属視覚特別支援学校)", "alternate_titles": ["研究紀要"], "issns": ["1882-3866"], "publisher": "筑波大学附属視覚特別支援学校", "country_code": "JP"}
+{"action": "mint", "bib": "000000003223", "pool": 4306546556, "display_name": "外国文学研究 (駒沢大学文学部英米文学科)", "alternate_titles": ["Journal of foreign literature", "外国文学研究"], "issns": ["0435-0332"], "publisher": "駒沢大学文学部英米文学科", "country_code": "JP"}
+{"action": "mint", "bib": "000000074443", "pool": 4306546296, "display_name": "地域研究 (秋田経済法科大学経済学部経済研究所)", "alternate_titles": ["地域研究"], "issns": ["0915-7689"], "publisher": "秋田経済法科大学経済学部経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000004245876", "pool": 4306555792, "display_name": "研究紀要 (奈良芸術短期大学)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "奈良芸術短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000004059024", "pool": 4306558270, "display_name": "論叢 : 玉川大学教育学部紀要", "alternate_titles": [], "issns": ["1348-3331"], "publisher": "玉川大学教育学部", "country_code": "JP"}
+{"action": "mint", "bib": "000008138471", "pool": 4306558270, "display_name": "論叢 (秋田栄養短期大学)", "alternate_titles": ["論叢"], "issns": [], "publisher": "秋田栄養短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000022083", "pool": 4306555792, "display_name": "研究紀要 (北海道立教育研究所)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "北海道立教育研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000008813", "pool": 4306558282, "display_name": "駒澤大學外国語部論集", "alternate_titles": [], "issns": ["0389-9837"], "publisher": "駒澤大學外国語部", "country_code": "JP"}
+{"action": "mint", "bib": "000000029514", "pool": 4306549606, "display_name": "教育学部論集 (創価大学教育学部)", "alternate_titles": ["教育学部論集"], "issns": ["0385-5031"], "publisher": "創価大学教育学部", "country_code": "JP"}
+{"action": "mint", "bib": "000011109426", "pool": 4306558131, "display_name": "言語教育研究 (桜美林大学大学院言語教育研究科)", "alternate_titles": ["Language education", "言語教育研究"], "issns": ["2185-9744"], "publisher": "桜美林大学大学院言語教育研究科", "country_code": "JP"}
+{"action": "mint", "bib": "000008258368", "pool": 4306556634, "display_name": "紀要 (崇徳医療福祉学園長岡看護福祉専門学校紀要委員会事務局)", "alternate_titles": ["紀要"], "issns": ["1881-5588"], "publisher": "崇徳医療福祉学園長岡看護福祉専門学校紀要委員会事務局", "country_code": "JP"}
+{"action": "mint", "bib": "000000069663", "pool": 4306555757, "display_name": "研究報告 (奈良県大学同和教育研究協議会)", "alternate_titles": ["研究報告"], "issns": [], "publisher": "奈良県大学同和教育研究協議会", "country_code": "JP"}
+{"action": "mint", "bib": "000000098886", "pool": 4306555757, "display_name": "研究報告 (神奈川県産業技術総合研究所)", "alternate_titles": ["研究報告"], "issns": ["1341-6529"], "publisher": "神奈川県産業技術総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000095478", "pool": 4306556634, "display_name": "紀要 (名古屋明徳短期大学)", "alternate_titles": ["紀要"], "issns": [], "publisher": "名古屋明徳短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000102492", "pool": 4306555779, "display_name": "研究所報 (秋田桂城短期大学地域総合研究所)", "alternate_titles": ["研究所報"], "issns": ["1344-431X"], "publisher": "秋田桂城短期大学地域総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000008206489", "pool": 4306555792, "display_name": "研究紀要 (愛知県教育・スポーツ振興財団愛知県埋蔵文化財センター)", "alternate_titles": ["研究紀要"], "issns": ["1346-2474"], "publisher": "愛知県教育・スポーツ振興財団愛知県埋蔵文化財センター", "country_code": "JP"}
+{"action": "mint", "bib": "000007431939", "pool": 4306555792, "display_name": "研究紀要 (福島学院短期大学)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "福島学院短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000108255", "pool": 4306555792, "display_name": "研究紀要 (中部学院大学総合研究センター)", "alternate_titles": ["研究紀要"], "issns": ["1345-5532"], "publisher": "中部学院大学総合研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000086237", "pool": 4306549088, "display_name": "情報科学研究 (亜細亜大学情報科学研究所)", "alternate_titles": ["情報科学研究"], "issns": ["0919-2484"], "publisher": "亜細亜大学情報科学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000015585", "pool": 4306545611, "display_name": "哲学年誌 (大正大学哲学会)", "alternate_titles": ["Annual of philosophy", "哲学年誌"], "issns": ["0288-9595"], "publisher": "大正大学哲学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000104863", "pool": 4306558138, "display_name": "言語文化研究 (愛媛大学農学部言語文化研究会)", "alternate_titles": ["言語文化研究"], "issns": ["1344-4026"], "publisher": "愛媛大学農学部言語文化研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000098890", "pool": 4306558141, "display_name": "言語文化論叢 (千葉大学外国語センター)", "alternate_titles": ["言語文化論叢"], "issns": [], "publisher": "千葉大学外国語センター", "country_code": "JP"}
+{"action": "mint", "bib": "023577094", "pool": 4306555792, "display_name": "研究紀要 (大阪成蹊大学マネジメント学部)", "alternate_titles": ["研究紀要"], "issns": ["2187-3844"], "publisher": "大阪成蹊大学マネジメント学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000079720", "pool": 4306543222, "display_name": "人間科学研究 (名城大学教職センター)", "alternate_titles": ["人間科学研究"], "issns": ["0917-236X"], "publisher": "名城大学教職センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000095697", "pool": 4306555012, "display_name": "環境社会学研究 (千葉大学教育学部社会学研究室)", "alternate_titles": ["環境社会学研究"], "issns": ["1341-4143"], "publisher": "千葉大学教育学部社会学研究室", "country_code": "JP"}
+{"action": "mint", "bib": "000000105122", "pool": 4306555757, "display_name": "研究報告 (東京都立産業技術研究所)", "alternate_titles": ["研究報告"], "issns": ["1344-4867"], "publisher": "東京都立産業技術研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000101371", "pool": 4306556634, "display_name": "紀要 (アレン国際短期大学)", "alternate_titles": ["紀要"], "issns": ["1342-9442"], "publisher": "アレン国際短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000010214771", "pool": 4306555792, "display_name": "研究紀要 (東京成徳大学人文学部・応用心理学部)", "alternate_titles": ["Tokyo Seitoku University bulletin : Faculty of Humanities and Faculty of Applied Psychology", "研究紀要"], "issns": ["1884-0582"], "publisher": "東京成徳大学人文学部・応用心理学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000100307", "pool": 4306555775, "display_name": "研究年報 (青森大学付属総合研究所)", "alternate_titles": ["研究年報"], "issns": [], "publisher": "青森大学付属総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000009426369", "pool": 4306556634, "display_name": "紀要 (札幌大谷大学)", "alternate_titles": ["紀要"], "issns": ["1883-2105"], "publisher": "札幌大谷大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000042695", "pool": 4306555906, "display_name": "社会科学研究 (山梨学院大学社会科学研究所)", "alternate_titles": ["The Journal of social science", "社会科学研究"], "issns": ["0911-2065"], "publisher": "山梨学院大学社会科学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000409514", "pool": 4306555792, "display_name": "研究紀要 (愛知新城大谷短期大学)", "alternate_titles": ["研究紀要"], "issns": ["1347-1988"], "publisher": "愛知新城大谷短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000008326744", "pool": 4306555792, "display_name": "研究紀要 (長崎歴史文化博物館)", "alternate_titles": ["研究紀要"], "issns": ["1881-5359"], "publisher": "長崎歴史文化博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000007836176", "pool": 4306555803, "display_name": "研究論集 (沖縄女性研究者の会)", "alternate_titles": ["Journal of Okinawa Professional Women's Association", "研究論集"], "issns": [], "publisher": "沖縄女性研究者の会", "country_code": "JP"}
+{"action": "mint", "bib": "000008394850", "pool": 4306555757, "display_name": "研究報告 (神奈川県産業技術センター)", "alternate_titles": ["Reports of Kanagawa Industrial Technology Center", "研究報告"], "issns": ["1882-0026"], "publisher": "神奈川県産業技術センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000101660", "pool": 4306555757, "display_name": "研究報告 (千葉県立関宿城博物館)", "alternate_titles": ["研究報告"], "issns": ["1344-9435"], "publisher": "千葉県立関宿城博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000000076330", "pool": 4306558270, "display_name": "論叢 : 玉川大学文学部紀要 (社会科学編)", "alternate_titles": [], "issns": [], "publisher": "玉川大学文学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000161738", "pool": 4306546290, "display_name": "地域政策研究 (日本政策投資銀行設備投資研究所地域政策研究センター)", "alternate_titles": ["地域政策研究"], "issns": ["1345-4765"], "publisher": "日本政策投資銀行設備投資研究所地域政策研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "023824249", "pool": 4306555792, "display_name": "研究紀要 (とちぎ未来づくり財団埋蔵文化財センター)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "とちぎ未来づくり財団埋蔵文化財センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000010501", "pool": 4306555910, "display_name": "社会科学論集 : 東京教育大学文学部紀要", "alternate_titles": [], "issns": ["0559-7048"], "publisher": "東京教育大学文学部", "country_code": "JP"}
+{"action": "mint", "bib": "000004138433", "pool": 4306556634, "display_name": "紀要 (桜美林大学短期大学部)", "alternate_titles": ["紀要"], "issns": [], "publisher": "桜美林大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000023776", "pool": 4306558256, "display_name": "調査季報 : 横浜の政策力", "alternate_titles": [], "issns": ["0387-8899"], "publisher": "横浜市政策局", "country_code": "JP"}
+{"action": "mint", "bib": "000000017567", "pool": 4306555792, "display_name": "長崎県立短期大学長崎女子部・長崎県立保育短期大学校研究紀要", "alternate_titles": [], "issns": [], "publisher": "長崎県立短期大学長崎女子部", "country_code": "JP"}
+{"action": "mint", "bib": "000009407149", "pool": 4306555792, "display_name": "研究紀要 (京都ノートルダム女子大学心理学部)", "alternate_titles": ["Bulletin of Department of Psychology, Kyoto Notre Dame University : プシュケー", "研究紀要"], "issns": ["1883-194X"], "publisher": "京都ノートルダム女子大学心理学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000050351", "pool": 4306555757, "display_name": "研究報告 (長野県工業試験場)", "alternate_titles": ["研究報告"], "issns": ["0913-672X"], "publisher": "長野県工業試験場", "country_code": "JP"}
+{"action": "mint", "bib": "000000014612", "pool": 4306555792, "display_name": "地学研究", "alternate_titles": ["Journal of geoscience"], "issns": ["0366-5933"], "publisher": "日本地学研究会", "country_code": "JP"}
+{"action": "mint", "bib": "024108116", "pool": 4306555775, "display_name": "名古屋学院大学論集. 医学・健康科学・スポーツ科学篇", "alternate_titles": ["Journal of Nagoya Gakuin University. Medical, health, and sports sciences"], "issns": ["2187-5162"], "publisher": "名古屋学院大学総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000072853", "pool": 2765046837, "display_name": "橘史学", "alternate_titles": [], "issns": ["0916-331X"], "publisher": "京都橘大学歴史文化学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000070293", "pool": 4306555792, "display_name": "研究紀要 (日本政治文化研究所)", "alternate_titles": ["研究紀要"], "issns": ["1343-6201"], "publisher": "日本政治文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000101614", "pool": 4306546291, "display_name": "地域文化研究 (東京外国語大学大学院地域文化研究会)", "alternate_titles": ["地域文化研究"], "issns": ["1342-9736"], "publisher": "東京外国語大学大学院地域文化研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000161478", "pool": 4306555792, "display_name": "研究紀要 (愛知学院大学短期大学部)", "alternate_titles": ["研究紀要"], "issns": ["1345-5753"], "publisher": "愛知学院大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000095950", "pool": 4306555792, "display_name": "研究紀要 (つくば国際大学)", "alternate_titles": ["Bulletin of Tsukuba International University", "研究紀要"], "issns": ["1341-2078"], "publisher": "つくば国際大学", "country_code": "JP"}
+{"action": "mint", "bib": "000008133388", "pool": 4306555792, "display_name": "研究紀要 Bulletin of Showa Academia Musicae", "alternate_titles": [], "issns": ["1881-0810"], "publisher": "昭和音楽大学大学院", "country_code": "JP"}
+{"action": "mint", "bib": "000009255426", "pool": 4306556634, "display_name": "紀要 : Memoirs of Toukai Polytechnic College", "alternate_titles": [], "issns": ["1882-7853"], "publisher": "東海職業能力開発大学校", "country_code": "JP"}
+{"action": "mint", "bib": "000000393412", "pool": 4306555803, "display_name": "研究論集 (文化服装学院教務部)", "alternate_titles": ["研究論集"], "issns": [], "publisher": "文化服装学院教務部", "country_code": "JP"}
+{"action": "mint", "bib": "000000095194", "pool": 4306555792, "display_name": "研究紀要 (愛知県美術館)", "alternate_titles": ["Bulletin of Aichi Prefectural Museum of Art", "研究紀要"], "issns": ["1344-9028"], "publisher": "愛知県美術館", "country_code": "JP"}
+{"action": "mint", "bib": "000009605068", "pool": 4306556634, "display_name": "紀要 (東京聖栄大学紀要編集委員会)", "alternate_titles": ["Memoirs of Tokyo Seiei College", "紀要"], "issns": ["1883-2911"], "publisher": "東京聖栄大学紀要編集委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000015574", "pool": 4306545605, "display_name": "哲学 (思索社)", "alternate_titles": ["哲学"], "issns": [], "publisher": "思索社", "country_code": "JP"}
+{"action": "mint", "bib": "000003533138", "pool": 4306556634, "display_name": "紀要 (弘前学院大学文学部)", "alternate_titles": ["The bulletin of Hirosaki Gakuin University", "紀要"], "issns": ["1347-9709"], "publisher": "弘前学院大学文学部", "country_code": "JP"}
+{"action": "mint", "bib": "026613851", "pool": 4306549859, "display_name": "アジア文化研究 (振学出版)", "alternate_titles": ["アジア文化研究"], "issns": ["2189-6798"], "publisher": "振学出版", "country_code": "JP"}
+{"action": "mint", "bib": "023466719", "pool": 4306555757, "display_name": "研究報告 (第一工業大学)", "alternate_titles": ["研究報告"], "issns": ["2187-0462"], "publisher": "第一工業大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000067142", "pool": 4306555775, "display_name": "研究年報 (日本大学短期大学部 (三島))", "alternate_titles": ["研究年報"], "issns": ["0916-0965"], "publisher": "日本大学短期大学部 (三島)", "country_code": "JP"}
+{"action": "mint", "bib": "000000052172", "pool": 4306549088, "display_name": "情報科学研究 (阪南大学情報処理研究センター)", "alternate_titles": ["情報科学研究"], "issns": ["0913-6622"], "publisher": "阪南大学情報処理研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000044911", "pool": 4306555792, "display_name": "研究紀要 (奈良佐保女学院短期大学)", "alternate_titles": ["研究紀要"], "issns": ["0912-5043"], "publisher": "奈良佐保女学院短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000040624", "pool": 4306555792, "display_name": "国際学院埼玉短期大学研究紀要 (国際学院埼玉短期大学)", "alternate_titles": ["Bulletin of Kokusaigakuin Saitama College", "国際学院埼玉短期大学研究紀要"], "issns": ["0289-0135", "0289-6850"], "publisher": "国際学院埼玉短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000003538070", "pool": 4306543198, "display_name": "人間文化研究 (田園調布学園大学短期大学部)", "alternate_titles": ["人間文化研究"], "issns": ["1347-7781"], "publisher": "田園調布学園大学短期大学部", "country_code": "JP"}
+{"action": "mint", "bib": "000000030136", "pool": 4306556634, "display_name": "紀要 (日本大学経済学部経済科学研究所)", "alternate_titles": ["Bulletin of Research Institute of Economic Science, College of Economics, Nihon University", "紀要"], "issns": ["0385-9983"], "publisher": "日本大学経済学部経済科学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000099820", "pool": 4306546349, "display_name": "地球環境 (国際環境研究協会)", "alternate_titles": ["地球環境"], "issns": ["1342-226X"], "publisher": "国際環境研究協会", "country_code": "JP"}
+{"action": "mint", "bib": "000008258127", "pool": 4306548330, "display_name": "年報 (名城大学教職センター)", "alternate_titles": ["年報"], "issns": ["1881-3860"], "publisher": "名城大学教職センター", "country_code": "JP"}
+{"action": "mint", "bib": "027819388", "pool": 4306555775, "display_name": "名古屋学院大学教職センター年報", "alternate_titles": ["The annual report of the Center of Teacher Training Course"], "issns": ["2432-6569"], "publisher": "名古屋学院大学教職センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000095633", "pool": 4306555792, "display_name": "研究紀要 (新潟県埋蔵文化財調査事業団)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "新潟県埋蔵文化財調査事業団", "country_code": "JP"}
+{"action": "mint", "bib": "000000393359", "pool": 4306555792, "display_name": "研究紀要 (兵庫県人権啓発協会)", "alternate_titles": ["Bulletin of the researches", "研究紀要"], "issns": [], "publisher": "兵庫県人権啓発協会", "country_code": "JP"}
+{"action": "mint", "bib": "000000090564", "pool": 4306556634, "display_name": "紀要 (滋賀県立安土城考古博物館)", "alternate_titles": ["紀要"], "issns": ["1343-7321"], "publisher": "滋賀県立安土城考古博物館", "country_code": "JP"}
+{"action": "mint", "bib": "000000107368", "pool": 4306555792, "display_name": "研究紀要 (富岡市立美術博物館・福沢一郎記念美術館)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "富岡市立美術博物館・福沢一郎記念美術館", "country_code": "JP"}
+{"action": "mint", "bib": "000000089388", "pool": 4306543198, "display_name": "人間文化研究 (広島大学総合科学部)", "alternate_titles": ["人間文化研究"], "issns": ["0918-7782"], "publisher": "広島大学総合科学部", "country_code": "JP"}
+{"action": "mint", "bib": "025380567", "pool": 4306555757, "display_name": "研究報告 (関東学院大学理工/建築・環境学会)", "alternate_titles": ["Journal of technological researches", "研究報告"], "issns": ["2188-6679"], "publisher": "関東学院大学理工/建築・環境学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000102219", "pool": 4306556634, "display_name": "紀要 (つくば国際短期大学)", "alternate_titles": ["紀要"], "issns": ["1343-3814"], "publisher": "つくば国際短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000008494927", "pool": 4306555757, "display_name": "研究報告 (沖縄県森林資源研究センター)", "alternate_titles": ["研究報告"], "issns": ["1882-1855"], "publisher": "沖縄県森林資源研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000072281", "pool": 4306555779, "display_name": "研究所報 (ベネッセコーポレーション)", "alternate_titles": ["研究所報"], "issns": [], "publisher": "ベネッセコーポレーション", "country_code": "JP"}
+{"action": "mint", "bib": "000000032937", "pool": 4306543222, "display_name": "人間科学研究 (文教大学)", "alternate_titles": ["人間科学研究"], "issns": ["0388-2152"], "publisher": "文教大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000042689", "pool": 4306555792, "display_name": "研究紀要 (埼玉純真女子短期大学)", "alternate_titles": ["研究紀要"], "issns": ["0911-3657"], "publisher": "埼玉純真女子短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000069078", "pool": 4306555792, "display_name": "数学教育学会研究紀要", "alternate_titles": [], "issns": ["0915-0927"], "publisher": "数学教育学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000031099", "pool": 4306555792, "display_name": "研究紀要 (高山短期大学)", "alternate_titles": ["研究紀要"], "issns": ["0386-6890"], "publisher": "高山短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000066593", "pool": 4306556739, "display_name": "経済研究所年報", "alternate_titles": [], "issns": ["0916-1023"], "publisher": "成城大学経済研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000051141", "pool": 4306555809, "display_name": "研究集録 (東京都立高等学校副校長会事務局)", "alternate_titles": ["研究集録"], "issns": [], "publisher": "東京都立高等学校副校長会事務局", "country_code": "JP"}
+{"action": "mint", "bib": "000000014592", "pool": 4306546303, "display_name": "地域社会研究 (東北出版)", "alternate_titles": ["地域社会研究"], "issns": ["0577-7550"], "publisher": "東北出版", "country_code": "JP"}
+{"action": "mint", "bib": "000003536416", "pool": 4306556634, "display_name": "紀要 (調布学園短期大学)", "alternate_titles": ["紀要"], "issns": [], "publisher": "調布学園短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000004237129", "pool": 4306546296, "display_name": "地域研究 : 長岡大学地域研究センター年報", "alternate_titles": [], "issns": ["1348-8015"], "publisher": "長岡大学地域研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000008246862", "pool": 4306555757, "display_name": "研究報告 (秋田県農林水産技術センター森林技術センター)", "alternate_titles": ["Bulletin of the Akita Prefecture Agriculture, Forestry and Fisheries Research Center Forest Technology Center", "研究報告"], "issns": ["1881-5502"], "publisher": "秋田県農林水産技術センター森林技術センター", "country_code": "JP"}
+{"action": "mint", "bib": "000008440064", "pool": 4306555792, "display_name": "研究紀要 (富山大学)", "alternate_titles": ["The journal of liberal arts and sciences", "研究紀要"], "issns": ["1882-045X"], "publisher": "富山大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000068564", "pool": 4306556634, "display_name": "紀要 (滋賀県文化財保護協会)", "alternate_titles": ["紀要"], "issns": ["2185-341X"], "publisher": "滋賀県文化財保護協会", "country_code": "JP"}
+{"action": "mint", "bib": "026498426", "pool": 4306555803, "display_name": "研究論集 (淑徳大学人文学部紀要委員会)", "alternate_titles": ["研究論集"], "issns": ["2189-5791"], "publisher": "淑徳大学人文学部紀要委員会", "country_code": "JP"}
+{"action": "mint", "bib": "000000103983", "pool": 4306555775, "display_name": "研究年報 (富山大学環日本海地域研究センター)", "alternate_titles": ["研究年報"], "issns": ["1344-2864"], "publisher": "富山大学環日本海地域研究センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000107241", "pool": 4306555757, "display_name": "研究報告 (山形県森林研究研修センター)", "alternate_titles": ["Bulletin of the Yamagata Prefectural Forest Research and Instruction Center", "研究報告"], "issns": ["1345-336X"], "publisher": "山形県森林研究研修センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000066010", "pool": 4306555803, "display_name": "研究論集 (日本橋女学館短期大学)", "alternate_titles": ["研究論集"], "issns": ["0914-7454"], "publisher": "日本橋女学館短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000062028", "pool": 4306558133, "display_name": "言語と文化 (文教大学大学院言語文化研究科付属言語文化研究所)", "alternate_titles": ["言語と文化"], "issns": ["0914-7977"], "publisher": "文教大学大学院言語文化研究科付属言語文化研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000009411324", "pool": 4306549613, "display_name": "教育実践研究 (金沢大学人間社会学域学校教育学類附属教育実践支援センター)", "alternate_titles": ["Studies in practical approaches to education", "教育実践研究"], "issns": ["1883-1427"], "publisher": "金沢大学人間社会学域学校教育学類附属教育実践支援センター", "country_code": "JP"}
+{"action": "mint", "bib": "000000100421", "pool": 4306556634, "display_name": "紀要 (のじぎく文化財保護研究財団)", "alternate_titles": ["紀要"], "issns": ["1342-1956"], "publisher": "のじぎく文化財保護研究財団", "country_code": "JP"}
+{"action": "mint", "bib": "000000085134", "pool": 4306559718, "display_name": "ディスプレイアンドイメージング", "alternate_titles": [], "issns": ["0918-5704"], "publisher": "サイエンス・コミュニケーションズ・インターナショナル", "country_code": "JP"}
+{"action": "mint", "bib": "000010203441", "pool": 4306549613, "display_name": "教育実践研究 (大阪教育大学教職教育研究開発センター)", "alternate_titles": ["Osaka forum for applied research in education", "教育実践研究"], "issns": ["2189-1206"], "publisher": "大阪教育大学教職教育研究開発センター", "country_code": "JP"}
+{"action": "mint", "bib": "029630008", "pool": 4306555792, "display_name": "研究紀要 (奈良県立教育研究所)", "alternate_titles": ["研究紀要"], "issns": ["2434-9518"], "publisher": "奈良県立教育研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000010971564", "pool": 4306555809, "display_name": "研究集録 (埼玉県書写教育研究会)", "alternate_titles": ["研究集録"], "issns": [], "publisher": "埼玉県書写教育研究会", "country_code": "JP"}
+{"action": "mint", "bib": "000000073214", "pool": 4306548330, "display_name": "日本消費経済学会年報", "alternate_titles": ["Annual report of the Japan Academy for Consumption Economy"], "issns": [], "publisher": "日本消費経済学会", "country_code": "JP"}
+{"action": "mint", "bib": "000000006374", "pool": 4306556733, "display_name": "経済月報 (東洋書館)", "alternate_titles": ["経済月報"], "issns": [], "publisher": "東洋書館", "country_code": "JP"}
+{"action": "mint", "bib": "000000018566", "pool": 4306555803, "display_name": "日本女子経済短期大学研究論集", "alternate_titles": [], "issns": ["0286-0333"], "publisher": "日本女子経済短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000102221", "pool": 4306556634, "display_name": "Visio : Research reports", "alternate_titles": ["紀要"], "issns": ["1343-2133"], "publisher": "九州ルーテル学院大学", "country_code": "JP"}
+{"action": "mint", "bib": "000007764560", "pool": 4306543195, "display_name": "人間文化 (大学共同利用機関法人人間文化研究機構)", "alternate_titles": ["人間文化"], "issns": ["1880-277X"], "publisher": "大学共同利用機関法人人間文化研究機構", "country_code": "JP"}
+{"action": "mint", "bib": "024267414", "pool": 4306555792, "display_name": "研究紀要 (聖徳大学)", "alternate_titles": ["Bulletin of Seitoku University, bulletin of Seitoku University Junior College", "研究紀要"], "issns": ["2187-6843"], "publisher": "聖徳大学", "country_code": "JP"}
+{"action": "mint", "bib": "025616368", "pool": 4306543198, "display_name": "人間文化研究 (桃山学院大学総合研究所)", "alternate_titles": ["Journal of humanities research, St. Andrew's University", "人間文化研究"], "issns": ["2188-9031"], "publisher": "桃山学院大学総合研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000069808", "pool": 4306548330, "display_name": "年報 (神奈川大学総合理学研究所)", "alternate_titles": ["年報"], "issns": ["0915-7972", "1342-0917", "1986-1991"], "publisher": "神奈川大学総合理学研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000000036277", "pool": 4306555775, "display_name": "研究年報 (青森大学付属産業研究所)", "alternate_titles": ["研究年報"], "issns": ["0286-3936"], "publisher": "青森大学付属産業研究所", "country_code": "JP"}
+{"action": "mint", "bib": "000007431933", "pool": 4306546296, "display_name": "地域研究 (京都大学地域研究統合情報センター)", "alternate_titles": ["JCAS review", "地域研究"], "issns": ["1349-5038"], "publisher": "京都大学地域研究統合情報センター", "country_code": "JP"}
+{"action": "mint", "bib": "028580683", "pool": 4306556634, "display_name": "紀要 (平成医療短期大学)", "alternate_titles": ["紀要"], "issns": ["2433-5762"], "publisher": "平成医療短期大学", "country_code": "JP"}
+{"action": "mint", "bib": "000000032214", "pool": 4306555792, "display_name": "研究紀要 (兵庫県立教育研修所)", "alternate_titles": ["研究紀要"], "issns": [], "publisher": "兵庫県立教育研修所", "country_code": "JP"}
