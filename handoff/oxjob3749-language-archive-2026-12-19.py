@@ -10,8 +10,10 @@ oxjob #3749 folds those onto one work per record around this first harvest.
 
 Mint: repository source 'The Language Archive (Max Planck Institute for Psycholinguistics)', institution I4210089003,
 homepage https://archive.mpi.nl/, country NL, is_oa FALSE (derived later); endpoint with a FIXED id (refuses if it
-exists or is in endpoint_deletion_audit), metadata_prefix cmd, no set, flags copied from the KAR template, checkpoint
-NULL (a first harvest).
+exists or is in endpoint_deletion_audit), metadata_prefix cmd, no set, flags copied from the KAR template except
+ready_to_run, which starts FALSE: the scheduled harvest leaves the endpoint alone until the fold's night B is written
+(the first harvest runs by hand, --endpoint-id, into the held folder); then ready_to_run = true. Checkpoint NULL (a
+first harvest).
 
 Run on desk from an openalex-sources checkout or worktree (lanes_registry login, rows only):
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-2026-12-19.py
@@ -93,11 +95,12 @@ try:
             c.execute(text("INSERT INTO oai_pmh_endpoint (id, pmh_url, pmh_set, metadata_prefix, ready_to_run, in_walden, "
                            "status, source_id, is_journal_host, green_scrape, most_recent_date_harvested, rand) "
                            "VALUES (:id, :u, :set, :mp, :rr, :iw, 'active', :sid, false, :gs, NULL, random())"),
-                      {"id": NEW_ENDPOINT, "u": URL, "set": SET, "mp": PREFIX, "rr": t["ready_to_run"],
+                      {"id": NEW_ENDPOINT, "u": URL, "set": SET, "mp": PREFIX, "rr": False,
                        "iw": t["in_walden"], "sid": sid, "gs": t["green_scrape"]})
-            back = c.execute(text("SELECT pmh_url, pmh_set, metadata_prefix, most_recent_date_harvested, status, source_id "
+            back = c.execute(text("SELECT pmh_url, pmh_set, metadata_prefix, most_recent_date_harvested, status, source_id, ready_to_run "
                                   "FROM oai_pmh_endpoint WHERE id = :id"), {"id": NEW_ENDPOINT}).mappings().one()
             assert (back["pmh_url"] == URL and back["pmh_set"] is None and back["metadata_prefix"] == PREFIX and back["most_recent_date_harvested"] is None
+                    and back["ready_to_run"] is False
                     and back["status"] == "active" and str(back["source_id"]) == str(sid)), dict(back)
             R["endpoints"].append({"endpoint_id": NEW_ENDPOINT, "pmh_url": URL, "pmh_set": SET, "source_id": sid,
                                    "checkpoint": None, "feed_records": FEED_RECORDS,
