@@ -1,0 +1,61 @@
+{
+ "job": 3746,
+ "ticket": "ZD 28927",
+ "source": "S2764455000",
+ "add_issn": "2224-6304",
+ "execute": true,
+ "run_at": "2026-12-19T23:35:53.687576+00:00",
+ "before": {
+  "display_name": "Israel journal of entomology",
+  "issn_l": "0075-1243",
+  "issns": [
+   "0075-1243"
+  ],
+  "updated_date": "2026-09-29 15:59:32.212526+00:00",
+  "source_issn": [
+   [
+    "0075-1243",
+    true
+   ]
+  ]
+ },
+ "result": "written",
+ "after": {
+  "display_name": "Israel journal of entomology",
+  "issn_l": "0075-1243",
+  "issns": [
+   "0075-1243",
+   "2224-6304"
+  ],
+  "updated_date": "2026-12-19 23:35:54.367145+00:00",
+  "source_issn": [
+   [
+    "0075-1243",
+    true
+   ],
+   [
+    "2224-6304",
+    false
+   ]
+  ]
+ },
+ "read_back": {
+  "display_name": "Israel journal of entomology",
+  "issn_l": "0075-1243",
+  "issns": [
+   "0075-1243",
+   "2224-6304"
+  ],
+  "updated_date": "2026-12-19 23:35:54.367145+00:00",
+  "source_issn": [
+   [
+    "0075-1243",
+    true
+   ],
+   [
+    "2224-6304",
+    false
+   ]
+  ]
+ }
+}
