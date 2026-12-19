@@ -1,17 +1,17 @@
 """oxjob #3749: let the scheduled harvest take The Language Archive's endpoint (ready_to_run true), once the fold is done.
 
 The endpoint registers paused (oxjob3749-language-archive-2026-12-19.py): its first harvest runs by hand into the held
-folder, and a harvest between the fold's two nights would add records the fold did not plan. This script refuses
-unless the fold's second night is written in production (merged_work_ids and the denylist hold its rows) and the
-harvester's Heroku release rewrites the archive's records and no longer holds the endpoint; then it sets ready_to_run
-= true on that one row.
+folder, and a harvest before the fold's second night is published and checked would add records the fold did not plan.
+This script refuses unless that night is verified as published (la_fold.py verify-b for the named night B run: the
+live endpoint's locations are exactly night A's ledger, the losers gone, the denied copies gone, production holding the
+run's rows, no fold write still in flight), and the harvester's Heroku release rewrites the archive's records with the
+approved rewrite and no longer holds the endpoint; then it sets ready_to_run = true on that one row.
 
 Run on desk from an openalex-sources checkout or worktree (lanes_registry login, rows only):
-    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py
-    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --execute
+    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP
+    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP --execute
 Revert: UPDATE oai_pmh_endpoint SET ready_to_run = false WHERE id = 'vhz35xysfiosw3jk2ihs';
 """
-import glob
 import json
 import os
 import re
@@ -32,35 +32,43 @@ class DryRun(Exception):
     pass
 
 
-# 1. night B written and checked, in production (a rehearsal's state file is no proof)
-states = sorted(glob.glob(os.path.join(FOLD, "nightb_*.state")))
-done = [p for p in states if any(line.split(" CT ", 1)[-1].startswith("checked ") for line in open(p))]
-out = subprocess.run(["dbsql", "--json", "-e", "-- oxjob 3749: is night B in production\n"
-                      "SELECT (SELECT COUNT(*) FROM openalex.works.merged_work_ids WHERE source LIKE 'oxjob3749_la_fold_%') AS merges, "
-                      "(SELECT COUNT(*) FROM openalex.works.location_denylist WHERE endpoint LIKE 'oxjob3749_la_fold_%' "
-                      "AND endpoint NOT LIKE '%_suppress') AS denials"], capture_output=True, text=True, check=True).stdout
-prod = json.loads(out.strip().splitlines()[-1])
-if not (done and int(prod["merges"]) and int(prod["denials"])):
-    sys.exit(f"refused: night B is not written in production (state files checked: {len(done)}; production rows {prod}); "
-             f"la_fold.py night-b --run <stamp> --write first")
-R["night_b"] = {"state": os.path.basename(done[-1]), **prod}
+# 1. night B verified as published, by la_fold.py verify-b (review v7: a named production run, read again now)
+APPROVED_REWRITE = "language-archive-dc-9"
+args = sys.argv[1:]
+bst = args[args.index("--night-b") + 1] if "--night-b" in args and args.index("--night-b") + 1 < len(args) else ""
+if not re.fullmatch(r"\d{8}_\d{4}", bst):
+    sys.exit("refused: name the night B run: --night-b STAMP (as night-b --write printed it)")
+LA_FOLD = os.path.expanduser("~/ox/oxjobs/working/language-archive-sessions-as-components/work/la_fold.py")
+v = subprocess.run([os.path.expanduser("~/.venvs/desk/bin/python3"), "-I", LA_FOLD, "verify-b", "--run", bst],
+                   capture_output=True, text=True)
+print(v.stdout[-2000:], v.stderr[-2000:])
+okf = os.path.join(FOLD, f"verify_b_{bst}.ok")
+if v.returncode or not os.path.exists(okf):
+    sys.exit(f"refused: la_fold.py verify-b --run {bst} did not pass")
+ok = json.load(open(okf))
+age = (datetime.now(timezone.utc) - datetime.fromisoformat(ok["at"])).total_seconds()
+if ok.get("target") != "prod" or any(int(x) for x in ok["checks"].values()) or age > 3600:
+    sys.exit(f"refused: {okf} is not a fresh, clean production check ({ok}, {age:.0f} s old)")
+R["night_b"] = ok
 
-# 2. the harvester's current release no longer holds the endpoint
-rel = json.loads(subprocess.run(["heroku", "releases", "-a", "openalex-ingest", "-n", "1", "--json"],
-                                capture_output=True, text=True, check=True).stdout)[0]
-m = re.match(r"Deploy ([0-9a-f]{7,40})", rel.get("description", ""))
-if not (m and rel.get("status") == "succeeded"):
-    sys.exit(f"refused: the current openalex-ingest release is not a deploy ({rel.get('description')})")
+# 2. the harvester's current deploy rewrites with the approved rewrite and no longer holds the endpoint
+rels = json.loads(subprocess.run(["heroku", "releases", "-a", "openalex-ingest", "-n", "20", "--json"],
+                                 capture_output=True, text=True, check=True).stdout)
+deploys = [r for r in rels if r.get("status") == "succeeded" and re.match(r"Deploy [0-9a-f]{7,40}", r.get("description", ""))]
+if not deploys:
+    sys.exit("refused: no succeeded deploy in the last 20 openalex-ingest releases")
+sha = re.match(r"Deploy ([0-9a-f]{7,40})", deploys[0]["description"]).group(1)
 ingest = os.path.expanduser("~/ox/openalex-ingest")
 subprocess.run(["git", "-C", ingest, "fetch", "-q", "origin", "main"], check=True)
-src = subprocess.run(["git", "-C", ingest, "show", f"{m.group(1)}:repositories.py"], capture_output=True, text=True,
+src = subprocess.run(["git", "-C", ingest, "show", f"{sha}:repositories.py"], capture_output=True, text=True,
                      check=True).stdout
+la = subprocess.run(["git", "-C", ingest, "show", f"{sha}:language_archive.py"], capture_output=True, text=True).stdout
 held = re.search(r"^HELD_ENDPOINTS = (.*)$", src, re.M)
-if "language_archive.normalise(record_elem)" not in src:
-    sys.exit(f"refused: release {m.group(1)} does not rewrite the archive's CMD records (ship the ingest first)")
+if "language_archive.normalise(record_elem)" not in src or f'VERSION = "{APPROVED_REWRITE}"' not in la:
+    sys.exit(f"refused: deploy {sha} does not rewrite the archive's CMD records with {APPROVED_REWRITE}")
 if not held or ENDPOINT in held.group(1):
-    sys.exit(f"refused: release {m.group(1)} still holds the endpoint ({held.group(0) if held else 'no HELD_ENDPOINTS'})")
-R["ingest_release"] = m.group(1)
+    sys.exit(f"refused: deploy {sha} still holds the endpoint ({held.group(0) if held else 'no HELD_ENDPOINTS'})")
+R["ingest_release"] = sha
 
 try:
     with engine.begin() as c:
