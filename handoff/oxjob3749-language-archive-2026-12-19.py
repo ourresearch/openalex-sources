@@ -19,8 +19,9 @@ Run on desk from an openalex-sources checkout or worktree (lanes_registry login,
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-2026-12-19.py
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-2026-12-19.py --execute
 Revert, before a harvest: DELETE FROM oai_pmh_endpoint WHERE id = 'vhz35xysfiosw3jk2ihs' AND source_id = <receipt
-minted>; DELETE FROM sources WHERE id = <receipt minted>. After a harvest: endpoint status 'inactive' + location_denylist
-by endpoint; the source then holds no works.
+minted>; DELETE FROM sources WHERE id = <receipt minted>. After a harvest: the fold's recovery order (oxjobs #3749
+work/LAUNCH.md: the endpoint paused again, then la_fold.py revert-b and revert-a), never a denylist on the endpoint's
+ids: the dead portals' copies of these records carry the same ids, and a denial on one removes both.
 """
 import json
 import os
