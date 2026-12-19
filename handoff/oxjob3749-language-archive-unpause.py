@@ -17,6 +17,9 @@ Run on desk from an openalex-sources checkout or worktree (lanes_registry login,
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP --execute
 Revert (and before any fold rollback): the same with --pause-again [--execute] (ready_to_run = false).
+Review v9: --execute writes FOLD/unpause_intent.json (synced to disk) before its transaction, so a run that dies between
+the commit and unpaused.json still leaves la_fold.py treating the endpoint as unpaused; --pause-again holds FOLD/LOCK;
+--status prints the endpoint's ready_to_run and changes nothing (la_fold.py reads it before a rollback after unpause).
 """
 import fcntl
 import json
@@ -39,9 +42,34 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-10"
+APPROVED_REWRITE = "language-archive-dc-11"
 args = sys.argv[1:]
+
+
+def durable(path, obj):
+    with open(path + ".tmp", "w") as f:
+        json.dump(obj, f, indent=1, default=str)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(path + ".tmp", path)
+    d = os.open(os.path.dirname(path), os.O_RDONLY)
+    os.fsync(d)
+    os.close(d)
+
+
+if "--status" in args:
+    with engine.connect() as c:
+        row = c.execute(text("SELECT ready_to_run FROM oai_pmh_endpoint WHERE id = :id"), {"id": ENDPOINT}).one_or_none()
+    print("STATUS " + json.dumps({"endpoint": ENDPOINT, "registered": row is not None,
+                                  "ready_to_run": None if row is None else bool(row[0])}))
+    sys.exit(0)
+
 if "--pause-again" in args:
+    lockf = open(os.path.join(FOLD, "LOCK"), "w")
+    try:
+        fcntl.flock(lockf, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        sys.exit("refused: a la_fold.py step is running (FOLD/LOCK)")
     with engine.begin() as c:
         n = c.execute(text("UPDATE oai_pmh_endpoint SET ready_to_run = false WHERE id = :id"), {"id": ENDPOINT}).rowcount
         row = c.execute(text("SELECT ready_to_run FROM oai_pmh_endpoint WHERE id = :id"), {"id": ENDPOINT}).one()
@@ -50,8 +78,9 @@ if "--pause-again" in args:
         if not EXECUTE:
             print("DRY RUN - rolled back (pause again)")
             sys.exit(0)
-    json.dump({**R, "paused_again": True}, open(os.path.join(FOLD, "repaused.json"), "w"), indent=1)
-    print(f"PAUSED {ENDPOINT} again; {FOLD}/repaused.json written (a harvest already running finishes its pass)")
+    durable(os.path.join(FOLD, "repaused.json"), {**R, "paused_again": True})
+    print(f"PAUSED {ENDPOINT} again; {FOLD}/repaused.json written (a harvest already running finishes its pass: "
+          f"la_fold.py's rollbacks wait until no file in the feed is newer than this pause)")
     sys.exit(0)
 
 # 1. night B verified as published, by la_fold.py verify-b (review v7: a named production run, read again now)
@@ -109,6 +138,8 @@ if not held or held.group(1).split("#")[0].strip() != "set()":
     sys.exit(f"refused: deploy {sha} still holds an endpoint ({held.group(0) if held else 'no HELD_ENDPOINTS'})")
 R["ingest_release"] = sha
 
+if EXECUTE:  # review v9: before the transaction, so no commit can go unrecorded
+    durable(os.path.join(FOLD, "unpause_intent.json"), R)
 try:
     with engine.begin() as c:
         row = c.execute(text("SELECT ready_to_run, in_walden, status, source_id FROM oai_pmh_endpoint WHERE id = :id"),
@@ -128,7 +159,7 @@ try:
         if not EXECUTE:
             raise DryRun()
     print("COMMITTED")
-    json.dump(R, open(os.path.join(FOLD, "unpaused.json"), "w"), indent=1, default=str)  # la_fold.py's reverts read it
+    durable(os.path.join(FOLD, "unpaused.json"), R)  # la_fold.py's reverts read it (and the intent)
 except DryRun:
     print("DRY RUN - rolled back")
 print("RECEIPT")
