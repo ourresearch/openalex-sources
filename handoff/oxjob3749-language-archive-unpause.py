@@ -7,11 +7,18 @@ live endpoint's locations are exactly night A's ledger, the losers gone, the den
 run's rows, no fold write still in flight), and the harvester's Heroku release rewrites the archive's records with the
 approved rewrite and no longer holds the endpoint; then it sets ready_to_run = true on that one row.
 
+Review v8: it holds the fold's lock (FOLD/LOCK) from re-reading verify-b's proof to the commit, and revert-b withdraws
+that proof under the same lock, so a rollback and this unpause cannot both proceed; the harvester's commit is the
+CURRENT Heroku release's slug (a rollback release is not a "Deploy"). On commit it writes FOLD/unpaused.json, and
+la_fold.py's reverts then refuse until the endpoint is paused again with --pause-again (which writes
+FOLD/repaused.json): the fold's rollback covers only the held first harvest.
+
 Run on desk from an openalex-sources checkout or worktree (lanes_registry login, rows only):
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP --execute
-Revert: UPDATE oai_pmh_endpoint SET ready_to_run = false WHERE id = 'vhz35xysfiosw3jk2ihs';
+Revert (and before any fold rollback): the same with --pause-again [--execute] (ready_to_run = false).
 """
+import fcntl
 import json
 import os
 import re
@@ -32,9 +39,22 @@ class DryRun(Exception):
     pass
 
 
-# 1. night B verified as published, by la_fold.py verify-b (review v7: a named production run, read again now)
-APPROVED_REWRITE = "language-archive-dc-9"
+APPROVED_REWRITE = "language-archive-dc-10"
 args = sys.argv[1:]
+if "--pause-again" in args:
+    with engine.begin() as c:
+        n = c.execute(text("UPDATE oai_pmh_endpoint SET ready_to_run = false WHERE id = :id"), {"id": ENDPOINT}).rowcount
+        row = c.execute(text("SELECT ready_to_run FROM oai_pmh_endpoint WHERE id = :id"), {"id": ENDPOINT}).one()
+        if n != 1 or row[0] is not False:
+            sys.exit(f"STOP: the endpoint did not pause ({n} rows, ready_to_run {row[0]})")
+        if not EXECUTE:
+            print("DRY RUN - rolled back (pause again)")
+            sys.exit(0)
+    json.dump({**R, "paused_again": True}, open(os.path.join(FOLD, "repaused.json"), "w"), indent=1)
+    print(f"PAUSED {ENDPOINT} again; {FOLD}/repaused.json written (a harvest already running finishes its pass)")
+    sys.exit(0)
+
+# 1. night B verified as published, by la_fold.py verify-b (review v7: a named production run, read again now)
 bst = args[args.index("--night-b") + 1] if "--night-b" in args and args.index("--night-b") + 1 < len(args) else ""
 if not re.fullmatch(r"\d{8}_\d{4}", bst):
     sys.exit("refused: name the night B run: --night-b STAMP (as night-b --write printed it)")
@@ -45,19 +65,37 @@ print(v.stdout[-2000:], v.stderr[-2000:])
 okf = os.path.join(FOLD, f"verify_b_{bst}.ok")
 if v.returncode or not os.path.exists(okf):
     sys.exit(f"refused: la_fold.py verify-b --run {bst} did not pass")
+lockf = open(os.path.join(FOLD, "LOCK"), "w")  # held to the end: no fold step (a revert-b) runs from here to the commit
+try:
+    fcntl.flock(lockf, fcntl.LOCK_EX | fcntl.LOCK_NB)
+except BlockingIOError:
+    sys.exit("refused: a la_fold.py step is running (FOLD/LOCK)")
+if not os.path.exists(okf):  # revert-b withdraws it (under the lock) before its first write
+    sys.exit(f"refused: {okf} was withdrawn since verify-b ran (a revert-b?)")
 ok = json.load(open(okf))
 age = (datetime.now(timezone.utc) - datetime.fromisoformat(ok["at"])).total_seconds()
 if ok.get("target") != "prod" or any(int(x) for x in ok["checks"].values()) or age > 3600:
     sys.exit(f"refused: {okf} is not a fresh, clean production check ({ok}, {age:.0f} s old)")
 R["night_b"] = ok
 
-# 2. the harvester's current deploy rewrites with the approved rewrite and no longer holds the endpoint
-rels = json.loads(subprocess.run(["heroku", "releases", "-a", "openalex-ingest", "-n", "20", "--json"],
-                                 capture_output=True, text=True, check=True).stdout)
-deploys = [r for r in rels if r.get("status") == "succeeded" and re.match(r"Deploy [0-9a-f]{7,40}", r.get("description", ""))]
-if not deploys:
-    sys.exit("refused: no succeeded deploy in the last 20 openalex-ingest releases")
-sha = re.match(r"Deploy ([0-9a-f]{7,40})", deploys[0]["description"]).group(1)
+# 2. the harvester's CURRENT release (its slug's commit) rewrites with the approved rewrite and no longer holds the endpoint
+def current_commit(app):
+    import urllib.request
+    rels = json.loads(subprocess.run(["heroku", "releases", "-a", app, "-n", "20", "--json"],
+                                     capture_output=True, text=True, check=True).stdout)
+    cur = [r for r in rels if r.get("current")]
+    if len(cur) != 1 or cur[0].get("status") != "succeeded" or not (cur[0].get("slug") or {}).get("id"):
+        sys.exit(f"refused: no single current, succeeded release with a slug for {app}")
+    tok = subprocess.run(["heroku", "auth:token"], capture_output=True, text=True, check=True).stdout.strip()
+    req = urllib.request.Request(f"https://api.heroku.com/apps/{app}/slugs/{cur[0]['slug']['id']}", headers={
+        "Authorization": "Bearer " + tok, "Accept": "application/vnd.heroku+json; version=3"})
+    commit = (json.load(urllib.request.urlopen(req, timeout=30)).get("commit") or "")
+    if not re.fullmatch(r"[0-9a-f]{40}", commit):
+        sys.exit(f"refused: the current {app} release's slug names no commit")
+    return commit
+
+
+sha = current_commit("openalex-ingest")
 ingest = os.path.expanduser("~/ox/openalex-ingest")
 subprocess.run(["git", "-C", ingest, "fetch", "-q", "origin", "main"], check=True)
 src = subprocess.run(["git", "-C", ingest, "show", f"{sha}:repositories.py"], capture_output=True, text=True,
@@ -66,8 +104,9 @@ la = subprocess.run(["git", "-C", ingest, "show", f"{sha}:language_archive.py"],
 held = re.search(r"^HELD_ENDPOINTS = (.*)$", src, re.M)
 if "language_archive.normalise(record_elem)" not in src or f'VERSION = "{APPROVED_REWRITE}"' not in la:
     sys.exit(f"refused: deploy {sha} does not rewrite the archive's CMD records with {APPROVED_REWRITE}")
-if not held or ENDPOINT in held.group(1):
-    sys.exit(f"refused: deploy {sha} still holds the endpoint ({held.group(0) if held else 'no HELD_ENDPOINTS'})")
+if not held or held.group(1).split("#")[0].strip() != "set()":
+    # review v8: the line must read exactly `HELD_ENDPOINTS = set()` (a set spread over lines would pass a looser test)
+    sys.exit(f"refused: deploy {sha} still holds an endpoint ({held.group(0) if held else 'no HELD_ENDPOINTS'})")
 R["ingest_release"] = sha
 
 try:
@@ -89,6 +128,7 @@ try:
         if not EXECUTE:
             raise DryRun()
     print("COMMITTED")
+    json.dump(R, open(os.path.join(FOLD, "unpaused.json"), "w"), indent=1, default=str)  # la_fold.py's reverts read it
 except DryRun:
     print("DRY RUN - rolled back")
 print("RECEIPT")
