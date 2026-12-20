@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-14"
+APPROVED_REWRITE = "language-archive-dc-15"
 args = sys.argv[1:]
 
 
@@ -151,6 +151,20 @@ for i, line in enumerate(open(jr), 1):
         sys.exit(f"refused: {jr} line {i} is not one judged card (stratum, native_id once, sure_copy true or false)")
     seen[k].add(nid)
     sure[k] += sc
+# review v14: the cards judged are exactly the sample la_fold.py drew from this launch's night A before judging
+# (FOLD/sample_<night A>.json, its sha256 named in the receipt), stratum by stratum
+st_f = os.path.join(FOLD, f"nightb_{bst}.state")
+m = re.search(r"night A run (\S+)", open(st_f).read()) if os.path.exists(st_f) else None
+smp_f = os.path.join(FOLD, f"sample_{m.group(1)}.json") if m else ""
+if not m or acc.get("night_a") != m.group(1) or not os.path.isfile(smp_f):
+    sys.exit(f"refused: the receipt's night A ({acc.get('night_a')}) is not night B {bst}'s, or its sample is missing")
+smp_b = open(smp_f, "rb").read()
+smp = json.loads(smp_b)
+if hashlib.sha256(smp_b).hexdigest() != acc.get("sample_sha256") or smp.get("night_a") != m.group(1):
+    sys.exit(f"refused: {smp_f} is not the sample the receipt judged (sha256 differs); the endpoint stays paused")
+off = [k for k in SIZES if seen[k] != set(smp.get(k) or [])]
+if off:
+    sys.exit(f"refused: the judged cards are not the sample in {off}; the endpoint stays paused")
 dups = acc.get("sure_copies") or {}
 bad = [k for k in SIZES if len(seen[k]) != SIZES[k] or 100 * sure[k] > 5 * SIZES[k]
        or dups.get(k) != [sure[k], SIZES[k]]]
