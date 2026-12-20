@@ -19,6 +19,8 @@ Run on desk from an openalex-sources checkout or worktree (lanes_registry login,
 Revert (and before any fold rollback): the same with --pause-again [--execute] (ready_to_run = false).
 Review v12: it also refuses without FOLD/acceptance_<night B>.json, the acceptance tests' receipt (every test passed;
 Test 4 (b)'s sure copies at most 5 in 100 in the random 600 and in the mint stratum, the judged rows on disk).
+Review v13: Test 4 (b) is recounted from the judged rows (JSONL: stratum, native_id, sure_copy), whose sha256 the
+receipt names: exactly 600 random and 100 mint cards, each record once, the counts equal to the receipt's.
 Review v9: --execute writes FOLD/unpause_intent.json (synced to disk) before its transaction, so a run that dies between
 the commit and unpaused.json still leaves la_fold.py treating the endpoint as unpaused; --pause-again holds FOLD/LOCK;
 --status prints the endpoint's ready_to_run and changes nothing (la_fold.py reads it before a rollback after unpause).
@@ -44,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-13"
+APPROVED_REWRITE = "language-archive-dc-14"
 args = sys.argv[1:]
 
 
@@ -123,13 +125,39 @@ try:
 except (OSError, ValueError):
     sys.exit(f"refused: no acceptance receipt {acc_f}; the endpoint stays paused until the tests pass")
 need = {"1", "2", "3", "4a", "4b", "5", "7"}
+if acc.get("night_b") != bst or not need <= set(acc.get("passed") or []):
+    sys.exit(f"refused: {acc_f} does not show every acceptance test passed for {bst} "
+             f"(missing {sorted(need - set(acc.get('passed') or []))}); the endpoint stays paused")
+# review v13: Test 4 (b) is recounted here from the judged rows themselves (one JSON object a line: stratum "random" or
+# "mint", native_id, sure_copy true or false), which must be a regular file whose sha256 the receipt names: exactly
+# 600 random and 100 mint cards, each record once, and in each stratum at most 5 in 100 sure copies, matching the receipt
+SIZES = {"random": 600, "mint": 100}
+jr = str(acc.get("judged_rows") or "")
+if not os.path.isfile(jr) or os.path.islink(jr):
+    sys.exit(f"refused: the judged rows {jr!r} are not a regular file; the endpoint stays paused")
+import hashlib
+if hashlib.sha256(open(jr, "rb").read()).hexdigest() != acc.get("judged_rows_sha256"):
+    sys.exit(f"refused: {jr} is not the file the receipt judged (sha256 differs); the endpoint stays paused")
+seen, sure = {k: set() for k in SIZES}, {k: 0 for k in SIZES}
+for i, line in enumerate(open(jr), 1):
+    if not line.strip():
+        continue
+    try:
+        row = json.loads(line)
+    except ValueError:
+        sys.exit(f"refused: {jr} line {i} is not JSON; the endpoint stays paused")
+    k, nid, sc = row.get("stratum"), row.get("native_id"), row.get("sure_copy")
+    if k not in SIZES or not isinstance(nid, str) or not nid or not isinstance(sc, bool) or nid in seen[k]:
+        sys.exit(f"refused: {jr} line {i} is not one judged card (stratum, native_id once, sure_copy true or false)")
+    seen[k].add(nid)
+    sure[k] += sc
 dups = acc.get("sure_copies") or {}
-bad = [k for k in ("random", "mint") if not (isinstance(dups.get(k), list) and len(dups[k]) == 2 and int(dups[k][1]) > 0
-                                             and 100 * int(dups[k][0]) <= 5 * int(dups[k][1]))]
-if acc.get("night_b") != bst or not need <= set(acc.get("passed") or []) or bad or int((dups.get("random") or [0, 0])[1]) < 600 \
-        or not os.path.exists(str(acc.get("judged_rows") or "")):
-    sys.exit(f"refused: {acc_f} does not show every acceptance test passed for {bst} (missing {sorted(need - set(acc.get('passed') or []))}, "
-             f"strata over the bar or short {bad}); the endpoint stays paused")
+bad = [k for k in SIZES if len(seen[k]) != SIZES[k] or 100 * sure[k] > 5 * SIZES[k]
+       or dups.get(k) != [sure[k], SIZES[k]]]
+if bad:
+    sys.exit(f"refused: Test 4 (b) recounted from {jr}: " + ", ".join(
+        f"{k} {sure[k]} sure of {len(seen[k])} cards (must be {SIZES[k]} cards, at most {SIZES[k] // 20} sure; receipt says "
+        f"{dups.get(k)})" for k in bad) + "; the endpoint stays paused")
 R["acceptance"] = acc
 
 # 2. the harvester's CURRENT release (its slug's commit) rewrites with the approved rewrite and no longer holds the endpoint
