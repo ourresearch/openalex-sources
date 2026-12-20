@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-23"
+APPROVED_REWRITE = "language-archive-dc-24"
 args = sys.argv[1:]
 
 
@@ -239,13 +239,15 @@ def deployed_rewrite_ok(code):
         '<Anonymized>false</Anonymized></Actor>'
         '<Actor><Name>Sofia Quillon</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'
         '<Actor><FullName>Prof. Sofia Quillon</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
+        '<Actor><Name>Dr Ivo Bo</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'  # dc-24: bare names
+        '<Actor><FullName>Ivo Bo, PhD</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
         '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
     out = ET.tostring(rec, encoding="unicode")
     dc = "{http://purl.org/dc/elements/1.1/}"
     return ("Ayla" not in out and "Quillon" not in out and "Zoë" not in out and "Rémi" not in out and "Sofia" not in out
-            and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
+            and "Ivo Bo" not in out and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
             and [e.text for e in rec.iter(dc + "creator")] == ["Remi Bo"])
 
 
