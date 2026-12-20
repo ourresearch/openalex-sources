@@ -1,0 +1,6812 @@
+{
+ "oxjob": 3701,
+ "built": "2026-12-19 fix round 2 (v3.2; from the v3.1 list of fix round 1, night 12-18 pins)",
+ "rule": "MAG-era S4306 source typed journal, no ISSN, whose name names a meeting under the shared rule of fix round 1 (work/fix1/gen_sql.py: meeting word, no journal-like word incl. seria, serie, boletin, prace, zeszyty, memoria, memoirs, notes, cahiers, mitteilungen, berichte, annuaire, comptes rendus, circular, rendiconti; no political congress), all 1,142 names with works read by hand on 18 Dec; dropped: the 5 hand exclusions and every source with serial evidence (its name equals a journal's with an ISSN; a Crossref or DOAJ journal of the same title with an ISSN; an ISSN on the host page of one of its works). Manifest: oxjob3701-mag-meeting-sources-manifest-2026-12-19.tsv v3.2 (fix round 2, narrow re-review 19 Dec): JOURNAL_LIKE supplements?; 3 dropped by the reviewers (journal supplement, a periodical, an ISSN e-serial); 9 held whose only works are Crossref-led and deposited as journal-article (8 GBM meetings, IASS congress). This file is the ONE list: finding 2 rows are built from these ids (openalex.oxlane.oxjob3701_regsrc_v32).",
+ "excluded": [
+  {
+   "id": 4306501822,
+   "name": "Anais do Simpósio Latino Americano de Ciências de Alimentos",
+   "why": "ISSN 2447-2840 on the host page of its work (proceedings.galoa.com.br; journal title '')"
+  },
+  {
+   "id": 4306502347,
+   "name": "Annual Meeting of the Geological Society of Japan The 120th Annual Meeting(2013' Sendai)",
+   "why": "ISSN 1348-3935,2187-6665 on the host page of its work (www.jstage.jst.go.jp; journal title '')"
+  },
+  {
+   "id": 4306502349,
+   "name": "Annual Meeting of the Geological Society of Japan The 122nd Annual Meeting(2015' Nagano)",
+   "why": "ISSN 1348-3935,2187-6665 on the host page of its work (www.jstage.jst.go.jp; journal title '')"
+  },
+  {
+   "id": 4306506904,
+   "name": "Congresso Internacional de Atividade Física, Nutrição e Saúde",
+   "why": "ISSN 2526-3412,2526-3412 on the host page of its work (eventos.set.edu.br; journal title 'Congresso Internacional de Atividade Física, Nutrição e Saúde')"
+  },
+  {
+   "id": 4306519682,
+   "name": "Members of US Congress | US Enciclopedia of law",
+   "why": "hand exclusion 18 Dec; name has a journal-like word (shared rule v3)"
+  },
+  {
+   "id": 4306535123,
+   "name": "XI Jornadas Interescuelas/Departamentos de Historia",
+   "why": "ISSN 0326-6737 on the host page of its work (dialnet.unirioja.es; journal title 'Cuadernos de teología')"
+  },
+  {
+   "id": 4306534316,
+   "name": "VIII Jornadas de Sociología de la UNLP (La Plata, 2014)",
+   "why": "ISSN 2250-8465 on the host page of its work (sedici.unlp.edu.ar; journal title '')"
+  },
+  {
+   "id": 4306524678,
+   "name": "Prosiding Seminar Nasional Terapan Riset Inovatif (SENTRINOV)",
+   "why": "ISSN 2621-9794,2621-9794 on the host page of its work (proceeding.isas.or.id; journal title 'Prosiding Seminar Nasional Terapan Riset Inovatif (SENTRINOV)')"
+  },
+  {
+   "id": 4306534349,
+   "name": "VI Jornadas de Sociología de la UNLP (La Plata, 9 al 10 de diciembre de 2010)",
+   "why": "ISSN 2250-8465 on the host page of its work (sedici.unlp.edu.ar; journal title '')"
+  },
+  {
+   "id": 4306509314,
+   "name": "Encuentros multidisciplinares",
+   "why": "hand exclusion 18 Dec; name has a journal-like word (shared rule v3)"
+  },
+  {
+   "id": 4306524629,
+   "name": "Prosiding Seminar Nasional",
+   "why": "name equals a journal name with an ISSN"
+  },
+  {
+   "id": 4306534326,
+   "name": "VII Jornadas de Sociología de la Universidad Nacional de La Plata. \"Argentina en el escenario latinoamericano actual: debates desde las ciencias sociales\" (La Plata)",
+   "why": "ISSN 2250-8465 on the host page of its work (sedici.unlp.edu.ar; journal title '')"
+  },
+  {
+   "id": 4306506884,
+   "name": "Congreso Universidad",
+   "why": "hand exclusion 18 Dec; name has a journal-like word (shared rule v3)"
+  },
+  {
+   "id": 4306524498,
+   "name": "Program and Abstracts of Papers. Annual Meeting. Japanese Association for Dental Research",
+   "why": "name has a journal-like word (shared rule v3)"
+  },
+  {
+   "id": 4306524673,
+   "name": "Prosiding - Seminar Nasional Teknik Elektro UIN Sunan Gunung Djati Bandung",
+   "why": "ISSN 2986-2477,2986-2477 on the host page of its work (senter.ee.uinsgd.ac.id; journal title 'Prosiding Seminar Nasional Teknik Elektro UIN Sunan Gunung Djati Bandung')"
+  },
+  {
+   "id": 4306529575,
+   "name": "Seminarios y Conferencias",
+   "why": "hand exclusion 18 Dec; name has a journal-like word (shared rule v3)"
+  },
+  {
+   "id": 4306528829,
+   "name": "ROUTES ET DEVELOPPEMENT - COMPTES RENDUS DU COLLOQUE INTERNATIONAL,PARIS,22-25 MAI 1984",
+   "why": "name has a journal-like word (shared rule v3)"
+  },
+  {
+   "id": 4306501810,
+   "name": "Anais dos Encontros Internacionais UFES/PARIS-EST",
+   "why": "ISSN 2237-3616,2237-3616 on the host page of its work (periodicos.ufes.br; journal title 'Anais dos Encontros Internacionais UFES/PARIS-EST')"
+  },
+  {
+   "id": 4306507998,
+   "name": "DIEM : Dubrovnik International Economic Meeting",
+   "why": "ISSN 1849-3645,1849-5206 on the host page of its work (hrcak.srce.hr; journal title 'DIEM : Dubrovnik International Economic Meeting')"
+  },
+  {
+   "id": 4306533654,
+   "name": "<u>IV Congreso de la Asociación Científico-Tecnica del Hormigón Estructural - Congreso Internacional de Estructuras</u>, Valencia, 24-27.11.2008",
+   "why": "ISSN 0034-8619 on the host page of its work (dialnet.unirioja.es; journal title 'Revista de Obras Públicas: Organo profesional de los ingenieros de caminos, cana')"
+  },
+  {
+   "id": 4306534100,
+   "name": "V Encuentro Latinoamericano de Metodología de las Ciencias Sociales (Mendoza, 16 al 18 de noviembre de 2016)",
+   "why": "ISSN 2408-3976 on the host page of its work (sedici.unlp.edu.ar; journal title '')"
+  },
+  {
+   "id": 4306502339,
+   "name": "Annual Meeting",
+   "why": "name equals a journal name with an ISSN"
+  },
+  {
+   "id": 4306524639,
+   "name": "Prosiding Seminar Nasional Fisika PPs Universitas Negeri Makassar",
+   "why": "ISSN 2656-7148,2656-7148 on the host page of its work (ojs.unm.ac.id; journal title 'Prosiding Seminar Nasional Fisika PPs Universitas Negeri Makassar')"
+  },
+  {
+   "id": 4306515152,
+   "name": "Jornadas de introducción a la investigación de la UPCT",
+   "why": "ISSN 1888-8356 on the host page of its work (dialnet.unirioja.es; journal title 'Jornadas de introducción a la investigación de la UPCT')"
+  },
+  {
+   "id": 4306514710,
+   "name": "IX Congreso Argentino y IV Latinoamericano de Educación Física y Ciencias",
+   "why": "ISSN 1853-7316 on the host page of its work (sedici.unlp.edu.ar; journal title '')"
+  },
+  {
+   "id": 4306524630,
+   "name": "PROSIDING SEMINAR NASIONAL",
+   "why": "name equals a journal name with an ISSN"
+  },
+  {
+   "id": 4306535082,
+   "name": "XI Congreso Argentino y VI Latinoamericano de Educación Física y Ciencias (Ensenada, 2015)",
+   "why": "ISSN 1853-7316 on the host page of its work (sedici.unlp.edu.ar; journal title '')"
+  },
+  {
+   "id": 4306528833,
+   "name": "Routinen der Krise - Krise der Routinen - 37. Kongress der Deutschen Gesellschaft für Soziologie",
+   "why": "ISSN 2367-4504,2367-4504 on the host page of its work (publikationen.soziologie.de; journal title 'Routinen der Krise - Krise der Routinen - 37. Kongress der Deutschen Gesellschaf')"
+  },
+  {
+   "id": 4306502322,
+   "name": "Annuaire de l’EHESS. Comptes rendus des cours et conférences",
+   "why": "hand exclusion 18 Dec; name has a journal-like word (shared rule v3)"
+  },
+  {
+   "id": 4306529604,
+   "name": "Seminar Nasional Pengabdian kepada Masyarakat",
+   "why": "name equals a journal name with an ISSN"
+  },
+  {
+   "id": 4306506906,
+   "name": "Congresso Internacional de Humanidades & Humanização em Saúde",
+   "why": "ISSN 23577282 on the host page of its work (www.proceedings.blucher.com.br; journal title 'Medical Proceedings')"
+  },
+  {
+   "id": 4306530317,
+   "name": "Société de psychologie médicale de langue française. Congrès",
+   "why": "ISSN 0048-5756 on the host page of its work (orbi.uliege.be; journal title 'Psychologie Médicale')"
+  },
+  {
+   "id": 4306535161,
+   "name": "XIV Encontro Nacional de Estudantes de Engenharia Ambiental",
+   "why": "ISSN 23577592 on the host page of its work (www.proceedings.blucher.com.br; journal title 'Engineering Proceedings')"
+  },
+  {
+   "id": 4306501862,
+   "name": "Anais do XXXV Encontro Nacional de Economia [Proceedings of the 35th Brazilian Economics Meeting]",
+   "why": "ISSN 2237-2091 on the host page of its work (econpapers.repec.org; journal title 'Pesquisa e Planejamento Econômico - PPE')"
+  },
+  {
+   "id": 4306499608,
+   "name": "5º Encontro Regional de Química & 4º Encontro Nacional de Química",
+   "why": "ISSN 23184043 on the host page of its work (www.proceedings.blucher.com.br; journal title 'Chemistry Proceedings')"
+  },
+  {
+   "id": 4306514801,
+   "name": "Jahrbuch Ständige Konferenz Mitteldeutsche Barockmusik",
+   "why": "ISSN 3053-0989,3053-0989 on the host page of its work (journals.qucosa.de; journal title 'Jahrbuch Ständige Konferenz Mitteldeutsche Barockmusik')"
+  },
+  {
+   "id": 4306529583,
+   "name": "SEMINAR NASIONAL FISIKA 2016 UNJ",
+   "why": "ISSN 2597-7059,2597-7059 on the host page of its work (ejurnal.mipa.unsri.ac.id; journal title 'Jurnal Penelitian Sains')"
+  },
+  {
+   "id": 4306511167,
+   "name": "GBM Annual Fall meeting Berlin/Potsdam 2005",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2005_h_001241 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306502048,
+   "name": "Analytical Sciences/Supplements Proceedings of IUPAC International Congress on Analytical Sciences 2001 (ICAS 2001)",
+   "why": "v3.2: journal supplement: 'Analytical Sciences/Supplements' (J-STAGE supplement of Analytical Sciences, ISSN 1347-5134); JOURNAL_LIKE now 'supplements?' (narrow re-review, Gemini)"
+  },
+  {
+   "id": 4306511169,
+   "name": "GBM Annual Fall meeting M�nster 2004",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2004_h_000793 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306511168,
+   "name": "GBM Annual Fall meeting Halle 2002",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2002_h_000075 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306511174,
+   "name": "GBM Fall meeting Hamburg 2007",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2007_h_002097 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306506639,
+   "name": "Communications to SIMAI Congress",
+   "why": "v3.2: Communications to SIMAI Congress: an e-serial with ISSN 1827-9015 (194 of its 232 works are mEDRA articles) (narrow re-review, Gemini)"
+  },
+  {
+   "id": 4306511172,
+   "name": "GBM Annual Spring meeting Mosbach 2007",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2007_m_001701 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306523539,
+   "name": "Proceedings of the 14th World Congress of the International Association for Semiotic Studies (IASS/AIS)",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.24308/iass-2019-7-002: journal-article, container the source name, publisher IASS/AIS); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306511173,
+   "name": "GBM Annual Spring meeting Mosbach 2008",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2008_m_002233 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306511171,
+   "name": "GBM Annual Spring meeting Mosbach 2006",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2006_m_001605 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306511170,
+   "name": "GBM Annual Spring meeting Mosbach 2003",
+   "why": "v3.2: held: every work is Crossref-led and its Crossref deposit declares journal-article in a container named for the meeting, no ISSN (deposits read 19 Dec: 10.1240/sav_gbm_2003_m_000301 and the GBM series: journal-article, container the meeting name, publisher Elsevier BV (member 78)); no MAG-led work here, so no row of this job; left to the source-record route"
+  },
+  {
+   "id": 4306506192,
+   "name": "Ciba symposia",
+   "why": "v3.2: Ciba symposia: a periodical (Ciba Symposia, 1939-1951), not a meeting (narrow re-review, Gemini)"
+  }
+ ],
+ "sources": [
+  {
+   "id": 4306523994,
+   "name": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+   "works": 12987,
+   "mag_article_works": 4328
+  },
+  {
+   "id": 4306497865,
+   "name": "2014 AGU Fall Meeting",
+   "works": 8093,
+   "mag_article_works": 1196
+  },
+  {
+   "id": 4306497241,
+   "name": "141st APHA Annual Meeting and Exposition (November 2 - November 6, 2013)",
+   "works": 6944,
+   "mag_article_works": 693
+  },
+  {
+   "id": 4306497933,
+   "name": "2015 APHA Annual Meeting & Expo (Oct. 31 - Nov. 4, 2015)",
+   "works": 6111,
+   "mag_article_works": 547
+  },
+  {
+   "id": 4306535235,
+   "name": "XVIII ISA World Congress of Sociology (July 13-19, 2014)",
+   "works": 5737,
+   "mag_article_works": 779
+  },
+  {
+   "id": 4306535176,
+   "name": "XIX ISA World Congress of Sociology (July 15-21, 2018)",
+   "works": 5633,
+   "mag_article_works": 924
+  },
+  {
+   "id": 4306532029,
+   "name": "The 81st Annual Meeting of the Society for American Archaeology",
+   "works": 5580,
+   "mag_article_works": 5571
+  },
+  {
+   "id": 4306532026,
+   "name": "The 80th Annual Meeting of the Society for American Archaeology",
+   "works": 3405,
+   "mag_article_works": 3397
+  },
+  {
+   "id": 4306532034,
+   "name": "The 84th Annual Meeting of the Society for American Archaeology",
+   "works": 3068,
+   "mag_article_works": 3058
+  },
+  {
+   "id": 4306532031,
+   "name": "The 82nd Annual Meeting of the Society for American Archaeology",
+   "works": 2733,
+   "mag_article_works": 2726
+  },
+  {
+   "id": 4306523409,
+   "name": "Proceedings of Annual Meeting of the Physiological Society of Japan Proceedings of Annual Meeting of the Physiological Society of Japan",
+   "works": 2267,
+   "mag_article_works": 2266
+  },
+  {
+   "id": 4306500083,
+   "name": "Abstracts of the meeting, the Society of the Science of Soil and Manure",
+   "works": 2173,
+   "mag_article_works": 2172
+  },
+  {
+   "id": 4306497130,
+   "name": "11º Congresso Internacional da Rede Unida",
+   "works": 2031,
+   "mag_article_works": 2030
+  },
+  {
+   "id": 4306531308,
+   "name": "Summaries of technical papers of annual meeting",
+   "works": 1879,
+   "mag_article_works": 1877
+  },
+  {
+   "id": 4306497169,
+   "name": "12º Congresso Internacional da Rede Unida",
+   "works": 1811,
+   "mag_article_works": 1810
+  },
+  {
+   "id": 4306497867,
+   "name": "2014 Annual Meeting",
+   "works": 1522,
+   "mag_article_works": 547
+  },
+  {
+   "id": 4306497791,
+   "name": "2012 Annual Meeting",
+   "works": 1366,
+   "mag_article_works": 631
+  },
+  {
+   "id": 4306529579,
+   "name": "Seminar Nasional Aplikasi Teknologi Informasi (SNATI)",
+   "works": 1286,
+   "mag_article_works": 1282
+  },
+  {
+   "id": 4306529978,
+   "name": "Sigma Theta Tau International's 28th International Nursing Research Congress",
+   "works": 1203,
+   "mag_article_works": 1070
+  },
+  {
+   "id": 4306499194,
+   "name": "30th International Congress on Occupational Health (March 18-23, 2012)",
+   "works": 1180,
+   "mag_article_works": 154
+  },
+  {
+   "id": 4306499090,
+   "name": "27th Annual Meeting",
+   "works": 1156,
+   "mag_article_works": 231
+  },
+  {
+   "id": 4306529584,
+   "name": "Seminar Nasional Hasil Penelitian & Pengabdian Kepada Masyarakat (SNP2M)",
+   "works": 1155,
+   "mag_article_works": 1154
+  },
+  {
+   "id": 4306509284,
+   "name": "Encontro Internacional de Formação de Professores  e Fórum Permanente de Inovação Educacional",
+   "works": 1145,
+   "mag_article_works": 1145
+  },
+  {
+   "id": 4306501060,
+   "name": "AGU Fall Meeting 2020",
+   "works": 1142,
+   "mag_article_works": 952
+  },
+  {
+   "id": 4306497074,
+   "name": "10º Congresso Internacional da Rede Unida",
+   "works": 1139,
+   "mag_article_works": 1139
+  },
+  {
+   "id": 4306512697,
+   "name": "ICPESS (International Congress on Politic, Economic and Social  Studies)",
+   "works": 1135,
+   "mag_article_works": 1135
+  },
+  {
+   "id": 4306531321,
+   "name": "Summaries of technical papers of Annual Meeting Architectural Institute of Japan. E-1, Architectural planning and design I, Building types and community facilities, planning and design method building construction system human factor studies planning and design theory",
+   "works": 1035,
+   "mag_article_works": 1035
+  },
+  {
+   "id": 4306529971,
+   "name": "Sigma's 30th International Nursing Research Congress",
+   "works": 1025,
+   "mag_article_works": 726
+  },
+  {
+   "id": 4306499708,
+   "name": "6th International Congress of Educational Sciences and Development: proceedings, 2018, ISBN 978-84-09-02091-1",
+   "works": 979,
+   "mag_article_works": 505
+  },
+  {
+   "id": 4306501759,
+   "name": "Anais do Congresso Nacional Universidade, EAD e Software Livre",
+   "works": 965,
+   "mag_article_works": 956
+  },
+  {
+   "id": 4306512559,
+   "name": "IAFP 2016 Annual Meeting",
+   "works": 940,
+   "mag_article_works": 103
+  },
+  {
+   "id": 4306497928,
+   "name": "2015 Annual Meeting",
+   "works": 939,
+   "mag_article_works": 800
+  },
+  {
+   "id": 4306514674,
+   "name": "IV Congreso Internacional de Investigación y Práctica Profesional en Psicología XIX Jornadas de Investigación VIII Encuentro de Investigadores en Psicología del MERCOSUR",
+   "works": 926,
+   "mag_article_works": 926
+  },
+  {
+   "id": 4306499106,
+   "name": "28th Annual Meeting",
+   "works": 906,
+   "mag_article_works": 155
+  },
+  {
+   "id": 4306531319,
+   "name": "Summaries of technical papers of Annual Meeting Architectural Institute of Japan. D-2, Environmental engineering II, Heat, moisture, thermal comfort, natural energy, air flow, ventilation, smoke exhaustion, computational fluid dynamics, indoor air quality heating, cooling and air-conditioning heat and cold sources, piping systems application of building services",
+   "works": 861,
+   "mag_article_works": 861
+  },
+  {
+   "id": 4306534073,
+   "name": "V Congreso Internacional de Investigación y Práctica Profesional en Psicología XX Jornadas de Investigación Noveno Encuentro de Investigadores en Psicología del MERCOSUR",
+   "works": 850,
+   "mag_article_works": 850
+  },
+  {
+   "id": 4306506896,
+   "name": "Congresso de Extensão Universitária",
+   "works": 848,
+   "mag_article_works": 848
+  },
+  {
+   "id": 4306512919,
+   "name": "III Congreso Internacional de Investigación y Práctica Profesional en Psicología XVIII Jornadas de Investigación Séptimo Encuentro de Investigadores en Psicología del MERCOSUR",
+   "works": 841,
+   "mag_article_works": 841
+  },
+  {
+   "id": 4306518645,
+   "name": "Libro de Actas del X Congreso Universitario Internacional sobre Contenidos, Investigación, Innovación y Docencia: (CUICIID 2020), 2020, ISBN 9788409229482",
+   "works": 829,
+   "mag_article_works": 829
+  },
+  {
+   "id": 4306500082,
+   "name": "Abstracts of the meeting of the Physical Society of Japan. Sectional meeting",
+   "works": 817,
+   "mag_article_works": 817
+  },
+  {
+   "id": 4306529974,
+   "name": "Sigma Theta Tau International's 24th International Nursing Research Congress",
+   "works": 795,
+   "mag_article_works": 372
+  },
+  {
+   "id": 4306529976,
+   "name": "Sigma Theta Tau International's 26th International Nursing Research Congress",
+   "works": 795,
+   "mag_article_works": 638
+  },
+  {
+   "id": 4306512907,
+   "name": "II Congreso Internacional de Investigación y Práctica Profesional en Psicología XVII Jornadas de Investigación Sexto Encuentro de Investigadores en Psicología del MERCOSUR",
+   "works": 766,
+   "mag_article_works": 765
+  },
+  {
+   "id": 4306529970,
+   "name": "Sigma's 29th International Nursing Research Congress",
+   "works": 765,
+   "mag_article_works": 598
+  },
+  {
+   "id": 4306529975,
+   "name": "Sigma Theta Tau International's 25th International Nursing Research Congress",
+   "works": 736,
+   "mag_article_works": 598
+  },
+  {
+   "id": 4306535182,
+   "name": "X Jornadas de Sociología",
+   "works": 700,
+   "mag_article_works": 700
+  },
+  {
+   "id": 4306529973,
+   "name": "Sigma Theta Tau International's 23rd International Nursing Research Congress",
+   "works": 697,
+   "mag_article_works": 358
+  },
+  {
+   "id": 4306529977,
+   "name": "Sigma Theta Tau International's 27th International Nursing Research Congress",
+   "works": 691,
+   "mag_article_works": 594
+  },
+  {
+   "id": 4306506907,
+   "name": "Congresso Internacional de Psicologia da Criança e do Adolescente",
+   "works": 689,
+   "mag_article_works": 687
+  },
+  {
+   "id": 4306512685,
+   "name": "I Congreso Internacional de Investigación y Práctica Profesional en Psicología XVI Jornadas de Investigación Quinto Encuentro de Investigadores en Psicología del MERCOSUR",
+   "works": 686,
+   "mag_article_works": 686
+  },
+  {
+   "id": 4306497308,
+   "name": "15th World Congress on Intelligent Transport Systems and ITS America's 2008 Annual MeetingITS AmericaERTICOITS JapanTransCore",
+   "works": 681,
+   "mag_article_works": 678
+  },
+  {
+   "id": 4306499018,
+   "name": "23rd North American Catalysis Society Meeting",
+   "works": 680,
+   "mag_article_works": 69
+  },
+  {
+   "id": 4306497339,
+   "name": "16th ITS World Congress and Exhibition on Intelligent Transport Systems and ServicesITS AmericaERTICOITS Japan",
+   "works": 678,
+   "mag_article_works": 674
+  },
+  {
+   "id": 4306535122,
+   "name": "XI Jornadas de Sociología",
+   "works": 677,
+   "mag_article_works": 675
+  },
+  {
+   "id": 4306500048,
+   "name": "Abstracts for Annual Meeting of the Mineralogical Society of Japan Abstracts for the 50th Anniversary Meeting (2002) of the Mineralogical Society of Japan",
+   "works": 673,
+   "mag_article_works": 142
+  },
+  {
+   "id": 4306532247,
+   "name": "The International Gas Turbine Congress : book of abstracts",
+   "works": 671,
+   "mag_article_works": 542
+  },
+  {
+   "id": 4306534298,
+   "name": "VII CONGRESSO INTERNACIONAL DE ENSINO DE MATEMÁTICA - 2017",
+   "works": 666,
+   "mag_article_works": 666
+  },
+  {
+   "id": 4306501741,
+   "name": "Anais do Congresso Brasileiro de Biblioteconomia, Documentação e Ciência da Informação - FEBAB",
+   "works": 647,
+   "mag_article_works": 645
+  },
+  {
+   "id": 4306501059,
+   "name": "AGU Fall Meeting 2019",
+   "works": 643,
+   "mag_article_works": 466
+  },
+  {
+   "id": 4306535234,
+   "name": "XVIII International Dairy Congress, Sydney",
+   "works": 641,
+   "mag_article_works": 641
+  },
+  {
+   "id": 4306497522,
+   "name": "19th ITS World CongressERTICO - ITS EuropeEuropean CommissionITS AmericaITS Asia-Pacific",
+   "works": 640,
+   "mag_article_works": 640
+  },
+  {
+   "id": 4306520982,
+   "name": "North American Water and Environment Congress & Destructive Water",
+   "works": 634,
+   "mag_article_works": 634
+  },
+  {
+   "id": 4306509296,
+   "name": "Encontros Universitários da UFC",
+   "works": 627,
+   "mag_article_works": 619
+  },
+  {
+   "id": 4306535315,
+   "name": "XXVII Congreso de la Asociación Latinoamericana de Sociología. VIII Jornadas de Sociología de la Universidad de Buenos Aires",
+   "works": 617,
+   "mag_article_works": 615
+  },
+  {
+   "id": 4306534294,
+   "name": "VII Congreso Internacional de Investigación y Práctica Profesional en Psicología XXII Jornadas de Investigación Décimo Encuentro de Investigadores en Psicología del MERCOSUR",
+   "works": 612,
+   "mag_article_works": 611
+  },
+  {
+   "id": 4306501847,
+   "name": "Anais do XVI Encontro Nacional de Pesquisadores em Serviço Social",
+   "works": 609,
+   "mag_article_works": 609
+  },
+  {
+   "id": 4306535255,
+   "name": "XV Jornadas de Investigación y Cuarto Encuentro de Investigadores en Psicología del Mercosur",
+   "works": 605,
+   "mag_article_works": 604
+  },
+  {
+   "id": 4306529590,
+   "name": "Seminar Nasional Informatika (SEMNASIF)",
+   "works": 590,
+   "mag_article_works": 586
+  },
+  {
+   "id": 4306500541,
+   "name": "Actas do Congresso Nacional de Bibliotecários, Arquivistas e Documentalistas",
+   "works": 573,
+   "mag_article_works": 569
+  },
+  {
+   "id": 4306534244,
+   "name": "VI Congreso Internacional de Investigación y Práctica Profesional en Psicología XXI Jornadas de Investigación Décimo Encuentro de Investigadores en Psicología del MERCOSUR",
+   "works": 572,
+   "mag_article_works": 572
+  },
+  {
+   "id": 4306506905,
+   "name": "Congresso Internacional de Enfermagem",
+   "works": 565,
+   "mag_article_works": 565
+  },
+  {
+   "id": 4306529972,
+   "name": "Sigma Theta Tau International's 22nd International Nursing Research Congress",
+   "works": 554,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306524669,
+   "name": "Prosiding Seminar Nasional Sains dan Teknologi Terapan",
+   "works": 553,
+   "mag_article_works": 553
+  },
+  {
+   "id": 4306499046,
+   "name": "24th North American Catalysis Society Meeting",
+   "works": 548,
+   "mag_article_works": 72
+  },
+  {
+   "id": 4306501578,
+   "name": "American Educational Research Association Annual Meeting",
+   "works": 539,
+   "mag_article_works": 85
+  },
+  {
+   "id": 4306535168,
+   "name": "XIV Jornadas de Investigación y Tercer Encuentro de Investigadores en Psicología del Mercosur",
+   "works": 537,
+   "mag_article_works": 537
+  },
+  {
+   "id": 4306523528,
+   "name": "PROCEEDINGS OF THE 13th ITS WORLD CONGRESS, LONDON, 8-12 OCTOBER 2006",
+   "works": 534,
+   "mag_article_works": 533
+  },
+  {
+   "id": 4306523408,
+   "name": "Proceedings of Annual Meeting of JSIR",
+   "works": 533,
+   "mag_article_works": 533
+  },
+  {
+   "id": 4306529956,
+   "name": "SIED:EnPED - Simpósio Internacional de Educação a Distância e Encontro de Pesquisadores em Educação a Distância",
+   "works": 528,
+   "mag_article_works": 528
+  },
+  {
+   "id": 4306499574,
+   "name": "55ª Reunião Anual da Sociedade Brasileira de Zootecnia, 28º Congresso Brasileiro de Zootecnia, Goiânia, Brasil, 27 a 30 de agosto de 2018",
+   "works": 527,
+   "mag_article_works": 525
+  },
+  {
+   "id": 4306497379,
+   "name": "17th ITS World CongressITS JapanITS AmericaERTICO",
+   "works": 524,
+   "mag_article_works": 524
+  },
+  {
+   "id": 4306500063,
+   "name": "Abstracts of Annual Meeting of the Geochemical Society of Japan",
+   "works": 521,
+   "mag_article_works": 358
+  },
+  {
+   "id": 4306497201,
+   "name": "12th World Congress on Intelligent Transport SystemsITS AmericaITS JapanERTICO",
+   "works": 516,
+   "mag_article_works": 515
+  },
+  {
+   "id": 4306506888,
+   "name": "Congresso Brasileiro de Assistentes Sociais 2019",
+   "works": 516,
+   "mag_article_works": 516
+  },
+  {
+   "id": 4306523921,
+   "name": "PROCEEDINGS OF THE 7TH WORLD CONGRESS ON INTELLIGENT SYSTEMS",
+   "works": 507,
+   "mag_article_works": 504
+  },
+  {
+   "id": 4306523339,
+   "name": "Proceedings - Economic Policy Symposium - Jackson Hole",
+   "works": 504,
+   "mag_article_works": 340
+  },
+  {
+   "id": 4306501772,
+   "name": "Anais do Encontro Virtual de Documentação em Software Livre e Congresso Internacional de Linguagem e Tecnologia Online",
+   "works": 501,
+   "mag_article_works": 501
+  },
+  {
+   "id": 4306497414,
+   "name": "18th ITS World CongressTransCoreITS AmericaERTICO - ITS EuropeITS Asia-Pacific",
+   "works": 500,
+   "mag_article_works": 492
+  },
+  {
+   "id": 4306535109,
+   "name": "XIII Jornadas de Investigación y Segundo Encuentro de Investigadores en Psicología del Mercosur",
+   "works": 499,
+   "mag_article_works": 499
+  },
+  {
+   "id": 4306499848,
+   "name": "8th World Congress on Intelligent Transport SystemsITS America, ITS Australia, ERTICO (Intelligent Transport Systems and Services - Europe)",
+   "works": 497,
+   "mag_article_works": 496
+  },
+  {
+   "id": 4306513583,
+   "name": "Intelligent Transportation: Realizing the Future.  Abstracts of the Third World Congress on Intelligent Transport SystemsITS America",
+   "works": 496,
+   "mag_article_works": 494
+  },
+  {
+   "id": 4306498895,
+   "name": "20th ITS World CongressITS Japan",
+   "works": 495,
+   "mag_article_works": 495
+  },
+  {
+   "id": 4306529626,
+   "name": "Seminar Nasional Teknologi Informasi Komunikasi dan Industri",
+   "works": 477,
+   "mag_article_works": 477
+  },
+  {
+   "id": 4306523115,
+   "name": "Preprints of Annual Meeting of The Ceramic Society of Japan Preprints of Fall Meeting of The Ceramic Society of Japan 16th Fall Meeting of The Ceramic Society of Japan & The 5th International Meeting of Pacific Rim Ceramic Societies(PacRim5)",
+   "works": 468,
+   "mag_article_works": 113
+  },
+  {
+   "id": 4306524637,
+   "name": "Prosiding Seminar Nasional Fakultas Pertanian UNS",
+   "works": 457,
+   "mag_article_works": 456
+  },
+  {
+   "id": 4306535309,
+   "name": "XXVI Congreso de la Asociación Latinoamericana de Sociología",
+   "works": 456,
+   "mag_article_works": 455
+  },
+  {
+   "id": 4306531320,
+   "name": "Summaries of technical papers of Annual Meeting Architectural Institute of Japan. D, Environmental engineering",
+   "works": 453,
+   "mag_article_works": 453
+  },
+  {
+   "id": 4306499899,
+   "name": "9th World Congress on Intelligent Transport SystemsITS America, ITS Japan, ERTICO (Intelligent Transport Systems and Services-Europe)",
+   "works": 451,
+   "mag_article_works": 449
+  },
+  {
+   "id": 4306506889,
+   "name": "Congresso Brasileiro de Automática - CBA",
+   "works": 448,
+   "mag_article_works": 448
+  },
+  {
+   "id": 4306499591,
+   "name": "57th Annual Meeting (October 26-31, 2010)",
+   "works": 447,
+   "mag_article_works": 159
+  },
+  {
+   "id": 4306535157,
+   "name": "XIV Conferencia Interamericana de Educación Matemática",
+   "works": 441,
+   "mag_article_works": 441
+  },
+  {
+   "id": 4306530888,
+   "name": "Steps Forward.  Intelligent Transport Systems World CongressVERTIS",
+   "works": 441,
+   "mag_article_works": 441
+  },
+  {
+   "id": 4306524858,
+   "name": "PSIG Annual Meeting",
+   "works": 440,
+   "mag_article_works": 440
+  },
+  {
+   "id": 4306506895,
+   "name": "Congresso de Ensino Pesquisa e Extensão - CONEPE",
+   "works": 438,
+   "mag_article_works": 438
+  },
+  {
+   "id": 4306497239,
+   "name": "13th World Congress on Public Health (April 23-27, 2012)",
+   "works": 438,
+   "mag_article_works": 60
+  },
+  {
+   "id": 4306534246,
+   "name": "VI Congresso Internacional de Ensino de Matemática - 2013",
+   "works": 437,
+   "mag_article_works": 437
+  },
+  {
+   "id": 4306523540,
+   "name": "PROCEEDINGS OF THE 14TH WORLD CONGRESS ON INTELLIGENT TRANSPORT SYSTEMS (ITS), HELD BEIJING, OCTOBER 2007",
+   "works": 434,
+   "mag_article_works": 432
+  },
+  {
+   "id": 4306499601,
+   "name": "59th Annual Meeting",
+   "works": 428,
+   "mag_article_works": 198
+  },
+  {
+   "id": 4306499550,
+   "name": "52nd Annual Meeting of the Brazilian Society of Animal Science, Belo Horizonte, Brazil, 19-23 July 2015",
+   "works": 427,
+   "mag_article_works": 423
+  },
+  {
+   "id": 4306524647,
+   "name": "PROSIDING SEMINAR NASIONAL & INTERNASIONAL",
+   "works": 423,
+   "mag_article_works": 419
+  },
+  {
+   "id": 4306524596,
+   "name": "Prosiding Konferensi Nasional Bahasa Arab",
+   "works": 423,
+   "mag_article_works": 423
+  },
+  {
+   "id": 4306497207,
+   "name": "13º Congresso Internacional Rede Unida",
+   "works": 418,
+   "mag_article_works": 418
+  },
+  {
+   "id": 4306506871,
+   "name": "Congreso Internacional de Estomatología 2015",
+   "works": 411,
+   "mag_article_works": 411
+  },
+  {
+   "id": 4306499648,
+   "name": "60th Annual Meeting",
+   "works": 408,
+   "mag_article_works": 166
+  },
+  {
+   "id": 4306518646,
+   "name": "Libro de Actas del X Congreso Universitario Internacional sobre Contenidos, Investigación, Innovación y Docencia: (CUICIID 2020), 2020, ISBN 978-84-09-22948-2",
+   "works": 401,
+   "mag_article_works": 400
+  },
+  {
+   "id": 4306519596,
+   "name": "Medinfo 2007: Proceedings of the 12th World Congress on Health (Medical) Informatics; Building Sustainable Health Systems",
+   "works": 399,
+   "mag_article_works": 393
+  },
+  {
+   "id": 4306499322,
+   "name": "3.International 21.National Public Health Congress",
+   "works": 398,
+   "mag_article_works": 398
+  },
+  {
+   "id": 4306559857,
+   "name": "電気学会研究会資料. PI = The papers of Technical Meeting on \"Perception Information\", IEE Japan,",
+   "works": 397,
+   "mag_article_works": 397
+  },
+  {
+   "id": 4306498025,
+   "name": "2016 Annual Meeting",
+   "works": 395,
+   "mag_article_works": 241
+  },
+  {
+   "id": 4306523396,
+   "name": "PROCEEDINGS OF 6TH WORLD CONGRESS ON INTELLIGENT TRANSPORT SYSTEMS (ITS), HELD TORONTO, CANADA, NOVEMBER 8-12, 1999",
+   "works": 393,
+   "mag_article_works": 393
+  },
+  {
+   "id": 4306535110,
+   "name": "XIIIth World meeting of the International Road FederationInternational Road Federation",
+   "works": 392,
+   "mag_article_works": 392
+  },
+  {
+   "id": 4306535121,
+   "name": "XI Jornadas de Investigación",
+   "works": 391,
+   "mag_article_works": 390
+  },
+  {
+   "id": 4306535112,
+   "name": "XII Jornadas de Investigación y Primer Encuentro de Investigadores en Psicología del Mercosur",
+   "works": 390,
+   "mag_article_works": 390
+  },
+  {
+   "id": 4306524640,
+   "name": "PROSIDING SEMINAR NASIONAL HASIL PENELITIAN",
+   "works": 383,
+   "mag_article_works": 383
+  },
+  {
+   "id": 4306500742,
+   "name": "ADSA-ASAS Midwest Meeting",
+   "works": 382,
+   "mag_article_works": 41
+  },
+  {
+   "id": 4306500074,
+   "name": "Abstracts of the Annual Meeting of the American Society for Microbiology",
+   "works": 378,
+   "mag_article_works": 378
+  },
+  {
+   "id": 4306529619,
+   "name": "Seminar Nasional Teknik Kimia Kejuangan",
+   "works": 371,
+   "mag_article_works": 369
+  },
+  {
+   "id": 4306497819,
+   "name": "2013 AAAAI Annual Meeting (February 22 - 26, 2013)",
+   "works": 369,
+   "mag_article_works": 193
+  },
+  {
+   "id": 4306497923,
+   "name": "2015 AAAAI Annual Meeting (February 20-24, 2015)",
+   "works": 367,
+   "mag_article_works": 225
+  },
+  {
+   "id": 4306501747,
+   "name": "Anais do Congresso Brasileiro de Fitossanidade",
+   "works": 363,
+   "mag_article_works": 363
+  },
+  {
+   "id": 4306501739,
+   "name": "Anais do Congresso Brasileiro da Associação Brasileira de Fisioterapia Traumato-Ortopédica - ABRAFITO",
+   "works": 359,
+   "mag_article_works": 359
+  },
+  {
+   "id": 4306523114,
+   "name": "Preprints of Annual Meeting of The Ceramic Society of Japan Preprints of Fall Meeting of The Ceramic Society of Japan 15th Fall Meeting of The Ceramic Society of Japan",
+   "works": 352,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535310,
+   "name": "XXVI Congreso Nacional de Estadística e Investigación Operativa: Úbeda, 6-9 de noviembre de 2001, 2001, ISBN 84-8439-080-2",
+   "works": 350,
+   "mag_article_works": 348
+  },
+  {
+   "id": 4306497861,
+   "name": "2014 AAAAI Annual Meeting",
+   "works": 347,
+   "mag_article_works": 210
+  },
+  {
+   "id": 4306535198,
+   "name": "X Simpósio de Pesquisa dos Cafés do Brasil",
+   "works": 344,
+   "mag_article_works": 341
+  },
+  {
+   "id": 4306501760,
+   "name": "ANAIS DO CONGRESSO SUL-BRASILEIRO DE MEDICINA DE FAMÍLIA E COMUNIDADE",
+   "works": 343,
+   "mag_article_works": 340
+  },
+  {
+   "id": 4306502342,
+   "name": "Annual Meeting - National Mastitis Council, Inc.",
+   "works": 339,
+   "mag_article_works": 338
+  },
+  {
+   "id": 4306499301,
+   "name": "38th Annual North American Meeting of the Society for Medical Decision Making",
+   "works": 336,
+   "mag_article_works": 51
+  },
+  {
+   "id": 4306506901,
+   "name": "Congresso Fluminense de Pós-Graduação - CONPG",
+   "works": 336,
+   "mag_article_works": 336
+  },
+  {
+   "id": 4306529596,
+   "name": "Seminar Nasional LP2M UNM",
+   "works": 335,
+   "mag_article_works": 335
+  },
+  {
+   "id": 4306497051,
+   "name": "05AIChE: 2005 AIChE Annual Meeting and Fall Showcase",
+   "works": 332,
+   "mag_article_works": 332
+  },
+  {
+   "id": 4306501058,
+   "name": "AGU Fall Meeting 2018",
+   "works": 331,
+   "mag_article_works": 199
+  },
+  {
+   "id": 4306523116,
+   "name": "Preprints of Annual Meeting of The Ceramic Society of Japan Preprints of Fall Meeting of The Ceramic Society of Japan 17th Fall Meeting of The Ceramic Society of Japan",
+   "works": 330,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306532004,
+   "name": "The 34th Annual Meeting of the Society for Medical Decision Making",
+   "works": 326,
+   "mag_article_works": 32
+  },
+  {
+   "id": 4306504949,
+   "name": "Brief Communications of the XXIII International Dairy Congress, Montreal, October 8-12, 1990, Vol. I.",
+   "works": 325,
+   "mag_article_works": 324
+  },
+  {
+   "id": 4306514677,
+   "name": "IV Congreso Virtual Internacional sobre Innovación Pedagógica y Praxis Educativa INNOVAGOGÍA 2018: libro de actas. 20, 21 y 22 de marzo 2018, 2018, ISBN 978-84-09-00794-3",
+   "works": 324,
+   "mag_article_works": 324
+  },
+  {
+   "id": 4306513477,
+   "name": "INSTITUTE OF TRANSPORTATION ENGINEERS MEETING",
+   "works": 319,
+   "mag_article_works": 318
+  },
+  {
+   "id": 4306504950,
+   "name": "Brief Communications of the XXIII International Dairy Congress, Montreal, October 8-12, 1990, Vol. II.",
+   "works": 319,
+   "mag_article_works": 319
+  },
+  {
+   "id": 4306499657,
+   "name": "62nd Annual Meeting",
+   "works": 317,
+   "mag_article_works": 160
+  },
+  {
+   "id": 4306499920,
+   "name": "AACAP+CACAP Joint Annual Meeting (October 18-23, 2011)",
+   "works": 317,
+   "mag_article_works": 192
+  },
+  {
+   "id": 4306532288,
+   "name": "The Japan Radiation Research Society Annual Meeting Abstracts The 52nd Annual Meeting of the Japan Radiation Research Society",
+   "works": 315,
+   "mag_article_works": 100
+  },
+  {
+   "id": 4306532007,
+   "name": "The 36th Annual Meeting of the Society for Medical Decision Making",
+   "works": 314,
+   "mag_article_works": 30
+  },
+  {
+   "id": 4306532037,
+   "name": "The 86th Annual Meeting of the Society for American Archaeology",
+   "works": 313,
+   "mag_article_works": 312
+  },
+  {
+   "id": 4306532005,
+   "name": "The 35th Annual Meeting of the Society for Medical Decision Making",
+   "works": 311,
+   "mag_article_works": 71
+  },
+  {
+   "id": 4306532051,
+   "name": "The AAAAI/WAO Joint Congress",
+   "works": 310,
+   "mag_article_works": 175
+  },
+  {
+   "id": 4306500536,
+   "name": "Actas del XXX Congreso Nacional de Estadística e Investigación Operativa y de las IV Jornadas de Estadística Pública, 2007, ISBN 978-84-690-7249-3",
+   "works": 308,
+   "mag_article_works": 308
+  },
+  {
+   "id": 4306531310,
+   "name": "Summaries of technical papers of Annual Meeting Architectural Institute of Japan. A-2, Fire safety, off-shore engineering and architecture, information systems technology",
+   "works": 303,
+   "mag_article_works": 303
+  },
+  {
+   "id": 4306501735,
+   "name": "Anais do CIET:EnPED:2020 - (Congresso Internacional de Educação e Tecnologias | Encontro de Pesquisadores em Educação a Distância)",
+   "works": 302,
+   "mag_article_works": 302
+  },
+  {
+   "id": 4306499653,
+   "name": "61st Annual Meeting",
+   "works": 300,
+   "mag_article_works": 138
+  },
+  {
+   "id": 4306514712,
+   "name": "IX Congresso Brasileiro Buiatria. 04 a 07 de Outubro de 2011. Goiânia - Goiás, Brasil.",
+   "works": 298,
+   "mag_article_works": 295
+  },
+  {
+   "id": 4306499793,
+   "name": "7th World Petroleum Congress",
+   "works": 297,
+   "mag_article_works": 296
+  },
+  {
+   "id": 4306499049,
+   "name": "24th World Road CongressWorld Road Association (PIARC)",
+   "works": 295,
+   "mag_article_works": 292
+  },
+  {
+   "id": 4306534347,
+   "name": "VI Jornadas de Sociología",
+   "works": 293,
+   "mag_article_works": 293
+  },
+  {
+   "id": 4306498988,
+   "name": "233rd ECS Meeting (May 13-17, 2018)",
+   "works": 292,
+   "mag_article_works": 203
+  },
+  {
+   "id": 4306524456,
+   "name": "Proc. Japan Conf. Radioisotopes",
+   "works": 291,
+   "mag_article_works": 290
+  },
+  {
+   "id": 4306497571,
+   "name": "2000 ASAE Annual International Meeting, Milwaukee, Wisconsin, USA, 9-12 July 2000.",
+   "works": 290,
+   "mag_article_works": 290
+  },
+  {
+   "id": 4306523724,
+   "name": "Proceedings of the 26th International Technical Meeting of The Satellite Division of the Institute of Navigation (ION GNSS+ 2013)",
+   "works": 288,
+   "mag_article_works": 279
+  },
+  {
+   "id": 4306499807,
+   "name": "8ª Jornada Científica e Tecnológica e 5º Simpósio da Pós-Graduação do IFSULDEMINAS",
+   "works": 286,
+   "mag_article_works": 286
+  },
+  {
+   "id": 4306529585,
+   "name": "Seminar Nasional Hasil Pengabdian Kepada Masyarakat",
+   "works": 283,
+   "mag_article_works": 283
+  },
+  {
+   "id": 4306499965,
+   "name": "AAS/Division of Dynamical Astronomy Meeting",
+   "works": 282,
+   "mag_article_works": 84
+  },
+  {
+   "id": 4306523697,
+   "name": "Proceedings of the 20th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GNSS 2007)",
+   "works": 280,
+   "mag_article_works": 278
+  },
+  {
+   "id": 4306524664,
+   "name": "Prosiding Seminar Nasional Pengembangan Teknologi Pertanian",
+   "works": 279,
+   "mag_article_works": 279
+  },
+  {
+   "id": 4306506854,
+   "name": "Conf.Proc.",
+   "works": 279,
+   "mag_article_works": 244
+  },
+  {
+   "id": 4306518096,
+   "name": "Land use systems in grassland dominated regions. Proceedings of the 20th General Meeting of the European Grassland Federation, Luzern, Switzerland, 21-24 June 2004",
+   "works": 277,
+   "mag_article_works": 276
+  },
+  {
+   "id": 4306535256,
+   "name": "XV Jornadas sobre Producción Animal, Zaragoza 14 y 15 de mayo de 2013",
+   "works": 277,
+   "mag_article_works": 277
+  },
+  {
+   "id": 4306521332,
+   "name": "Ocean Sciences Meeting 2020",
+   "works": 275,
+   "mag_article_works": 269
+  },
+  {
+   "id": 4306535204,
+   "name": "XV Conferencia Interamericana de Educación Matemática",
+   "works": 274,
+   "mag_article_works": 272
+  },
+  {
+   "id": 4306512699,
+   "name": "ICR 2007. Refrigeration Creates the Future. Proceedings of the 22<sup>nd </sup>IIR International Congress of Refrigeration.",
+   "works": 270,
+   "mag_article_works": 270
+  },
+  {
+   "id": 4306501755,
+   "name": "Anais do Congresso Internacional da Faculdades EST",
+   "works": 270,
+   "mag_article_works": 270
+  },
+  {
+   "id": 4306502350,
+   "name": "Annual Meeting of the Lunar Exploration Analysis Group",
+   "works": 270,
+   "mag_article_works": 31
+  },
+  {
+   "id": 4306503309,
+   "name": "Asia Pacific Confederation of Chemical Engineering Congress 2015: APCChE 2015, incorporating CHEMECA 2015",
+   "works": 267,
+   "mag_article_works": 263
+  },
+  {
+   "id": 4306519725,
+   "name": "Memorias de las Jornadas Nacionales y Congreso Internacional en Enseñanza de la Biología",
+   "works": 267,
+   "mag_article_works": 267
+  },
+  {
+   "id": 4306524634,
+   "name": "Prosiding Seminar Nasional Darmajaya",
+   "works": 266,
+   "mag_article_works": 266
+  },
+  {
+   "id": 4306524667,
+   "name": "PROSIDING SEMINAR NASIONAL PROGRAM PASCASARJANA UNIVERSITAS PGRI PALEMBANG",
+   "works": 266,
+   "mag_article_works": 265
+  },
+  {
+   "id": 4306520607,
+   "name": "Naučna konferencija Uniteh 2010",
+   "works": 266,
+   "mag_article_works": 265
+  },
+  {
+   "id": 4306498021,
+   "name": "2016 AAAAI Annual Meeting",
+   "works": 265,
+   "mag_article_works": 112
+  },
+  {
+   "id": 4306523576,
+   "name": "Proceedings of the 19th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GNSS 2006)",
+   "works": 265,
+   "mag_article_works": 262
+  },
+  {
+   "id": 4306529614,
+   "name": "Seminar Nasional Sains dan Teknologi Informasi (SENSASI)",
+   "works": 263,
+   "mag_article_works": 263
+  },
+  {
+   "id": 4306501724,
+   "name": "Anais do 14° Encontro Nacional de Prática de Ensino de Geografia: políticas, linguagens e trajetórias",
+   "works": 258,
+   "mag_article_works": 258
+  },
+  {
+   "id": 4306534637,
+   "name": "Waste Management 2003 Symposium, Tucson, AZ (US), 02/23/2003--02/27/2003",
+   "works": 257,
+   "mag_article_works": 139
+  },
+  {
+   "id": 4306520337,
+   "name": "Multi-function grasslands: quality forages, animal products and landscapes. Proceedings of the 19th General Meeting of the European Grassland Federation, La Rochelle, France, 27-30 May 2002.",
+   "works": 257,
+   "mag_article_works": 256
+  },
+  {
+   "id": 4306523331,
+   "name": "Proceedings - Annual Meeting of the Northeastern Weed Science Society.",
+   "works": 253,
+   "mag_article_works": 251
+  },
+  {
+   "id": 4306501750,
+   "name": "Anais do Congresso de Administração, Sociedade e Inovação - CASI 2016",
+   "works": 253,
+   "mag_article_works": 239
+  },
+  {
+   "id": 4306499361,
+   "name": "3rd World Petroleum Congress",
+   "works": 245,
+   "mag_article_works": 243
+  },
+  {
+   "id": 4306499754,
+   "name": "7ª Jornada Científica e Tecnológica 4º Simpósio da Pós-Graduação do IFSULDEMINAS",
+   "works": 245,
+   "mag_article_works": 245
+  },
+  {
+   "id": 4306500062,
+   "name": "Abstracts of Annual Congress of The Japan Society of Home Economics 67th Annual Conglress of The Japan Society of Home Economics",
+   "works": 244,
+   "mag_article_works": 244
+  },
+  {
+   "id": 4306501756,
+   "name": "Anais do Congresso Internacional de Conhecimento e Inovação – ciki",
+   "works": 242,
+   "mag_article_works": 242
+  },
+  {
+   "id": 4306523519,
+   "name": "Proceedings of the 12th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1999)",
+   "works": 241,
+   "mag_article_works": 238
+  },
+  {
+   "id": 4306498131,
+   "name": "2017 AGU Fall Meeting",
+   "works": 241,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306535312,
+   "name": "XXVI Congresso da Anppom - Belo Horizonte/MG",
+   "works": 241,
+   "mag_article_works": 240
+  },
+  {
+   "id": 4306524631,
+   "name": "Prosiding Seminar Nasional Bahasa dan Sastra Indonesia (SENASBASA)",
+   "works": 241,
+   "mag_article_works": 241
+  },
+  {
+   "id": 4306497876,
+   "name": "2014 ECS and SMEQ Joint International Meeting (October 5-9, 2014)",
+   "works": 240,
+   "mag_article_works": 224
+  },
+  {
+   "id": 4306499644,
+   "name": "5th World Petroleum Congress",
+   "works": 240,
+   "mag_article_works": 239
+  },
+  {
+   "id": 4306534435,
+   "name": "V Jornadas de Sociología de la UNLP (La Plata, 10 al 12 de diciembre de 2008)",
+   "works": 237,
+   "mag_article_works": 235
+  },
+  {
+   "id": 4306501768,
+   "name": "Anais do Encontro de Pesquisa em Educação e Congresso Internacional de Trabalho Docente e Processos Educativos",
+   "works": 237,
+   "mag_article_works": 237
+  },
+  {
+   "id": 4306498955,
+   "name": "224th ECS Meeting (October 27 – November 1, 2013)",
+   "works": 237,
+   "mag_article_works": 221
+  },
+  {
+   "id": 4306524642,
+   "name": "PROSIDING SEMINAR NASIONAL HASIL PENGABDIAN",
+   "works": 235,
+   "mag_article_works": 235
+  },
+  {
+   "id": 4306500031,
+   "name": "Abstract of annual meeting of the Surface Science of Japan",
+   "works": 235,
+   "mag_article_works": 114
+  },
+  {
+   "id": 4306523712,
+   "name": "Proceedings of the 23<sup>rd</sup> IIR International Congress of Refrigeration: Prague, Czech Republic, August 21-26, 2011. Overarching theme: Refrigeration for Sustainable Development.",
+   "works": 233,
+   "mag_article_works": 232
+  },
+  {
+   "id": 4306501061,
+   "name": "AGU Fall Meeting 2021",
+   "works": 231,
+   "mag_article_works": 231
+  },
+  {
+   "id": 4306523714,
+   "name": "Proceedings of the 24th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GNSS 2011)",
+   "works": 231,
+   "mag_article_works": 227
+  },
+  {
+   "id": 4306504361,
+   "name": "Biodiversity and animal feed: future challenges for grassland production. Proceedings of the 22nd General Meeting of the European Grassland Federation, Uppsala, Sweden, 9-12 June 2008.",
+   "works": 230,
+   "mag_article_works": 230
+  },
+  {
+   "id": 4306499889,
+   "name": "9th International Congress on Animal Reproduction and Artificial Insemination, 16th-20th June 1980. III. Symposia (free communications).",
+   "works": 230,
+   "mag_article_works": 230
+  },
+  {
+   "id": 4306523946,
+   "name": "Proceedings of the 9th World Rabbit Congress, Verona, Italy, 10-13 June 2008.",
+   "works": 230,
+   "mag_article_works": 229
+  },
+  {
+   "id": 4306514124,
+   "name": "International Road Federation World Meeting, 11th, 1989, Seoul, Korea",
+   "works": 228,
+   "mag_article_works": 228
+  },
+  {
+   "id": 4306530989,
+   "name": "Structures Congress XII",
+   "works": 227,
+   "mag_article_works": 227
+  },
+  {
+   "id": 4306529617,
+   "name": "Seminar Nasional Sistem Informasi (SENASIF)",
+   "works": 227,
+   "mag_article_works": 227
+  },
+  {
+   "id": 4306529666,
+   "name": "Séptimo Congreso Internacional de Investigación en Psicología",
+   "works": 227,
+   "mag_article_works": 227
+  },
+  {
+   "id": 4306511675,
+   "name": "Grassland in a changing world. Proceedings of the 23rd General Meeting of the European Grassland Federation, Kiel, Germany, 29th August - 2nd September 2010.",
+   "works": 226,
+   "mag_article_works": 224
+  },
+  {
+   "id": 4306497228,
+   "name": "13th ISRM International Congress of Rock Mechanics",
+   "works": 226,
+   "mag_article_works": 224
+  },
+  {
+   "id": 4306524679,
+   "name": "Prosiding Seminar Nasional Unimus",
+   "works": 225,
+   "mag_article_works": 225
+  },
+  {
+   "id": 4306499721,
+   "name": "6th World Petroleum Congress",
+   "works": 225,
+   "mag_article_works": 225
+  },
+  {
+   "id": 4306501757,
+   "name": "Anais do Congresso Internacional de Direito Público dos Direitos Humanos e Políticas de Igualdade",
+   "works": 222,
+   "mag_article_works": 222
+  },
+  {
+   "id": 4306559869,
+   "name": "電気学会研究会資料.  : The Papers of Technical Meeting on Electromagnetic Theory, IEE Japan. EMT, 電磁界理論研究会",
+   "works": 222,
+   "mag_article_works": 222
+  },
+  {
+   "id": 4306497309,
+   "name": "15th World Petroleum Congress",
+   "works": 220,
+   "mag_article_works": 220
+  },
+  {
+   "id": 4306509290,
+   "name": "Encontro Regional Nordeste I 2015",
+   "works": 220,
+   "mag_article_works": 220
+  },
+  {
+   "id": 4306497683,
+   "name": "2008 AIChE Annual Meeting, AIChE 100",
+   "works": 220,
+   "mag_article_works": 216
+  },
+  {
+   "id": 4306498129,
+   "name": "2017 AAAAI Annual Meeting",
+   "works": 220,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306498986,
+   "name": "232nd ECS Meeting (October 1-5, 2017),",
+   "works": 219,
+   "mag_article_works": 173
+  },
+  {
+   "id": 4306514713,
+   "name": "IX Congresso de Iniciação Científica do IFRN",
+   "works": 219,
+   "mag_article_works": 219
+  },
+  {
+   "id": 4306534249,
+   "name": "VI Congresso Norte Nordeste de Reprodução Animal, Fortaleza, Brazil, 27-29 June 2012.",
+   "works": 217,
+   "mag_article_works": 217
+  },
+  {
+   "id": 4306524661,
+   "name": "Prosiding Seminar Nasional Pendidikan Biologi",
+   "works": 216,
+   "mag_article_works": 216
+  },
+  {
+   "id": 4306501849,
+   "name": "Anais do XVI Simpósio Nacional de Geografia Urbana - XVI SIMPURB",
+   "works": 216,
+   "mag_article_works": 216
+  },
+  {
+   "id": 4306498985,
+   "name": "231st ECS Meeting (May 28 - June 1, 2017)",
+   "works": 213,
+   "mag_article_works": 197
+  },
+  {
+   "id": 4306535097,
+   "name": "XII Congresso de Extensão da UFRJ",
+   "works": 213,
+   "mag_article_works": 213
+  },
+  {
+   "id": 4306514711,
+   "name": "IX Congreso internacional galego-portugués de psicopedagoxía, 2007",
+   "works": 213,
+   "mag_article_works": 212
+  },
+  {
+   "id": 4306524635,
+   "name": "Prosiding Seminar Nasional Desain Sosial (SNDS)",
+   "works": 213,
+   "mag_article_works": 213
+  },
+  {
+   "id": 4306501781,
+   "name": "Anais do II Congresso Amazônico de Meio Ambiente e Energias Renováveis",
+   "works": 212,
+   "mag_article_works": 205
+  },
+  {
+   "id": 4306497342,
+   "name": "16th World Petroleum Congress",
+   "works": 212,
+   "mag_article_works": 212
+  },
+  {
+   "id": 4306517536,
+   "name": "Konferensi Nasional Sistem Informasi (KNSI) 2018",
+   "works": 211,
+   "mag_article_works": 211
+  },
+  {
+   "id": 4306523930,
+   "name": "Proceedings of the 8th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1995)",
+   "works": 209,
+   "mag_article_works": 208
+  },
+  {
+   "id": 4306529638,
+   "name": "SENADA (Seminar Nasional Desain dan Arsitektur)",
+   "works": 208,
+   "mag_article_works": 208
+  },
+  {
+   "id": 4306498448,
+   "name": "2019 AAAAI Annual Meeting",
+   "works": 208,
+   "mag_article_works": 114
+  },
+  {
+   "id": 4306529627,
+   "name": "Seminar Nasional Teknologi Komputer & Sains (SAINTEKS)",
+   "works": 208,
+   "mag_article_works": 208
+  },
+  {
+   "id": 4306501831,
+   "name": "Anais do V Congresso Brasileiro de Qualidade do Leite do Conselho Brasileiro de Qualidade do Leite - CBQL 10 a 12 de Junho de 2013.",
+   "works": 207,
+   "mag_article_works": 207
+  },
+  {
+   "id": 4306499581,
+   "name": "55th SPSJ Annual Meeting",
+   "works": 207,
+   "mag_article_works": 207
+  },
+  {
+   "id": 4306512909,
+   "name": "II Congresso de Saúde Coletiva da UFPR",
+   "works": 206,
+   "mag_article_works": 206
+  },
+  {
+   "id": 4306501190,
+   "name": "AiMES 2018 Meeting (September 30 - October 4, 2018)",
+   "works": 206,
+   "mag_article_works": 166
+  },
+  {
+   "id": 4306523173,
+   "name": "Primer Congreso Virtual de Ciencias Morfológicas",
+   "works": 205,
+   "mag_article_works": 205
+  },
+  {
+   "id": 4306530020,
+   "name": "Simpósio Internacional de Neurociências da Grande Dourados",
+   "works": 205,
+   "mag_article_works": 196
+  },
+  {
+   "id": 4306498959,
+   "name": "229th ECS Meeting (May 29 - June 2, 2016)",
+   "works": 204,
+   "mag_article_works": 176
+  },
+  {
+   "id": 4306524652,
+   "name": "PROSIDING SEMINAR NASIONAL LPPM UMP",
+   "works": 202,
+   "mag_article_works": 202
+  },
+  {
+   "id": 4306524651,
+   "name": "Prosiding Seminar Nasional Linguistik dan Sastra (SEMANTIKS)",
+   "works": 201,
+   "mag_article_works": 201
+  },
+  {
+   "id": 4306535095,
+   "name": "XII Congresso da Sociedad Española de Malherbologia (SEMh), XIX Congresso da Asociacion Latinoamericana de Malezas (ALAM), II Congresso Iberico de Ciencias de las Malezas (IBCM), Herbologia e Biodiversidade numa Agricultura Sustentável, Lisboa, Portugal, 10 a 13 de Novembro de 2009. Volume 1 and Volume 2",
+   "works": 199,
+   "mag_article_works": 199
+  },
+  {
+   "id": 4306534328,
+   "name": "VII Jornadas Santiago Wallace de Investigación en Antropología Social",
+   "works": 198,
+   "mag_article_works": 198
+  },
+  {
+   "id": 4306531373,
+   "name": "Sustainable grassland productivity: Proceedings of the 21st General Meeting of the European Grassland Federation, Badajoz, Spain, 3-6 April, 2006",
+   "works": 195,
+   "mag_article_works": 194
+  },
+  {
+   "id": 4306499570,
+   "name": "54th SPSJ Annual Meeting 2005",
+   "works": 194,
+   "mag_article_works": 194
+  },
+  {
+   "id": 4306498957,
+   "name": "227th ECS Meeting (May 24-28, 2015)",
+   "works": 194,
+   "mag_article_works": 167
+  },
+  {
+   "id": 4306506756,
+   "name": "Comunicação e Cidadania. Actas do 5º Congresso da SOPCOM",
+   "works": 193,
+   "mag_article_works": 193
+  },
+  {
+   "id": 4306529601,
+   "name": "Seminar Nasional Multi Disiplin Ilmu Universitas Asahan",
+   "works": 192,
+   "mag_article_works": 192
+  },
+  {
+   "id": 4306535268,
+   "name": "XXI Encontro Nacional de Modelagem Computacional e IX Encontro de Ciência e Tecnologia de Materiais",
+   "works": 191,
+   "mag_article_works": 191
+  },
+  {
+   "id": 4306535250,
+   "name": "XVI Jornadas sobre Producción  Animal, 19 y 20 de mayo de 2015, Zaragoza, España.  Tomo I &amp; II",
+   "works": 190,
+   "mag_article_works": 190
+  },
+  {
+   "id": 4306499019,
+   "name": "23RD PIARC WORLD ROAD CONGRESS PARIS, 17-21 SEPTEMBER 2007",
+   "works": 189,
+   "mag_article_works": 188
+  },
+  {
+   "id": 4306534295,
+   "name": "VII Congreso Internacional de Psicología Jurídica y Forense Madrid 14 al 16 de febrero de 2013: Libro de actas , libro de abstracts, 2013, ISBN 978-84-616-2891-9",
+   "works": 188,
+   "mag_article_works": 187
+  },
+  {
+   "id": 4306498958,
+   "name": "228th ECS Meeting (October 11-15, 2015)",
+   "works": 187,
+   "mag_article_works": 162
+  },
+  {
+   "id": 4306534346,
+   "name": "VI Jornadas de Jóvenes Investigadores",
+   "works": 185,
+   "mag_article_works": 184
+  },
+  {
+   "id": 4306499684,
+   "name": "6ª Jornada Científica e Tecnológica 3º Simpósio da Pós-Graduação do IFSULDEMINAS",
+   "works": 185,
+   "mag_article_works": 185
+  },
+  {
+   "id": 4306500531,
+   "name": "ACTAS de las Jornadas de Investigación de la FADU-UBA",
+   "works": 185,
+   "mag_article_works": 185
+  },
+  {
+   "id": 4306535159,
+   "name": "XIV Congreso Internacional de Información Info'2016",
+   "works": 184,
+   "mag_article_works": 184
+  },
+  {
+   "id": 4306534074,
+   "name": "V Congreso Internacional Virtual de Educación",
+   "works": 184,
+   "mag_article_works": 184
+  },
+  {
+   "id": 4306498023,
+   "name": "2016 AGU Fall Meeting",
+   "works": 182,
+   "mag_article_works": 92
+  },
+  {
+   "id": 4306534077,
+   "name": "V Congreso Latinoamericano de Ciencia Política",
+   "works": 182,
+   "mag_article_works": 180
+  },
+  {
+   "id": 4306524670,
+   "name": "Prosiding Seminar Nasional SIMBIOSIS",
+   "works": 181,
+   "mag_article_works": 181
+  },
+  {
+   "id": 4306529587,
+   "name": "Seminar Nasional Ilmu Terapan (SNITER)",
+   "works": 180,
+   "mag_article_works": 180
+  },
+  {
+   "id": 4306497562,
+   "name": "1st World Petroleum Congress",
+   "works": 180,
+   "mag_article_works": 173
+  },
+  {
+   "id": 4306506870,
+   "name": "Congreso de Investigación y Pedagogía III Nacional II Internacional",
+   "works": 180,
+   "mag_article_works": 179
+  },
+  {
+   "id": 4306499177,
+   "name": "2nd World Petroleum Congress",
+   "works": 179,
+   "mag_article_works": 179
+  },
+  {
+   "id": 4306506885,
+   "name": "CONGRESS - DUBAI 2011",
+   "works": 179,
+   "mag_article_works": 179
+  },
+  {
+   "id": 4306534636,
+   "name": "Waste Management 2002 Symposium, Tucson, AZ (US), 02/24/2002--02/28/2002",
+   "works": 178,
+   "mag_article_works": 86
+  },
+  {
+   "id": 4306523919,
+   "name": "Proceedings of the 7th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1994)",
+   "works": 178,
+   "mag_article_works": 178
+  },
+  {
+   "id": 4306559865,
+   "name": "電気学会研究会資料. SPC = The papers of technical meeting on semiconductor power converter, IEE Japan",
+   "works": 178,
+   "mag_article_works": 178
+  },
+  {
+   "id": 4306505384,
+   "name": "Caderno ENIC (Encontro de Iniciação Científica)",
+   "works": 178,
+   "mag_article_works": 178
+  },
+  {
+   "id": 4306513867,
+   "name": "International Geological Congress, Abstracts--Congres Geologique Internationale, Resumes",
+   "works": 177,
+   "mag_article_works": 176
+  },
+  {
+   "id": 4306523508,
+   "name": "Proceedings of the 11th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1998)",
+   "works": 176,
+   "mag_article_works": 175
+  },
+  {
+   "id": 4306534324,
+   "name": "VII Jornadas de Jóvenes Investigadores",
+   "works": 175,
+   "mag_article_works": 175
+  },
+  {
+   "id": 4306501748,
+   "name": "Anais do Congresso Brasileiro de Processo Coletivo e Cidadania",
+   "works": 175,
+   "mag_article_works": 175
+  },
+  {
+   "id": 4306524663,
+   "name": "Prosiding Seminar Nasional Pengabdian Masyarakat LPPM UMJ",
+   "works": 175,
+   "mag_article_works": 175
+  },
+  {
+   "id": 4306523904,
+   "name": "Proceedings of the 6th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1993)",
+   "works": 175,
+   "mag_article_works": 175
+  },
+  {
+   "id": 4306535272,
+   "name": "XXII Congresso Nacional da Associação Brasileira de Educação Musical",
+   "works": 174,
+   "mag_article_works": 174
+  },
+  {
+   "id": 4306523502,
+   "name": "Proceedings of the 10th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1997)",
+   "works": 174,
+   "mag_article_works": 172
+  },
+  {
+   "id": 4306502353,
+   "name": "Annual Meeting Papers, Division of Production",
+   "works": 174,
+   "mag_article_works": 173
+  },
+  {
+   "id": 4306535172,
+   "name": "XIX Congresso Brasileiro de Ciências do Esporte e VI Congresso Internacional de Ciências do Esporte",
+   "works": 173,
+   "mag_article_works": 173
+  },
+  {
+   "id": 4306506898,
+   "name": "Congresso de Pesquisa e Extensão da Faculdade da Serra Gaúcha",
+   "works": 172,
+   "mag_article_works": 172
+  },
+  {
+   "id": 4306529620,
+   "name": "Seminar Nasional Teknik Mesin 2021",
+   "works": 172,
+   "mag_article_works": 172
+  },
+  {
+   "id": 4306523418,
+   "name": "Proceedings of COPEC World Congress",
+   "works": 172,
+   "mag_article_works": 172
+  },
+  {
+   "id": 4306501778,
+   "name": "Anais do I Congresso Norte Nordeste de Tecnologias em Saúde",
+   "works": 171,
+   "mag_article_works": 171
+  },
+  {
+   "id": 4306531695,
+   "name": "Tecniacústica 2008: conferencias y comunicaciones de Acústica 2008. V Congreso Ibérico de Acústica y Tecniacustica 2008; 39º Congreso Español de Acústica : Coimbra, Portugal. Octubre, 2008, 2008",
+   "works": 171,
+   "mag_article_works": 171
+  },
+  {
+   "id": 4306499391,
+   "name": "41st Annual Meeting",
+   "works": 171,
+   "mag_article_works": 61
+  },
+  {
+   "id": 4306559864,
+   "name": "電気学会研究会資料. SMF = The papers of Technical Meeting on Smart Facilities, IEE Japan",
+   "works": 170,
+   "mag_article_works": 170
+  },
+  {
+   "id": 4306497118,
+   "name": "10th World Water Congress: Water, the Worlds Most Important Resource",
+   "works": 169,
+   "mag_article_works": 169
+  },
+  {
+   "id": 4306529580,
+   "name": "Seminar Nasional Biologi",
+   "works": 168,
+   "mag_article_works": 168
+  },
+  {
+   "id": 4306503653,
+   "name": "Atas da Conferência da Associação Portuguesa de Sistemas de Informação",
+   "works": 167,
+   "mag_article_works": 167
+  },
+  {
+   "id": 4306523364,
+   "name": "Proceedings Konferensi Nasional Sistem dan Informatika (KNS&I)",
+   "works": 167,
+   "mag_article_works": 167
+  },
+  {
+   "id": 4306497383,
+   "name": "17th World Petroleum Congress",
+   "works": 166,
+   "mag_article_works": 165
+  },
+  {
+   "id": 4306500535,
+   "name": "Actas del XXIV Congreso Internacional de AESLA [Recurso electrónico]: aprendizaje de lenguas, uso del lenguaje y modelación cognitiva : perspectivas aplicadas entre disciplinas, 2007, ISBN 978-84-611-6897-2",
+   "works": 166,
+   "mag_article_works": 166
+  },
+  {
+   "id": 4306505383,
+   "name": "Caderno de Resumos do Congresso de Leitura do Brasil",
+   "works": 166,
+   "mag_article_works": 166
+  },
+  {
+   "id": 4306498298,
+   "name": "[2018] Congreso Internacional de Educación y Aprendizaje",
+   "works": 166,
+   "mag_article_works": 165
+  },
+  {
+   "id": 4306500533,
+   "name": "Actas del Congreso Posguerras: 75 aniversario del fin de la Guerra Civil española, 2015, ISBN 978-84-95886-69-9",
+   "works": 165,
+   "mag_article_works": 165
+  },
+  {
+   "id": 4306509302,
+   "name": "Encuentro de Becaries de Posgrado de la UNLP (EBEC) (Modalidad virtual, 12 de noviembre de 2020)",
+   "works": 165,
+   "mag_article_works": 165
+  },
+  {
+   "id": 4306524649,
+   "name": "Prosiding Seminar Nasional Kewirausahaan",
+   "works": 164,
+   "mag_article_works": 164
+  },
+  {
+   "id": 4306529591,
+   "name": "Seminar Nasional Informatika (SNIf)",
+   "works": 162,
+   "mag_article_works": 162
+  },
+  {
+   "id": 4306533220,
+   "name": "Transportation Frontiers for the Next Millennium:  69th Annual Meeting of the Institute of Transportation EngineersInstitute of Transportation Engineers (ITE)",
+   "works": 162,
+   "mag_article_works": 162
+  },
+  {
+   "id": 4306524103,
+   "name": "Proceedings of the International Astronautical Congress, IAC",
+   "works": 162,
+   "mag_article_works": 158
+  },
+  {
+   "id": 4306499316,
+   "name": "39th Annual Meeting",
+   "works": 162,
+   "mag_article_works": 21
+  },
+  {
+   "id": 4306509289,
+   "name": "Encontro Regional Centro-Oeste 2014",
+   "works": 161,
+   "mag_article_works": 161
+  },
+  {
+   "id": 4306534242,
+   "name": "VI Congreso Chileno de Antropología",
+   "works": 161,
+   "mag_article_works": 161
+  },
+  {
+   "id": 4306524654,
+   "name": "Prosiding Seminar Nasional Mahasiswa Unimus",
+   "works": 161,
+   "mag_article_works": 161
+  },
+  {
+   "id": 4306524655,
+   "name": "Prosiding Seminar Nasional Manajemen Pendidikan",
+   "works": 161,
+   "mag_article_works": 161
+  },
+  {
+   "id": 4306499847,
+   "name": "8th World Biomaterials Congress 2008, WBC 2008",
+   "works": 161,
+   "mag_article_works": 161
+  },
+  {
+   "id": 4306497420,
+   "name": "18th World Petroleum Congress",
+   "works": 161,
+   "mag_article_works": 157
+  },
+  {
+   "id": 4306499289,
+   "name": "37th Annual Meeting (April 13-17, 2011)",
+   "works": 160,
+   "mag_article_works": 18
+  },
+  {
+   "id": 4306520649,
+   "name": "NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan",
+   "works": 160,
+   "mag_article_works": 160
+  },
+  {
+   "id": 4306535221,
+   "name": "XVII Congresso Brasileiro de Ciências do Esporte / IV Congresso Internacional de Ciências do Esporte",
+   "works": 159,
+   "mag_article_works": 159
+  },
+  {
+   "id": 4306524668,
+   "name": "Prosiding Seminar Nasional ReTII",
+   "works": 158,
+   "mag_article_works": 158
+  },
+  {
+   "id": 4306511671,
+   "name": "Grassland - a European resource? Proceedings of the 24th General Meeting of the European Grassland Federation, Lublin, Poland, 3-7 June 2012",
+   "works": 158,
+   "mag_article_works": 156
+  },
+  {
+   "id": 4306514707,
+   "name": "IX Congreso Argentino de Antropología Social",
+   "works": 156,
+   "mag_article_works": 156
+  },
+  {
+   "id": 4306523990,
+   "name": "Proceedings of the Annual Meeting - American Society of Animal Science. Western Section.",
+   "works": 156,
+   "mag_article_works": 156
+  },
+  {
+   "id": 4306503059,
+   "name": "Armonización y gobierno de la diversidad [Recurso electrónico]: XIII Congreso AECA. Comunicaciones presentadas. Oviedo, 22 a 24 de septiembre de 2005, 2005, ISBN 84-89959-92-7",
+   "works": 155,
+   "mag_article_works": 155
+  },
+  {
+   "id": 4306524665,
+   "name": "Prosiding Seminar Nasional PGSD UNIKAMA",
+   "works": 155,
+   "mag_article_works": 155
+  },
+  {
+   "id": 4306524662,
+   "name": "Prosiding Seminar Nasional Pendidikan FKIP",
+   "works": 155,
+   "mag_article_works": 154
+  },
+  {
+   "id": 4306524672,
+   "name": "Prosiding Seminar Nasional Statistika | Departemen Statistika FMIPA Universitas Padjadjaran",
+   "works": 155,
+   "mag_article_works": 155
+  },
+  {
+   "id": 4306529608,
+   "name": "SEMINAR NASIONAL PENINGKATAN MUTU PENDIDIKAN",
+   "works": 155,
+   "mag_article_works": 155
+  },
+  {
+   "id": 4306530028,
+   "name": "SINASIS (Seminar Nasional Sains)",
+   "works": 154,
+   "mag_article_works": 154
+  },
+  {
+   "id": 4306499527,
+   "name": "4th World Petroleum Congress",
+   "works": 154,
+   "mag_article_works": 151
+  },
+  {
+   "id": 4306524696,
+   "name": "Prosiding Sentrinov (Seminar Nasional Terapan Riset Inovatif)",
+   "works": 153,
+   "mag_article_works": 153
+  },
+  {
+   "id": 4306524490,
+   "name": "Program & Abstracts. Annual and International Meeting of the Japanese Association for Animal Cell Technology",
+   "works": 153,
+   "mag_article_works": 153
+  },
+  {
+   "id": 4306524594,
+   "name": "Prosiding Konferensi Ilmiah Mahasiswa Unissula (KIMU) Klaster Humanoira",
+   "works": 153,
+   "mag_article_works": 153
+  },
+  {
+   "id": 4306509287,
+   "name": "Encontro Nacional de Professores de Letras e Artes",
+   "works": 153,
+   "mag_article_works": 153
+  },
+  {
+   "id": 4306524597,
+   "name": "Prosiding Konferensi Nasional Komunikasi",
+   "works": 152,
+   "mag_article_works": 152
+  },
+  {
+   "id": 4306535207,
+   "name": "XV Congreso Internacional de Información Info'2018",
+   "works": 152,
+   "mag_article_works": 152
+  },
+  {
+   "id": 4306501761,
+   "name": "Anais do Congresso UFPE de Ciências Contábeis",
+   "works": 151,
+   "mag_article_works": 150
+  },
+  {
+   "id": 4306535278,
+   "name": "XXIII Congresso Nacional da ABEM",
+   "works": 151,
+   "mag_article_works": 151
+  },
+  {
+   "id": 4306499900,
+   "name": "9th World Petroleum Congress",
+   "works": 150,
+   "mag_article_works": 150
+  },
+  {
+   "id": 4306533219,
+   "name": "Transportation Congress, Volumes 1 and 2: Civil Engineers—Key to the World's Infrastructure",
+   "works": 150,
+   "mag_article_works": 150
+  },
+  {
+   "id": 4306529616,
+   "name": "Seminar Nasional Sains dan Teknologi Universitas Muhammadiyah Jakarta 2016",
+   "works": 150,
+   "mag_article_works": 148
+  },
+  {
+   "id": 4306499372,
+   "name": "40th Annual Meeting",
+   "works": 149,
+   "mag_article_works": 33
+  },
+  {
+   "id": 4306529595,
+   "name": "Seminar Nasional Lembaga Penelitian UNM",
+   "works": 149,
+   "mag_article_works": 149
+  },
+  {
+   "id": 4306497280,
+   "name": "14th World Petroleum Congress",
+   "works": 149,
+   "mag_article_works": 147
+  },
+  {
+   "id": 4306499199,
+   "name": "30th PIANC-AIPCN Congress 2002",
+   "works": 149,
+   "mag_article_works": 149
+  },
+  {
+   "id": 4306523986,
+   "name": "Proceedings of the Annual Congress - South African Sugar Technologists' Association",
+   "works": 149,
+   "mag_article_works": 148
+  },
+  {
+   "id": 4306515153,
+   "name": "Jornadas de las dramaturgias de la Norpatagonia Argentina : Neuquén",
+   "works": 148,
+   "mag_article_works": 142
+  },
+  {
+   "id": 4306523942,
+   "name": "Proceedings of the 9th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1996)",
+   "works": 148,
+   "mag_article_works": 148
+  },
+  {
+   "id": 4306499676,
+   "name": "68th Annual Meeting of the Institute of Transportation EngineersInstitute of Transportation Engineers (ITE)",
+   "works": 146,
+   "mag_article_works": 144
+  },
+  {
+   "id": 4306506876,
+   "name": "Congresos - CARGA FINAL",
+   "works": 145,
+   "mag_article_works": 140
+  },
+  {
+   "id": 4306498966,
+   "name": "22nd Congress of the European Society of Biomechanics",
+   "works": 145,
+   "mag_article_works": 142
+  },
+  {
+   "id": 4306524641,
+   "name": "Prosiding Seminar Nasional Hasil Penelitian LPPM Universitas PGRI Madiun",
+   "works": 145,
+   "mag_article_works": 145
+  },
+  {
+   "id": 4306524671,
+   "name": "Prosiding Seminar Nasional Sinergitas Multidisiplin Ilmu Pengetahuan dan Teknologi",
+   "works": 144,
+   "mag_article_works": 144
+  },
+  {
+   "id": 4306524065,
+   "name": "Proceedings of the First Australasian Congress on Applied Mechanics: ACAM-96",
+   "works": 144,
+   "mag_article_works": 142
+  },
+  {
+   "id": 4306520778,
+   "name": "New Challenges for Winter Road Service.  XIth International Winter Road CongressWorld Road Association - PIARC",
+   "works": 143,
+   "mag_article_works": 143
+  },
+  {
+   "id": 4306550804,
+   "name": "日本建築学会東海支部研究報告集 Proceedings of Tokai Chapter Architectural Research Meeting",
+   "works": 143,
+   "mag_article_works": 143
+  },
+  {
+   "id": 4306531531,
+   "name": "Tagungsbericht, Akademie der Landwirtschaftswissenschaften der Deutschen Demokratischen Republik",
+   "works": 143,
+   "mag_article_works": 143
+  },
+  {
+   "id": 4306498956,
+   "name": "225th ECS Meeting (May 11-15, 2014)",
+   "works": 143,
+   "mag_article_works": 133
+  },
+  {
+   "id": 4306524620,
+   "name": "Prosiding SEMDI-UNAYA (Seminar Nasional Multi Disiplin Ilmu UNAYA)",
+   "works": 143,
+   "mag_article_works": 143
+  },
+  {
+   "id": 4306532196,
+   "name": "The general meeting of Medical and Pharmaceutical Society for Wakan-yaku abstracts",
+   "works": 142,
+   "mag_article_works": 121
+  },
+  {
+   "id": 4306509291,
+   "name": "Encontro Regional Norte 2015",
+   "works": 141,
+   "mag_article_works": 141
+  },
+  {
+   "id": 4306532058,
+   "name": "The Aesthetic Meeting 2013",
+   "works": 141,
+   "mag_article_works": 65
+  },
+  {
+   "id": 4306535263,
+   "name": "XX Congresso Brasileiro de Ciências do Esporte e VII Congresso Internacional de Ciências do Esporte",
+   "works": 141,
+   "mag_article_works": 140
+  },
+  {
+   "id": 4306519722,
+   "name": "Memorias de la Conferencia Interna en Medicina y Aprovechamiento de Fauna Silvestre, Exótica y no Convencional",
+   "works": 141,
+   "mag_article_works": 140
+  },
+  {
+   "id": 4306534325,
+   "name": "VII Jornadas de Sociología",
+   "works": 140,
+   "mag_article_works": 140
+  },
+  {
+   "id": 4306529593,
+   "name": "Seminar Nasional Komunitas dan Kota Berkelanjutan",
+   "works": 140,
+   "mag_article_works": 140
+  },
+  {
+   "id": 4306523361,
+   "name": "Proceedings, International Pig Veterinary Society, 11th Congress, July 1-5, 1990, Lausanne, Switzerland.",
+   "works": 140,
+   "mag_article_works": 140
+  },
+  {
+   "id": 4306559860,
+   "name": "電気学会研究会資料. PSE = The papers of Technical Meeting on \"Power Systems Engineering\", IEE Japan",
+   "works": 139,
+   "mag_article_works": 139
+  },
+  {
+   "id": 4306529957,
+   "name": "SIED:EnPED - Simpósio Internacional de Educação a Distância e Encontro de Pesquisadores em Educação a Distância 2012",
+   "works": 139,
+   "mag_article_works": 139
+  },
+  {
+   "id": 4306497528,
+   "name": "19. ULUSAL HALK SAĞLIĞI KONGRESİ",
+   "works": 138,
+   "mag_article_works": 138
+  },
+  {
+   "id": 4306524636,
+   "name": "Prosiding Seminar Nasional Fakultas Ilmu Pendidikan",
+   "works": 138,
+   "mag_article_works": 138
+  },
+  {
+   "id": 4306514675,
+   "name": "IV Congreso ISUF-H: Metrópolis en recomposición: prospectivas proyectuales en el Siglo XXI: Forma urbis y territorios metropolitanos, Barcelona, 28-30 Septiembre 2020",
+   "works": 137,
+   "mag_article_works": 133
+  },
+  {
+   "id": 4306514615,
+   "name": "ITE 2001 Annual Meeting and ExhibitInstitute of Transportation Engineers (ITE)",
+   "works": 137,
+   "mag_article_works": 137
+  },
+  {
+   "id": 4306534433,
+   "name": "V Jornadas de Jóvenes Investigadores",
+   "works": 137,
+   "mag_article_works": 137
+  },
+  {
+   "id": 4306517535,
+   "name": "Konferensi Nasional Ilmu Sosial dan Teknologi",
+   "works": 137,
+   "mag_article_works": 137
+  },
+  {
+   "id": 4306501758,
+   "name": "Anais do Congresso Latino-Americano de Gênero e Religião",
+   "works": 137,
+   "mag_article_works": 137
+  },
+  {
+   "id": 4306529622,
+   "name": "Seminar Nasional Teknologi dan Informatika 2017",
+   "works": 137,
+   "mag_article_works": 136
+  },
+  {
+   "id": 4306513584,
+   "name": "Intelligent Transportation: Serving the User Through Deployment. Proceedings of the 1995 Annual Meeting of ITS America.ITS America",
+   "works": 136,
+   "mag_article_works": 135
+  },
+  {
+   "id": 4306535311,
+   "name": "XXVI Congress, International Society of Sugar Cane Technologists, ICC, Durban, South Africa, 29 July - 2 August, 2007.",
+   "works": 136,
+   "mag_article_works": 136
+  },
+  {
+   "id": 4306497117,
+   "name": "10th World Petroleum Congress",
+   "works": 135,
+   "mag_article_works": 135
+  },
+  {
+   "id": 4306534272,
+   "name": "VI Encontro da Associação Nacional de Pesquisa e Pós-graduação em Arquitetura e Urbanismo",
+   "works": 135,
+   "mag_article_works": 135
+  },
+  {
+   "id": 4306529607,
+   "name": "Seminar Nasional Pengabdian Kepada Masyarakat UNDIP 2020",
+   "works": 135,
+   "mag_article_works": 135
+  },
+  {
+   "id": 4306497124,
+   "name": "117th Metalcasting Congress",
+   "works": 135,
+   "mag_article_works": 22
+  },
+  {
+   "id": 4306514616,
+   "name": "ITE 2002 Annual Meeting and ExhibitInstitute of Transportation Engineers (ITE)",
+   "works": 134,
+   "mag_article_works": 132
+  },
+  {
+   "id": 4306534292,
+   "name": "VII CONGRESO ARGENTINO DE VIALIDAD Y TRANSITO",
+   "works": 134,
+   "mag_article_works": 134
+  },
+  {
+   "id": 4306529613,
+   "name": "Seminar Nasional Royal (SENAR)",
+   "works": 133,
+   "mag_article_works": 133
+  },
+  {
+   "id": 4306513475,
+   "name": "Institute of Transportation Engineers 2003 Annual Meeting and Exhibit (held in conjunction with ITE District 6 Annual Meeting)Institute of Transportation Engineers (ITE)",
+   "works": 132,
+   "mag_article_works": 131
+  },
+  {
+   "id": 4306529692,
+   "name": "Seri Prosiding Seminar Nasional Dinamika Informatika",
+   "works": 132,
+   "mag_article_works": 132
+  },
+  {
+   "id": 4306524680,
+   "name": "Prosiding Seminar Nasional UNS Vocational Day",
+   "works": 132,
+   "mag_article_works": 131
+  },
+  {
+   "id": 4306499573,
+   "name": "55a Reunião Anual da Sociedade Brasileira de Zootecnia, 28° Congresso Brasileiro de Zootecnia, Goiânia, Brasil, 27 a 30 de agosto de 2018",
+   "works": 132,
+   "mag_article_works": 132
+  },
+  {
+   "id": 4306499895,
+   "name": "9th ISRM Congress",
+   "works": 131,
+   "mag_article_works": 131
+  },
+  {
+   "id": 4306506879,
+   "name": "Congresos CLABES; 2017: Congreso CLABES VII, Córdoba, Argentina",
+   "works": 131,
+   "mag_article_works": 131
+  },
+  {
+   "id": 4306509306,
+   "name": "Encuentro Internacional de Educación en Ingeniería 2018",
+   "works": 131,
+   "mag_article_works": 131
+  },
+  {
+   "id": 4306498137,
+   "name": "2017 ASAS-CSAS Annual Meeting & Trade Show",
+   "works": 131,
+   "mag_article_works": 54
+  },
+  {
+   "id": 4306535048,
+   "name": "X Congreso Argentino y V Latinoamericano de Educación Física y Ciencias (La Plata, 2013)",
+   "works": 131,
+   "mag_article_works": 131
+  },
+  {
+   "id": 4306524638,
+   "name": "PROSIDING : Seminar Nasional Fisika dan Pendidikan Fisika",
+   "works": 131,
+   "mag_article_works": 131
+  },
+  {
+   "id": 4306535236,
+   "name": "XVIII Jornadas sobre Producción Animal, Zaragoza, España, 7 y 8 de mayo de 2019",
+   "works": 130,
+   "mag_article_works": 130
+  },
+  {
+   "id": 4306519727,
+   "name": "Memorias del Congreso Nacional de Ingeniería Biomédica",
+   "works": 130,
+   "mag_article_works": 55
+  },
+  {
+   "id": 4306534105,
+   "name": "Verband Deutscher Landwirtschaftlicher Untersuchungs- und Forschungsanstalten, Reihe Kongressberichte",
+   "works": 130,
+   "mag_article_works": 129
+  },
+  {
+   "id": 4306497555,
+   "name": "1st ISRM Congress",
+   "works": 129,
+   "mag_article_works": 129
+  },
+  {
+   "id": 4306499926,
+   "name": "AAOMS 95th Annual Meeting",
+   "works": 129,
+   "mag_article_works": 87
+  },
+  {
+   "id": 4306535329,
+   "name": "XXXIX Jornadas de Estudio, XIII Jornadas sobre Producción Animal, Zaragoza, España, 12 y 13 de mayo de 2009",
+   "works": 129,
+   "mag_article_works": 129
+  },
+  {
+   "id": 4306534312,
+   "name": "VIII Congreso Internacional Orbis Tertius de Teoría y Crítica Literaria",
+   "works": 128,
+   "mag_article_works": 128
+  },
+  {
+   "id": 4306529615,
+   "name": "Seminar Nasional Sains dan Teknologi Universitas Muhammadiyah Jakarta 2015",
+   "works": 127,
+   "mag_article_works": 126
+  },
+  {
+   "id": 4306529602,
+   "name": "Seminar Nasional Pendidikan",
+   "works": 126,
+   "mag_article_works": 126
+  },
+  {
+   "id": 4306514139,
+   "name": "International Society of Sugar Cane Technologists. Proceedings of the XXIV Congress, Brisbane, Australia, 17-21 September 2001. Volume 2.",
+   "works": 126,
+   "mag_article_works": 125
+  },
+  {
+   "id": 4306497932,
+   "name": "2015 Annual Meeting on Women's Cancer®",
+   "works": 126,
+   "mag_article_works": 28
+  },
+  {
+   "id": 4306501728,
+   "name": "Anais do 3º congresso de Psicologia do Cerrado",
+   "works": 126,
+   "mag_article_works": 120
+  },
+  {
+   "id": 4306529610,
+   "name": "Seminar Nasional Psikologi UM",
+   "works": 126,
+   "mag_article_works": 125
+  },
+  {
+   "id": 4306524567,
+   "name": "PROSEDING SEMINAR NASIONAL AKUNTANSI",
+   "works": 125,
+   "mag_article_works": 125
+  },
+  {
+   "id": 4306499609,
+   "name": "[5. Scientific meeting of Italian Horticultural Society], Sirmione, Brescia (Italy), 28-30 Mar 2000",
+   "works": 125,
+   "mag_article_works": 125
+  },
+  {
+   "id": 4306524618,
+   "name": "Prosiding SEHATI (Seminar Nasional Humaniora dan Aplikasi Teknologi Informasi)",
+   "works": 124,
+   "mag_article_works": 124
+  },
+  {
+   "id": 4306529401,
+   "name": "SECHSTE EUROPAEISCHE KONFERENZ FUER BODENMECHANIK UND GRUNDBAU",
+   "works": 124,
+   "mag_article_works": 124
+  },
+  {
+   "id": 4306508909,
+   "name": "EEC 94: Electrical Engineering Congress 1994; Preprints; Enabling Technologies, Developing Industry; Congress and Exhibition",
+   "works": 124,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535265,
+   "name": "XX Encuentro Iberoamericano de Valorización y Gestión de Cementerios Patrimoniales. Los cementerios como recurso cultural, educativo y turístico: Málaga (España), 11 al 16 de noviembre de 2019, 2019, ISBN 978-84-09-16438-7",
+   "works": 124,
+   "mag_article_works": 122
+  },
+  {
+   "id": 4306521643,
+   "name": "Organizando los contextos educativos diferenciales. Innovaciones y experiencias.: Actas de comunicaciones de las VIII Jornadas Andaluzas de Organización y Dirección de Instituciones Educativas, Granada 2003, 2003",
+   "works": 124,
+   "mag_article_works": 124
+  },
+  {
+   "id": 4306524675,
+   "name": "Prosiding Seminar Nasional Teknoin",
+   "works": 123,
+   "mag_article_works": 123
+  },
+  {
+   "id": 4306535214,
+   "name": "XVI Congresso Brasileiro de Ciências do Esporte e III Congresso Internacional de Ciências do Esporte",
+   "works": 123,
+   "mag_article_works": 123
+  },
+  {
+   "id": 4306500534,
+   "name": "Actas del III Congreso General de Historia de Navarra, 1994",
+   "works": 122,
+   "mag_article_works": 122
+  },
+  {
+   "id": 4306520290,
+   "name": "Moving Toward Deployment. Proceedings of the IVHS America Annual Meeting. 2 VolumesIVHS America",
+   "works": 122,
+   "mag_article_works": 122
+  },
+  {
+   "id": 4306524674,
+   "name": "Prosiding Seminar Nasional Teknik Sipil",
+   "works": 122,
+   "mag_article_works": 122
+  },
+  {
+   "id": 4306517522,
+   "name": "Komplexe Dynamiken globaler und lokaler Entwicklungen. Verhandlungen des 39. Kongresses der Deutschen Gesellschaft für Soziologie in Göttingen 2018.",
+   "works": 122,
+   "mag_article_works": 121
+  },
+  {
+   "id": 4306529148,
+   "name": "Savanes africaines: des espaces en mutation, des acteurs face à de nouveaux défis. Actes du colloque, Garoua, Cameroon, 27-31 mai 2002.",
+   "works": 121,
+   "mag_article_works": 121
+  },
+  {
+   "id": 4306524595,
+   "name": "Prosiding Konferensi Integrasi Interkoneksi Islam dan Sains",
+   "works": 121,
+   "mag_article_works": 121
+  },
+  {
+   "id": 4306529623,
+   "name": "Seminar Nasional Teknologi Edukasi Sosial dan Humaniora",
+   "works": 121,
+   "mag_article_works": 121
+  },
+  {
+   "id": 4306514671,
+   "name": "IV Congreso Chileno de Antropología",
+   "works": 121,
+   "mag_article_works": 120
+  },
+  {
+   "id": 4306523124,
+   "name": "Preprints of Papers Presented at National Meeting, Division of Water, Air and Waste Chemistry, American Chemical Society; (USA)",
+   "works": 121,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534271,
+   "name": "VI Encontro Brasileiro de Administração Pública",
+   "works": 121,
+   "mag_article_works": 121
+  },
+  {
+   "id": 4306498071,
+   "name": "2016 Joint Annual Meeting",
+   "works": 120,
+   "mag_article_works": 76
+  },
+  {
+   "id": 4306501876,
+   "name": "Anais Simpósio Reflexões Cênicas Contemporâneas - LUME e PPG Artes da Cena",
+   "works": 120,
+   "mag_article_works": 120
+  },
+  {
+   "id": 4306535094,
+   "name": "XII CONGRESO MUNDIAL IRF, MADRID 1993.  TOMO 4",
+   "works": 120,
+   "mag_article_works": 120
+  },
+  {
+   "id": 4306513582,
+   "name": "Intelligent Transportation:  Realizing the Benefits. Proceedings of the 1996 Annual Meeting of ITS America.ITS America",
+   "works": 120,
+   "mag_article_works": 120
+  },
+  {
+   "id": 4306529624,
+   "name": "Seminar Nasional Teknologi Informasi",
+   "works": 119,
+   "mag_article_works": 119
+  },
+  {
+   "id": 4306529653,
+   "name": "SENSITIf : Seminar Nasional Sistem Informasi dan Teknologi Informasi",
+   "works": 119,
+   "mag_article_works": 118
+  },
+  {
+   "id": 4306514178,
+   "name": "International Symposium on Self-Propagating High-Temperature Synthesis",
+   "works": 118,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306559855,
+   "name": "電気学会研究会資料. MEC = The papers of Technical Meeting on \"Mechatronics Control\", IEE Japan",
+   "works": 118,
+   "mag_article_works": 118
+  },
+  {
+   "id": 4306523319,
+   "name": "Proceedings 5th World Buffalo Congress, Royal Palace, Caserta, Italy, 13-16 October, 1997.",
+   "works": 117,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306497161,
+   "name": "11th World Petroleum Congress",
+   "works": 117,
+   "mag_article_works": 116
+  },
+  {
+   "id": 4306514617,
+   "name": "ITE 2004 Annual Meeting and ExhibitInstitute of Transportation Engineers (ITE)",
+   "works": 117,
+   "mag_article_works": 117
+  },
+  {
+   "id": 4306532089,
+   "name": "The BCPC International Congress: Crop Science and Technology, Volumes 1 and 2. Proceedings of an international congress held at the SECC, Glasgow, Scotland, UK, 10-12 November 2003.",
+   "works": 116,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306514684,
+   "name": "IV Jornadas de Jóvenes Investigadores",
+   "works": 116,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306517537,
+   "name": "Konferensi Riset Nasional Ekonomi Manajemen dan Akuntansi",
+   "works": 116,
+   "mag_article_works": 116
+  },
+  {
+   "id": 4306501769,
+   "name": "Anais do Encontro Estadual de Política e Administração da Educação - Anpae/ES",
+   "works": 116,
+   "mag_article_works": 116
+  },
+  {
+   "id": 4306523879,
+   "name": "Proceedings of the 5th International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GPS 1992)",
+   "works": 116,
+   "mag_article_works": 114
+  },
+  {
+   "id": 4306520003,
+   "name": "Mirando a Clío. El arte español espejo de su historia: actas del XVIII Congreso del CEHA. Santiago de Compostela, 20-24 de septiembre de 2010, 2012, ISBN 978-84-9887-840-0",
+   "works": 116,
+   "mag_article_works": 116
+  },
+  {
+   "id": 4306514599,
+   "name": "[Italian Plant Protection Association. Biennial meeting], , Riccione, Rimini (Italy), 27-29 Mar 2006",
+   "works": 115,
+   "mag_article_works": 114
+  },
+  {
+   "id": 4306529609,
+   "name": "SEMINAR NASIONAL PERTANIAN PETERNAKAN TERPADU",
+   "works": 115,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306499685,
+   "name": "6 Congreso Iberoamericano, 4 Simposio Internacional de Informática Educativa, 7 Taller Internacional de Software Educativo [Archivo de ordenador] : IE-2002 : Vigo, 20, 21, 22 de Noviembre de 2002, 2002, ISBN 84-8158-227-1",
+   "works": 115,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306506151,
+   "name": "Choice for Sustainable Development.  Pre-Proceedings of the 23rd PIARRC World Road CongressWorld Road Association - PIARC",
+   "works": 115,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306514469,
+   "name": "I Simpósio Sul-Americano de Pesquisa em Ensino de Ciências",
+   "works": 115,
+   "mag_article_works": 115
+  },
+  {
+   "id": 4306559845,
+   "name": "電気学会研究会資料. HV = The papers of technical meeting on high voltage engineering, IEE Japan",
+   "works": 114,
+   "mag_article_works": 114
+  },
+  {
+   "id": 4306535322,
+   "name": "XXVI Jornadas Nacionales de Derecho Civil (La Plata, septiembre 2017)",
+   "works": 114,
+   "mag_article_works": 114
+  },
+  {
+   "id": 4306497125,
+   "name": "118th Metalcasting Congress",
+   "works": 114,
+   "mag_article_works": 27
+  },
+  {
+   "id": 4306500532,
+   "name": "Actas del Congreso Internacional Virtual y Presencial sobre \"El profesorado ante el Reto de las Nuevas Tecnologías en la Sociedad del Conocimiento\", 2006",
+   "works": 114,
+   "mag_article_works": 114
+  },
+  {
+   "id": 4306531818,
+   "name": "Tendencias emergentes en evaluación formativa y compartida: : IX Congreso Internacional de Evaluación Formativa y Compartida en Docencia Infantil, Primaria, Secundaria y Universitaria, celebrado en Santander del 17 al 19 de septiembre de 2015., 2015, ISBN 978-84-8102-761-7",
+   "works": 113,
+   "mag_article_works": 113
+  },
+  {
+   "id": 4306534248,
+   "name": "VI Congresso Nacional de Administração e Contabilidade - AdCont 2015",
+   "works": 113,
+   "mag_article_works": 112
+  },
+  {
+   "id": 4306514718,
+   "name": "IX Jornadas Argentinas de Estudios de Población",
+   "works": 113,
+   "mag_article_works": 112
+  },
+  {
+   "id": 4306529254,
+   "name": "Science for Plant Breeding - XII. EUCARPIA Congress, Goettingen (Germany), 27 Feb - 4 Mar 1989",
+   "works": 113,
+   "mag_article_works": 113
+  },
+  {
+   "id": 4306509295,
+   "name": "Encontros de Iniciação Científica UNI7",
+   "works": 113,
+   "mag_article_works": 113
+  },
+  {
+   "id": 4306523531,
+   "name": "Proceedings of the 14th EURALEX International Congress",
+   "works": 113,
+   "mag_article_works": 112
+  },
+  {
+   "id": 4306533617,
+   "name": "<u>ARCH'01. 3ème conférence sur les ponts en arc</u>",
+   "works": 113,
+   "mag_article_works": 113
+  },
+  {
+   "id": 4306506880,
+   "name": "Congresos CLABES; 2018: Congreso CLABES VIII, Ciudad de Panamá, Panamá",
+   "works": 112,
+   "mag_article_works": 112
+  },
+  {
+   "id": 4306506877,
+   "name": "Congresos CLABES; 2015: Congreso CLABES V, Talca -Chile",
+   "works": 112,
+   "mag_article_works": 112
+  },
+  {
+   "id": 4306525939,
+   "name": "Resumos XIII Congresso Brasileiro de Herbicidas e Ervas Daninhas, Bahia, 1980.",
+   "works": 112,
+   "mag_article_works": 112
+  },
+  {
+   "id": 4306497153,
+   "name": "11th ISRM Congress",
+   "works": 112,
+   "mag_article_works": 111
+  },
+  {
+   "id": 4306529592,
+   "name": "Seminar Nasional Inovasi dalam Penelitian Sains, Teknologi dan Humaniora - InoBali",
+   "works": 111,
+   "mag_article_works": 110
+  },
+  {
+   "id": 4306559840,
+   "name": "電気学会研究会資料. EWC : The Papers of Technical Meeting on Electric Wire and Power Cable, IEE Japan",
+   "works": 111,
+   "mag_article_works": 111
+  },
+  {
+   "id": 4306497240,
+   "name": "13th World Petroleum Congress",
+   "works": 111,
+   "mag_article_works": 111
+  },
+  {
+   "id": 4306523784,
+   "name": "Proceedings of the 33rd Annual Meeting of the Southern Weed Science Society.",
+   "works": 111,
+   "mag_article_works": 109
+  },
+  {
+   "id": 4306519765,
+   "name": "Merging the Transportation and Communications Revolutions. Abstracts for ITS America Seventh Annual Meeting and ExpositionITS America",
+   "works": 111,
+   "mag_article_works": 111
+  },
+  {
+   "id": 4306512515,
+   "name": "Hydrology and Water Resources Symposium 1996: Water and the Environment; Preprints of Papers",
+   "works": 111,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306522328,
+   "name": "Perspectivas del derecho de familia en el siglo XXI: XIII Congreso Internacional de Derecho de Familia, 2004, ISBN 84-609-3858-1",
+   "works": 111,
+   "mag_article_works": 111
+  },
+  {
+   "id": 4306501738,
+   "name": "Anais do Congresso Africanidades e Brasilidades",
+   "works": 110,
+   "mag_article_works": 110
+  },
+  {
+   "id": 4306498945,
+   "name": "21<sup>st</sup> IIR International Congress of Refrigeration: Serving the Needs of Mankind.",
+   "works": 110,
+   "mag_article_works": 109
+  },
+  {
+   "id": 4306499849,
+   "name": "8th World Petroleum Congress",
+   "works": 110,
+   "mag_article_works": 110
+  },
+  {
+   "id": 4306535124,
+   "name": "XI Jornadas sobre Producción Animal, Zaragoza, Spain, 11-12 Mayo, 2005 (Volúmenes I &amp; II)",
+   "works": 110,
+   "mag_article_works": 110
+  },
+  {
+   "id": 4306535239,
+   "name": "XVII International Congress on Animal Hygiene 2015, \"Animal Hygiene and Welfare in Livestock Production - The First Step to Food Hygiene\", Proceedings, June 7-11, 2015, Košice, Slovakia",
+   "works": 110,
+   "mag_article_works": 110
+  },
+  {
+   "id": 4306507786,
+   "name": "Descubriendo nuevos horizontes en administracion: XXVII Congreso Anual AEDEM, Universidad de Huelva, 5, 6 y 7 de junio de 2013, 2013, ISBN 978-84-7356-914-9",
+   "works": 110,
+   "mag_article_works": 110
+  },
+  {
+   "id": 4306503730,
+   "name": "At the Crossroads:  Integrating Mobility Safety and Security. ITS America 2004, 14th Annual Meeting and ExpositionITS America",
+   "works": 109,
+   "mag_article_works": 109
+  },
+  {
+   "id": 4306512961,
+   "name": "I Jornadas Doctorales de la Universidad de Murcia",
+   "works": 109,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306506881,
+   "name": "Congresos CLABES; 2019: Congreso CLABES IX, Bogotá D.C. Colombia",
+   "works": 109,
+   "mag_article_works": 109
+  },
+  {
+   "id": 4306535093,
+   "name": "XII CONGRESO MUNDIAL IRF, MADRID 1993.  TOMO 1",
+   "works": 108,
+   "mag_article_works": 108
+  },
+  {
+   "id": 4306535125,
+   "name": "XI Jornadas sobre Producción Animal, Zaragoza, Spain, 11-12 Mayo, 2005 (Volúmenes I & II).",
+   "works": 108,
+   "mag_article_works": 108
+  },
+  {
+   "id": 4306529603,
+   "name": "SEMINAR NASIONAL PENDIDIKAN DASAR",
+   "works": 108,
+   "mag_article_works": 108
+  },
+  {
+   "id": 4306497109,
+   "name": "10th ISRM Congress",
+   "works": 108,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306532057,
+   "name": "The Aesthetic Meeting 2012",
+   "works": 108,
+   "mag_article_works": 62
+  },
+  {
+   "id": 4306535090,
+   "name": "XII CONGRESO ARGENTINO DE VIALIDAD Y TRANSITO",
+   "works": 108,
+   "mag_article_works": 108
+  },
+  {
+   "id": 4306514709,
+   "name": "IX Congreso Argentino de Hispanistas",
+   "works": 108,
+   "mag_article_works": 108
+  },
+  {
+   "id": 4306514619,
+   "name": "ITE 2007 Annual Meeting and ExhibitInstitute of Transportation Engineers (ITE)",
+   "works": 107,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306534071,
+   "name": "V Congreso Chileno de Antropología",
+   "works": 107,
+   "mag_article_works": 106
+  },
+  {
+   "id": 4306519320,
+   "name": "Materialy dokladov mezhdunarodnoĭ nauchnoĭ konferentsii, Teoriya i praktika bor'by s parazitarnymi boleƶnyami, Posvyashaetsya 140-letiyu so dnya rozhdeniya Konstantina Ivanovicha Skryabina, Vypusk 19, Moscow, Russia, 15-16 May 2018",
+   "works": 107,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306498465,
+   "name": "[2019] Congreso Internacional de Educación y Aprendizaje",
+   "works": 107,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306501032,
+   "name": "Agronomy Abstracts. 72nd annual meeting, American Society of Agronomy.",
+   "works": 107,
+   "mag_article_works": 107
+  },
+  {
+   "id": 4306505743,
+   "name": "CastExpo & 120th Metalcasting Congress (April 16-19, 2016)",
+   "works": 107,
+   "mag_article_works": 27
+  },
+  {
+   "id": 4306498876,
+   "name": "20<sup>th</sup> International Congress of Refrigeration: Refrigeration into the Third Millennium.",
+   "works": 106,
+   "mag_article_works": 106
+  },
+  {
+   "id": 4306519321,
+   "name": "Materialy dokladov mezhdunarodnoi nauchnoi konferentsii, Teoriya i praktika bor'by s parazitarnymi boleznyami, Vypusk 18, Moscow, Russia, 16-17 May 2017",
+   "works": 106,
+   "mag_article_works": 106
+  },
+  {
+   "id": 4306533646,
+   "name": "<u>Fourth International Congress on Construction History</u>, Paris, 3-7 July 2012",
+   "works": 105,
+   "mag_article_works": 105
+  },
+  {
+   "id": 4306497655,
+   "name": "2006 ITE Annual Meeting and Exhibit Compendium of Technical PapersInstitute of Transportation Engineers (ITE)",
+   "works": 105,
+   "mag_article_works": 105
+  },
+  {
+   "id": 4306535083,
+   "name": "XI Congreso de Conservación y Restauración de Bienes Culturales: Castellón [de la Plana]. 3, 4, 5 y 6 de octubre de 1996, 1996, ISBN 84-86895-79-0",
+   "works": 105,
+   "mag_article_works": 104
+  },
+  {
+   "id": 4306512962,
+   "name": "I Jornadas Internacionales \"Cuerpo y violencia en la literatura y las artes visuales contemporáneas\"",
+   "works": 105,
+   "mag_article_works": 105
+  },
+  {
+   "id": 4306529628,
+   "name": "Seminar Nasional Teknologi Pembelajaran dan Pendidikan Dasar 2017",
+   "works": 104,
+   "mag_article_works": 104
+  },
+  {
+   "id": 4306530023,
+   "name": "Simpósio Nacional de Geografia e Gestão Territorial e  Semana Acadêmica de Geografia da Universidade Estadual de Londrina",
+   "works": 104,
+   "mag_article_works": 104
+  },
+  {
+   "id": 4306513835,
+   "name": "International Congress on Marine Technology, 3rd, May-June 1984",
+   "works": 104,
+   "mag_article_works": 104
+  },
+  {
+   "id": 4306499689,
+   "name": "[6. Scientific meeting of Italian Horticultural Society], Spoleto, Perugia (Italy), 23-25 Apr 2002",
+   "works": 103,
+   "mag_article_works": 103
+  },
+  {
+   "id": 4306498381,
+   "name": "2018 Ocean Sciences Meeting",
+   "works": 103,
+   "mag_article_works": 103
+  },
+  {
+   "id": 4306523174,
+   "name": "Primer Encuentro de Investigadores de la RADU - 2.011",
+   "works": 103,
+   "mag_article_works": 103
+  },
+  {
+   "id": 4306517534,
+   "name": "Konferensi Nasional Ilmu Administrasi",
+   "works": 103,
+   "mag_article_works": 103
+  },
+  {
+   "id": 4306524646,
+   "name": "Prosiding Seminar Nasional  Institut Agama Hindu Negeri Tampung Penyang Palangka Raya",
+   "works": 103,
+   "mag_article_works": 103
+  },
+  {
+   "id": 4306520722,
+   "name": "Nemzetközi Gépészeti Konferencia – OGÉT",
+   "works": 103,
+   "mag_article_works": 103
+  },
+  {
+   "id": 4306506878,
+   "name": "Congresos CLABES; 2016: Congreso CLABES VI, Quito - Ecuador",
+   "works": 102,
+   "mag_article_works": 102
+  },
+  {
+   "id": 4306534072,
+   "name": "V Congreso Internacional de Investigación de la Facultad de Psicología de la Universidad Nacional de La Plata (La Plata, 2015)",
+   "works": 102,
+   "mag_article_works": 102
+  },
+  {
+   "id": 4306517568,
+   "name": "KoPeN: Konferensi Pendidikan Nasional",
+   "works": 102,
+   "mag_article_works": 102
+  },
+  {
+   "id": 4306497482,
+   "name": "1995 Compendium of Technical Papers. Institute of Transportation Engineers 65th Annual Meeting.Institute of Transportation Engineers (ITE)",
+   "works": 102,
+   "mag_article_works": 102
+  },
+  {
+   "id": 4306499012,
+   "name": "23rd International Scientific-Experts Congress on Agriculture and Food Industry, Izmir, Turkey, 27-29 September 2012.",
+   "works": 102,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306532059,
+   "name": "The Aesthetic Meeting 2014",
+   "works": 102,
+   "mag_article_works": 22
+  },
+  {
+   "id": 4306501754,
+   "name": "Anais do Congresso de Processo Civil Internacional",
+   "works": 102,
+   "mag_article_works": 102
+  },
+  {
+   "id": 4306499839,
+   "name": "8th Int. Particle Accelerator Conf. (IPAC'17), Copenhagen, Denmark, 14â“19 May, 2017",
+   "works": 102,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306523505,
+   "name": "Proceedings of the 10th World Congress of the International Association for Semiotic Studies (IASS/AIS) [Recurso electrónico]: Culture of Communication-Communication of culture = Culture de la communication-Communication de la culture = Cultura de la Comunicación - Comunicación de la Cultura, 2012, ISBN 978-84-9749-522-6",
+   "works": 102,
+   "mag_article_works": 102
+  },
+  {
+   "id": 4306529600,
+   "name": "Seminar Nasional Multi Disiplin Ilmu Unisbank 2017",
+   "works": 102,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306532796,
+   "name": "The XXIInd PIARC World Road CongressWorld Road Association - PIARC",
+   "works": 101,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306529598,
+   "name": "Seminar Nasional Multi Disiplin Ilmu Unisbank 2015",
+   "works": 101,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306497527,
+   "name": "19th World Petroleum Congress",
+   "works": 101,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306514598,
+   "name": "[Italian Phytopathological Society. Biennial meeting], Montelsivano, Pescara (Italy), 4-6 May 2004",
+   "works": 101,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306514723,
+   "name": "IX Seminário de Pós-Graduação e Pesquisa & II Simpósio de Inovação, Propriedade Intelectual e Tecnologia",
+   "works": 101,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306499606,
+   "name": "5ª Jornada Científica e Tecnológica e 2º Simpósio da Pós-Graduação",
+   "works": 101,
+   "mag_article_works": 101
+  },
+  {
+   "id": 4306498791,
+   "name": "2021 Combined Sections Meeting (CSM)",
+   "works": 101,
+   "mag_article_works": 99
+  },
+  {
+   "id": 4306509315,
+   "name": "Encuentros Nacionales e Internacionales del Departamento de Ciencias Básicas e Ingeniería",
+   "works": 100,
+   "mag_article_works": 100
+  },
+  {
+   "id": 4306534299,
+   "name": "VII Congresso Nacional de Administração e Contabilidade - AdCont 2016",
+   "works": 99,
+   "mag_article_works": 99
+  },
+  {
+   "id": 4306524710,
+   "name": "Prosiding SNP2M (Seminar Nasional Penelitian dan Pengabdian Masyarakat) UNIM",
+   "works": 99,
+   "mag_article_works": 99
+  },
+  {
+   "id": 4306499840,
+   "name": "8th ISRM Congress",
+   "works": 99,
+   "mag_article_works": 98
+  },
+  {
+   "id": 4306529235,
+   "name": "Science and cultivation of edible fungi. Proceedings of the 15th International Congress on the Science and Cultivation of Edible Fungi, Maastricht, Netherlands, 15-19 May, 2000.",
+   "works": 99,
+   "mag_article_works": 99
+  },
+  {
+   "id": 4306523611,
+   "name": "Proceedings of the 2004 National Technical Meeting of The Institute of Navigation",
+   "works": 99,
+   "mag_article_works": 98
+  },
+  {
+   "id": 4306514618,
+   "name": "ITE 2005 Annual Meeting and Exhibit Compendium of Technical PapersInstitute of Transportation Engineers (ITE)ARRB Group Ltd.",
+   "works": 99,
+   "mag_article_works": 98
+  },
+  {
+   "id": 4306507412,
+   "name": "Cultura científica y cultura tecnológica: Actas del IV Congreso Iberoamericano de Filosofía de la Ciencia y la Tecnología, 2018, ISBN 978-84-9012-910-4",
+   "works": 99,
+   "mag_article_works": 99
+  },
+  {
+   "id": 4306512904,
+   "name": "II Congreso de Educación Matemática de América Central y de El Caribe",
+   "works": 99,
+   "mag_article_works": 99
+  },
+  {
+   "id": 4306508808,
+   "name": "Educación y diversidad. Comunidades educativas: II Congreso Internacional; XXI Jornadas de Universidades y Educación Especial, 2004, ISBN 84-9773-112-3",
+   "works": 98,
+   "mag_article_works": 98
+  },
+  {
+   "id": 4306531967,
+   "name": "The 2005 Mid-Continent Transportation Research SymposiumIowa Department of TransportationIowa State University, AmesMidwest Transportation Consortium",
+   "works": 98,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497202,
+   "name": "12th World Petroleum Congress",
+   "works": 98,
+   "mag_article_works": 97
+  },
+  {
+   "id": 4306529606,
+   "name": "Seminar Nasional Pengabdian Kepada Masyarakat (PKM)",
+   "works": 98,
+   "mag_article_works": 98
+  },
+  {
+   "id": 4306512514,
+   "name": "Hydrology and Water Resources Symposium 1989: Comparisons in Austral Hydrology; Preprints of Papers",
+   "works": 98,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306507034,
+   "name": "Control 95: Meeting the Challenge of Asia Pacific Growth; Preprints",
+   "works": 97,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535117,
+   "name": "XII Simpósio de Práticas de Engenharia Geotécnica da Região Sul",
+   "works": 97,
+   "mag_article_works": 97
+  },
+  {
+   "id": 4306524196,
+   "name": "Proceedings of the ION 2013 Pacific PNT Meeting",
+   "works": 97,
+   "mag_article_works": 95
+  },
+  {
+   "id": 4306529599,
+   "name": "Seminar Nasional Multi Disiplin Ilmu Unisbank 2016",
+   "works": 97,
+   "mag_article_works": 96
+  },
+  {
+   "id": 4306515154,
+   "name": "Jornadas internacionales de investigación en construcción: vivienda : pasado, presente y futuro : resúmenes y actas, 2013, ISBN 9788472924215",
+   "works": 97,
+   "mag_article_works": 97
+  },
+  {
+   "id": 4306535199,
+   "name": "Xth PIARC International Winter Road CongressPermanent International Association of Road Congresses",
+   "works": 97,
+   "mag_article_works": 97
+  },
+  {
+   "id": 4306524653,
+   "name": "Prosiding Seminar Nasional Mahasiswa Kerjasama Direktorat Jenderal Guru dan Tenaga Kependidikan Kemendikbud 2016",
+   "works": 96,
+   "mag_article_works": 96
+  },
+  {
+   "id": 4306497347,
+   "name": "17º Encontro Nacional da Rede Feminista Norte e Nordeste de Estudos e Pesquisa sobre a Mulher e Relações de Gênero",
+   "works": 96,
+   "mag_article_works": 96
+  },
+  {
+   "id": 4306499860,
+   "name": "9ª Jornada Científica e Tecnológica e 6º Simpósio da Pós-Graduação do IFSULDEMINAS",
+   "works": 96,
+   "mag_article_works": 96
+  },
+  {
+   "id": 4306500046,
+   "name": "Abstracts Fall Meeting of the Japanese Society for Planetary Sciences",
+   "works": 96,
+   "mag_article_works": 77
+  },
+  {
+   "id": 4306529625,
+   "name": "Seminar Nasional  Teknologi Informasi dan Komunikasi (SEMNASTIK)",
+   "works": 96,
+   "mag_article_works": 96
+  },
+  {
+   "id": 4306529582,
+   "name": "Seminar Nasional Fisika",
+   "works": 96,
+   "mag_article_works": 96
+  },
+  {
+   "id": 4306501163,
+   "name": "AIChE Annual Meeting",
+   "works": 96,
+   "mag_article_works": 89
+  },
+  {
+   "id": 4306501819,
+   "name": "Anais do Simpósio Ibero-Americano de Tecnologias Educacionais",
+   "works": 96,
+   "mag_article_works": 96
+  },
+  {
+   "id": 4306514143,
+   "name": "International Symposium, ISB-INMA TEH' 2017, Agricultural and mechanical engineering, Bucharest, Romania, 26-28 October 2017",
+   "works": 96,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306524940,
+   "name": "PTRC Summer Annual Meeting, 18th, 1990, University of Sussex, United Kingdom",
+   "works": 96,
+   "mag_article_works": 95
+  },
+  {
+   "id": 4306499812,
+   "name": "8.º Congresso Ibérico de Gestão e Planeamento da Água",
+   "works": 95,
+   "mag_article_works": 95
+  },
+  {
+   "id": 4306498954,
+   "name": "223rd ECS Meeting (May 12-17, 2013)",
+   "works": 95,
+   "mag_article_works": 92
+  },
+  {
+   "id": 4306498944,
+   "name": "21st World Petroleum Congress",
+   "works": 95,
+   "mag_article_works": 95
+  },
+  {
+   "id": 4306529589,
+   "name": "Seminar Nasional Informatika Medis (SNIMed)",
+   "works": 95,
+   "mag_article_works": 94
+  },
+  {
+   "id": 4306499670,
+   "name": "66th International Symposium On Molecular Spectroscopy",
+   "works": 95,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306501306,
+   "name": "Alaska Rocks 2005, The 40th U.S. Symposium on Rock Mechanics (USRMS)",
+   "works": 95,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306529455,
+   "name": "Segundo Encuentro Investigadores de la RADU - 2.014",
+   "works": 94,
+   "mag_article_works": 94
+  },
+  {
+   "id": 4306531988,
+   "name": "The 27th U.S. Symposium on Rock Mechanics (USRMS)",
+   "works": 94,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499782,
+   "name": "7th International Congress on Environmental Geotechnics : iceg2014",
+   "works": 94,
+   "mag_article_works": 94
+  },
+  {
+   "id": 4306535050,
+   "name": "X Congresso Nacional de Administração e Contabilidade - AdCont 2019. IAG | PUC-Rio",
+   "works": 94,
+   "mag_article_works": 94
+  },
+  {
+   "id": 4306514135,
+   "name": "International Snow Science Workshop, Davos 2009, Proceedings",
+   "works": 94,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306524197,
+   "name": "Proceedings of the ION 2015 Pacific PNT Meeting",
+   "works": 94,
+   "mag_article_works": 91
+  },
+  {
+   "id": 4306497827,
+   "name": "2013 CIS Annual Meeting: Regulation & Dysregulation of Immunity April 25 - 28, 2013",
+   "works": 94,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512918,
+   "name": "III Congreso Internacional de Investigación e Innovación en Educación Infantil y Educación Primaria",
+   "works": 93,
+   "mag_article_works": 93
+  },
+  {
+   "id": 4306503248,
+   "name": "ASABE/CSBE North Central Intersectional Meeting",
+   "works": 93,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534076,
+   "name": "V Congreso Latinoamericano de Agroecología - SOCLA (La Plata, 2015)",
+   "works": 93,
+   "mag_article_works": 93
+  },
+  {
+   "id": 4306510586,
+   "name": "Flavour Research at the Dawn of the Twenty-first Century - Proceedings of the 10th Weurman Flavour Research Symposium, Beaune, France, 25-28 June, 2002.",
+   "works": 93,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306523854,
+   "name": "Proceedings of the 4th international symposium on Systems analysis and simulation",
+   "works": 93,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497592,
+   "name": "2002 International Snow Science Workshop, Penticton, British Columbia",
+   "works": 93,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306523608,
+   "name": "Proceedings of the 2000 National Technical Meeting of The Institute of Navigation",
+   "works": 92,
+   "mag_article_works": 90
+  },
+  {
+   "id": 4306513579,
+   "name": "Intelligent Environments (Workshops)",
+   "works": 92,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514725,
+   "name": "IXTH PIARC INTERNATIONAL WINTER ROAD CONGRESS",
+   "works": 92,
+   "mag_article_works": 92
+  },
+  {
+   "id": 4306506897,
+   "name": "Congresso de Gestão, Negócios e Tecnologia da Informação – CONGENTI",
+   "works": 91,
+   "mag_article_works": 91
+  },
+  {
+   "id": 4306535225,
+   "name": "XVII ENCONTRO REGIONAL SUL DA ABEM",
+   "works": 91,
+   "mag_article_works": 91
+  },
+  {
+   "id": 4306512906,
+   "name": "II Congreso Internacional de Investigación e Innovación en Educación Infantil y Educación Primaria",
+   "works": 91,
+   "mag_article_works": 91
+  },
+  {
+   "id": 4306535187,
+   "name": "XLVII Congreso de Filosofía Joven",
+   "works": 91,
+   "mag_article_works": 91
+  },
+  {
+   "id": 4306502341,
+   "name": "Annual Meeting Expanded Abstracts - American Association of Petroleum Geologists",
+   "works": 91,
+   "mag_article_works": 91
+  },
+  {
+   "id": 4306499645,
+   "name": "5th World Tribology Congress, WTC 2013",
+   "works": 91,
+   "mag_article_works": 85
+  },
+  {
+   "id": 4306498898,
+   "name": "20th World Petroleum Congress",
+   "works": 91,
+   "mag_article_works": 91
+  },
+  {
+   "id": 4306506855,
+   "name": "Conf.Proc.C",
+   "works": 91,
+   "mag_article_works": 88
+  },
+  {
+   "id": 4306529581,
+   "name": "Seminar Nasional dan Diskusi Panel Multidisiplin Hasil Penelitian dan Pengabdian Kepada Masyarakat 2018",
+   "works": 90,
+   "mag_article_works": 90
+  },
+  {
+   "id": 4306499007,
+   "name": "23rd IFHTSE Congress",
+   "works": 90,
+   "mag_article_works": 15
+  },
+  {
+   "id": 4306499485,
+   "name": "48th Scientific Meeting of the Italian Statistical Society",
+   "works": 90,
+   "mag_article_works": 87
+  },
+  {
+   "id": 4306524681,
+   "name": "Prosiding Seminar Nasional USM",
+   "works": 90,
+   "mag_article_works": 90
+  },
+  {
+   "id": 4306514210,
+   "name": "International Workshop on Instrumentation for Planetary Missions",
+   "works": 89,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534300,
+   "name": "VII Congresso Sulbrasileiro de Ciências do Esporte",
+   "works": 89,
+   "mag_article_works": 88
+  },
+  {
+   "id": 4306523944,
+   "name": "Proceedings of the 9th World Buffalo Congress, Buenos Aires, Argentina, 25-28 April 2010.",
+   "works": 89,
+   "mag_article_works": 88
+  },
+  {
+   "id": 4306523612,
+   "name": "Proceedings of the 2005 National Technical Meeting of The Institute of Navigation",
+   "works": 89,
+   "mag_article_works": 88
+  },
+  {
+   "id": 4306514514,
+   "name": "ISRM Regional Symposium - 7th Asian Rock Mechanics Symposium",
+   "works": 89,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306525858,
+   "name": "Research into Practice: 22nd ARRB ConferenceARRB Group Limited",
+   "works": 89,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306501508,
+   "name": "Ambiances in action / Ambiances en acte(s) - International Congress on Ambiances, Montreal 2012",
+   "works": 89,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306497127,
+   "name": "119th Metalcasting Congress",
+   "works": 88,
+   "mag_article_works": 19
+  },
+  {
+   "id": 4306524645,
+   "name": "Prosiding Seminar Nasional Inovasi Pendidikan",
+   "works": 88,
+   "mag_article_works": 88
+  },
+  {
+   "id": 4306499660,
+   "name": "63rd Annual Meeting",
+   "works": 88,
+   "mag_article_works": 86
+  },
+  {
+   "id": 4306499392,
+   "name": "41st Annual Meeting of the International Research Group on Wood Protection, Biarritz, France, 9-13 May 2010",
+   "works": 88,
+   "mag_article_works": 85
+  },
+  {
+   "id": 4306514719,
+   "name": "IX Jornadas de Sociología de la Universidad Nacional de La Plata (Ensenada, 2016)",
+   "works": 88,
+   "mag_article_works": 88
+  },
+  {
+   "id": 4306512934,
+   "name": "II Jornadas Doctorales de la Universidad de Murcia",
+   "works": 87,
+   "mag_article_works": 85
+  },
+  {
+   "id": 4306523404,
+   "name": "Proceedings of a Meeting Held at the ... on the ... /",
+   "works": 87,
+   "mag_article_works": 86
+  },
+  {
+   "id": 4306525176,
+   "name": "Quantum: Seminar Nasional Fisika, dan Pendidikan Fisika",
+   "works": 87,
+   "mag_article_works": 87
+  },
+  {
+   "id": 4306523542,
+   "name": "Proceedings of the 15th EURALEX International Congress",
+   "works": 87,
+   "mag_article_works": 85
+  },
+  {
+   "id": 4306523885,
+   "name": "Proceedings of the 6th Australasian Congress on Applied Mechanics",
+   "works": 87,
+   "mag_article_works": 87
+  },
+  {
+   "id": 4306534069,
+   "name": "V CIPSI - Congresso Internacional de Psicologia",
+   "works": 87,
+   "mag_article_works": 87
+  },
+  {
+   "id": 4306497931,
+   "name": "2015 Annual Meeting (March 22-25)",
+   "works": 86,
+   "mag_article_works": 52
+  },
+  {
+   "id": 4306499792,
+   "name": "7th Symposium on Engineering Problems of Fusion Research",
+   "works": 86,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306506935,
+   "name": "Conservation agriculture, a worldwide challenge. First World Congress on conservation agriculture, Madrid, Spain, 1-5 October, 2001. Volume 2: offered contributions.",
+   "works": 84,
+   "mag_article_works": 84
+  },
+  {
+   "id": 4306503551,
+   "name": "ASPPH 2016 Annual Meeting (March 20-22)",
+   "works": 84,
+   "mag_article_works": 44
+  },
+  {
+   "id": 4306511775,
+   "name": "Gulf Rocks 2004, the 6th North America Rock Mechanics Symposium (NARMS)",
+   "works": 84,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306511673,
+   "name": "Grassland and forages in high output dairy farming systems. Proceedings of the 18th Symposium of the European Grassland Federation, Wageningen, The Netherlands, 15-17 June 2015",
+   "works": 83,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514517,
+   "name": "ISRM Regional Symposium - EUROCK 2018",
+   "works": 83,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306511413,
+   "name": "Gesellschaft unter Spannung. Verhandlungen des 40. Kongresses der Deutschen Gesellschaft für Soziologie 2020",
+   "works": 83,
+   "mag_article_works": 83
+  },
+  {
+   "id": 4306530552,
+   "name": "Space Congress",
+   "works": 83,
+   "mag_article_works": 41
+  },
+  {
+   "id": 4306497557,
+   "name": "1st North American Rock Mechanics Symposium",
+   "works": 82,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497664,
+   "name": "2007 AIChE Annual Meeting",
+   "works": 82,
+   "mag_article_works": 80
+  },
+  {
+   "id": 4306523442,
+   "name": "Proceedings of International Academic Conferences",
+   "works": 81,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512858,
+   "name": "I Encontro Internacional de Cultura, Linguagens e Tecnologias do Recôncavo",
+   "works": 81,
+   "mag_article_works": 81
+  },
+  {
+   "id": 4306503617,
+   "name": "Astronomical Society of the Pacific, Airborne Astronomy Symposium on the Galactic Ecosystem: From Gas to Stars to Dust, Volume 73",
+   "works": 81,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306508931,
+   "name": "EGF at 50: The future of European grasslands. Proceedings of the 25th General Meeting of the European Grassland Federation, Aberystwyth, Wales, 7-11 September 2014",
+   "works": 81,
+   "mag_article_works": 81
+  },
+  {
+   "id": 4306529612,
+   "name": "Seminar Nasional Riset Terapan",
+   "works": 81,
+   "mag_article_works": 81
+  },
+  {
+   "id": 4306534240,
+   "name": "VI Coloquio Interdisciplinario Internacional \"Educación, Sexualidades y Género\". IV Congreso Genero y Sociedad",
+   "works": 80,
+   "mag_article_works": 80
+  },
+  {
+   "id": 4306534303,
+   "name": "VII Encontro Nacional de Pesquisadores em Gestão Social - ENAPEGS 2013",
+   "works": 80,
+   "mag_article_works": 80
+  },
+  {
+   "id": 4306523506,
+   "name": "Proceedings of the 11th EURALEX International Congress",
+   "works": 80,
+   "mag_article_works": 79
+  },
+  {
+   "id": 4306497212,
+   "name": "13th Cambridge Workshop on Cool Stars, Stellar Systems and the Sun",
+   "works": 80,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534293,
+   "name": "VII Congreso de Medio Ambiente",
+   "works": 79,
+   "mag_article_works": 79
+  },
+  {
+   "id": 4306534313,
+   "name": "VIII Congresso Nacional de Administração e Contabilidade - AdCont 2017",
+   "works": 79,
+   "mag_article_works": 78
+  },
+  {
+   "id": 4306506865,
+   "name": "Congres Geologique International, Resumes",
+   "works": 79,
+   "mag_article_works": 77
+  },
+  {
+   "id": 4306523601,
+   "name": "Proceedings of the 1st international symposium on Information and communication technologies",
+   "works": 79,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499523,
+   "name": "4th ISRM Congress",
+   "works": 79,
+   "mag_article_works": 79
+  },
+  {
+   "id": 4306512687,
+   "name": "I Congreso Internacional Virtual de Formación del Profesorado",
+   "works": 79,
+   "mag_article_works": 79
+  },
+  {
+   "id": 4306497643,
+   "name": "2006 AIChE Annual Meeting",
+   "works": 78,
+   "mag_article_works": 77
+  },
+  {
+   "id": 4306535215,
+   "name": "XVI Encontro Estadual de História (v. 16, n. 1, 2014)",
+   "works": 78,
+   "mag_article_works": 78
+  },
+  {
+   "id": 4306499674,
+   "name": "67th International Symposium on Molecular Spectroscopy",
+   "works": 78,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514679,
+   "name": "IV Encontro Universitário da UFC no Cariri - 2012",
+   "works": 77,
+   "mag_article_works": 77
+  },
+  {
+   "id": 4306508965,
+   "name": "Eighteenth Texas Symposium on Relativistic Astrophysics",
+   "works": 77,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535105,
+   "name": "XIII ENCONTRO REGIONAL NORDESTE DA ABEM",
+   "works": 77,
+   "mag_article_works": 77
+  },
+  {
+   "id": 4306535208,
+   "name": "XV Encuentro de Latinoamericanistas Españoles",
+   "works": 76,
+   "mag_article_works": 58
+  },
+  {
+   "id": 4306497848,
+   "name": "2013 Midwest Meeting (March 11-13, 2013)",
+   "works": 76,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306524660,
+   "name": "Prosiding Seminar Nasional Pendidikan",
+   "works": 76,
+   "mag_article_works": 76
+  },
+  {
+   "id": 4306499415,
+   "name": "42nd Society for Biomaterials Annual Meeting and Exposition 2019: The Pinnacle of Biomaterials Innovation and Excellence",
+   "works": 76,
+   "mag_article_works": 76
+  },
+  {
+   "id": 4306517533,
+   "name": "Konferensi Nasional ICT-M Politeknik Telkom",
+   "works": 75,
+   "mag_article_works": 75
+  },
+  {
+   "id": 4306524503,
+   "name": "Program with Abstracts - Geological Association of Canada(Mineralogical Association of Canada(Canadian Geophysical Union, Joint Annual Meeting",
+   "works": 75,
+   "mag_article_works": 75
+  },
+  {
+   "id": 4306514502,
+   "name": "ISRM International Symposium - 6th Asian Rock Mechanics Symposium",
+   "works": 75,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306509695,
+   "name": "ERS symposium on space at the service of our environment",
+   "works": 74,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514507,
+   "name": "ISRM International Symposium - EUROCK 2012",
+   "works": 74,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306508622,
+   "name": "Ecological Society of America Annual Meeting Abstracts",
+   "works": 74,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535223,
+   "name": "XVII Encontro Estadual de História",
+   "works": 74,
+   "mag_article_works": 74
+  },
+  {
+   "id": 4306523866,
+   "name": "Proceedings of the 5th Australasian Congress on Applied Mechanics",
+   "works": 74,
+   "mag_article_works": 74
+  },
+  {
+   "id": 4306535084,
+   "name": "XI Congreso de Posgrado en Psicología | UNAM | 2017",
+   "works": 73,
+   "mag_article_works": 73
+  },
+  {
+   "id": 4306550817,
+   "name": "日本建築学会研究報告. 九州支部. AIJ Kyushu Chapter architectural research meeting. 日本建築学会九州支部 編",
+   "works": 73,
+   "mag_article_works": 73
+  },
+  {
+   "id": 4306535092,
+   "name": "XII CONGRESO DE POSGRADO EN PSICOLOGÍA | UNAM | 2018",
+   "works": 73,
+   "mag_article_works": 73
+  },
+  {
+   "id": 4306514513,
+   "name": "ISRM International Symposium on Rock Mechanics - SINOROCK 2009",
+   "works": 73,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499193,
+   "name": "30th Hydrology & Water Resources Symposium: Past, Present & Future",
+   "works": 72,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306524711,
+   "name": "Prosiding SNPF (Seminar Nasional Pendidikan Fisika)",
+   "works": 72,
+   "mag_article_works": 72
+  },
+  {
+   "id": 4306499636,
+   "name": "5th Int. Particle Accelerator Conf. (IPAC'14), Dresden, Germany, June 15-20, 2014",
+   "works": 72,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306512923,
+   "name": "III Encontro Universitário da UFC no Cariri - 2011",
+   "works": 72,
+   "mag_article_works": 72
+  },
+  {
+   "id": 4306534014,
+   "name": "<u>Third International Congress on Construction History</u>, Brandenburg University of Technology Cottbus, Germany , 20th-24th May 2009",
+   "works": 71,
+   "mag_article_works": 71
+  },
+  {
+   "id": 4306499714,
+   "name": "6th Int. Particle Accelerator Conf. (IPAC'15), Richmond, VA, USA, May 3-8, 2015",
+   "works": 71,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306512814,
+   "name": "IEEE 6. symposium on engineering problems of fusion research, San Diego, California, USA, 17 Nov 1975",
+   "works": 71,
+   "mag_article_works": 8
+  },
+  {
+   "id": 4306509285,
+   "name": "Encontro Internacional de Gestão, Desenvolvimento e Inovação (EIGEDIN)",
+   "works": 70,
+   "mag_article_works": 70
+  },
+  {
+   "id": 4306499894,
+   "name": "9th Int. Particle Accelerator Conf. (IPAC'18), Vancouver, BC, Canada, April 29-May 4, 2018",
+   "works": 70,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512860,
+   "name": "I Encontro Universitário da Universidade Federal do Cariri (EU/UFCA - 2013)",
+   "works": 70,
+   "mag_article_works": 70
+  },
+  {
+   "id": 4306497766,
+   "name": "2011 APS-IPCC Joint Meeting",
+   "works": 70,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306499176,
+   "name": "2nd North American Rock Mechanics Symposium",
+   "works": 69,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306532185,
+   "name": "The First ISOPE Pacific/Asia Offshore Mechanics Symposium",
+   "works": 68,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306506911,
+   "name": "Congresso Nacional de Formação de Professores",
+   "works": 68,
+   "mag_article_works": 68
+  },
+  {
+   "id": 4306497421,
+   "name": "18. Ulusal Halk Sağlığı Kongresi",
+   "works": 68,
+   "mag_article_works": 68
+  },
+  {
+   "id": 4306497609,
+   "name": "2004 AIChE Annual Meeting",
+   "works": 68,
+   "mag_article_works": 64
+  },
+  {
+   "id": 4306531998,
+   "name": "The 2nd Joint International Conferences",
+   "works": 66,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306523566,
+   "name": "Proceedings of the 1993 ASME Winter Annual Meeting",
+   "works": 66,
+   "mag_article_works": 66
+  },
+  {
+   "id": 4306534075,
+   "name": "V Congreso Latinoamericano de Agroecología - SOCLA (7 al 9 de octubre de 2015, La Plata).",
+   "works": 65,
+   "mag_article_works": 65
+  },
+  {
+   "id": 4306514510,
+   "name": "ISRM International Symposium - EUROCK 93",
+   "works": 64,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306506899,
+   "name": "Congresso do Programa de Pós-Graduação em Psicologia da UEL",
+   "works": 64,
+   "mag_article_works": 64
+  },
+  {
+   "id": 4306497219,
+   "name": "13th International Child Neurology Congress (ICNC2014)",
+   "works": 64,
+   "mag_article_works": 64
+  },
+  {
+   "id": 4306534270,
+   "name": "Viejas y nuevas alianzas entre América latina y España : XII Encuentro de Latino Americanistas españoles, Santander, 21 al 23 de septiembre de 2006, 2006, ISBN 84-89743-44-4",
+   "works": 64,
+   "mag_article_works": 48
+  },
+  {
+   "id": 4306509303,
+   "name": "Encuentro de Becarios de la UNLP (EBEC) (La Plata, 2018)",
+   "works": 64,
+   "mag_article_works": 64
+  },
+  {
+   "id": 4306514715,
+   "name": "IX Congresso Nacional de Administração e Contabilidade - AdCont 2018",
+   "works": 63,
+   "mag_article_works": 63
+  },
+  {
+   "id": 4306535104,
+   "name": "XIII Congreso de Ingeniería de Organización",
+   "works": 63,
+   "mag_article_works": 63
+  },
+  {
+   "id": 4306501606,
+   "name": "American Meteorological Society (AMS) Annual Meeting",
+   "works": 63,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306512686,
+   "name": "I Congreso Internacional de Literatura y Cultura Españolas Contemporáneas",
+   "works": 62,
+   "mag_article_works": 62
+  },
+  {
+   "id": 4306524427,
+   "name": "Proceedings: the 7th Australasian Congress on Applied Mechanics (ACAM 7), 9-12 December 2012, the University of Adelaide, North Terrace Campus / National Committee on Applied Mechanics of Engineers Australia",
+   "works": 62,
+   "mag_article_works": 62
+  },
+  {
+   "id": 4306535183,
+   "name": "X Jornadas de Sociología de la Universidad Nacional de La Plata (Ensenada, 5 al 7 de diciembre de 2018)",
+   "works": 62,
+   "mag_article_works": 62
+  },
+  {
+   "id": 4306512920,
+   "name": "III Congresso Nordeste de Medicina de Família e Comunidade",
+   "works": 62,
+   "mag_article_works": 62
+  },
+  {
+   "id": 4306498450,
+   "name": "2019 AIChE Annual Meeting",
+   "works": 62,
+   "mag_article_works": 60
+  },
+  {
+   "id": 4306497264,
+   "name": "14th European VLBI Network Symposium & Users Meeting (EVN 2018)",
+   "works": 60,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306524699,
+   "name": "Prosiding SiManTap : Seminar Nasional Matematika dan Terapan",
+   "works": 60,
+   "mag_article_works": 60
+  },
+  {
+   "id": 4306499790,
+   "name": "7th ISRM Congress",
+   "works": 60,
+   "mag_article_works": 60
+  },
+  {
+   "id": 4306501742,
+   "name": "Anais do Congresso Brasileiro de Ciência e Tecnologia da Madeira 2013",
+   "works": 60,
+   "mag_article_works": 60
+  },
+  {
+   "id": 4306533652,
+   "name": "<u>Interfaces: Architecture, Engineering, Science</u>, Annual Meeting of the International Association of Shell & Spatial Structures (IASS), Hamburg, 25-27 September 2017",
+   "works": 59,
+   "mag_article_works": 59
+  },
+  {
+   "id": 4306512905,
+   "name": "II Congreso Internacional de Investigación de la Facultad de Psicología de la Universidad Nacional de La Plata (La Plata, 2009)",
+   "works": 59,
+   "mag_article_works": 59
+  },
+  {
+   "id": 4306499025,
+   "name": "241st ACS National Meeting and Exposition",
+   "works": 58,
+   "mag_article_works": 58
+  },
+  {
+   "id": 4306499026,
+   "name": "242nd ACS National Meeting and Exposition",
+   "works": 58,
+   "mag_article_works": 57
+  },
+  {
+   "id": 4306512917,
+   "name": "III Congreso Internacional de Investigación de la Facultad de Psicología (La Plata, 2011)",
+   "works": 57,
+   "mag_article_works": 57
+  },
+  {
+   "id": 4306511727,
+   "name": "GSA Annual Meeting in Phoenix, Arizona, USA - 2019",
+   "works": 57,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512688,
+   "name": "I Congreso Virtual de Ciencias Básicas Biomédicas de Granma",
+   "works": 55,
+   "mag_article_works": 55
+  },
+  {
+   "id": 4306535091,
+   "name": "XII Congreso Argentino y VII Latinoamericano de Educación Física y Ciencias (Ensenada, 2017)",
+   "works": 55,
+   "mag_article_works": 55
+  },
+  {
+   "id": 4306523789,
+   "name": "Proceedings of the 34th annual International Symposium on Lattice Field Theory (LATTICE2016). 24-30 July 2016. University of Southampton",
+   "works": 55,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306529597,
+   "name": "Seminar Nasional Manajemen, Ekonomi, Akuntansi",
+   "works": 54,
+   "mag_article_works": 54
+  },
+  {
+   "id": 4306498989,
+   "name": "238th National Meeting and Exposition of the American Chemical Society, ACS 2009",
+   "works": 54,
+   "mag_article_works": 54
+  },
+  {
+   "id": 4306524187,
+   "name": "Proceedings of the International Symposium",
+   "works": 52,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306531964,
+   "name": "The 1st Annual Waldron College Interprofessional Symposium & Expo",
+   "works": 52,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497763,
+   "name": "2011 AIChE Annual Meeting, 11AIChE",
+   "works": 52,
+   "mag_article_works": 52
+  },
+  {
+   "id": 4306535228,
+   "name": "XVIII Congreso Argentino de Ciencias de la Computación",
+   "works": 51,
+   "mag_article_works": 51
+  },
+  {
+   "id": 4306523532,
+   "name": "Proceedings of the 14th IFToMM World Congress",
+   "works": 49,
+   "mag_article_works": 29
+  },
+  {
+   "id": 4306498146,
+   "name": "[2017] Congreso Internacional de Ciencias Sociales",
+   "works": 49,
+   "mag_article_works": 48
+  },
+  {
+   "id": 4306506883,
+   "name": "Congresos Internacionales de Estudios Galdosianos",
+   "works": 48,
+   "mag_article_works": 48
+  },
+  {
+   "id": 4306514504,
+   "name": "ISRM International Symposium - EUROCK 2002",
+   "works": 47,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306523568,
+   "name": "Proceedings of the 1996 5th World Biomaterials Congress. Part 2 (of 2)",
+   "works": 46,
+   "mag_article_works": 46
+  },
+  {
+   "id": 4306535047,
+   "name": "X Congreso Argentino de Paleontología y Bioestratigrafía-VII Congreso Latinoamericano de Paleontología",
+   "works": 45,
+   "mag_article_works": 45
+  },
+  {
+   "id": 4306498464,
+   "name": "[2019] Congreso Internacional de Ciencias Sociales",
+   "works": 45,
+   "mag_article_works": 45
+  },
+  {
+   "id": 4306498987,
+   "name": "233rd ACS National Meeting",
+   "works": 44,
+   "mag_article_works": 44
+  },
+  {
+   "id": 4306534310,
+   "name": "VIII Congreso Argentino y III Latinoamericano de Educación Física y Ciencias",
+   "works": 43,
+   "mag_article_works": 43
+  },
+  {
+   "id": 4306497108,
+   "name": "10th Int. Particle Accelerator Conf. (IPAC'19), Melbourne, Australia, 19-24 May 2019",
+   "works": 42,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306506811,
+   "name": "Conférence",
+   "works": 41,
+   "mag_article_works": 27
+  },
+  {
+   "id": 4306498147,
+   "name": "[2017] Congreso Internacional de Educación y Aprendizaje",
+   "works": 41,
+   "mag_article_works": 39
+  },
+  {
+   "id": 4306512963,
+   "name": "I Jornadas sobre las Prácticas Docentes en la Universidad Pública. Transformaciones actuales y desafíos para los procesos de formación (La Plata, 2016)",
+   "works": 41,
+   "mag_article_works": 41
+  },
+  {
+   "id": 4306506835,
+   "name": "Conferences of the department Informatics",
+   "works": 41,
+   "mag_article_works": 37
+  },
+  {
+   "id": 4306514512,
+   "name": "ISRM International Symposium on In-Situ Rock Stress",
+   "works": 41,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535103,
+   "name": "XIII Congreso Argentino y VIII Latinoamericano de Educación Física y Ciencias (Ensenada, 30 de septiembre al 4 de octubre de 2019)",
+   "works": 39,
+   "mag_article_works": 39
+  },
+  {
+   "id": 4306499811,
+   "name": "8º Congresso de extensão universitária da UNESP",
+   "works": 39,
+   "mag_article_works": 39
+  },
+  {
+   "id": 4306514672,
+   "name": "IV Congreso Internacional de Investigación de la Facultad de Psicología de la Universidad Nacional de La Plata (La Plata, Argentina, 2013)",
+   "works": 39,
+   "mag_article_works": 39
+  },
+  {
+   "id": 4306506893,
+   "name": "Congresso Brasileiro Interdisciplinar na Promoção da Saúde",
+   "works": 38,
+   "mag_article_works": 38
+  },
+  {
+   "id": 4306512684,
+   "name": "I Congreso de la Delegación Argentina de la ALFAL y V Jornadas Internacionales de Filología Hispánica (La Plata, 2012)",
+   "works": 38,
+   "mag_article_works": 38
+  },
+  {
+   "id": 4306499463,
+   "name": "46th Congress, July 20-23, 2008, Rio Branco, Acre, Brasil",
+   "works": 38,
+   "mag_article_works": 27
+  },
+  {
+   "id": 4306530339,
+   "name": "Society of Nuclear Medicine Annual Meeting Abstracts",
+   "works": 38,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306533010,
+   "name": "TMS Annual Meeting",
+   "works": 38,
+   "mag_article_works": 34
+  },
+  {
+   "id": 4306512625,
+   "name": "ICCBR Workshops",
+   "works": 38,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499439,
+   "name": "44th Congress, July 23-27, 2006, Fortaleza, CearÃ¡, Brazil",
+   "works": 38,
+   "mag_article_works": 23
+  },
+  {
+   "id": 4306504517,
+   "name": "Bled Workshops Phys.",
+   "works": 35,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534905,
+   "name": "World Congress",
+   "works": 35,
+   "mag_article_works": 34
+  },
+  {
+   "id": 4306534241,
+   "name": "VI Congreso Argentino de Ciencias de la Computación",
+   "works": 35,
+   "mag_article_works": 35
+  },
+  {
+   "id": 4306506874,
+   "name": "Congreso Internacional Educación Histórica y Adquisición de Competencias Clave",
+   "works": 34,
+   "mag_article_works": 34
+  },
+  {
+   "id": 4306535296,
+   "name": "XXIV Encuentro de Economía Pública, 2017",
+   "works": 34,
+   "mag_article_works": 34
+  },
+  {
+   "id": 4306510121,
+   "name": "European Gallium Arsenide and Other Semiconductor Application Symposium, GAAS 2005",
+   "works": 34,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306498297,
+   "name": "[2018] Congreso Internacional de Ciencias Sociales",
+   "works": 33,
+   "mag_article_works": 33
+  },
+  {
+   "id": 4306508017,
+   "name": "Digest of Technical Papers. SID International Symposium (Society for Information Display)",
+   "works": 33,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497847,
+   "name": "2013 Meeting Papers",
+   "works": 33,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306514676,
+   "name": "IV Congreso Nacional y III Congreso Internacional de Enseñanza de las Ciencias Agropecuarias",
+   "works": 32,
+   "mag_article_works": 32
+  },
+  {
+   "id": 4306497894,
+   "name": "2014 Meeting Papers",
+   "works": 32,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306507147,
+   "name": "Crisis analógica, futuro digital: actas del IV Congreso Online del Observatorio para la Cibersociedad, celebrado del 12 al 29 de noviembre de 2009, 2010, ISBN 978-84-613-7299-7",
+   "works": 32,
+   "mag_article_works": 32
+  },
+  {
+   "id": 4306511726,
+   "name": "GSA Annual Meeting in Indianapolis, Indiana, USA - 2018",
+   "works": 32,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534296,
+   "name": "VII Congreso Internacional Orbis Tertius de Teoría y Crítica Literaria",
+   "works": 31,
+   "mag_article_works": 31
+  },
+  {
+   "id": 4306501752,
+   "name": "Anais do Congresso de Iniciação Científica do Centro Universitário do Distrito Federal",
+   "works": 30,
+   "mag_article_works": 29
+  },
+  {
+   "id": 4306512933,
+   "name": "II Jornadas de Actualización en Prácticas Odontológicas Integradas (SEPOI-PPS) (La Plata, 2017)",
+   "works": 30,
+   "mag_article_works": 30
+  },
+  {
+   "id": 4306509144,
+   "name": "Elektronik im Kraftfahrzeug. Tagung",
+   "works": 29,
+   "mag_article_works": 29
+  },
+  {
+   "id": 4306497674,
+   "name": "2007 Meeting Papers",
+   "works": 29,
+   "mag_article_works": 12
+  },
+  {
+   "id": 4306524378,
+   "name": "Proceedings of the Xxii World Congress of Philosophy",
+   "works": 29,
+   "mag_article_works": 29
+  },
+  {
+   "id": 4306514673,
+   "name": "IV Congreso Internacional de Investigación e Innovación en Educación Infantil y Primaria",
+   "works": 29,
+   "mag_article_works": 29
+  },
+  {
+   "id": 4306497615,
+   "name": "2004 Meeting Papers",
+   "works": 29,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306499756,
+   "name": "7º Encontro Escravidão e Liberdade no Brasil Meridional",
+   "works": 29,
+   "mag_article_works": 28
+  },
+  {
+   "id": 4306512935,
+   "name": "II Jornadas sobre las Prácticas Docentes en la Universidad Pública (La Plata, 2018)",
+   "works": 29,
+   "mag_article_works": 29
+  },
+  {
+   "id": 4306529586,
+   "name": "Seminar Nasional Ilmu Pengetahuan dan Teknologi Komputer",
+   "works": 29,
+   "mag_article_works": 29
+  },
+  {
+   "id": 4306497725,
+   "name": "2009 Meeting Papers",
+   "works": 29,
+   "mag_article_works": 13
+  },
+  {
+   "id": 4306535261,
+   "name": "XX Congreso Argentino de Ciencias de la Computación (Buenos Aires, 2014)",
+   "works": 28,
+   "mag_article_works": 28
+  },
+  {
+   "id": 4306505583,
+   "name": "Cambridge Workshop on Cool Stars, Stellar Systems, and the Sun",
+   "works": 28,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497696,
+   "name": "2008 Meeting Papers",
+   "works": 28,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306524382,
+   "name": "Proceedings of The XXVIII International Symposium on Lattice Field Theory. June 14-19",
+   "works": 27,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535158,
+   "name": "XIV Congreso Argentino de Ciencias de la Computación",
+   "works": 27,
+   "mag_article_works": 27
+  },
+  {
+   "id": 4306523322,
+   "name": "Proceedings AAEA Meeting July 1980.",
+   "works": 27,
+   "mag_article_works": 25
+  },
+  {
+   "id": 4306498564,
+   "name": "2019 Meeting Papers",
+   "works": 27,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306535102,
+   "name": "XIII Congreso Argentino de Ciencias de la Computación",
+   "works": 27,
+   "mag_article_works": 27
+  },
+  {
+   "id": 4306535089,
+   "name": "XII Congreso Argentino de Ciencias de la Computación",
+   "works": 27,
+   "mag_article_works": 27
+  },
+  {
+   "id": 4306534243,
+   "name": "VI Congreso Internacional de Investigación de la Facultad de Psicología de la Universidad Nacional de La Plata (La Plata, 2017)",
+   "works": 26,
+   "mag_article_works": 26
+  },
+  {
+   "id": 4306519647,
+   "name": "Meeting",
+   "works": 25,
+   "mag_article_works": 19
+  },
+  {
+   "id": 4306511863,
+   "name": "HALK SAĞLIĞI KONGRESİ",
+   "works": 25,
+   "mag_article_works": 21
+  },
+  {
+   "id": 4306501827,
+   "name": "Anais dos Simpósios da ABHR",
+   "works": 24,
+   "mag_article_works": 24
+  },
+  {
+   "id": 4306512683,
+   "name": "I Congreso de Educación en Ciencias Biológicas (CECIB) (Edición virtual, 27 y 28 de noviembre de 2020)",
+   "works": 24,
+   "mag_article_works": 24
+  },
+  {
+   "id": 4306535081,
+   "name": "XI Congreso Argentino de Ciencias de la Computación",
+   "works": 24,
+   "mag_article_works": 24
+  },
+  {
+   "id": 4306514515,
+   "name": "ISRM Regional Symposium - EUROCK 2014",
+   "works": 24,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306531459,
+   "name": "Symposium on Lattice Field Theory",
+   "works": 23,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497197,
+   "name": "12th ISRM Congress",
+   "works": 23,
+   "mag_article_works": 22
+  },
+  {
+   "id": 4306511524,
+   "name": "[GKA EDUTECH 2020] Congreso Internacional de Tecnologías en la Educación",
+   "works": 23,
+   "mag_article_works": 23
+  },
+  {
+   "id": 4306501864,
+   "name": "Anais do XXXVII Encontro Nacional de Economia [Proceedings of the 37th Brazilian Economics Meeting]",
+   "works": 22,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306512916,
+   "name": "III Congreso Argentino de Ciencias de la Computación",
+   "works": 22,
+   "mag_article_works": 22
+  },
+  {
+   "id": 4306497776,
+   "name": "2011 Meeting Papers",
+   "works": 22,
+   "mag_article_works": 10
+  },
+  {
+   "id": 4306501841,
+   "name": "Anais do XLI Encontro Nacional de Economia [Proceedings of the 41st Brazilian Economics Meeting]",
+   "works": 22,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306501818,
+   "name": "Anais do Simpósio de Pesquisa e Extensão de Ceres e Vale de São Patrício (SIMPEC)",
+   "works": 22,
+   "mag_article_works": 22
+  },
+  {
+   "id": 4306513657,
+   "name": "International Bediüzzaman Symposium Papers in Turkey (English)",
+   "works": 21,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306500623,
+   "name": "Actes des Congrès de l’Association des Sociétés de philosophie de langue française (ASPLF)",
+   "works": 21,
+   "mag_article_works": 20
+  },
+  {
+   "id": 4306502582,
+   "name": "APHA 2016 Annual Meeting & Expo (Oct. 29 - Nov. 2, 2016)",
+   "works": 21,
+   "mag_article_works": 21
+  },
+  {
+   "id": 4306498132,
+   "name": "2017 AIChE Annual Meeting",
+   "works": 21,
+   "mag_article_works": 21
+  },
+  {
+   "id": 4306514670,
+   "name": "IV Congreso Argentina de Ciencias de la Computación",
+   "works": 21,
+   "mag_article_works": 21
+  },
+  {
+   "id": 4306499120,
+   "name": "29\\textsuperscript{th} Linear Accelerator Conf. (LINAC'18), Beijing, China, 16-21 September 2018",
+   "works": 21,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534291,
+   "name": "VII Congreso Argentino de Ciencias de la Computación",
+   "works": 21,
+   "mag_article_works": 21
+  },
+  {
+   "id": 4306523715,
+   "name": "Proceedings of the 25<sup>th</sup> IIR International Congress of Refrigeration: Montréal , Canada, August 24-30, 2019.",
+   "works": 20,
+   "mag_article_works": 20
+  },
+  {
+   "id": 4306514708,
+   "name": "IX Congreso Argentino de Ciencias de la Computación",
+   "works": 20,
+   "mag_article_works": 20
+  },
+  {
+   "id": 4306499516,
+   "name": "4th International DNP Symposium",
+   "works": 20,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306511523,
+   "name": "[GKA ARTS 2019] Congreso Internacional de Artes y Culturas",
+   "works": 20,
+   "mag_article_works": 19
+  },
+  {
+   "id": 4306499493,
+   "name": "49th Scientific meeting of the Italian Statistical Society",
+   "works": 20,
+   "mag_article_works": 20
+  },
+  {
+   "id": 4306497329,
+   "name": "16th Int. Conf. on Accelerator and Large Experimental Control Systems (ICALEPCS'17), Barcelona, Spain, 8-13 October 2017",
+   "works": 20,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499456,
+   "name": "45th Scientific Meeting of the Italian Statistical Society",
+   "works": 19,
+   "mag_article_works": 15
+  },
+  {
+   "id": 4306501840,
+   "name": "Anais do XL Encontro Nacional de Economia [Proceedings of the 40th Brazilian Economics Meeting]",
+   "works": 19,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306501844,
+   "name": "Anais do XLIV Encontro Nacional de Economia [Proceedings of the 44th Brazilian Economics Meeting]",
+   "works": 19,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306502585,
+   "name": "APHA's 2018 Annual Meeting & Expo (Nov. 10 - Nov. 14)",
+   "works": 19,
+   "mag_article_works": 19
+  },
+  {
+   "id": 4306535274,
+   "name": "XXIII Congreso Argentino de Ciencias de la Computación (La Plata, 2017).",
+   "works": 19,
+   "mag_article_works": 19
+  },
+  {
+   "id": 4306509565,
+   "name": "Environmental hydraulics and sustainable water management. Volume 1, environmental hydraulics: Volume 2, sustainable water management in the Asia-Pacific region. Proceedings of the 4th International Symposium on Environmental Hydraulics and the 14th Congress of Asia and Pacific Division, International Association of Hydraulic Engineering and Research, Hong Kong, 15-18 December 2004.",
+   "works": 19,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512926,
+   "name": "III Jornadas sobre las Prácticas Docentes en la Universidad Pública (Edición en línea, junio de 2020)",
+   "works": 19,
+   "mag_article_works": 19
+  },
+  {
+   "id": 4306535046,
+   "name": "X Congreso Argentino de Ciencias de la Computación",
+   "works": 19,
+   "mag_article_works": 19
+  },
+  {
+   "id": 4306497752,
+   "name": "2010 Meeting Papers",
+   "works": 18,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306535266,
+   "name": "XXI Congreso Argentino de Ciencias de la Computación (Junín, 2015)",
+   "works": 18,
+   "mag_article_works": 18
+  },
+  {
+   "id": 4306535205,
+   "name": "XV Congreso Argentino de Ciencias de la Computación",
+   "works": 18,
+   "mag_article_works": 18
+  },
+  {
+   "id": 4306519728,
+   "name": "Memorias del Encuentro Internacional de Educación a Distancia",
+   "works": 18,
+   "mag_article_works": 18
+  },
+  {
+   "id": 4306535220,
+   "name": "XVII Congreso Argentino de Ciencias de la Computación",
+   "works": 18,
+   "mag_article_works": 18
+  },
+  {
+   "id": 4306497298,
+   "name": "15th Int. Conf. on Accelerator and Large Experimental Physics Control Systems (ICALEPCS'15), Melbourne, Australia, 17-23 October 2015",
+   "works": 18,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306501590,
+   "name": "American Institute of Aeronautics and Astronautics, Aerospace Sciences Meeting",
+   "works": 18,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497629,
+   "name": "2005 Meeting Papers",
+   "works": 18,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306498035,
+   "name": "[2016] Congreso Internacional de Educación y Aprendizaje",
+   "works": 17,
+   "mag_article_works": 17
+  },
+  {
+   "id": 4306498282,
+   "name": "2018 AIChE Annual Meeting",
+   "works": 17,
+   "mag_article_works": 15
+  },
+  {
+   "id": 4306512604,
+   "name": "Iberoamérica : comunicación, cultura y desarrollo en la era digital: ibercom 06, IX Congreso Iberoamericano de Comunicación, 2009, ISBN 978-84-472-1154-8",
+   "works": 17,
+   "mag_article_works": 17
+  },
+  {
+   "id": 4306498562,
+   "name": "[2019-MADRID] Congreso Internacional de Tecnología, Ciencia y Sociedad",
+   "works": 17,
+   "mag_article_works": 17
+  },
+  {
+   "id": 4306535270,
+   "name": "XXII Congreso Argentino de Ciencias de la Computación (CACIC 2016).",
+   "works": 17,
+   "mag_article_works": 17
+  },
+  {
+   "id": 4306534908,
+   "name": "World Congress on Pain",
+   "works": 16,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306498220,
+   "name": "2017 Meeting Papers",
+   "works": 16,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306499468,
+   "name": "46TH SCIENTIFIC MEETING OF THE ITALIAN STATISTICAL SOCIETY",
+   "works": 16,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306497656,
+   "name": "2006 Meeting Papers",
+   "works": 16,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306502583,
+   "name": "APHA 2017 Annual Meeting & Expo (Nov. 4 - Nov. 8)",
+   "works": 16,
+   "mag_article_works": 15
+  },
+  {
+   "id": 4306497343,
+   "name": "16. Ulusal Halk Sağlığı Kongresi",
+   "works": 16,
+   "mag_article_works": 16
+  },
+  {
+   "id": 4306535231,
+   "name": "XVIII ENCONTRO NACIONAL DE PESQUISA EM CIÊNCIA DA INFORMAÇÃO (XVIII ENANCIB)",
+   "works": 16,
+   "mag_article_works": 16
+  },
+  {
+   "id": 4306506853,
+   "name": "Conf. Proc.",
+   "works": 15,
+   "mag_article_works": 15
+  },
+  {
+   "id": 4306500616,
+   "name": "Actes de colloque",
+   "works": 15,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306534309,
+   "name": "VIII Congreso Argentino de Ciencias de la Computación",
+   "works": 15,
+   "mag_article_works": 15
+  },
+  {
+   "id": 4306506863,
+   "name": "Congrès français de mécanique",
+   "works": 15,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306501865,
+   "name": "Anais do XXXVIII Encontro Nacional de Economia [Proceedings of the 38th Brazilian Economics Meeting]",
+   "works": 15,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306535175,
+   "name": "XIX ENCONTRO NACIONAL DE PESQUISA EM CIÊNCIA DA INFORMAÇÃO (XIX ENANCIB); XIX ENCONTRO NACIONAL DE PESQUISA EM CIÊNCIA DA INFORMAÇÃO (XIX ENANCIB)",
+   "works": 15,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306499654,
+   "name": "61st Annual Meeting and Exposition (December 7-10, 2019)",
+   "works": 15,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306532006,
+   "name": "The 35th U.S. Symposium on Rock Mechanics (USRMS)",
+   "works": 15,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306532182,
+   "name": "The First International & 4th National Congress on health Education & Promotion, 2011",
+   "works": 14,
+   "mag_article_works": 13
+  },
+  {
+   "id": 4306523858,
+   "name": "Proceedings of the 50th Annual Meeting of the ISSS - 2006, Sonoma, CA, USA",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306511411,
+   "name": "Geschlossene Gesellschaften - 38. Kongress der Deutschen Gesellschaft für Soziologie",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306497806,
+   "name": "2012 Meeting Papers",
+   "works": 14,
+   "mag_article_works": 12
+  },
+  {
+   "id": 4306498284,
+   "name": "2018 Annual Meeting, August 5-7, Washington, D.C.",
+   "works": 14,
+   "mag_article_works": 9
+  },
+  {
+   "id": 4306501766,
+   "name": "Anais do Encontro Científico de Administração, Economia e Contabilidade",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306535224,
+   "name": "XVII Encontro Nacional de Pesquisa em Ciência da Informação",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306500617,
+   "name": "Actes de colloques - IFREMER",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306534432,
+   "name": "V Jornadas de Investigación, Transferencia y Extensión de la Facultad de Ingeniería (La Plata, 2019)",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306518987,
+   "name": "Lyon Meeting",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306500620,
+   "name": "Actes des colloques de l'AIDELF",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306535258,
+   "name": "XV Kongres Polskiego Towarzystwa Nauk Weterynaryjnych : „Per scientiam ad salutem animalium et hominum” : Materiały kongresowe",
+   "works": 14,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306530392,
+   "name": "Soil erosion research for the 21st century. Proceedings of the International Symposium, Honolulu, Hawaii, USA, 3-5 January, 2001.",
+   "works": 14,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512922,
+   "name": "III ENCONTRO DAS LICENCIATURAS REGIÃO SUL",
+   "works": 14,
+   "mag_article_works": 14
+  },
+  {
+   "id": 4306498466,
+   "name": "[2019] Congreso Internacional de Tecnologías en la Educación",
+   "works": 13,
+   "mag_article_works": 13
+  },
+  {
+   "id": 4306535307,
+   "name": "XXV Congreso Argentino de Ciencias de la Computación (CACIC) (Universidad Nacional de Río Cuarto, Córdoba, 14 al 18 de octubre de 2019)",
+   "works": 13,
+   "mag_article_works": 13
+  },
+  {
+   "id": 4306535171,
+   "name": "XIX Congreso Internacional EDUTEC 2016",
+   "works": 13,
+   "mag_article_works": 11
+  },
+  {
+   "id": 4306497310,
+   "name": "15.Ulusal Halk Sağlığı Kongresi",
+   "works": 13,
+   "mag_article_works": 11
+  },
+  {
+   "id": 4306535327,
+   "name": "XXXI Congreso  Nacional de Estadística e Investigación Operativa ; V Jornadas de Estadística Pública: Murcia, 10-13 de febrero de 2009 : Libro de Actas, 2009, ISBN 978-84-691-8159-1",
+   "works": 13,
+   "mag_article_works": 13
+  },
+  {
+   "id": 4306535294,
+   "name": "XXIV Congreso Argentino de Ciencias de la Computación (La Plata, 2018).",
+   "works": 12,
+   "mag_article_works": 12
+  },
+  {
+   "id": 4306535275,
+   "name": "XXIII Congreso de Métodos Numéricos y sus Aplicaciones (ENIEF) (La Plata, 7 al 10 de noviembre 2017)",
+   "works": 12,
+   "mag_article_works": 12
+  },
+  {
+   "id": 4306535169,
+   "name": "XIV Workshop de Investigadores en Ciencias de la Computación",
+   "works": 12,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306508907,
+   "name": "Edutec XVIII Congreso Internacional Riobamba-ECUADOR 2015",
+   "works": 12,
+   "mag_article_works": 12
+  },
+  {
+   "id": 4306535212,
+   "name": "XVI Congreso Argentino de Ciencias de la Computación",
+   "works": 12,
+   "mag_article_works": 12
+  },
+  {
+   "id": 4306535253,
+   "name": "XVI Workshop de Investigadores en Ciencias de la Computación",
+   "works": 12,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306532658,
+   "name": "The Proceedings of the Twentieth World Congress of Philosophy",
+   "works": 12,
+   "mag_article_works": 12
+  },
+  {
+   "id": 4306497539,
+   "name": "1st Canada - U.S. Rock Mechanics Symposium",
+   "works": 11,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534671,
+   "name": "WCX™ 17: SAE World Congress ExperienceSAE International",
+   "works": 11,
+   "mag_article_works": 10
+  },
+  {
+   "id": 4306499789,
+   "name": "7th Int. Particle Accelerator Conf. (IPAC'16), Busan, Korea, May 8-13, 2016",
+   "works": 11,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535248,
+   "name": "XVII Workshop de Investigadores en Ciencias de la Computación (Salta, 2015)",
+   "works": 11,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306518293,
+   "name": "Law and Economics Workshop",
+   "works": 11,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306524386,
+   "name": "Proceedings of The XXV International Symposium on Lattice Field Theory (LATTICE 2007). July 30 - August 4 2007. Regensburg",
+   "works": 10,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306506839,
+   "name": "Conferencias LACLO",
+   "works": 10,
+   "mag_article_works": 9
+  },
+  {
+   "id": 4306501842,
+   "name": "Anais do XLII Encontro Nacional de Economia [Proceedings of the 42nd Brazilian Economics Meeting]",
+   "works": 10,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306533613,
+   "name": "<u>6th International Congress on Construction History (6ICCH 2018)</u>, July 9-13, 2018, Brussels, Belgium",
+   "works": 10,
+   "mag_article_works": 9
+  },
+  {
+   "id": 4306535229,
+   "name": "XVIII Congreso REDCOM (La Plata-CABA, 2016)",
+   "works": 10,
+   "mag_article_works": 10
+  },
+  {
+   "id": 4306499115,
+   "name": "28th Linear Accelerator Conf. (LINAC'16), East Lansing, MI, USA, 25-30 September 2016",
+   "works": 10,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306523713,
+   "name": "Proceedings of the 24th IIR International Congress of Refrigeration: Yokohama, Japan, August 16-22, 2015.",
+   "works": 10,
+   "mag_article_works": 8
+  },
+  {
+   "id": 4306523169,
+   "name": "PRiME 2016/230th ECS Meeting (October 2-7, 2016)",
+   "works": 10,
+   "mag_article_works": 10
+  },
+  {
+   "id": 4306498463,
+   "name": "[2019] Congreso Internacional de Ciencias Humanas",
+   "works": 10,
+   "mag_article_works": 10
+  },
+  {
+   "id": 4306509281,
+   "name": "Encontro de Debates sobre o Ensino de Química",
+   "works": 10,
+   "mag_article_works": 10
+  },
+  {
+   "id": 4306535217,
+   "name": "XVI Encuentro de Economía Pública: 5 y 6 de febrero de 2009 : Palacio de Congresos de Granada, 2009, ISBN 978-84-691-8950-4",
+   "works": 9,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306498135,
+   "name": "2017 Annual Meeting, July 30-August 1, Chicago, Illinois",
+   "works": 9,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306535284,
+   "name": "XXIII Workshop de Investigadores en Ciencias de la Computación (WICC 2021, Chilecito, La Rioja)",
+   "works": 9,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306513662,
+   "name": "International Caucasia Forestry Symposium",
+   "works": 9,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535111,
+   "name": "XIII Workshop de Investigadores en Ciencias de la Computación",
+   "works": 8,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534311,
+   "name": "VIII Congreso Internacional de Materiales CIM",
+   "works": 8,
+   "mag_article_works": 8
+  },
+  {
+   "id": 4306535119,
+   "name": "XII Workshop de Investigadores en Ciencias de la Computación",
+   "works": 8,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497198,
+   "name": "12-th National Congress on Theoretical and Applied Mechanics",
+   "works": 8,
+   "mag_article_works": 8
+  },
+  {
+   "id": 4306498929,
+   "name": "21st Int. Conf. on Cyclotrons and Their Applications (Cyclotrons'16), Zurich, Switzerland, September 11-16, 2016",
+   "works": 8,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306510288,
+   "name": "Fabula Colloques",
+   "works": 8,
+   "mag_article_works": 8
+  },
+  {
+   "id": 4306511525,
+   "name": "[GKA VISUAL 2020] Congreso Internacional de Cultura Visual",
+   "works": 8,
+   "mag_article_works": 8
+  },
+  {
+   "id": 4306535216,
+   "name": "XVI Encontro Nacional de Pesquisa em Pós-Graduação em Ciência da Informação",
+   "works": 8,
+   "mag_article_works": 8
+  },
+  {
+   "id": 4306508013,
+   "name": "Differenz und Integration: die Zukunft moderner Gesellschaften ; Verhandlungen des 28. Kongresses der Deutschen Gesellschaft für Soziologie im Oktober 1996 in Dresden ; Band 2: Sektionen, Arbeitsgruppen, Foren, Fedor-Stepun-Tagung",
+   "works": 8,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306498992,
+   "name": "23º Congresso de Iniciação Científica da Unb e 14º do DF",
+   "works": 7,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306498073,
+   "name": "2016 Meeting Papers",
+   "works": 7,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306523567,
+   "name": "Proceedings of the 1994 International Mechanical Engineering Congress and Exposition",
+   "works": 7,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306514508,
+   "name": "ISRM International Symposium - EUROCK 2013",
+   "works": 7,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499710,
+   "name": "6th International Congress on Child and Adolescent Psychiatry",
+   "works": 7,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306535260,
+   "name": "X Workshop de Investigadores en Ciencias de la Computación",
+   "works": 7,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306498378,
+   "name": "2018 Meeting Papers",
+   "works": 7,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306512912,
+   "name": "II Encontro Anual de Iniciação Científica da Unespar",
+   "works": 7,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306506894,
+   "name": "Congresso de Ciência e Tecnologia da UTFPR Câmpus Dois Vizinhos",
+   "works": 7,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306534427,
+   "name": "VI Workshop de Investigadores en Ciencias de la Computación",
+   "works": 7,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306498027,
+   "name": "2016 Annual Meeting, July 31-August 2, Boston, Massachusetts",
+   "works": 7,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306502352,
+   "name": "Annual Meeting of the Technical Section, CPPA",
+   "works": 7,
+   "mag_article_works": 7
+  },
+  {
+   "id": 4306497979,
+   "name": "2015 Meeting Papers",
+   "works": 7,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306523195,
+   "name": "PRISMA, Prosiding Seminar Nasional Matematika",
+   "works": 6,
+   "mag_article_works": 6
+  },
+  {
+   "id": 4306524648,
+   "name": "PROSIDING SEMINAR NASIONAL IPPeMas",
+   "works": 6,
+   "mag_article_works": 6
+  },
+  {
+   "id": 4306497395,
+   "name": "18th Int. Conf. on RF Superconductivity (SRF'17), Lanzhou, China, July 17-21, 2017",
+   "works": 6,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306505795,
+   "name": "CD-ROM-Ausg.:#R#<br/>Tagungsunterlagen / Technische Universität Ilmenau, Fakultät für Maschinenbau = Proceedings / Technische Universität Ilmenau, Faculty of Mechanical Engineering : 50. IWK, 19. - 23.09.2005 ; IMEKO 21. - 24.09.2005 ; AMAM 25. - 30.09.2005 / [Hrsg.: Peter Scharff]#R#<br/>Ilmenau : Techn. Univ., 2005#R#<br/>ISBN 3-932633-99-7#R#<br/>Kongress: Internationales Wissenschaftliches Kolloquium. Technische Universität Ilmenau, IWK ; 50 (Ilmenau) : 2005.09.19-23.",
+   "works": 6,
+   "mag_article_works": 6
+  },
+  {
+   "id": 4306521874,
+   "name": "PAA 2018 Annual Meeting",
+   "works": 6,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306502587,
+   "name": "APHA's 2020 VIRTUAL Annual Meeting and Expo (Oct. 24 - 28)",
+   "works": 6,
+   "mag_article_works": 6
+  },
+  {
+   "id": 4306508642,
+   "name": "Econometric Society World Congress 2000 Contributed Papers",
+   "works": 6,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306515129,
+   "name": "Joint 70th Rocky Mountain Annual Section / 114th Cordilleran Annual Section Meeting - 2018",
+   "works": 6,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534587,
+   "name": "V Workshop de Investigadores en Ciencias de la Computación",
+   "works": 6,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499357,
+   "name": "3rd ISRM Young Scholars Symposium on Rock Mechanics",
+   "works": 6,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497577,
+   "name": "2001 Annual meeting, August 5-8, Chicago, IL",
+   "works": 5,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306524368,
+   "name": "Proceedings of the World Environmental and Water Resources Congress 2010, Providence, Rhode Island, USA, 16-20 May, 2010",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306501509,
+   "name": "Ambiances, tomorrow. Proceedings of 3rd International Congress on Ambiances. Septembre 2016, Volos, Greece",
+   "works": 5,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497229,
+   "name": "13-TH NATIONAL CONGRESS ON THEORETICAL AND APPLIED MECHANICS",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306535243,
+   "name": "XVIII Workshop de Investigadores en Ciencias de la Computación (WICC 2016, Entre Ríos, Argentina)",
+   "works": 5,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499715,
+   "name": "6th national & first international Iranian stroke congress",
+   "works": 5,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306535179,
+   "name": "XIX Workshop de Investigadores en Ciencias de la Computación (WICC 2017, ITBA, Buenos Aires)",
+   "works": 5,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306532032,
+   "name": "The 83rd Annual Meeting of the American Association of Physical Anthropologists, Calgary, Alberta Canada",
+   "works": 5,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306530492,
+   "name": "Southeastern Section - 68th Annual Meeting - 2019",
+   "works": 5,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497783,
+   "name": "(2012) 19º Pesquisando em Enf./ 15ª Jornada Nac. História Enf./ 12º Encontro Nac. Fundamentos Cuid. Enf.",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306497679,
+   "name": "(2008) 15º Pesquisando em Enf. / 11ª Jornada Nac. História Enf. / 8º Encontro Nac. Fundamentos Cuid. Enf..",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306505884,
+   "name": "CERME 9 - Ninth Congress of the European Society for Research in Mathematics Education",
+   "works": 5,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535259,
+   "name": "XV Workshop de Investigadores en Ciencias de la Computación",
+   "works": 5,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306502586,
+   "name": "APHA's 2019 Annual Meeting and Expo (Nov. 2 - Nov. 6)",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306499764,
+   "name": "7th Annual Meeting of the International Multisensory Research Forum.",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306519527,
+   "name": "Medical Section proceedings : the ... annual Meeting of the Medical Section of the American Council of Life Insurance. American Council of Life Insurance. Medical Section. Meeting",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306498636,
+   "name": "2020 Annual Meeting, July 26-28, Kansas City, Missouri",
+   "works": 5,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306498635,
+   "name": "2020 Annual Meeting",
+   "works": 5,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306499808,
+   "name": "8e Colloque national en calcul des structures",
+   "works": 5,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497611,
+   "name": "2004 Annual meeting, August 1-4, Denver, CO",
+   "works": 5,
+   "mag_article_works": 5
+  },
+  {
+   "id": 4306512857,
+   "name": "I Encontro Anual de Iniciação Científica da Unespar",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306498787,
+   "name": "2021 Annual Meeting, August 1-3, Austin, Texas",
+   "works": 4,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306524659,
+   "name": "Prosiding Seminar Nasional Pascasarjana (PROSNAMPAS)",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306534098,
+   "name": "V Encontro de pesquisas judiciárias da Escola Superior da Magistratura do Estado de Alagoas",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306535213,
+   "name": "XVI Congreso de la Asociación Española de Teledetección",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306497869,
+   "name": "2014 Annual Meeting, July 27-29, 2014, Minneapolis, Minnesota",
+   "works": 4,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306497446,
+   "name": "1979 Huntsville Technical Symposium",
+   "works": 4,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514727,
+   "name": "IX Workshop de Investigadores en Ciencias de la Computación",
+   "works": 4,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306506882,
+   "name": "Congresos Forestales",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306514690,
+   "name": "IV Workshop de Investigadores en Ciencias de la Computación",
+   "works": 4,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497155,
+   "name": "11-th National Congress on Theoretical and Applied Mechanics",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306535300,
+   "name": "XXI Workshop de Investigadores en Ciencias de la Computación (WICC 2019, Universidad Nacional de San Juan).",
+   "works": 4,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535184,
+   "name": "X Jornadas Nacionales y V Congreso  Internacional de Enseñanza de la Biología",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306535292,
+   "name": "XXI Simpósio Internacional de Engenharia Automotiva",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306497623,
+   "name": "2005 Annual meeting, July 24-27, Providence, RI",
+   "works": 4,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306518016,
+   "name": "La Guerra Civil española 1936-1939 [Recurso electrónico]: congreso internacional, Madrid 27, 28 y 29 noviembre de 2006, 2006, ISBN 978-84-9641-162-3",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306523260,
+   "name": "Proc., Annu. Offshore Technol. Conf.; (United States)",
+   "works": 4,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512913,
+   "name": "II Encontro de Debates sobre Trabalho, Educação e Currículo Integrado",
+   "works": 4,
+   "mag_article_works": 4
+  },
+  {
+   "id": 4306520992,
+   "name": "Northeastern Section - 53rd Annual Meeting - 2018",
+   "works": 4,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306528994,
+   "name": "SAE 2016 World Congress and Exhibition",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306500550,
+   "name": "ACTAS - Jornadas de Investigación",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306498452,
+   "name": "2019 Annual Meeting, July 21-23, Atlanta, Georgia",
+   "works": 3,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306530016,
+   "name": "Simpósio",
+   "works": 3,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497672,
+   "name": "2007 International Symposium on Aviation Psychology",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306498453,
+   "name": "2019 Annual Research Meeting",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306497817,
+   "name": "(2013) 20º Pesquisando em Enf./ 16ª Jornada Nac. História Enf./ 13º Encontro Nac. Fundamentos Cuid. Enf.",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306497666,
+   "name": "2007 Annual Meeting, July 29-August 1, 2007, Portland, Oregon",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306535106,
+   "name": "XIII ENEM - Encontro Nacional de Educação Matemática",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306501859,
+   "name": "Anais do XXXIV Encontro Nacional de Economia [Proceedings of the 34th Brazilian Economics Meeting]",
+   "works": 3,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306535288,
+   "name": "XXII Workshop de Investigadores en Ciencias de la Computación (WICC 2020, El Calafate, Santa Cruz)",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306530491,
+   "name": "Southeastern Section - 67th Annual Meeting - 2018",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535113,
+   "name": "XII JORNADAS NACIONALES Y VII CONGRESO INTERNACIONAL DE ENSEÑANZA DE LA BIOLOGÍA",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306497378,
+   "name": "17th International Symposium on Aviation Psychology",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534273,
+   "name": "VI Encuentro Interdisciplinario de Ciencias Sociales y Humanas / 2009",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306533670,
+   "name": "Ulm Concrete and Precast Concrete Congress",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306497822,
+   "name": "2013 Annual Meeting, August 4-6, 2013, Washington, D.C.",
+   "works": 3,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306498285,
+   "name": "2018 Annual Meeting, February 2-6, 2018, Jacksonville, Florida",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306513859,
+   "name": "International Field Emission Symposium",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534297,
+   "name": "VII Congresso Brasileiro de Energia Solar - CBENS 2018",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306535326,
+   "name": "XX Workshop de Investigadores en Ciencias de la Computación (WICC 2018, Universidad Nacional del Nordeste).",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306520987,
+   "name": "North-Central - 52nd Annual Meeting",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534906,
+   "name": "World Congress of Phenomenology",
+   "works": 3,
+   "mag_article_works": 3
+  },
+  {
+   "id": 4306497627,
+   "name": "2005 International Congress, August 23-27, 2005, Copenhagen, Denmark",
+   "works": 3,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497337,
+   "name": "16th International Symposium on Aviation Psychology",
+   "works": 3,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497590,
+   "name": "2002 International Congress, August 28-31, 2002, Zaragoza, Spain",
+   "works": 3,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306510218,
+   "name": "EWSHM - 7th European Workshop on Structural Health Monitoring",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499649,
+   "name": "60th Annual Meeting and Exposition (December 1-4, 2018)",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306498302,
+   "name": "2018 ESA Annual Meeting (August 5 -- 10)",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306525261,
+   "name": "Radar 97 (Conf. Publ. No. 449)",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306499621,
+   "name": "5th Int. Beam Instrumentation Conf. (IBIC'16), Barcelona, Spain, Sept. 13-18, 2016",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499877,
+   "name": "9th Congress of the International Colour Association",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306522850,
+   "name": "Port Development in the Changing World.  Ports 2004Ports and Harbors Technical Committee of the Coasts, Oceans, Ports and Rivers Institute (COPRI) of the American Society of Civil Engineers; Permanent International Association of navigation Congresses, US Section, (PIANC); Transportation Research Board",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306512939,
+   "name": "II Seminário e IV Encontro do PIBID da UNESPAR",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497645,
+   "name": "2006 Annual Meeting, August 12-18, 2006, Queensland, Australia",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306501843,
+   "name": "Anais do XLIII Encontro Nacional de Economia [Proceedings of the 43rd Brazilian Economics Meeting]",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514689,
+   "name": "IV Simposio Internacional de Enseñanza de las Ciencias",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306501863,
+   "name": "Anais do XXXVI Encontro Nacional de Economia [Proceedings of the 36th Brazilian Economics Meeting]",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306535509,
+   "name": "Zbornik Međunarodnog kongresa o procesnoj industriji – Procesing",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497694,
+   "name": "2008 International Congress, August 26-29, 2008, Ghent, Belgium",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497736,
+   "name": "(2010) 17º Pesquisando em Enf./ 13ª Jornada Nac. História Enf./ 10º Encontro Nac. Fundamentos Cuid. Enf..",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497744,
+   "name": "2010 Annual Meeting, July 25-27, 2010, Denver, Colorado",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306498286,
+   "name": "2018 Annual Research Meeting",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497597,
+   "name": "2003 Annual meeting, July 27-30, Montreal, Canada",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534340,
+   "name": "VII Workshop de Investigadores en Ciencias de la Computación",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497711,
+   "name": "2009 Annual Meeting, January 31-February 3, 2009, Atlanta, Georgia",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306511079,
+   "name": "Gallium Arsenide and Other Semiconductor Application Symposium, 2005. EGAAS 2005. European",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306505921,
+   "name": "CFM 2009 - 19ème Congrès Français de Mécanique",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306513644,
+   "name": "INTERNATIONAL ADVANCED RESEARCHES and  ENGINEERING CONGRESS (IAREC 2017)",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306514720,
+   "name": "IX Jornadas Nacionales y IV Congreso Internacional de Enseñanza de la Biología",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306513834,
+   "name": "International Congress on Engineering and Sustainability in the XXI Century",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306528730,
+   "name": "Rocky Mountain Section - 69th Annual Meeting - 2017",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306499065,
+   "name": "25th Russian Particle Accelerator Conf. (RuPAC'16), St. Petersburg, Russia, November 21-25, 2016",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497071,
+   "name": "10e colloque national en calcul des structures",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306514506,
+   "name": "ISRM International Symposium - EUROCK 2010",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497648,
+   "name": "2006 ASME International Mechanical Engineering Congress and Exposition, IMECE2006",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306528980,
+   "name": "SAE 2010 World Congress & Exhibition",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306507843,
+   "name": "Deutscher Kongress für Orthopädie und Unfallchirurgie",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306498641,
+   "name": "2020 Combined Sections Meeting (CSM)",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306500622,
+   "name": "Actes des congrès de la Société d’Archéologie Médiévale",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306532659,
+   "name": "The Proceedings of the Twenty-First World Congress of Philosophy",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306505920,
+   "name": "CFM 2007 - 18ème Congrès Français de Mécanique",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306532183,
+   "name": "The First International Congress of Medical Bacteriology",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306524698,
+   "name": "Prosiding SI MaNIs (Seminar Nasional Integrasi Matematika dan Nilai-Nilai Islami)",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306502344,
+   "name": "Annual Meeting of the American Society of Criminology",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306497625,
+   "name": "2005 ASME International Mechanical Engineering Congress and Exposition, IMECE 2005",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306523778,
+   "name": "Proceedings of the 31st International Symposium on Lattice Field Theory (LATTICE 2013). 29 July-3 August",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512921,
+   "name": "III ENCONTRO ANUAL DE INICIAÇÃO CIENTÍFICA DA UNESPAR",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306506862,
+   "name": "Congrès de la Société française de carcinologie cervico-faciale",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306534322,
+   "name": "VIII Workshop de Investigadores en Ciencias de la Computación",
+   "works": 2,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497584,
+   "name": "2002 Annual meeting, July 28-31, Long Beach, CA",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306524657,
+   "name": "Prosiding Seminar Nasional MIPA",
+   "works": 2,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306503471,
+   "name": "ASME 2016 International Mechanical Engineering Congress and Exposition",
+   "works": 2,
+   "mag_article_works": 2
+  },
+  {
+   "id": 4306506572,
+   "name": "Colloque Annuel du Groupe Français de Rhéologie",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306528976,
+   "name": "SAE 2006 World Congress & Exhibition",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306522577,
+   "name": "PIV13; 10th International Symposium on Particle Image Velocimetry, Delft, The Netherlands, July 1-3, 2013",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306528992,
+   "name": "SAE 2015 World Congress & Exhibition",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306530055,
+   "name": "SIOEL '99: Sixth Symposium on Optoelectronics",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306528989,
+   "name": "SAE 2015 AeroTech Congress & Exhibition",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306529493,
+   "name": "Selected Papers of the Chinese Society for Optical Engineering Conferences held October and November 2016",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306511112,
+   "name": "Gas Flow and Chemical Lasers: Tenth International Symposium",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514164,
+   "name": "International Symposium on Optoelectronic Technology and Application 2014: Image Processing and Pattern Recognition",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499724,
+   "name": "70th International Symposium on Molecular Spectroscopy",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497612,
+   "name": "2004 Annual Meeting, February 14-18, 2004, Tulsa, Oklahoma",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306529009,
+   "name": "SAE/KSAE 2013 International Powertrains, Fuels & Lubricants Meeting",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306499496,
+   "name": "4º Simpósio Internacional de Pesquisa em Educação Matemática",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497663,
+   "name": "(2007) 14º Pesquisando em Enf. / 10ª Jornada Nac. História Enf. / 7º Encontro Nac. Fundamentos Cuid. Enf..",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306506838,
+   "name": "Conferência - Investigação e Intervenção em Recursos Humanos",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306503384,
+   "name": "ASME 2007 International Mechanical Engineering Congress and Exposition",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497230,
+   "name": "13th National Symposium in Marine Science",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497712,
+   "name": "2009 Annual Meeting, July 26-28, 2009, Milwaukee, Wisconsin",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497510,
+   "name": "19th Congress of the International Commission for Optics: Optics for the Quality of Life",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306506873,
+   "name": "Congreso Internacional de Investigación en Artes Visuales. ANIAV",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306514169,
+   "name": "International Symposium on Photoelectronic Detection and Imaging 2009: Material and Device Technology for Sensors",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497765,
+   "name": "2011 Annual Meeting, July 24-26, 2011, Pittsburgh, Pennsylvania",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306512931,
+   "name": "III Simpósio Nacional de História Militar",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497491,
+   "name": "1998 Annual meeting, August 2-5, Salt Lake City, UT",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497667,
+   "name": "2007 Annual Meeting, July 29-August 1, 2007, Portland, Oregon TN",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306498134,
+   "name": "2017 Annual Meeting, February 4-7, 2017, Mobile, Alabama",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497475,
+   "name": "1992 Shanghai International Symposium on Quantum Optics",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497072,
+   "name": "10ème Congrès Français d'Acoustique",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497613,
+   "name": "2004 ASME International Mechanical Engineering Congress and Exposition, IMECE",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306531601,
+   "name": "TATF'2000 International Symposium on Trends and Applications of Thin Films",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306531451,
+   "name": "Symposium of the International Association for Shell and Spatial Structures (50th. 2009. Valencia). Evolution and Trends in Design, Analysis and Construction of Shell and Spatial Structures : Proceedings",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306498451,
+   "name": "2019 Annual Meeting",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497205,
+   "name": "13e colloque national en calcul des structures",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306512535,
+   "name": "IABSE Congress: <i>Challenges in Design and Construction of an Innovative and Sustainable Built Environment</i>, Stockholm, Sweden, 21-23 September 2016",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306514168,
+   "name": "International Symposium on Photoelectronic Detection and Imaging 2009: Laser Sensing and Imaging",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306501855,
+   "name": "Anais do XXXI Encontro Nacional de Economia [Proceedings of the 31st Brazilian Economics Meeting]",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306529491,
+   "name": "Selected Papers from Conferences of the Photoelectronic Technology Committee of the Chinese Society of Astronautics 2014, Part II",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514180,
+   "name": "International Symposium on Spatial Analysis, Spatial-Temporal Data Modeling, and Data Mining",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306529406,
+   "name": "Second Iberoamerican Meeting on Optics",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306499620,
+   "name": "5th Iberoamerican Meeting on Optics and 8th Latin American Meeting on Optics, Lasers, and Their Applications",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497647,
+   "name": "2006 Annual meeting, July 23-26, Long Beach, CA",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306535252,
+   "name": "XV International Symposium on Gas Flow, Chemical Lasers, and High-Power Lasers",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306506869,
+   "name": "Congreso de Economía, Administración y Tecnología (CEAT 2015)",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306535206,
+   "name": "XV CONGRESO DE EDUCACIÓN COMPARADA: Ciudadanía mundial y Educación para el Desarrollo. Una mirada internacional",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497705,
+   "name": "(2009) 16º Pesquisando em Enf. / 12ª Jornada Nac. História Enf. / 9º Encontro Nac. Fundamentos Cuid. Enf..",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306498216,
+   "name": "2017 International Congress, August 28-September 1, 2017, Parma, Italy",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497929,
+   "name": "2015 Annual Meeting, January 31-February 3, 2015, Atlanta, Georgia",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306498975,
+   "name": "22nd International Congress on High-Speed Photography and Photonics",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306499864,
+   "name": "9e Colloque national en calcul des structures",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306520981,
+   "name": "North American Particle Accelerator Conf. (NAPAC'16), Chicago, IL, USA, October 9-14, 2016",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306512539,
+   "name": "IABSE Symposium Bangkok 2009. Sustainable Infrastructure. Environment Friendly, Safe and Resource EfficientInternational Association for Bridge and Structural EngineeringChulalongkorn University, ThailandAsian Institute of Technology",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514505,
+   "name": "ISRM International Symposium - EUROCK 2005",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497412,
+   "name": "18th International Symposium on Aviation Psychology",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497925,
+   "name": "2015 AAEA & WAEA Joint Annual Meeting, July 26-28, San Francisco, California",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306503454,
+   "name": "ASME 2013 International Mechanical Engineering Congress and Exposition",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306514165,
+   "name": "International Symposium on Optoelectronic Technology and Application 2014: Laser and Optical Measurement Technology; and Fiber Optic Sensors",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306498469,
+   "name": "2019 ESA Annual Meeting (August 11 -- 16)",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306510457,
+   "name": "Fifth International Symposium on Instrumentation Science and Technology",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306514172,
+   "name": "International Symposium on Photoelectronic Detection and Imaging 2011: Laser Sensing and Imaging; and Biological and Medical Applications of Photonics Sensing and Imaging",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497194,
+   "name": "12 th International Congress of Iranian Academy of Restorative Dentistry 24-26 October 2012 Tabriz-Iran",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306497792,
+   "name": "2012 Annual Meeting, August 12-14, 2012, Seattle, Washington",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306535246,
+   "name": "XVI International Symposium on Gas Flow, Chemical Lasers, and High-Power Lasers",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306503422,
+   "name": "ASME 2010 International Mechanical Engineering Congress and Exposition, IMECE 2010",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306524363,
+   "name": "Proceedings of the Workshop",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306499728,
+   "name": "71st International Symposium on Molecular Spectroscopy",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306501857,
+   "name": "Anais do XXXIII Encontro Nacional de Economia [Proceedings of the 33rd Brazilian Economics Meeting]",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306535170,
+   "name": "XI Workshop de Investigadores en Ciencias de la Computación",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306497686,
+   "name": "2008 Annual Meeting, July 27-29, 2008, Orlando, Florida",
+   "works": 1,
+   "mag_article_works": 0
+  },
+  {
+   "id": 4306534907,
+   "name": "World Congress of Structural and Multidisciplinary Optimisation",
+   "works": 1,
+   "mag_article_works": 1
+  },
+  {
+   "id": 4306500052,
+   "name": "Abstracts. International Congress on Tropical Medicine and Malaria (4th : 1948 : Washington, D. C.)",
+   "works": 1,
+   "mag_article_works": 0
+  }
+ ]
+}
