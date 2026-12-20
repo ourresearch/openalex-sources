@@ -1,0 +1,3889 @@
+[
+ {
+  "id": 1015575,
+  "display_name": "CHINESE JOURNAL OF POLAR RESEARCH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 21314667,
+  "display_name": "CALCOLO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-08 15:11:04.909510+00:00"
+ },
+ {
+  "id": 34358731,
+  "display_name": "ZOOLOGICAL SCIENCE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 39127591,
+  "display_name": "ROMANIAN BIOTECHNOLOGICAL LETTERS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 40735159,
+  "display_name": "ATMOSPHERE-OCEAN",
+  "alternate_titles": [
+   "Journal of the Canadian Meteorological and Oceanographic Society"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 42294715,
+  "display_name": "PLANT PHYSIOLOGY",
+  "alternate_titles": [
+   "Plant Physiol.; (United States)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 17:55:52.104825+00:00"
+ },
+ {
+  "id": 46982553,
+  "display_name": "AMBIO",
+  "alternate_titles": [
+   "Ambio"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-08 15:11:04.909510+00:00"
+ },
+ {
+  "id": 49305988,
+  "display_name": "ORNITHOLOGICAL SCIENCE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 68332911,
+  "display_name": "TURKISH JOURNAL OF MEDICAL SCIENCES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-07-07 19:26:13.314371+00:00"
+ },
+ {
+  "id": 72366220,
+  "display_name": "COMBINATORICA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-08 15:11:04.909510+00:00"
+ },
+ {
+  "id": 88245883,
+  "display_name": "ARCHIVES ITALIENNES DE BIOLOGIE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 91849133,
+  "display_name": "MIGRATION LETTERS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 102181007,
+  "display_name": "INTERNATIONAL JOURNAL OF SYSTEMATIC AND EVOLUTIONARY MICROBIOLOGY",
+  "alternate_titles": [
+   "IJSEM"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 116550310,
+  "display_name": "TURKISH JOURNAL OF BIOLOGY",
+  "alternate_titles": [
+   "Türk biyoloji dergisi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-07 19:26:13.314371+00:00"
+ },
+ {
+  "id": 118568332,
+  "display_name": "AFRICAN JOURNAL OF BIOTECHNOLOGY",
+  "alternate_titles": [
+   "AJB online"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 118886446,
+  "display_name": "PROTEOMICS - CLINICAL APPLICATIONS",
+  "alternate_titles": [
+   "Proteomics",
+   "Proteomics / Clinical applications",
+   "Proteomics clinical applications"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 17:55:52.104825+00:00"
+ },
+ {
+  "id": 119308939,
+  "display_name": "ASN NEURO",
+  "alternate_titles": [
+   "NEURO",
+   "American Society for Neurochemistry neuro"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-28 11:26:13.056988+00:00"
+ },
+ {
+  "id": 120502300,
+  "display_name": "APOPTOSIS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-08 15:11:04.909510+00:00"
+ },
+ {
+  "id": 143662950,
+  "display_name": "TURKISH JOURNAL OF BOTANY",
+  "alternate_titles": [
+   "Türk botanik dergisi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-27 05:45:46.384195+00:00"
+ },
+ {
+  "id": 143907125,
+  "display_name": "CARDIOVASCULAR THERAPY AND PREVENTION",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 147001635,
+  "display_name": "ACTA THERIOLOGICA",
+  "alternate_titles": [
+   "Acta theriologica (Print)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-23 01:43:14.747094+00:00"
+ },
+ {
+  "id": 149373597,
+  "display_name": "CORROSION",
+  "alternate_titles": [
+   "Journal of science and engineering"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-31 23:31:38.915006+00:00"
+ },
+ {
+  "id": 163601337,
+  "display_name": "TURKISH JOURNAL OF EARTH SCIENCES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-07-06 05:45:52.883349+00:00"
+ },
+ {
+  "id": 164417264,
+  "display_name": "SOILS AND FOUNDATIONS",
+  "alternate_titles": [
+   "Soils and foundations"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-17 21:56:55.172236+00:00"
+ },
+ {
+  "id": 167064729,
+  "display_name": "ACTA SCIENTIAE VETERINARIAE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 170348691,
+  "display_name": "ONCOLOGIE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 180126918,
+  "display_name": "AFRICAN JOURNAL OF BUSINESS MANAGEMENT",
+  "alternate_titles": [
+   "AJBM"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-10-07 16:16:26.275688+00:00"
+ },
+ {
+  "id": 185920249,
+  "display_name": "TURKISH JOURNAL OF CHEMISTRY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-10-07 16:16:26.262401+00:00"
+ },
+ {
+  "id": 186055561,
+  "display_name": "STRUCTURAL ENGINEERING AND MECHANICS",
+  "alternate_titles": [
+   "Structural Engineering and Mechanics. An International Journal",
+   "Structural engineering and mechanics. an international journal"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 191504488,
+  "display_name": "ADALYA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 199798058,
+  "display_name": "JOURNAL OF POLYMER MATERIALS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 201230245,
+  "display_name": "PROTOPLASMA",
+  "alternate_titles": [
+   "Protoplasma (Wien. Print)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-08 15:11:04.909510+00:00"
+ },
+ {
+  "id": 953568666,
+  "display_name": "ÉRIU",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2736503076,
+  "display_name": "CIENCIA EN DESARROLLO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2736600784,
+  "display_name": "RELIGIA",
+  "alternate_titles": [
+   "Media komunikasi keilmuan dan penelitian",
+   "Jurnal ilmu-ilmu keislaman"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2736668585,
+  "display_name": "STUDIA ISLAMIKA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 2736723182,
+  "display_name": "REVISTA DE CIÊNCIAS DA EDUCAÇÃO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2736747913,
+  "display_name": "JURNAL PENDIDIKAN FISIKA DAN KEILMUAN (JPFK)",
+  "alternate_titles": [
+   "JPFK"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 2736818619,
+  "display_name": "JURNAL CITA HUKUM",
+  "alternate_titles": [
+   "Jurnal Cita Hukum"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 2737629842,
+  "display_name": "BIODIDAKTIKA: JURNAL BIOLOGI DAN PEMBELAJARANNYA",
+  "alternate_titles": [
+   "Jurnal biologi dan pembelajarannya",
+   "Jurnal Biologi dan Pembelajarannya"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 2737729679,
+  "display_name": "AL-TIJARY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 2738243362,
+  "display_name": "IATREIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2738479075,
+  "display_name": "ESTUDIOS FRONTERIZOS",
+  "alternate_titles": [
+   "Revista del Instituto de Investigaciones Sociales"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 2738964223,
+  "display_name": "CURRENT TRENDS IN TRANSLATION TEACHING AND LEARNING E",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-10-07 16:16:28.341700+00:00"
+ },
+ {
+  "id": 2739150836,
+  "display_name": "BAQAI JOURNAL OF HEALTH SCIENCES",
+  "alternate_titles": [
+   "BJHS"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 2739186315,
+  "display_name": "REVISTA EIXO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2739293731,
+  "display_name": "DINAMIKA ILMU",
+  "alternate_titles": [
+   "Jurnal Kependidikan",
+   "Journal of Education",
+   "Jurnal Pendidikan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2739348629,
+  "display_name": "ULTRASONOGRAPHY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2764354683,
+  "display_name": "JOURNAL OF ACUTE CARE SURGERY",
+  "alternate_titles": [
+   "JACS",
+   "Daehanoesangjunghwanjaoegwahakoeji"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 2764421387,
+  "display_name": "SKUAST JOURNAL OF RESEARCH",
+  "alternate_titles": [
+   "Sher-e-Kashmir University of Agricultural Sciences & Technology journal of research"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2764529328,
+  "display_name": "THEOLOGICAL STUDIES IN JAPAN",
+  "alternate_titles": [
+   "Theological studies in Japan",
+   "Shingaku nenpō (Tokyo. 1962)",
+   "Annual report of theology (Tokyo. 1962)",
+   "Theological study in Japan",
+   "Annual report on theology",
+   "日本の神学"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 05:55:07.645510+00:00"
+ },
+ {
+  "id": 2764624044,
+  "display_name": "JOURNAL OF SHENZHEN UNIVERSITY SCIENCE AND ENGINEERING",
+  "alternate_titles": [
+   "Journal of Shenzhen University"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 2764647440,
+  "display_name": "MONTENEGRIN JOURNAL OF ECONOMICS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 2764651988,
+  "display_name": "БОТАНИЧЕСКИЙ ЖУРНАЛ",
+  "alternate_titles": [
+   "Botanicheskii zhurnal",
+   "Botanicheskii Zhurnal (St Petersburg)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-27 06:47:26.741164+00:00"
+ },
+ {
+  "id": 2764703043,
+  "display_name": "JOURNAL OF RADARS",
+  "alternate_titles": [
+   "Journal of Radars",
+   "雷达学报"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 2764726700,
+  "display_name": "SARAJEVO JOURNAL OF MATHEMATICS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:51:12.703599+00:00"
+ },
+ {
+  "id": 2764873267,
+  "display_name": "INDONESIAN JOURNAL OF PHARMACY",
+  "alternate_titles": [
+   "Majalah Farmasi Indonesia (Online)",
+   "Majalah Farmasi Indonesia"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-27 21:36:33.378575+00:00"
+ },
+ {
+  "id": 2764933780,
+  "display_name": "ASIA MARKETING JOURNAL",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 2764937301,
+  "display_name": "JOURNAL OF CASE REPORTS AND STUDIES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 2764956303,
+  "display_name": "IEICE ESS FUNDAMENTALS REVIEW",
+  "alternate_titles": [
+   "Fundamentals review"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:21:56.131524+00:00"
+ },
+ {
+  "id": 2764967724,
+  "display_name": "JOURNAL OF RENEWABLE MATERIALS",
+  "alternate_titles": [
+   "JRM"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 2765045320,
+  "display_name": "TURKISH JOURNAL OF PHYSICS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-07-07 19:26:13.314371+00:00"
+ },
+ {
+  "id": 2765049725,
+  "display_name": "JOURNAL OF MECHANICAL ENGINEERING AND SCIENCES",
+  "alternate_titles": [
+   "JMES"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210167690,
+  "display_name": "JOURNAL OF HEART AND CARDIOLOGY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210167830,
+  "display_name": "JURNAL BIOLOGI TROPIS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:41.169819+00:00"
+ },
+ {
+  "id": 4210167872,
+  "display_name": "SISI LAIN REALITA",
+  "alternate_titles": [
+   "Jurnal kriminologi Universitas Islam Riau"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210168109,
+  "display_name": "REVISTA DO INSTITUTO ADOLFO LUTZ",
+  "alternate_titles": [
+   "Revista do Instituto Adolfo Lutz (Impresso)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-27 23:29:40.587884+00:00"
+ },
+ {
+  "id": 4210168279,
+  "display_name": "ПРОБЛЕМЫ ИСТОРИЧЕСКОЙ ПОЭТИКИ",
+  "alternate_titles": [
+   "The Problems of historical poetics"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-22 17:28:46.355486+00:00"
+ },
+ {
+  "id": 4210168722,
+  "display_name": "REVISTA DA UNIFA",
+  "alternate_titles": [
+   "Revista da Universidade da Força Aérea"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210168725,
+  "display_name": "VESTNIK OF ASTRAKHAN STATE TECHNICAL UNIVERSITY. SERIES: MANAGEMENT, COMPUTER SCIENCE AND INFORMATICS",
+  "alternate_titles": [
+   "Vestnik AGTU. Seriâ: Upravlenie, vyčislitelʹnaâ tehnika i informatika",
+   "Vestnik of Astrakhan State Technical University. Series: Marine engineering and technologies",
+   "Vestnik of Astrakhan State Technical University. Series: Management, computer science and informatics"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210168882,
+  "display_name": "PERIÓDICO TCHÊ QUÍMICA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-29 03:22:55.506645+00:00"
+ },
+ {
+  "id": 4210168984,
+  "display_name": "JURNAL KEPARIWISATAAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:26.384257+00:00"
+ },
+ {
+  "id": 4210168996,
+  "display_name": "EXPERIMENTAL ANIMALS",
+  "alternate_titles": [
+   "Experimental animals",
+   "Bulletin of the experimental animals",
+   "Jikken Dobutsu Iho",
+   "Experimental Animals",
+   "Jikken dobutsu. Experimental animals",
+   "実験動物"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-25 14:54:49.204551+00:00"
+ },
+ {
+  "id": 4210169006,
+  "display_name": "MEDIA PERTANIAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.334203+00:00"
+ },
+ {
+  "id": 4210169007,
+  "display_name": "JURNAL AGROEKOTEKNOLOGI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-21 05:45:42.165799+00:00"
+ },
+ {
+  "id": 4210169399,
+  "display_name": "ARCHIV FÜR KATHOLISCHES KIRCHENRECHT",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210169534,
+  "display_name": "ALUSTATH JOURNAL FOR HUMAN AND SOCIAL SCIENCES",
+  "alternate_titles": [
+   "Alustath",
+   "Alustath journal for human adn social sciences",
+   "The Professor",
+   "Alustath journal for human and social sciences",
+   "UJHSS",
+   "Mağallaẗ al-Ustāḏ li-l-ʿulūm al-insāniyyaẗ wa-al-iğtimāʿiyyaẗ"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:41.930258+00:00"
+ },
+ {
+  "id": 4210169594,
+  "display_name": "SANAMED",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210169838,
+  "display_name": "WARTA ARDHIA",
+  "alternate_titles": [
+   "Jurnal perhubungan udara"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210170172,
+  "display_name": "JURNAL ABDIMAS KESEHATAN TASIKMALAYA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-18 20:18:22.718015+00:00"
+ },
+ {
+  "id": 4210170183,
+  "display_name": "TAMANSISWA INTERNATIONAL JOURNAL IN EDUCATION AND SCIENCE",
+  "alternate_titles": [
+   "TIJES"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210170406,
+  "display_name": "CADERNOS IBERO-AMERICANOS DE DIREITO SANITÁRIO",
+  "alternate_titles": [
+   "Cadernos Iberoamericanos de Direito Sanitário",
+   "Cuadernos Iberoamericanos de Derecho Sanitario"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:50:17.453621+00:00"
+ },
+ {
+  "id": 4210170457,
+  "display_name": "MAZAHIB",
+  "alternate_titles": [
+   "Jjurnal pemikiran hukum Islam",
+   "Jurnal Pemikiran Hukum Islam"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210170464,
+  "display_name": "REVISTA DE INVESTIGACIONES",
+  "alternate_titles": [
+   "Revista de investigaciones (Universidad Nacional del Altiplano. En línea)",
+   "Revista de investigaciones (Instituto de Investigación de la EPG - UNA)",
+   "Revista de investigaciones (Instituto de Investigación de la EPG - UNA. En línea)",
+   "Revista de investigaciones (Universidad Nacional del Altiplano)",
+   "Revista de Investigaciones: Escuela de Posgrado de la Universidad Nacional del Altiplano de Puno"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210170501,
+  "display_name": "JOURNAL OF SPORT COACHING AND PHYSICAL EDUCATION",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:40.522781+00:00"
+ },
+ {
+  "id": 4210170919,
+  "display_name": "PANGKAJA: JURNAL AGAMA HINDU",
+  "alternate_titles": [
+   "Jurnal Agama Hindu"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210171019,
+  "display_name": "REVISTA INTERNACIONAL CONSINTER DE DIREITO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:50:45.060618+00:00"
+ },
+ {
+  "id": 4210171973,
+  "display_name": "RADIOELECTRONIC AND COMPUTER SYSTEMS",
+  "alternate_titles": [
+   "Adioèlektronnye i kompʹûternye sistemy",
+   "Radioelectronic and computer systems",
+   "Radioèlektronnye i kompʹûternye sistemy"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210172012,
+  "display_name": "HISTOREIN",
+  "alternate_titles": [
+   "Istorein"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 4210172059,
+  "display_name": "RESITAL: JURNAL SENI PERTUNJUKAN",
+  "alternate_titles": [
+   "Jurnal Ilmaih Seni Pertunjukan",
+   "Jurnal Seni Pertunjukan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210172187,
+  "display_name": "INDIAN JOURNAL OF MENTAL HEALTH AND NEUROSCIENCES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:59:04.528072+00:00"
+ },
+ {
+  "id": 4210172267,
+  "display_name": "JURNAL BISNIS HOSPITALITI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:26.384257+00:00"
+ },
+ {
+  "id": 4210173123,
+  "display_name": "JURNAL TATSQIF",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210173422,
+  "display_name": "EFEKTOR",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:54:26.934607+00:00"
+ },
+ {
+  "id": 4210173803,
+  "display_name": "TRANSNATIONAL MARKETING JOURNAL",
+  "alternate_titles": [
+   "TMJ"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210174005,
+  "display_name": "REDES DE INGENIERÍA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210174192,
+  "display_name": "INTERNATIONAL JOURNAL OF CONSTRUCTION ENGINEERING AND PLANNING",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:21:56.131524+00:00"
+ },
+ {
+  "id": 4210174390,
+  "display_name": "PSICUMEX",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:40.522781+00:00"
+ },
+ {
+  "id": 4210174479,
+  "display_name": "JURNAL VISIONIDA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-18 20:18:22.718015+00:00"
+ },
+ {
+  "id": 4210174752,
+  "display_name": "ASIA MINOR STUDIES",
+  "alternate_titles": [
+   "Uluslararashi hakemli sosyal bilimler dergisi",
+   "International Journal of Social Sciences"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210174824,
+  "display_name": "ASYA STUDIES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210174828,
+  "display_name": "NATIONAL JOURNAL OF NEUROLOGY",
+  "alternate_titles": [
+   "Nacionalʹnyj žurnal nevrologii",
+   "National journal of neurology"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210175118,
+  "display_name": "HOLISTIK JURNAL KESEHATAN",
+  "alternate_titles": [
+   "Jurnal kesehatan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:14.424223+00:00"
+ },
+ {
+  "id": 4210175154,
+  "display_name": "INTERNATIONAL JOURNAL OF CONCRETE TECHNOLOGY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210175165,
+  "display_name": "BIORMATIKA: JURNAL ILMIAH FAKULTAS KEGURUAN DAN ILMU PENDIDIKAN",
+  "alternate_titles": [
+   "Jurnal ilmiah fakultas keguruan dan ilmu pendidikan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210175561,
+  "display_name": "SOCIETY AND SECURITY INSIGHTS",
+  "alternate_titles": [
+   "Society & security insights"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210175630,
+  "display_name": "JURNAL PROMOSI KESEHATAN INDONESIA",
+  "alternate_titles": [
+   "The Indonesian Journal of Health Promotion"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.067830+00:00"
+ },
+ {
+  "id": 4210176185,
+  "display_name": "JURNAL SMART",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210176448,
+  "display_name": "POETICA",
+  "alternate_titles": [
+   "Poetica (München)",
+   "Poetica (Paderborn)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 4210176496,
+  "display_name": "ADVANCES IN GEO-ENERGY RESEARCH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210177116,
+  "display_name": "JURNAL PENKOMI: KAJIAN PENDIDIKAN DAN EKONOMI",
+  "alternate_titles": [
+   "Kajian Pendidikan dan Ekonomi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210177251,
+  "display_name": "FRUIT GROWING RESEARCH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 4210177304,
+  "display_name": "MEDIAKITA",
+  "alternate_titles": [
+   "Jurnal Komunikasi dan Penyiaran Islam",
+   "Jurnal komunikasi dan penyiaran Islam"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.334203+00:00"
+ },
+ {
+  "id": 4210177308,
+  "display_name": "SRIWIJAYA JOURNAL OF MEDICINE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.334203+00:00"
+ },
+ {
+  "id": 4210177624,
+  "display_name": "EDURELIGIA: JURNAL PENDIDIKAN AGAMA ISLAM",
+  "alternate_titles": [
+   "Jurnal pendidikan agama Islam"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210177779,
+  "display_name": "JOURNAL OF GREEK ARCHAEOLOGY",
+  "alternate_titles": [
+   "JGA"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 4210177837,
+  "display_name": "JURNAL ILMIAH WIJAYA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:12.627215+00:00"
+ },
+ {
+  "id": 4210177849,
+  "display_name": "JURNAL GOVERNANSI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-18 20:18:22.718015+00:00"
+ },
+ {
+  "id": 4210177938,
+  "display_name": "DISTILAT: JURNAL TEKNOLOGI SEPARASI",
+  "alternate_titles": [
+   "Jurnal Teknologi Separasi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210177939,
+  "display_name": "REVISTA BRASILEIRA DE AGROECOLOGIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210178169,
+  "display_name": "JURNAL TIARSIE",
+  "alternate_titles": [
+   "Jurnal Teknik Industri, Arsitektur, Sipil, Informatika, Elektro"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:14.424223+00:00"
+ },
+ {
+  "id": 4210178452,
+  "display_name": "HORIZONTES - REVISTA DE EDUCAÇÃO",
+  "alternate_titles": [
+   "Horizontes, Revista de Educação"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210178546,
+  "display_name": "JURNAL FOKUS KONSELING",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210179133,
+  "display_name": "STUDIA HEGELIANA",
+  "alternate_titles": [
+   "Revista de la Sociedad Española de Estudios sobre Hegel"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210180186,
+  "display_name": "JURNAL ANTARA ABDIMAS KEPERAWATAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210180460,
+  "display_name": "AL-MUKHTAR JOURNAL OF SCIENCES",
+  "alternate_titles": [
+   "Mağallaẗ ʿilmiyyaẗ muḥakammaẗ",
+   "Mağallaẗ ʿilmiyyaẗ sanawiyyaẗ",
+   "MJSc",
+   "Al-Mukhtar journal of sciences"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:36.324790+00:00"
+ },
+ {
+  "id": 4210180791,
+  "display_name": "JURNAL ILMIAH KESEHATAN SANDI HUSADA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210180887,
+  "display_name": "JURNAL HUKUM IUS QUIA IUSTUM",
+  "alternate_titles": [
+   "Ius Quia Iustum"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:37.742893+00:00"
+ },
+ {
+  "id": 4210180986,
+  "display_name": "JAKUMA: JURNAL AKUNTANSI DAN MANAJEMEN KEUANGAN",
+  "alternate_titles": [
+   "JAKUMA",
+   "JURNAL AKUNTANSI DAN MANAJEMEN KEUANGAN"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210181085,
+  "display_name": "PROBLEMS OF TRIBOLOGY",
+  "alternate_titles": [
+   "Problems of tribology"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:12.039184+00:00"
+ },
+ {
+  "id": 4210181135,
+  "display_name": "BULLETIN OF THE KARAGANDA UNIVERSITY ECONOMY SERIES",
+  "alternate_titles": [
+   "Vestnik Karagandinskogo universiteta. Seriâ Èkonomika",
+   "Bulletin of the Karaganda University. Economy series"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:21:56.131524+00:00"
+ },
+ {
+  "id": 4210181212,
+  "display_name": "UIR LAW REVIEW",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210181340,
+  "display_name": "JURNAL BIOEDUCATION",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-17 15:25:35.353375+00:00"
+ },
+ {
+  "id": 4210181512,
+  "display_name": "TURKISH JOURNAL OF MARKETING",
+  "alternate_titles": [
+   "Türk pazarlama dergisi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 4210182126,
+  "display_name": "JURNAL AKUNTANSI DAN PAJAK",
+  "alternate_titles": [
+   "Media Ekonomi Akuntansi dan Perpajakan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 17:03:51.593822+00:00"
+ },
+ {
+  "id": 4210182334,
+  "display_name": "CENDEKIAWAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210182365,
+  "display_name": "JOURNAL OF ADVANCED RESEARCH IN MECHANICAL ENGINEERING AND TECHNOLOGY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-12 17:50:23.660074+00:00"
+ },
+ {
+  "id": 4210182367,
+  "display_name": "ADVANCES IN BUSINESS RESEARCH INTERNATIONAL JOURNAL",
+  "alternate_titles": [
+   "ABRIJ"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:15.013030+00:00"
+ },
+ {
+  "id": 4210182728,
+  "display_name": "GEOINFORMATICS",
+  "alternate_titles": [
+   "Nihon joho chishitsu gakkaishi",
+   "Geoinformatics",
+   "Geological data processing",
+   "情報地質"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 05:55:07.645510+00:00"
+ },
+ {
+  "id": 4210182889,
+  "display_name": "WACANA DIDAKTIKA",
+  "alternate_titles": [
+   "Jurnal Pemikiran Penelitian Pendidikan dan Sains",
+   "Jurnal pemikiran penelitian pendidikan dan sains"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:37.742893+00:00"
+ },
+ {
+  "id": 4210183054,
+  "display_name": "JURNAL TEOLOGI GRACIA DEO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.222259+00:00"
+ },
+ {
+  "id": 4210183142,
+  "display_name": "GLADI: JURNAL ILMU KEOLAHRAGAAN",
+  "alternate_titles": [
+   "Jurnal ilmu keolahragaan",
+   "Jurnal Ilmu Keolahragaan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210183246,
+  "display_name": "JURNAL HUKUM PRASADA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:21:56.131524+00:00"
+ },
+ {
+  "id": 4210183439,
+  "display_name": "THE JOURNAL OF CIEES",
+  "alternate_titles": [
+   "The Journal of Communications, Information, Electronic & Energy Systems"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:22.121283+00:00"
+ },
+ {
+  "id": 4210183589,
+  "display_name": "AULADA: JURNAL PENDIDIKAN DAN PERKEMBANGAN ANAK",
+  "alternate_titles": [
+   "Jurnal Pendidikan dan Perkembangan Anak"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210183597,
+  "display_name": "EAST AFRICAN JOURNAL OF EDUCATION AND SOCIAL SCIENCES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210184408,
+  "display_name": "JOURNAL SPORT AREA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210184945,
+  "display_name": "JOURNAL OF PHARMACEUTICAL CHEMISTRY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210185283,
+  "display_name": "JURNAL ACITYA ARDANA",
+  "alternate_titles": [
+   "JAA"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:12.039184+00:00"
+ },
+ {
+  "id": 4210185319,
+  "display_name": "TEKNOSAINS: MEDIA INFORMASI SAINS DAN TEKNOLOGI",
+  "alternate_titles": [
+   "Media Informasi Sains dan Teknologi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210185489,
+  "display_name": "VEGETABLE CROPS OF RUSSIA",
+  "alternate_titles": [
+   "Vegetable crops of Russia"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-22 17:11:40.941122+00:00"
+ },
+ {
+  "id": 4210185583,
+  "display_name": "RICERCA PSICOANALITICA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210185745,
+  "display_name": "JURNAL SUPREMASI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:14.424223+00:00"
+ },
+ {
+  "id": 4210185871,
+  "display_name": "PUTIH: JURNAL PENGETAHUAN TENTANG ILMU DAN HIKMAH",
+  "alternate_titles": [
+   "Jurnal Pengetahuan Tentang Ilmu dan Hikmah"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210186355,
+  "display_name": "JURNAL HUKUM ISLAM",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210187159,
+  "display_name": "JURNAL HUKUM DAN PERADILAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210187872,
+  "display_name": "JUSTITIA JURNAL HUKUM",
+  "alternate_titles": [
+   "Jurnal hukum"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:55:50.471556+00:00"
+ },
+ {
+  "id": 4210187891,
+  "display_name": "JURNAL TEKNOLOGI KESEHATAN BORNEO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210188602,
+  "display_name": "VASA",
+  "alternate_titles": [
+   "European journal of vascular medicine",
+   "Journal of vascular diseases",
+   "Zeitschrift für Gefässkrankheiten",
+   "Vasa-european Journal of Vascular Medicine"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-27 07:30:32.299065+00:00"
+ },
+ {
+  "id": 4210188625,
+  "display_name": "BIOMEDICA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210188685,
+  "display_name": "ГОДИШЊАК ФИЛОЗОФСКОГ ФАКУЛТЕТА У НОВОМ САДУ",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.955169+00:00"
+ },
+ {
+  "id": 4210188701,
+  "display_name": "JURNAL TEKNOLOGI REAKTOR NUKLIR TRI DASA MEGA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210189185,
+  "display_name": "REVISTA MÉDICA DO PARANÁ",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210189569,
+  "display_name": "KREATOR",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:25.556886+00:00"
+ },
+ {
+  "id": 4210189774,
+  "display_name": "REMITTANCES REVIEW",
+  "alternate_titles": [
+   "RR"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 4210190124,
+  "display_name": "BELGEO",
+  "alternate_titles": [
+   "Revue belge de géographie"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 4210190165,
+  "display_name": "VESTNIK OF ASTRAKHAN STATE TECHNICAL UNIVERSITY. SERIES: FISHING INDUSTRY",
+  "alternate_titles": [
+   "Vestnik AGTU. Seriâ: Rybnoe hozâjstvo",
+   "Vestnik ASTU. Series: Fishing industry",
+   "Vestnik of Astrakhan State Technical University. Series: Fishing industry"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210190883,
+  "display_name": "LINGUA: JURNAL ILMIAH",
+  "alternate_titles": [
+   "Jurnal Ilmiah"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210190885,
+  "display_name": "JURNAL ANTARA KEBIDANAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.222259+00:00"
+ },
+ {
+  "id": 4210191242,
+  "display_name": "REVISTA PERUANA DE CIENCIAS DE LA SALUD",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:36.988234+00:00"
+ },
+ {
+  "id": 4210191357,
+  "display_name": "BIODIVERSITY JOURNAL",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 4210191429,
+  "display_name": "DEVIR EDUCAÇÃO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210191955,
+  "display_name": "JURNAL YOGA DAN KESEHATAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:56:46.094552+00:00"
+ },
+ {
+  "id": 4210191968,
+  "display_name": "AL-IDARAH: JURNAL KEPENDIDIKAN ISLAM",
+  "alternate_titles": [
+   "Jurnal Kependidikan Islam Fakultas Tarbiyah Institut Agama Islam Negeri Raden Intan",
+   "Jurnal kependidikan Islam"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210193030,
+  "display_name": "JURNAL RIMBA LESTARI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.955169+00:00"
+ },
+ {
+  "id": 4210193279,
+  "display_name": "FLUIDA",
+  "alternate_titles": [
+   "Jurnal Sains dan Teknologi Teknik Kimia Polban"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:16.732690+00:00"
+ },
+ {
+  "id": 4210193354,
+  "display_name": "COMPUTATIONAL MATHEMATICS AND INFORMATION TECHNOLOGIES",
+  "alternate_titles": [
+   "Vyčislitelʹnaâ matematika i informacionnye tehnologii"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210193767,
+  "display_name": "PERNIK: JURNAL PENDIDIKAN ANAK USIA DINI",
+  "alternate_titles": [
+   "Jurnal Pendidikan Anak Usia Dini"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210194380,
+  "display_name": "CECCAR BUSINESS REVIEW",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210194404,
+  "display_name": "JITEKH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.812255+00:00"
+ },
+ {
+  "id": 4210194468,
+  "display_name": "EDUSAINTEK: JURNAL PENDIDIKAN, SAINS DAN TEKNOLOGI",
+  "alternate_titles": [
+   "Jurnal Pendidikan, Sains dan Teknologi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210194977,
+  "display_name": "HUE UNIVERSITY JOURNAL OF SCIENCE: NATURAL SCIENCE",
+  "alternate_titles": [
+   "Hue University Journal of Science: Natural Science",
+   "Hue University Journal of Science of: Natural Science"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210195036,
+  "display_name": "JURNAL MANEKSI",
+  "alternate_titles": [
+   "Management Ekonomi & Akuntansi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:12.039184+00:00"
+ },
+ {
+  "id": 4210195049,
+  "display_name": "JURNAL ILMIAH CAHAYA PAUD",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:31.849235+00:00"
+ },
+ {
+  "id": 4210195174,
+  "display_name": "HASANUDDIN JOURNAL OF BUSINESS STRATEGY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.067830+00:00"
+ },
+ {
+  "id": 4210195638,
+  "display_name": "UNIO CUM CHRISTO",
+  "alternate_titles": [
+   "International journal of reformed theology and life"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210195714,
+  "display_name": "JURNAL ARMADA INFORMATIKA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210195974,
+  "display_name": "REVISTA DIÁLOGOS E PERSPECTIVAS EM EDUCAÇÃO ESPECIAL",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210196013,
+  "display_name": "INFORMACIONNYE TEHNOLOGII",
+  "alternate_titles": [
+   "IT"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210196014,
+  "display_name": "SPEKTRUM INDUSTRI",
+  "alternate_titles": [
+   "Jurnal Ilmiah Pengetahuan dan Penerapan Teknik Industri"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210196310,
+  "display_name": "WACANA HUKUM",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-17 15:25:35.353375+00:00"
+ },
+ {
+  "id": 4210196614,
+  "display_name": "JURNAL MANAJEMEN MOTIVASI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210196639,
+  "display_name": "JURNAL PENELITIAN ILMU PENDIDIKAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210197368,
+  "display_name": "JURNAL PERSPEKTIF PENDIDIKAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210197409,
+  "display_name": "LINIMASA: JURNAL ILMU KOMUNIKASI",
+  "alternate_titles": [
+   "Jurnal Ilmu Komunikasi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210197410,
+  "display_name": "AKSA: JURNAL DESAIN KOMUNIKASI VISUAL",
+  "alternate_titles": [
+   "Jurnal Desain Komunikasi Visual"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210198058,
+  "display_name": "VAVILOVIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 4210198933,
+  "display_name": "JOURNAL OF ANTIBIOTICS RESEARCH",
+  "alternate_titles": [
+   "JAR"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 4210199153,
+  "display_name": "JURNAL SUMBERDAYA AKUATIK INDOPASIFIK",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210199259,
+  "display_name": "HUE UNIVERSITY JOURNAL OF SCIENCE: EARTH SCIENCE AND ENVIRONMENT",
+  "alternate_titles": [
+   "Hue University Journal of Science: Earth Science and Environment"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210199453,
+  "display_name": "JE-UNISLA",
+  "alternate_titles": [
+   "Electronic control, telecomunication, computer information and power system",
+   "Electronic Control, Telecomunication, Computer Information and Power System"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:14.424223+00:00"
+ },
+ {
+  "id": 4210199679,
+  "display_name": "HO CHI MINH CITY OPEN UNIVERSITY JOURNAL OF SCIENCE - SOCIAL SCIENCES",
+  "alternate_titles": [
+   "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh - Khoa học Xã hội"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:25.556886+00:00"
+ },
+ {
+  "id": 4210199750,
+  "display_name": "MULTIDISCIPLINARY HEALTH RESEARCH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210199989,
+  "display_name": "IT JOURNAL RESEARCH AND DEVELOPMENT",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210200345,
+  "display_name": "TURKISH JOURNAL OF FOREST SCIENCE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-07-02 20:54:59.176152+00:00"
+ },
+ {
+  "id": 4210200798,
+  "display_name": "JURNAL ILMIAH EKONOMI ISLAM",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 17:03:51.593822+00:00"
+ },
+ {
+  "id": 4210200805,
+  "display_name": "MAJESTY JOURNAL",
+  "alternate_titles": [
+   "Majesty"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210200816,
+  "display_name": "AQUA-LAC",
+  "alternate_titles": [
+   "Revista del Programa Hidrológico Internacional de la UNESCO para América Latina y el Caribe"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210201070,
+  "display_name": "GEMA TEKNOLOGI",
+  "alternate_titles": [
+   "Majalah civitas akademika FNGT UNDIP"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.067830+00:00"
+ },
+ {
+  "id": 4210201089,
+  "display_name": "STUDIA MIEJSKIE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:18.561679+00:00"
+ },
+ {
+  "id": 4210201310,
+  "display_name": "DEPIK",
+  "alternate_titles": [
+   "Jurnal Ilmu-ilmu Perairan, Pesisir dan Perikanan",
+   "Jurnal ilmu-ilmu perairan, pesisir dan perikanan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210201363,
+  "display_name": "INDONESIAN JOURNAL OF MEDICAL LABORATORY SCIENCE AND TECHNOLOGY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210201653,
+  "display_name": "HUDAN LIN NAAS: JURNAL ILMU SOSIAL DAN HUMANIORA",
+  "alternate_titles": [
+   "Jurnal Ilmu Sosial dan Humaniora"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210201710,
+  "display_name": "REFLEXE",
+  "alternate_titles": [
+   "Filosofický časopis"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210201950,
+  "display_name": "JURNAL PENDIDIKAN JASMANI DAN OLAHRAGA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210201986,
+  "display_name": "JURNAL INOVASI PENDIDIKAN DAN PEMBELAJARAN SEKOLAH DASAR",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:41.169819+00:00"
+ },
+ {
+  "id": 4210202226,
+  "display_name": "ELDER LAW",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 4210202441,
+  "display_name": "BIULETYN FUNDACJI GENERAŁ ELŻBIETY ZAWACKIEJ",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:21:56.131524+00:00"
+ },
+ {
+  "id": 4210202464,
+  "display_name": "JOUTICA",
+  "alternate_titles": [
+   "Journal of Informatic Unisla",
+   "Journal of informatic Unisla"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:31.107316+00:00"
+ },
+ {
+  "id": 4210202474,
+  "display_name": "REALIZAÇÃO",
+  "alternate_titles": [
+   "RealizAção, Revista online de Extensão da UFGD"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210202567,
+  "display_name": "VIERTELJAHRSSCHRIFT FÜR WISSENSCHAFTLICHE PÄDAGOGIK",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 4210202659,
+  "display_name": "JURNAL GASTRONOMI INDONESIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:26.384257+00:00"
+ },
+ {
+  "id": 4210202730,
+  "display_name": "ALGORITMA: JURNAL ILMU KOMPUTER DAN INFORMATIKA",
+  "alternate_titles": [
+   "Jurnal Ilmu Komputer dan Informatika"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210203100,
+  "display_name": "REAKTOR",
+  "alternate_titles": [
+   "Chemical engineering journal",
+   "JR",
+   "Jurnal Reaktor",
+   "Media komunikasi sivitas akademika Jurusan Teknik Kimia Fakultas Teknik Undip",
+   "Jurnal teknik kimia"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210203622,
+  "display_name": "MALAYSIAN JOURNAL OF COMPUTING",
+  "alternate_titles": [
+   "MJoC"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:15.013030+00:00"
+ },
+ {
+  "id": 4210203651,
+  "display_name": "KOLABORASI: JURNAL ADMINISTRASI PUBLIK",
+  "alternate_titles": [
+   "Jurnal administrasi publik"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210204096,
+  "display_name": "JURNAL INOVASI PENDIDIKAN DAN SAINS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210204541,
+  "display_name": "JURNAL INSTEK (INFORMATIKA SAINS DAN TEKNOLOGI)",
+  "alternate_titles": [
+   "INSTEK"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210204553,
+  "display_name": "JURNAL ECONOMIC RESOURCE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210205254,
+  "display_name": "ПРИЛОЗИ ПРОУЧАВАЊУ ЈЕЗИКА",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.955169+00:00"
+ },
+ {
+  "id": 4210205458,
+  "display_name": "MIDDLE BLACK SEA JOURNAL OF HEALTH SCIENCE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210205606,
+  "display_name": "JURNAL ILMU MANAJEMEN SABURAI (JIMS)",
+  "alternate_titles": [
+   "JIMS"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210205942,
+  "display_name": "REVISTA ECONOMIA POLÍTICA DO DESENVOLVIMENTO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210206315,
+  "display_name": "JOURNAL JUSTICIABELEN (JJ)",
+  "alternate_titles": [
+   "JJ"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210206568,
+  "display_name": "EARLY CHILDHOOD: JURNAL PENDIDIKAN",
+  "alternate_titles": [
+   "Jurnal pendidikan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210206745,
+  "display_name": "JURNAL PENDIDIKAN MATEMATIKA (KUDUS)",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210206895,
+  "display_name": "THE UKRAINIAN NUMISMATIC ANNUAL",
+  "alternate_titles": [
+   "The Ukrainian numismatic annual"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210207277,
+  "display_name": "JURNAL KESEHATAN LINGKUNGAN INDONESIA",
+  "alternate_titles": [
+   "JKLI"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210207768,
+  "display_name": "SENYUM BOYOLALI",
+  "alternate_titles": [
+   "Jurnal pengabdian kepada masyarakat"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-08-18 20:18:31.940867+00:00"
+ },
+ {
+  "id": 4210207846,
+  "display_name": "AESTHETIC OROFACIAL SCIENCE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210208114,
+  "display_name": "JURNAL HAMA DAN PENYAKIT TUMBUHAN TROPIKA",
+  "alternate_titles": [
+   "J. Trop. Plant. Pests. Dis.",
+   "Journal of Tropical Plant Pests and Diseases",
+   "Jurnal Hama dan Penyakit Tumbuhan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-08-31 05:45:47.612263+00:00"
+ },
+ {
+  "id": 4210208331,
+  "display_name": "SCIENTIA: JURNAL HASIL PENELITIAN",
+  "alternate_titles": [
+   "Jurnal Hasil Penelitian"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210208761,
+  "display_name": "LAMPUHYANG",
+  "alternate_titles": [
+   "Jurnal Ilmiah Pendidikan, Agama dan Kebudayaan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:12.627215+00:00"
+ },
+ {
+  "id": 4210208886,
+  "display_name": "THE JOURNAL OF ISLAND STUDIES",
+  "alternate_titles": [
+   "Journal of island studies",
+   "The journal of island studies"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 05:55:07.645510+00:00"
+ },
+ {
+  "id": 4210209149,
+  "display_name": "KOBAI CONTACTO CON JAPÓN",
+  "alternate_titles": [
+   "Revista KOBAI"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210209172,
+  "display_name": "EXCELLENT",
+  "alternate_titles": [
+   "Jurnal Manajemen, Bisnis dan Pendidikan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.812255+00:00"
+ },
+ {
+  "id": 4210209223,
+  "display_name": "ACTA ECONOMICA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.825713+00:00"
+ },
+ {
+  "id": 4210209269,
+  "display_name": "MELAYU ARTS AND PERFORMANCE JOURNAL",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:57:13.747586+00:00"
+ },
+ {
+  "id": 4210209335,
+  "display_name": "GEOCONEXÕES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-07-07 19:26:13.314371+00:00"
+ },
+ {
+  "id": 4210209960,
+  "display_name": "JURNAL BENING",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:32.897453+00:00"
+ },
+ {
+  "id": 4210210139,
+  "display_name": "PARTNER",
+  "alternate_titles": [
+   "Buletin Politeknik Pertanian Kupang"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:16.732690+00:00"
+ },
+ {
+  "id": 4210210411,
+  "display_name": "MOLUCCA MEDICA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:41.169819+00:00"
+ },
+ {
+  "id": 4210210453,
+  "display_name": "WORLD OF ECONOMICS AND MANAGEMENT",
+  "alternate_titles": [
+   "Mir",
+   "World of economics and management"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210211200,
+  "display_name": "PROMUSIKA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210211229,
+  "display_name": "TRANSFORMATIKA: JURNAL BAHASA, SASTRA, DAN PENGAJARANNYA",
+  "alternate_titles": [
+   "Jurnal bahasa, sastra, dan pengajarannya"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210211603,
+  "display_name": "ADCAIJ: ADVANCES IN DISTRIBUTED COMPUTING AND ARTIFICIAL INTELLIGENCE JOURNAL",
+  "alternate_titles": [
+   "ADCAIJ"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210211696,
+  "display_name": "REVISTA PRAXIS",
+  "alternate_titles": [
+   "Revista de Filosofía"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210211795,
+  "display_name": "JURNAL ILMIAH SOSIOLOGI AGAMA (JISA)",
+  "alternate_titles": [
+   "JISA"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210212057,
+  "display_name": "MEDICAL SCIENCE PULSE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210212202,
+  "display_name": "ASALIBUNA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210212406,
+  "display_name": "PER ASPERA AD ASTRA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-16 18:41:43.158702+00:00"
+ },
+ {
+  "id": 4210212691,
+  "display_name": "JURNAL ILMIAH SAINS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:32.897453+00:00"
+ },
+ {
+  "id": 4210212846,
+  "display_name": "BALTIC JOURNAL OF PSYCHOLOGY",
+  "alternate_titles": [
+   "Baltijas Psiholoģijas Žurnāls",
+   "Baltijas Psiholoģijas  Žurnāls"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210212868,
+  "display_name": "JOURNAL OF CONTEMPORARY INDONESIAN ART",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-17 15:25:35.353375+00:00"
+ },
+ {
+  "id": 4210213239,
+  "display_name": "ALHADHARAH: JURNAL ILMU DAKWAH",
+  "alternate_titles": [
+   "Jurnal Ilmu Dakwah",
+   "Jurnal ilmu dakwah"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210213335,
+  "display_name": "JOURNAL OF GASTROINTESTINAL INFECTIONS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210213340,
+  "display_name": "JOURNAL OF THE NATIONAL ACADEMY OF LEGAL SCIENCES OF UKRAINE",
+  "alternate_titles": [
+   "Vestnik Nacionalʹnoj akademii pravovyh nauk Ukrainy",
+   "Vìsnik Nacìonalʹnoï akademìï pravovih nauk Ukraïni",
+   "Journal of the National Academy of Legal Sciences of Ukraine"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210213356,
+  "display_name": "INTERNATIONAL JOURNAL OF HUMAN MOVEMENT SCIENCE",
+  "alternate_titles": [
+   "IJHMS"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210213843,
+  "display_name": "REVISTA PONTO DE VISTA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:36.988234+00:00"
+ },
+ {
+  "id": 4210214392,
+  "display_name": "JURNAL PETERNAKAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210214519,
+  "display_name": "JURNAL DIKDAS BANTARA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:31.849235+00:00"
+ },
+ {
+  "id": 4210214548,
+  "display_name": "PLANT BIOTECHNOLOGY AND BREEDING",
+  "alternate_titles": [
+   "Plant biotechnology and breeding"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 4210214559,
+  "display_name": "PUNTO DE VISTA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:53:59.088566+00:00"
+ },
+ {
+  "id": 4210215036,
+  "display_name": "PROBLEMS OF ENDOCRINE PATHOLOGY",
+  "alternate_titles": [
+   "Problems of endocrine pathology",
+   "Problemy èndokrinnoj patologii"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210216337,
+  "display_name": "DEVELOPMENT ECONOMICS OF CHINA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 4210216455,
+  "display_name": "BULETIN OSEANOGRAFI MARINA",
+  "alternate_titles": [
+   "Buletin Oseanografi Marina"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.067830+00:00"
+ },
+ {
+  "id": 4210216467,
+  "display_name": "JOURNAL OF ECONOMICS AND SUSTAINABILITY",
+  "alternate_titles": [
+   "JES"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:33.933770+00:00"
+ },
+ {
+  "id": 4210216633,
+  "display_name": "ARCHIVES OF CLINICAL AND EXPERIMENTAL MEDICINE",
+  "alternate_titles": [
+   "ACEM"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210216727,
+  "display_name": "ВЕСТНИК ИНЖЕНЕРНОЙ ШКОЛЫ ДВФУ",
+  "alternate_titles": [
+   "Vestnik Inženernoj školy Dalʹnevostočnogo federalʹnogo universiteta",
+   "The Far Eastern Federal University: School of Engineering bulletin",
+   "Вестник Инженерной школы Дальневосточного федерального университета",
+   "FEFU: School of Engineering bulletin"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:23.056327+00:00"
+ },
+ {
+  "id": 4210216885,
+  "display_name": "ВІСНИК ПРИКАРПАТСЬКОГО УНІВЕРСИТЕТУ: ФІЛОСОФСЬКІ І ПСИХОЛОГІЧНІ НАУКИ",
+  "alternate_titles": [
+   "Newsletter of Precarpathian University. Philosophy and psychology"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210217340,
+  "display_name": "JOGED",
+  "alternate_titles": [
+   "Jurnal Seni Tari"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210217448,
+  "display_name": "CAPITAL: JURNAL EKONOMI DAN MANAJEMEN",
+  "alternate_titles": [
+   "Jurnal Ekonomi dan Manajemen"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210218442,
+  "display_name": "JURNAL DIVERSITA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210218526,
+  "display_name": "JURNAL PERSPEKTIF BISNIS",
+  "alternate_titles": [
+   "Jurnal Ilmu Administrasi Bisnis"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:16.732690+00:00"
+ },
+ {
+  "id": 4210218858,
+  "display_name": "CHRONOLOGIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210219336,
+  "display_name": "TASMEEM",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210219531,
+  "display_name": "KIERAHA MEDICAL JOURNAL",
+  "alternate_titles": [
+   "KMJ"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:31.849235+00:00"
+ },
+ {
+  "id": 4210219710,
+  "display_name": "AQUATIC SCIENCES AND ENGINEERING",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 4210219756,
+  "display_name": "SOUTHERN AFRICAN JOURNAL OF SOCIAL WORK AND SOCIAL DEVELOPMENT",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.334203+00:00"
+ },
+ {
+  "id": 4210220057,
+  "display_name": "THE ACTUAL PROBLEMS OF REGIONAL ECONOMY DEVELOPMENT",
+  "alternate_titles": [
+   "The actual problems of regional economy development"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210220433,
+  "display_name": "JURNAL PERTANIAN",
+  "alternate_titles": [
+   "Penelitian Universitas Juanda"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-08-18 20:18:22.718015+00:00"
+ },
+ {
+  "id": 4210220456,
+  "display_name": "MODERN ISSUES OF MEDICINE AND MANAGEMENT",
+  "alternate_titles": [
+   "Modern Issues of Medicine and management",
+   "Sovremennye problemy mediciny I menejmenta"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:15.013030+00:00"
+ },
+ {
+  "id": 4210220502,
+  "display_name": "INTERNATIONAL JOURNAL OF LANGUAGE PEDAGOGY",
+  "alternate_titles": [
+   "IJoLP"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210220532,
+  "display_name": "JURNAL PENDIDIKAN DAN KEWIRAUSAHAAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.222259+00:00"
+ },
+ {
+  "id": 4210220582,
+  "display_name": "WAHANA",
+  "alternate_titles": [
+   "Tridarma Perguruan Tinggi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-08-17 15:25:34.366166+00:00"
+ },
+ {
+  "id": 4210220651,
+  "display_name": "JURNAL ILMIAH AKUNTANSI UNIVERSITAS PAMULANG",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-08-18 20:18:27.259988+00:00"
+ },
+ {
+  "id": 4210221314,
+  "display_name": "JOURNAL OF COMMUNITY ENGAGEMENT IN HEALTH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:16.121214+00:00"
+ },
+ {
+  "id": 4210222184,
+  "display_name": "JURNAL MANAJERIAL BISNIS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:33.933770+00:00"
+ },
+ {
+  "id": 4210222390,
+  "display_name": "INGENIARE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210222571,
+  "display_name": "INTERNATIONAL JOURNAL OF STRUCTURAL ENGINEERING AND ANALYSIS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210222754,
+  "display_name": "AMÉRICA LATINA HOY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210223000,
+  "display_name": "JOURNAL OF PEDIATRIC CRITICAL CARE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 4210223146,
+  "display_name": "MANUFACTURING TECHNOLOGY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210223583,
+  "display_name": "JOURNAL OF AGRIFISH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210223673,
+  "display_name": "GAZI UNIVERSITY JOURNAL OF SCIENCE",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 4210223730,
+  "display_name": "ANASAY",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210223741,
+  "display_name": "DENTAL",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 4210223832,
+  "display_name": "SRIWIJAYA BIOSCIENTIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:41.930258+00:00"
+ },
+ {
+  "id": 4210223973,
+  "display_name": "JOURNAL OF BIOTECHNOLOGY AND STRATEGIC HEALTH RESEARCH",
+  "alternate_titles": [
+   "Biyoteknolojik ve stratejik sağlık araştırmaları dergisi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210224264,
+  "display_name": "RENDICONTI LINCEI",
+  "alternate_titles": [
+   "Rendiconti lincei. Scienze fisiche e naturali",
+   "Rendiconti Lincei-scienze Fisiche E Naturali",
+   "Atti della Accademia Nazionale dei Lincei. Classe di Scienze Fisiche, Matematiche e Naturali. Rendiconti"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-19 22:40:03.943472+00:00"
+ },
+ {
+  "id": 4210224327,
+  "display_name": "JURNAL OLAHRAGA INDRAGIRI",
+  "alternate_titles": [
+   "Olahraga, Pendidikan , Kesehatan, Rekreasi",
+   "Olahraga, Pendidikan, Kesehatan, dan Rekreasi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:21:56.131524+00:00"
+ },
+ {
+  "id": 4210224708,
+  "display_name": "MASALAH-MASALAH HUKUM",
+  "alternate_titles": [
+   "MMH"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-02 22:31:59.711899+00:00"
+ },
+ {
+  "id": 4210224958,
+  "display_name": "JURNAL ILMU KEDOKTERAN DAN KESEHATAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:24.801328+00:00"
+ },
+ {
+  "id": 4210225036,
+  "display_name": "JURNAL DINAMIKA VOKASIONAL TEKNIK MESIN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:53:59.088566+00:00"
+ },
+ {
+  "id": 4210225163,
+  "display_name": "INFOMATEK",
+  "alternate_titles": [
+   "Jurnal Informatika, Manajemen dan Teknologi",
+   "Informatika, Manajemen dan Teknologi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-02 20:54:59.176152+00:00"
+ },
+ {
+  "id": 4210226111,
+  "display_name": "JURNAL MIDPRO",
+  "alternate_titles": [
+   "Karakteristik, Analisis & Model"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:31.107316+00:00"
+ },
+ {
+  "id": 4210226418,
+  "display_name": "BUSINESS EXCELLENCE AND MANAGEMENT",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210226549,
+  "display_name": "INTERNATIONAL JOURNAL OF WATER RESOURCES ENGINEERING",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210226935,
+  "display_name": "JOURNAL OF COMMERCIAL LAW REVIEW",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 4210227283,
+  "display_name": "VUZF REVIEW",
+  "alternate_titles": [
+   "Spisanie VUZF Review"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:15.013030+00:00"
+ },
+ {
+  "id": 4210227419,
+  "display_name": "JOURNAL OF MINING ENGINEERING AND RESEARCH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210227447,
+  "display_name": "TEMPUS PSICOLÓGICO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210227459,
+  "display_name": "PURIQ",
+  "alternate_titles": [
+   "Revista de investigación científica de la Universidad Nacional Autónoma de Huanta"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210227491,
+  "display_name": "POLIANTEA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:52:07.994110+00:00"
+ },
+ {
+  "id": 4210227654,
+  "display_name": "REVISTA DA ASSOCIAÇÃO BRASILEIRA DE ATIVIDADE MOTORA ADAPTADA",
+  "alternate_titles": [
+   "Revista Associação Brasileira de Atividade Motora Adaptada"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210228187,
+  "display_name": "STRADA JURNAL ILMIAH KESEHATAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:16.121214+00:00"
+ },
+ {
+  "id": 4210228864,
+  "display_name": "JURNAL KELUARGA SEHAT SEJAHTERA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210228943,
+  "display_name": "RÖMISCHE HISTORISCHE MITTEILUNGEN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-07-22 18:11:49.008989+00:00"
+ },
+ {
+  "id": 4210229254,
+  "display_name": "REVISTA CIENCIAS PEDAGÓGICAS E INNOVACIÓN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:42.908743+00:00"
+ },
+ {
+  "id": 4210229711,
+  "display_name": "JALABAHASA",
+  "alternate_titles": [
+   "Jurnal Ilmiah Kebahasaan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210230114,
+  "display_name": "WAYS TO IMPROVE CONSTRUCTION EFFICIENCY",
+  "alternate_titles": [
+   "Ways to improve construction efficiency"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210230341,
+  "display_name": "INTERNATIONAL JOURNAL OF NEXT-GENERATION COMPUTING",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210230638,
+  "display_name": "BAREKENG: JURNAL ILMU MATEMATIKA DAN TERAPAN",
+  "alternate_titles": [
+   "Jurnal Ilmu Matematika dan Terapan",
+   "Barekeng : Journal of Mathematics and Its Applications"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210230660,
+  "display_name": "JIMF (JURNAL ILMIAH MANAJEMEN FORKAMMA)",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210231322,
+  "display_name": "IRAQI JOURNAL OF AQUACULTURE",
+  "alternate_titles": [
+   "Iraqi journal of aquaculture"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210231667,
+  "display_name": "MEDIA TEKNOLOGI HASIL PERIKANAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:32.897453+00:00"
+ },
+ {
+  "id": 4210232348,
+  "display_name": "JOURNAL OF THE INTERNATIONAL ARTHURIAN SOCIETY",
+  "alternate_titles": [
+   "JIAS (Internet)",
+   "JIAS (Print)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 17:55:52.104825+00:00"
+ },
+ {
+  "id": 4210232394,
+  "display_name": "JURNAL RAUDHAH",
+  "alternate_titles": [
+   "Jurnal Pendidikan Anak Usia Dini"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-13 02:52:48.252266+00:00"
+ },
+ {
+  "id": 4210232682,
+  "display_name": "GUNA WIDYA: JURNAL PENDIDIKAN HINDU",
+  "alternate_titles": [
+   "Jurnal Pendidikan Hindu"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210232746,
+  "display_name": "REVISTA BRASILEIRA DE AGROTECNOLOGIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210232880,
+  "display_name": "HUE UNIVERSITY JOURNAL OF SCIENCE: SOCIAL SCIENCES AND HUMANITIES",
+  "alternate_titles": [
+   "Hue University Journal of Science: Social Science and Humanities",
+   "Hue University Journal of Science Social Sciences and Humanities"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210233172,
+  "display_name": "JURNAL KREATIVITAS PENGABDIAN KEPADA MASYARAKAT (PKM)",
+  "alternate_titles": [
+   "PKM"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:14.424223+00:00"
+ },
+ {
+  "id": 4210233488,
+  "display_name": "JOURNAL OF NEUROSCIENCE AND PUBLIC HEALTH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:28.706843+00:00"
+ },
+ {
+  "id": 4210233564,
+  "display_name": "GERMS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210233914,
+  "display_name": "JOURNAL OF MEDICINES DEVELOPMENT SCIENCES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210234033,
+  "display_name": "JURNAL ILMIAH PLATAX",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210234059,
+  "display_name": "ENTRAMADO",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210234487,
+  "display_name": "JURNAL AGRO INDRAGIRI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:31.107316+00:00"
+ },
+ {
+  "id": 4210234618,
+  "display_name": "JURNAL TAHURI",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-13 02:52:48.252266+00:00"
+ },
+ {
+  "id": 4210234755,
+  "display_name": "JUSIFO (JURNAL SISTEM INFORMASI)",
+  "alternate_titles": [
+   "Jusifo"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4210235133,
+  "display_name": "MEDIUM",
+  "alternate_titles": [
+   "Jurnal Ilmiah Fakultas Ilmu Komunikasi"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210235171,
+  "display_name": "BINA BANGSA INTERNATIONAL JOURNAL OF BUSINESS AND MANAGEMENT",
+  "alternate_titles": [
+   "BBIJBM"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.812255+00:00"
+ },
+ {
+  "id": 4210235335,
+  "display_name": "LENSA",
+  "alternate_titles": [
+   "Media Komunikasi Antar Anggota ICMI"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210235454,
+  "display_name": "JOURNAL FOR QUALITY IN PUBLIC HEALTH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:16.121214+00:00"
+ },
+ {
+  "id": 4210236124,
+  "display_name": "MEDIA AKUNTANSI DAN PERPAJAKAN INDONESIA",
+  "alternate_titles": [
+   "MAPI"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.812255+00:00"
+ },
+ {
+  "id": 4210236224,
+  "display_name": "PRATAMA WIDYA: JURNAL PENDIDIKAN ANAK USIA DINI",
+  "alternate_titles": [
+   "Jurnal pendidikan anak usia dini"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210236516,
+  "display_name": "BORDER CROSSING",
+  "alternate_titles": [
+   "Border crossing",
+   "BCTWP",
+   "Transnational working papers in higher education",
+   "Transnational working papers"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210236684,
+  "display_name": "ELECTRICES",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:16.121214+00:00"
+ },
+ {
+  "id": 4210237095,
+  "display_name": "EDUCAÇÃO E FILOSOFIA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4210237102,
+  "display_name": "ULUMUNA",
+  "alternate_titles": [
+   "Jurnal Studi Keislaman",
+   "Jurnal Sekolah Tinggi Agama Islam Negeri Mataram"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-07 05:45:41.227595+00:00"
+ },
+ {
+  "id": 4210237149,
+  "display_name": "HUE UNIVERSITY JOURNAL OF SCIENCE: TECHNIQUES AND TECHNOLOGY",
+  "alternate_titles": [
+   "Hue University Journal of Science: Techniques and Technology (online)",
+   "Hue University Journal of Science: Techniques and Technology"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210237560,
+  "display_name": "JURNAL REKAYASA INDUSTRI (JRI)",
+  "alternate_titles": [
+   "JRI"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210237801,
+  "display_name": "TECNOCIENCIA CHIHUAHUA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:27.957238+00:00"
+ },
+ {
+  "id": 4210238122,
+  "display_name": "INTERNATIONAL JOURNAL OF FILM AND MEDIA ARTS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-26 19:14:15.269765+00:00"
+ },
+ {
+  "id": 4210238148,
+  "display_name": "ORIENTAL STUDIES",
+  "alternate_titles": [
+   "Vestnik KIGI RAN",
+   "Vestnik of KIH RAS",
+   "Oriental studies (Elista)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:21:56.131524+00:00"
+ },
+ {
+  "id": 4210238330,
+  "display_name": "FORTE JOURNAL",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:17.955169+00:00"
+ },
+ {
+  "id": 4210238531,
+  "display_name": "NOTARIUS",
+  "alternate_titles": [
+   "Jurnal Studi Kenotariatan"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.067830+00:00"
+ },
+ {
+  "id": 4210238762,
+  "display_name": "AFRIGIST JOURNAL OF LAND ADMINISTRATION AND ENVIRONMENTAL MANAGEMENT",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 4210239073,
+  "display_name": "STOMATOLOGIYA",
+  "alternate_titles": [
+   "Stomatologiya. Научно-практический журнал"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 4210239377,
+  "display_name": "SALINGKA",
+  "alternate_titles": [
+   "Jurnal Ilmiah Bahasa dan Sastra",
+   "Majalah Ilmiah Bahasa dan Sastra"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210239485,
+  "display_name": "ELEMENTOS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210239544,
+  "display_name": "VESTNIK OF ASTRAKHAN STATE TECHNICAL UNIVERSITY. SERIES: ECONOMICS",
+  "alternate_titles": [
+   "Vestnik ASTU. Series: Economics",
+   "Vestnik of Astrakhan State Technical University. Series: Economics",
+   "Vestnik AGTU. Seriâ: Èkonomika"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4210239989,
+  "display_name": "CORAK",
+  "alternate_titles": [
+   "Jurnal Seni Kriya"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-08-17 15:25:34.366166+00:00"
+ },
+ {
+  "id": 4210240244,
+  "display_name": "INTERNATIONAL JOURNAL OF LANGUAGE TEACHING AND EDUCATION",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4210240800,
+  "display_name": "REVISTA INTERNACIONAL DE EDUCACIÓN MUSICAL",
+  "alternate_titles": [
+   "RIEM"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4210241128,
+  "display_name": "WIDYA MANAJEMEN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.825713+00:00"
+ },
+ {
+  "id": 4220650927,
+  "display_name": "JURNAL PERTAMBANGAN DAN LINGKUNGAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:38.419759+00:00"
+ },
+ {
+  "id": 4220651103,
+  "display_name": "JURNAL GEMA KEPERAWATAN",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:57:13.747586+00:00"
+ },
+ {
+  "id": 4220651456,
+  "display_name": "JCA (JURNAL CENDEKIA AKUNTANSI)",
+  "alternate_titles": [
+   "JCA"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:40.522781+00:00"
+ },
+ {
+  "id": 4220651519,
+  "display_name": "MALANG JOURNAL OF MIDWIFERY (MAJORY)",
+  "alternate_titles": [
+   "MAJORY"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:26.384257+00:00"
+ },
+ {
+  "id": 4306502677,
+  "display_name": "APUNTES DE PSICOLOGÍA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 4306509456,
+  "display_name": "ENFERMERÍA ONCOLÓGICA",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-12 15:12:09.588630+00:00"
+ },
+ {
+  "id": 4306510223,
+  "display_name": "EXCELLENT MIDWIFERY JOURNAL",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:24.801328+00:00"
+ },
+ {
+  "id": 4306515548,
+  "display_name": "JOURNAL OF ENVIRONMENTAL ANALYSIS, HEALTH AND TOXICOLOGY",
+  "alternate_titles": [
+   "Environmental analysis, health and toxicology"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-07-27 05:55:13.572849+00:00"
+ },
+ {
+  "id": 4306516609,
+  "display_name": "JURNAL BIOLOGI UNAND",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.067830+00:00"
+ },
+ {
+  "id": 4306516641,
+  "display_name": "JURNAL DUNIA KESMAS",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:24.801328+00:00"
+ },
+ {
+  "id": 4306517124,
+  "display_name": "JURNAL SERAMBI ILMU",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4306517178,
+  "display_name": "JURNAL TEMATIK",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:54:26.934607+00:00"
+ },
+ {
+  "id": 4306530097,
+  "display_name": "SIYASATUNA : JURNAL ILMIAH MAHASISWA SIYASAH SYAR'IYYAH",
+  "alternate_titles": [],
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4386621867,
+  "display_name": "JOURNAL OF MARITIME LOGISTICS",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:15.013030+00:00"
+ },
+ {
+  "id": 4387277810,
+  "display_name": "SLAS DISCOVERY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-17 21:56:55.172236+00:00"
+ },
+ {
+  "id": 4387277866,
+  "display_name": "SLAS TECHNOLOGY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-17 21:56:55.172236+00:00"
+ },
+ {
+  "id": 4387279056,
+  "display_name": "JURNAL BHARA PETRO ENERGI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 16:02:18.393452+00:00"
+ },
+ {
+  "id": 4387279319,
+  "display_name": "SIWAYANG JOURNAL: PUBLIKASI ILMIAH BIDANG PARIWISATA, KEBUDAYAAN, DAN ANTROPOLOGI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4387279729,
+  "display_name": "JURNAL ILMIAH GLOBAL EDUCATION",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:25.556886+00:00"
+ },
+ {
+  "id": 4387280047,
+  "display_name": "JOURNAL OF CLINICAL PROSTHODONTICS AND IMPLANTOLOGY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4387280417,
+  "display_name": "JURNAL RISET RUMPUN AGAMA DAN FILSAFAT",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:52:07.994110+00:00"
+ },
+ {
+  "id": 4387280419,
+  "display_name": "JURNAL RISET RUMPUN ILMU EKONOMI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:53:31.238599+00:00"
+ },
+ {
+  "id": 4387280584,
+  "display_name": "SPEKTRUM",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:41.930258+00:00"
+ },
+ {
+  "id": 4387281279,
+  "display_name": "KOLABORASI: JURNAL PENGABDIAN MASYARAKAT",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4387282529,
+  "display_name": "JURNAL JIPDAS (JURNAL ILMIAH PENDIDIKAN DASAR)",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:24.057961+00:00"
+ },
+ {
+  "id": 4387282545,
+  "display_name": "EKSPRESI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 16:02:18.393452+00:00"
+ },
+ {
+  "id": 4387282840,
+  "display_name": "AL-UMRON: JURNAL PENGABDIAN KEPADA MASYARAKAT",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4387283230,
+  "display_name": "ІННОВАЦІЙНА ПРОФЕСІЙНА ОСВІТА",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:24.801328+00:00"
+ },
+ {
+  "id": 4387283493,
+  "display_name": "KRISNADWIPAYANA INTERNATIONAL JOURNAL OF MANAGEMENT STUDIES",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:14.424223+00:00"
+ },
+ {
+  "id": 4387283618,
+  "display_name": "JOURNAL EDUCATIONAL MANAGEMENT REVIEWS AND RESEARCH",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:11.440736+00:00"
+ },
+ {
+  "id": 4387284167,
+  "display_name": "JURNAL KOMUNITAS BAHASA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:56:18.346064+00:00"
+ },
+ {
+  "id": 4387284244,
+  "display_name": "JURNAL RISET RUMPUN ILMU BAHASA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:53:59.088566+00:00"
+ },
+ {
+  "id": 4387284245,
+  "display_name": "JURNAL RISET RUMPUN ILMU TANAMAN",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:54:54.852181+00:00"
+ },
+ {
+  "id": 4387284374,
+  "display_name": "SIBERIAN ART HISTORY JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 4387285388,
+  "display_name": "INTERNATIONAL JOURNAL OF CLINICAL SCIENCE AND MEDICAL RESEARCH",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:51:12.703599+00:00"
+ },
+ {
+  "id": 4387285801,
+  "display_name": "REVISTA TAPUIA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4387285865,
+  "display_name": "JURNAL ANALIS KESEHATAN KENDARI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:25.556886+00:00"
+ },
+ {
+  "id": 4387285901,
+  "display_name": "IVY ENBER SCIENTIFIC JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 05:45:32.260622+00:00"
+ },
+ {
+  "id": 4387286749,
+  "display_name": "REVISTA CHILENA DE LA ADMINISTRACIÓN DEL ESTADO",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-18 20:06:40.050640+00:00"
+ },
+ {
+  "id": 4387287180,
+  "display_name": "JURNAL SAKATO EKASAKTI LAW REVIEW",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-21 23:24:33.859910+00:00"
+ },
+ {
+  "id": 4387287695,
+  "display_name": "SINTEZA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 16:00:55.343017+00:00"
+ },
+ {
+  "id": 4387288232,
+  "display_name": "TONGKONAN: JURNAL PENGABDIAN MASYARAKAT",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4387288803,
+  "display_name": "ENFERMERÍA EN COSTA RICA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4387288814,
+  "display_name": "ASTRAKHAN MEDICAL JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4387289595,
+  "display_name": "FOLIUM",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-30 20:32:18.134462+00:00"
+ },
+ {
+  "id": 4387289721,
+  "display_name": "BULLETIN OF NETWORK ENGINEER AND INFORMATICS",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4387289885,
+  "display_name": "PRESUNIVE CIVIL ENGINEERING JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:36.324790+00:00"
+ },
+ {
+  "id": 4387290335,
+  "display_name": "LUMBUNG NGABDI: JURNAL PENGABDIAN MASYARAKAT",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4387290444,
+  "display_name": "JURNAL MATEMAR: MANAJEMEN DAN TEKNOLOGI MARITIM",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4387290465,
+  "display_name": "INFONOMY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:56:18.346064+00:00"
+ },
+ {
+  "id": 4387290659,
+  "display_name": "JOURNAL OF MULTI-DISCIPLINES SCIENCE (ICECOMB)",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 4387291390,
+  "display_name": "HASTAGINA: JURNAL KRIYA DAN INDUSTRI KREATIF",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4387291453,
+  "display_name": "CPA PANAMÁ",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4387291614,
+  "display_name": "SINAR SPORT JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:59:32.212526+00:00"
+ },
+ {
+  "id": 4387291851,
+  "display_name": "HISPADIS",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4387292029,
+  "display_name": "TRANSNATIONAL BUSINESS LAW JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2024-07-22 22:42:33.683593+00:00"
+ },
+ {
+  "id": 4387292437,
+  "display_name": "PLANETARY SUSTAINABILITY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-20 16:16:08.052463+00:00"
+ },
+ {
+  "id": 4389157952,
+  "display_name": "WINTER JOURNAL: IMWI STUDENT RESEARCH JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4390296674,
+  "display_name": "INSANTA: JURNAL PENGABDIAN KEPADA MASYARAKAT",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4390296714,
+  "display_name": "SURAKARTA ABDIMAS JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:32.897453+00:00"
+ },
+ {
+  "id": 4390297272,
+  "display_name": "JURNAL WARNA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4390573768,
+  "display_name": "THE ASIAN BULLETIN OF BUSINESS AND SOCIAL SCIENCE RESEARCH",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 16:08:17.650977+00:00"
+ },
+ {
+  "id": 4390573897,
+  "display_name": "EAST AFRICAN JOURNAL OF SCIENCE AND TECHNOLOGY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:15.013030+00:00"
+ },
+ {
+  "id": 4390963272,
+  "display_name": "ANOA: JURNAL PENGABDIAN MASYARAKAT FAKULTAS TEKNIK",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4390963328,
+  "display_name": "SHARING: JOURNAL OF ISLAMIC ECONOMICS MANAGEMENT AND BUSINESS",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 4393918393,
+  "display_name": "THE BANGKOK MEDICAL JOURNAL",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4394735798,
+  "display_name": "KHAZANAH PENDIDIKAN",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-12 15:12:09.588630+00:00"
+ },
+ {
+  "id": 4394735849,
+  "display_name": "GEMA AGRO",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-07-02 22:31:59.711899+00:00"
+ },
+ {
+  "id": 4394736031,
+  "display_name": "JURNAL DESIMINASI TEKNOLOGI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4394736049,
+  "display_name": "JURNAL TADZAKKUR",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:24.057961+00:00"
+ },
+ {
+  "id": 4394736080,
+  "display_name": "PESONA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:39.825713+00:00"
+ },
+ {
+  "id": 4394736158,
+  "display_name": "JOURNAL KEPERAWATAN",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4394736171,
+  "display_name": "SIMPATI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 4394736545,
+  "display_name": "JURNAL PENGGERAK",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:27.957238+00:00"
+ },
+ {
+  "id": 4404661003,
+  "display_name": "FOCUS HUKUM UPMI",
+  "alternate_titles": [
+   "FOCUS HUKUM UPMI"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 13:24:00.013785+00:00"
+ },
+ {
+  "id": 4404662278,
+  "display_name": "SCRIPTA MUNDI",
+  "alternate_titles": [
+   "SCRIPTA MUNDI"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-14 11:35:50.340332+00:00"
+ },
+ {
+  "id": 4404669550,
+  "display_name": "ANUAC",
+  "alternate_titles": [
+   "ANUAC"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 13:24:00.013785+00:00"
+ },
+ {
+  "id": 4404675195,
+  "display_name": "CONEXIONES UG",
+  "alternate_titles": [
+   "CONEXIONES UG"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 13:24:00.013785+00:00"
+ },
+ {
+  "id": 4404676336,
+  "display_name": "INTI JOURNAL",
+  "alternate_titles": [
+   "Inti Journal (Online)"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 13:24:00.013785+00:00"
+ },
+ {
+  "id": 4404676775,
+  "display_name": "SXC JOURNAL",
+  "alternate_titles": [
+   "SXC JOURNAL"
+  ],
+  "override_timestamp": null,
+  "updated_date": "2026-12-11 13:24:00.013785+00:00"
+ },
+ {
+  "id": 5406972392,
+  "display_name": "REVISTA MEXICANA DE CIRUGÍA DEL APARATO DIGESTIVO",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 5406988996,
+  "display_name": "ВЕСТНИК КАРАГАНДИНСКОГО ГОСУДАРСТВЕННОГО ИНДУСТРИАЛЬНОГО УНИВЕРСИТЕТА",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:27.957238+00:00"
+ },
+ {
+  "id": 5407003206,
+  "display_name": "THE SHINE CAHAYA DUNIA KEBIDANAN",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 16:01:50.694488+00:00"
+ },
+ {
+  "id": 5407012201,
+  "display_name": "INTERNATIONAL JOURNAL OF ALLIED HEALTH SCIENCES",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-07-22 19:02:48.169445+00:00"
+ },
+ {
+  "id": 5407021184,
+  "display_name": "GLOBAL PERSPECTIVES ON JAPAN",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 5407027546,
+  "display_name": "JOURNAL OF ADVANCED RESEARCH IN EXPERIMENTAL FLUID MECHANICS AND HEAT TRANSFER",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 5407036055,
+  "display_name": "INTERNATIONAL JOURNAL OF HEALTH SYSTEMS AND MEDICAL SCIENCES",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": null
+ },
+ {
+  "id": 5407037373,
+  "display_name": "UKLO PROCEEDINGS",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 5407039562,
+  "display_name": "PAREWA SARAQ: JOURNAL OF ISLAMIC LAW AND FATWA REVIEW",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 5407041908,
+  "display_name": "JURNAL FLOBAMORATA MENGABDI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:31.849235+00:00"
+ },
+ {
+  "id": 5407042535,
+  "display_name": "MAINSHEET",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 17:01:38.416893+00:00"
+ },
+ {
+  "id": 5407043040,
+  "display_name": "IJTLD OPEN",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-10 14:47:32.779946+00:00"
+ },
+ {
+  "id": 5407044589,
+  "display_name": "BAILEO: JURNAL SOSIAL HUMANIORA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 5407047808,
+  "display_name": "HISTORIAS DE FENGACOS",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:36.988234+00:00"
+ },
+ {
+  "id": 5407051022,
+  "display_name": "JOURNAL OF SPEECH LANGUAGE AND COMMUNICATION RESEARCH",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 5407051207,
+  "display_name": "THE JOURNAL OF INTERACTIVE SOCIAL SCIENCES",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 5407051944,
+  "display_name": "UZBEKISTAN JOURNAL OF MATHEMATICS AND COMPUTER SCIENCE",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-11 13:06:10.679764+00:00"
+ },
+ {
+  "id": 5407052308,
+  "display_name": "UZBEKISTAN LAW REVIEW",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 18:40:13.222259+00:00"
+ },
+ {
+  "id": 5407052827,
+  "display_name": "GUMILYOV JOURNAL OF SOCIOLOGY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": null
+ },
+ {
+  "id": 5407052949,
+  "display_name": "JURNAL BUANA KATA: PENDIDIKAN, BAHASA, DAN ILMU KOMUNIKASI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-12-16 22:02:30.247246+00:00"
+ },
+ {
+  "id": 5407053323,
+  "display_name": "INTERNATIONAL INTEGRALIZE SCIENTIFIC",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 17:56:04.618133+00:00"
+ },
+ {
+  "id": 5407053942,
+  "display_name": "JOURNAL OF PROFESSIONAL COUNSELLING",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-09-29 15:53:59.088566+00:00"
+ },
+ {
+  "id": 5407055397,
+  "display_name": "UMYUK JOURNAL OF ECONOMICS AND DEVELOPMENT",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-06 03:39:30.275263+00:00"
+ },
+ {
+  "id": 7407056117,
+  "display_name": "IMPRESA SOCIALE",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": null
+ },
+ {
+  "id": 7407064592,
+  "display_name": "JURNAL REKAYASA SISTEM DAN MANAJEMEN INDUSTRI",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-13 23:55:34.736675+00:00"
+ },
+ {
+  "id": 7407064759,
+  "display_name": "CATHEDRA IURIS",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-10-04 18:01:56.346983+00:00"
+ },
+ {
+  "id": 7407065068,
+  "display_name": "RZECZNIK PATENTOWY",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 7407066947,
+  "display_name": "TOPOFILIA",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ },
+ {
+  "id": 7407075920,
+  "display_name": "KASU JOURNAL OF ECONOMICS AND DEVELOPMENT STUDIES",
+  "alternate_titles": null,
+  "override_timestamp": null,
+  "updated_date": "2026-11-19 16:30:38.598070+00:00"
+ }
+]
