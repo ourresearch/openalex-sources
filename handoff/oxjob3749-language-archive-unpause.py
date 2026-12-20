@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-26"
+APPROVED_REWRITE = "language-archive-dc-27"
 args = sys.argv[1:]
 
 
@@ -244,6 +244,7 @@ def deployed_rewrite_ok(code):
         '<Actor><Name>Sofia Ivo Ph. D.</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'  # dc-25: dots
         '<Actor><FullName>Ivo, Sofia, M.A.</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
         '<Actor><Name>岚波</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'  # dc-25: written without spaces
+        '<Actor><FullName>Dr 岚波</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-27: one word
         '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
