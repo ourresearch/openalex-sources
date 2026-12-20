@@ -101,6 +101,13 @@ except BlockingIOError:
     sys.exit("refused: a la_fold.py step is running (FOLD/LOCK)")
 if not os.path.exists(okf):  # revert-b withdraws it (under the lock) before its first write
     sys.exit(f"refused: {okf} was withdrawn since verify-b ran (a revert-b?)")
+# review v10: no revert of this night B or of its night A may have begun (rehearsals' markers carry other stamps)
+heads = [ln.split("night A run ", 1)[1].split()[0] for ln in open(os.path.join(FOLD, f"nightb_{bst}.state"))
+         if "night A run " in ln]
+begun = [f for f in (f"revert_b_{bst}.started", f"revert_b_{bst}.done") + tuple(
+    f"revert_a_{x}.{y}" for x in heads[:1] for y in ("started", "done")) if os.path.exists(os.path.join(FOLD, f))]
+if not heads or begun:
+    sys.exit(f"refused: a fold revert has begun ({begun[:3]}); the endpoint stays paused")
 ok = json.load(open(okf))
 age = (datetime.now(timezone.utc) - datetime.fromisoformat(ok["at"])).total_seconds()
 if ok.get("target") != "prod" or any(int(x) for x in ok["checks"].values()) or age > 3600:
