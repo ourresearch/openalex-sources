@@ -112,6 +112,15 @@ try:
         if not EXECUTE:
             raise DryRun()
     print("COMMITTED")
+    # review v18 (GPT): the minted source id, for the unpause to require exactly (written only after the commit)
+    fold = os.path.expanduser("~/ox/oxdata/language-archive-sessions-as-components/fold")
+    if R["endpoints"] and os.path.isdir(fold):
+        tmp = os.path.join(fold, "registration.json.tmp")
+        with open(tmp, "w") as f:
+            json.dump(R, f, default=str, ensure_ascii=False, indent=1)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, os.path.join(fold, "registration.json"))
 except DryRun:
     print("DRY RUN - rolled back")
 print("RECEIPT")

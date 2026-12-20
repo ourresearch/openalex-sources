@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-19"
+APPROVED_REWRITE = "language-archive-dc-20"
 args = sys.argv[1:]
 
 
@@ -212,8 +212,9 @@ if (not eps or eps.group(1).split("#")[0].strip() != '{"' + ENDPOINT + '"}'
 
 
 def deployed_rewrite_ok(code):
-    """the deployed language_archive.py, run on a made-up record: an anonymised person named nowhere, the Researcher
-    credited, the title the reviewed rewrite gives"""
+    """the deployed language_archive.py, run on a made-up record: an anonymised person named nowhere (review v18: not
+    even as a Researcher listed again under the same name), the other Researcher credited, the title the reviewed
+    rewrite gives"""
     import importlib.util
     import tempfile
     import xml.etree.ElementTree as ET
@@ -230,7 +231,8 @@ def deployed_rewrite_ok(code):
         '<Title>Ayla Quillon</Title><Description>Interview with Ayla Quillon</Description><MDGroup><Actors>'
         '<Actor><Name>Ayla Quillon</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'
         '<Actor><Name>Remi Bo</Name><FullName>Remi Bo</FullName><Role>Researcher</Role><Anonymized>false</Anonymized>'
-        '</Actor></Actors></MDGroup></Session></Components></CMD></metadata></record>')
+        '</Actor><Actor><Name>Quillon, Ayla</Name><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
+        '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
     out = ET.tostring(rec, encoding="unicode")
@@ -251,13 +253,18 @@ if EXECUTE:  # review v9: before the transaction, so no commit can go unrecorded
     durable(os.path.join(FOLD, "unpause_intent.json"), R)
 try:
     with engine.begin() as c:
+        # review v18 (GPT): the row locked from this read to the commit, and its source the one the registration minted
         row = c.execute(text("SELECT e.ready_to_run, e.in_walden, e.status, e.source_id, e.pmh_url, e.pmh_set, "
                              "e.metadata_prefix, s.display_name, s.type FROM oai_pmh_endpoint e "
-                             "LEFT JOIN sources s ON s.id = e.source_id WHERE e.id = :id"),
+                             "LEFT JOIN sources s ON s.id = e.source_id WHERE e.id = :id FOR UPDATE OF e"),
                         {"id": ENDPOINT}).mappings().one_or_none()
         if row is None:
             sys.exit(f"refused: endpoint {ENDPOINT} is not registered")
         # review v17 (GPT): the row is still the one registered on 19 Dec (oxjob3749-language-archive-2026-12-19.py)
+        reg = os.path.join(FOLD, "registration.json")
+        minted = [e.get("source_id") for e in (json.load(open(reg)).get("endpoints") or [])] if os.path.exists(reg) else []
+        if len(minted) != 1 or str(minted[0]) != str(row["source_id"]):
+            sys.exit(f"refused: the endpoint's source {row['source_id']} is not the one the registration minted ({minted}, {reg})")
         if (row["pmh_url"] != "https://archive.mpi.nl/oai2" or row["pmh_set"] is not None or row["metadata_prefix"] != "cmd"
                 or row["display_name"] != "The Language Archive (Max Planck Institute for Psycholinguistics)"
                 or row["type"] != "repository"):
