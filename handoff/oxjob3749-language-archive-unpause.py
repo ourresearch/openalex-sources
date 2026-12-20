@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-18"
+APPROVED_REWRITE = "language-archive-dc-19"
 args = sys.argv[1:]
 
 
@@ -203,6 +203,45 @@ la = subprocess.run(["git", "-C", ingest, "show", f"{sha}:language_archive.py"],
 held = re.search(r"^HELD_ENDPOINTS = (.*)$", src, re.M)
 if "language_archive.normalise(record_elem)" not in src or f'VERSION = "{APPROVED_REWRITE}"' not in la:
     sys.exit(f"refused: deploy {sha} does not rewrite the archive's CMD records with {APPROVED_REWRITE}")
+# review v17 (GPT): the release routes THIS endpoint to the rewrite, and the rewrite it ships does what was reviewed
+eps = re.search(r"^LANGUAGE_ARCHIVE_ENDPOINTS = (.*)$", src, re.M)
+if (not eps or eps.group(1).split("#")[0].strip() != '{"' + ENDPOINT + '"}'
+        or "rewrite_cmd = self.state.id in LANGUAGE_ARCHIVE_ENDPOINTS" not in src):
+    sys.exit(f"refused: deploy {sha} does not route {ENDPOINT} to the archive's rewrite "
+             f"({eps.group(0) if eps else 'no LANGUAGE_ARCHIVE_ENDPOINTS'})")
+
+
+def deployed_rewrite_ok(code):
+    """the deployed language_archive.py, run on a made-up record: an anonymised person named nowhere, the Researcher
+    credited, the title the reviewed rewrite gives"""
+    import importlib.util
+    import tempfile
+    import xml.etree.ElementTree as ET
+    with tempfile.TemporaryDirectory() as d:
+        path = os.path.join(d, "language_archive_deployed.py")
+        open(path, "w").write(code)
+        spec = importlib.util.spec_from_file_location("language_archive_deployed", path)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+    rec = ET.fromstring(
+        '<record xmlns="http://www.openarchives.org/OAI/2.0/"><header><identifier>oai:www.mpi.nl:x_9</identifier>'
+        '<datestamp>2024-01-01T00:00:00Z</datestamp></header><metadata><CMD xmlns="http://www.clarin.eu/cmd/"><Header>'
+        '<MdSelfLink>hdl:1839/00-0000-0000-0001-2345-9</MdSelfLink></Header><Components><Session><Name>...</Name>'
+        '<Title>Ayla Quillon</Title><Description>Interview with Ayla Quillon</Description><MDGroup><Actors>'
+        '<Actor><Name>Ayla Quillon</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'
+        '<Actor><Name>Remi Bo</Name><FullName>Remi Bo</FullName><Role>Researcher</Role><Anonymized>false</Anonymized>'
+        '</Actor></Actors></MDGroup></Session></Components></CMD></metadata></record>')
+    if not mod.normalise(rec):
+        return False
+    out = ET.tostring(rec, encoding="unicode")
+    dc = "{http://purl.org/dc/elements/1.1/}"
+    return ("Ayla" not in out and "Quillon" not in out
+            and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
+            and [e.text for e in rec.iter(dc + "creator")] == ["Remi Bo"])
+
+
+if not deployed_rewrite_ok(la):
+    sys.exit(f"refused: deploy {sha}'s language_archive.py does not rewrite a test record as {APPROVED_REWRITE} does")
 if not held or held.group(1).split("#")[0].strip() != "set()":
     # review v8: the line must read exactly `HELD_ENDPOINTS = set()` (a set spread over lines would pass a looser test)
     sys.exit(f"refused: deploy {sha} still holds an endpoint ({held.group(0) if held else 'no HELD_ENDPOINTS'})")
@@ -212,10 +251,17 @@ if EXECUTE:  # review v9: before the transaction, so no commit can go unrecorded
     durable(os.path.join(FOLD, "unpause_intent.json"), R)
 try:
     with engine.begin() as c:
-        row = c.execute(text("SELECT ready_to_run, in_walden, status, source_id FROM oai_pmh_endpoint WHERE id = :id"),
+        row = c.execute(text("SELECT e.ready_to_run, e.in_walden, e.status, e.source_id, e.pmh_url, e.pmh_set, "
+                             "e.metadata_prefix, s.display_name, s.type FROM oai_pmh_endpoint e "
+                             "LEFT JOIN sources s ON s.id = e.source_id WHERE e.id = :id"),
                         {"id": ENDPOINT}).mappings().one_or_none()
         if row is None:
             sys.exit(f"refused: endpoint {ENDPOINT} is not registered")
+        # review v17 (GPT): the row is still the one registered on 19 Dec (oxjob3749-language-archive-2026-12-19.py)
+        if (row["pmh_url"] != "https://archive.mpi.nl/oai2" or row["pmh_set"] is not None or row["metadata_prefix"] != "cmd"
+                or row["display_name"] != "The Language Archive (Max Planck Institute for Psycholinguistics)"
+                or row["type"] != "repository"):
+            sys.exit(f"refused: the endpoint's row is not the one registered: {dict(row)}")
         R["before"] = {k: str(v) for k, v in row.items()}
         if row["status"] != "active" or not row["in_walden"]:
             sys.exit(f"refused: the endpoint is not active and in walden: {dict(row)}")
