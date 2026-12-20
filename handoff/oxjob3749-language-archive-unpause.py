@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-27"
+APPROVED_REWRITE = "language-archive-dc-28"
 args = sys.argv[1:]
 
 
@@ -245,13 +245,15 @@ def deployed_rewrite_ok(code):
         '<Actor><FullName>Ivo, Sofia, M.A.</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
         '<Actor><Name>岚波</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'  # dc-25: written without spaces
         '<Actor><FullName>Dr 岚波</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-27: one word
+        '<Actor><FamilyName>김</FamilyName><GivenName>민</GivenName><Role>Speaker</Role><Anonymized>true</Anonymized>'
+        '</Actor><Actor><FullName>김민</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-28
         '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
     out = ET.tostring(rec, encoding="unicode")
     dc = "{http://purl.org/dc/elements/1.1/}"
     return ("Ayla" not in out and "Quillon" not in out and "Zoë" not in out and "Rémi" not in out and "Sofia" not in out
-            and "Ivo Bo" not in out and "岚波" not in out and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
+            and "Ivo Bo" not in out and "岚波" not in out and "김민" not in out and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
             and [e.text for e in rec.iter(dc + "creator")] == ["Remi Bo"]
             # dc-26: a record that hides someone says so, so the nightly never fills a study's byline past it
             and [e.text for e in rec.iter(dc + "relation")] == ["participants: anonymised"])
