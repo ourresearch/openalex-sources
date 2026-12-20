@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-15"
+APPROVED_REWRITE = "language-archive-dc-17"
 args = sys.argv[1:]
 
 
@@ -138,7 +138,7 @@ if not os.path.isfile(jr) or os.path.islink(jr):
 import hashlib
 if hashlib.sha256(open(jr, "rb").read()).hexdigest() != acc.get("judged_rows_sha256"):
     sys.exit(f"refused: {jr} is not the file the receipt judged (sha256 differs); the endpoint stays paused")
-seen, sure = {k: set() for k in SIZES}, {k: 0 for k in SIZES}
+seen, sure, label = {k: set() for k in SIZES}, {k: 0 for k in SIZES}, {}
 for i, line in enumerate(open(jr), 1):
     if not line.strip():
         continue
@@ -151,6 +151,8 @@ for i, line in enumerate(open(jr), 1):
         sys.exit(f"refused: {jr} line {i} is not one judged card (stratum, native_id once, sure_copy true or false)")
     seen[k].add(nid)
     sure[k] += sc
+    if label.setdefault(nid, sc) is not sc:  # review v15: a record in both strata carries one verdict
+        sys.exit(f"refused: {nid} is judged both a sure copy and not; the endpoint stays paused")
 # review v14: the cards judged are exactly the sample la_fold.py drew from this launch's night A before judging
 # (FOLD/sample_<night A>.json, its sha256 named in the receipt), stratum by stratum
 st_f = os.path.join(FOLD, f"nightb_{bst}.state")
@@ -163,6 +165,7 @@ smp = json.loads(smp_b)
 if hashlib.sha256(smp_b).hexdigest() != acc.get("sample_sha256") or smp.get("night_a") != m.group(1):
     sys.exit(f"refused: {smp_f} is not the sample the receipt judged (sha256 differs); the endpoint stays paused")
 off = [k for k in SIZES if seen[k] != set(smp.get(k) or [])]
+
 if off:
     sys.exit(f"refused: the judged cards are not the sample in {off}; the endpoint stays paused")
 dups = acc.get("sure_copies") or {}
