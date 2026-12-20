@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-24"
+APPROVED_REWRITE = "language-archive-dc-25"
 args = sys.argv[1:]
 
 
@@ -228,7 +228,7 @@ def deployed_rewrite_ok(code):
         '<record xmlns="http://www.openarchives.org/OAI/2.0/"><header><identifier>oai:www.mpi.nl:x_9</identifier>'
         '<datestamp>2024-01-01T00:00:00Z</datestamp></header><metadata><CMD xmlns="http://www.clarin.eu/cmd/"><Header>'
         '<MdSelfLink>hdl:1839/00-0000-0000-0001-2345-9</MdSelfLink></Header><Components><Session><Name>...</Name>'
-        '<Title>Ayla Quillon</Title><Description>Interview with Ayla Quillon</Description><MDGroup><Actors>'
+        '<Title>Ayla Quillon 岚波的录音</Title><Description>Interview with Ayla Quillon</Description><MDGroup><Actors>'
         '<Actor><Name>Ayla Quillon</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'
         '<Actor><Name>Remi Bo</Name><FullName>Remi Bo</FullName><Role>Researcher</Role><Anonymized>false</Anonymized>'
         '</Actor><Actor><Name>Quillon, Ayla</Name><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
@@ -241,13 +241,16 @@ def deployed_rewrite_ok(code):
         '<Actor><FullName>Prof. Sofia Quillon</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
         '<Actor><Name>Dr Ivo Bo</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'  # dc-24: bare names
         '<Actor><FullName>Ivo Bo, PhD</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
+        '<Actor><Name>Sofia Ivo Ph. D.</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'  # dc-25: dots
+        '<Actor><FullName>Ivo, Sofia, M.A.</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
+        '<Actor><Name>岚波</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'  # dc-25: written without spaces
         '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
     out = ET.tostring(rec, encoding="unicode")
     dc = "{http://purl.org/dc/elements/1.1/}"
     return ("Ayla" not in out and "Quillon" not in out and "Zoë" not in out and "Rémi" not in out and "Sofia" not in out
-            and "Ivo Bo" not in out and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
+            and "Ivo Bo" not in out and "岚波" not in out and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
             and [e.text for e in rec.iter(dc + "creator")] == ["Remi Bo"])
 
 
