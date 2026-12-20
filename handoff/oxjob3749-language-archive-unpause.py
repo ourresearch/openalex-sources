@@ -17,6 +17,8 @@ Run on desk from an openalex-sources checkout or worktree (lanes_registry login,
     run-registry handoff/oxjob3749-language-archive-unpause.py --night-b STAMP
     run-registry handoff/oxjob3749-language-archive-unpause.py --night-b STAMP --execute
 Revert (and before any fold rollback): the same with --pause-again [--execute] (ready_to_run = false).
+Review v12: it also refuses without FOLD/acceptance_<night B>.json, the acceptance tests' receipt (every test passed;
+Test 4 (b)'s sure copies at most 5 in 100 in the random 600 and in the mint stratum, the judged rows on disk).
 Review v9: --execute writes FOLD/unpause_intent.json (synced to disk) before its transaction, so a run that dies between
 the commit and unpaused.json still leaves la_fold.py treating the endpoint as unpaused; --pause-again holds FOLD/LOCK;
 --status prints the endpoint's ready_to_run and changes nothing (la_fold.py reads it before a rollback after unpause).
@@ -42,7 +44,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-12"
+APPROVED_REWRITE = "language-archive-dc-13"
 args = sys.argv[1:]
 
 
@@ -61,7 +63,7 @@ if "--status" in args:
     with engine.connect() as c:
         row = c.execute(text("SELECT ready_to_run FROM oai_pmh_endpoint WHERE id = :id"), {"id": ENDPOINT}).one_or_none()
     print("STATUS " + json.dumps({"endpoint": ENDPOINT, "registered": row is not None,
-                                  "ready_to_run": None if row is None else bool(row[0])}))
+                                  "ready_to_run": None if row is None else row[0]}))  # review v12: as stored, NULL too
     sys.exit(0)
 
 if "--pause-again" in args:
@@ -113,6 +115,22 @@ age = (datetime.now(timezone.utc) - datetime.fromisoformat(ok["at"])).total_seco
 if ok.get("target") != "prod" or any(int(x) for x in ok["checks"].values()) or age > 3600:
     sys.exit(f"refused: {okf} is not a fresh, clean production check ({ok}, {age:.0f} s old)")
 R["night_b"] = ok
+# review v12: the acceptance tests passed (ACCEPTANCE.md Tests 1-5 and 7's redirect part; Test 4 (b) sure copies at most
+# 5 in 100 in each judged stratum, never pooled); the session that ran them writes FOLD/acceptance_<night B>.json
+acc_f = os.path.join(FOLD, f"acceptance_{bst}.json")
+try:
+    acc = json.load(open(acc_f))
+except (OSError, ValueError):
+    sys.exit(f"refused: no acceptance receipt {acc_f}; the endpoint stays paused until the tests pass")
+need = {"1", "2", "3", "4a", "4b", "5", "7"}
+dups = acc.get("sure_copies") or {}
+bad = [k for k in ("random", "mint") if not (isinstance(dups.get(k), list) and len(dups[k]) == 2 and int(dups[k][1]) > 0
+                                             and 100 * int(dups[k][0]) <= 5 * int(dups[k][1]))]
+if acc.get("night_b") != bst or not need <= set(acc.get("passed") or []) or bad or int((dups.get("random") or [0, 0])[1]) < 600 \
+        or not os.path.exists(str(acc.get("judged_rows") or "")):
+    sys.exit(f"refused: {acc_f} does not show every acceptance test passed for {bst} (missing {sorted(need - set(acc.get('passed') or []))}, "
+             f"strata over the bar or short {bad}); the endpoint stays paused")
+R["acceptance"] = acc
 
 # 2. the harvester's CURRENT release (its slug's commit) rewrites with the approved rewrite and no longer holds the endpoint
 def current_commit(app):
