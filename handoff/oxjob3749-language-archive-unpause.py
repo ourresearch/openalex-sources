@@ -14,8 +14,8 @@ la_fold.py's reverts then refuse until the endpoint is paused again with --pause
 FOLD/repaused.json): the fold's rollback covers only the held first harvest.
 
 Run on desk from an openalex-sources checkout or worktree (lanes_registry login, rows only):
-    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP
-    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-unpause.py --night-b STAMP --execute
+    run-registry handoff/oxjob3749-language-archive-unpause.py --night-b STAMP
+    run-registry handoff/oxjob3749-language-archive-unpause.py --night-b STAMP --execute
 Revert (and before any fold rollback): the same with --pause-again [--execute] (ready_to_run = false).
 Review v9: --execute writes FOLD/unpause_intent.json (synced to disk) before its transaction, so a run that dies between
 the commit and unpaused.json still leaves la_fold.py treating the endpoint as unpaused; --pause-again holds FOLD/LOCK;
@@ -42,7 +42,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-11"
+APPROVED_REWRITE = "language-archive-dc-12"
 args = sys.argv[1:]
 
 

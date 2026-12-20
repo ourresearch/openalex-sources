@@ -16,8 +16,8 @@ ready_to_run, which starts FALSE: the scheduled harvest leaves the endpoint alon
 first harvest).
 
 Run on desk from an openalex-sources checkout or worktree (lanes_registry login, rows only):
-    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-2026-12-19.py
-    python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob3749-language-archive-2026-12-19.py --execute
+    run-registry handoff/oxjob3749-language-archive-2026-12-19.py
+    run-registry handoff/oxjob3749-language-archive-2026-12-19.py --execute
 Revert, before a harvest: DELETE FROM oai_pmh_endpoint WHERE id = 'vhz35xysfiosw3jk2ihs' AND source_id = <receipt
 minted>; DELETE FROM sources WHERE id = <receipt minted>. After a harvest: the fold's recovery order (oxjobs #3749
 work/LAUNCH.md: the endpoint paused again, then la_fold.py revert-b and revert-a), never a denylist on the endpoint's
