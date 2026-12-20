@@ -1,0 +1,2 @@
+source,name,issns,list,list_title,list_key,expect_apc_usd_before,expect_apc_prices_before,new_apc_prices,new_apc_usd,jump,is_oa,crossref_2026,works_no_exact_year,why_confirmed
+S55147621,Molecular Imaging,1535-3508 1536-0121,sage_gold,Molecular Imaging,J814 MIX,2175,"[{""price"":2175,""currency"":""USD""}]","[{""price"":2250,""currency"":""USD""}]",2250,0.034,True,"1535-3508: 20 works 2026, SAGE Publications",679,SAGE's Gold OA 2026 list (its own row; the Choice row is SAGE's blanket listing); DOAJ has_apc USD 2175 = ours; series ends 2024

@@ -1,0 +1,27 @@
+{
+ "run_at": "2026-12-20T23:11:02.460931+00:00",
+ "execute": true,
+ "job": "oxjob #1855 publisher 2026 list prices, pricelists 2026 part 6a gold (28578 held rows) (ZD 28578)",
+ "written": [
+  {
+   "id": 55147621,
+   "name": "Molecular Imaging",
+   "list": "sage_gold",
+   "apc_usd_before": 2175,
+   "apc_prices_before": [
+    {
+     "price": 2175,
+     "currency": "USD"
+    }
+   ],
+   "apc_usd": 2250,
+   "apc_prices": [
+    {
+     "price": 2250,
+     "currency": "USD"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}
