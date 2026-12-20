@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-17"
+APPROVED_REWRITE = "language-archive-dc-18"
 args = sys.argv[1:]
 
 
