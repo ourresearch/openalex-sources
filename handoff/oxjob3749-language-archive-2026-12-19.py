@@ -114,7 +114,8 @@ try:
     print("COMMITTED")
     # review v18 (GPT): the minted source id, for the unpause to require exactly (written only after the commit)
     fold = os.path.expanduser("~/ox/oxdata/language-archive-sessions-as-components/fold")
-    if R["endpoints"] and os.path.isdir(fold):
+    if R["endpoints"]:
+        os.makedirs(fold, exist_ok=True)  # review v19 (Gemini): the fold folder may not exist yet on Day 1
         tmp = os.path.join(fold, "registration.json.tmp")
         with open(tmp, "w") as f:
             json.dump(R, f, default=str, ensure_ascii=False, indent=1)

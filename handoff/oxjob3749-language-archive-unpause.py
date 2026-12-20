@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-20"
+APPROVED_REWRITE = "language-archive-dc-21"
 args = sys.argv[1:]
 
 
@@ -232,12 +232,14 @@ def deployed_rewrite_ok(code):
         '<Actor><Name>Ayla Quillon</Name><Role>Speaker</Role><Anonymized>true</Anonymized></Actor>'
         '<Actor><Name>Remi Bo</Name><FullName>Remi Bo</FullName><Role>Researcher</Role><Anonymized>false</Anonymized>'
         '</Actor><Actor><Name>Quillon, Ayla</Name><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'
+        '<Actor><GivenName>Zoë</GivenName><FamilyName>Ivo</FamilyName><Role>Speaker</Role><Anonymized>true</Anonymized>'
+        '</Actor><Contributor><Name>Zoë Ivo</Name><Role>Researcher</Role></Contributor>'
         '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
     out = ET.tostring(rec, encoding="unicode")
     dc = "{http://purl.org/dc/elements/1.1/}"
-    return ("Ayla" not in out and "Quillon" not in out
+    return ("Ayla" not in out and "Quillon" not in out and "Zoë" not in out
             and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
             and [e.text for e in rec.iter(dc + "creator")] == ["Remi Bo"])
 
@@ -249,8 +251,6 @@ if not held or held.group(1).split("#")[0].strip() != "set()":
     sys.exit(f"refused: deploy {sha} still holds an endpoint ({held.group(0) if held else 'no HELD_ENDPOINTS'})")
 R["ingest_release"] = sha
 
-if EXECUTE:  # review v9: before the transaction, so no commit can go unrecorded
-    durable(os.path.join(FOLD, "unpause_intent.json"), R)
 try:
     with engine.begin() as c:
         # review v18 (GPT): the row locked from this read to the commit, and its source the one the registration minted
@@ -275,6 +275,9 @@ try:
         if row["ready_to_run"]:
             print("already ready_to_run; nothing to do")
         else:
+            if EXECUTE:  # review v9: before the write, so no commit can go unrecorded; review v19 (Gemini): only once
+                # every check has passed, so a refused run leaves no intent behind (it would start the 6-hour re-pause wait)
+                durable(os.path.join(FOLD, "unpause_intent.json"), R)
             n = c.execute(text("UPDATE oai_pmh_endpoint SET ready_to_run = true WHERE id = :id AND ready_to_run = false"),
                           {"id": ENDPOINT}).rowcount
             assert n == 1, n
