@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-28"
+APPROVED_REWRITE = "language-archive-dc-29"
 args = sys.argv[1:]
 
 
@@ -224,6 +224,7 @@ def deployed_rewrite_ok(code):
         spec = importlib.util.spec_from_file_location("language_archive_deployed", path)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
+    # a test record: every name in it is invented for the test and belongs to nobody
     rec = ET.fromstring(
         '<record xmlns="http://www.openarchives.org/OAI/2.0/"><header><identifier>oai:www.mpi.nl:x_9</identifier>'
         '<datestamp>2024-01-01T00:00:00Z</datestamp></header><metadata><CMD xmlns="http://www.clarin.eu/cmd/"><Header>'
@@ -247,13 +248,15 @@ def deployed_rewrite_ok(code):
         '<Actor><FullName>Dr 岚波</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-27: one word
         '<Actor><FamilyName>김</FamilyName><GivenName>민</GivenName><Role>Speaker</Role><Anonymized>true</Anonymized>'
         '</Actor><Actor><FullName>김민</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-28
+        '<Actor><FullName>Dr 岚 波</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-29: a space
         '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
     out = ET.tostring(rec, encoding="unicode")
     dc = "{http://purl.org/dc/elements/1.1/}"
     return ("Ayla" not in out and "Quillon" not in out and "Zoë" not in out and "Rémi" not in out and "Sofia" not in out
-            and "Ivo Bo" not in out and "岚波" not in out and "김민" not in out and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
+            and "Ivo Bo" not in out and "岚波" not in out and "김민" not in out and "岚 波" not in out
+            and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
             and [e.text for e in rec.iter(dc + "creator")] == ["Remi Bo"]
             # dc-26: a record that hides someone says so, so the nightly never fills a study's byline past it
             and [e.text for e in rec.iter(dc + "relation")] == ["participants: anonymised"])
