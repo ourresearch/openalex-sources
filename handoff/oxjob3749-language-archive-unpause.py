@@ -18,9 +18,9 @@ Run on desk from an openalex-sources checkout or worktree (lanes_registry login,
     run-registry handoff/oxjob3749-language-archive-unpause.py --night-b STAMP --execute
 Revert (and before any fold rollback): the same with --pause-again [--execute] (ready_to_run = false).
 Review v12: it also refuses without FOLD/acceptance_<night B>.json, the acceptance tests' receipt (every test passed;
-Test 4 (b)'s sure copies at most 20 in the random 600 and in the 600 new works, the judged rows on disk).
+Test 4 (b)'s sure copies at most 20 in the random 600 and 47 in the 1,200 new works, the judged rows on disk).
 Review v13: Test 4 (b) is recounted from the judged rows (JSONL: stratum, native_id, sure_copy), whose sha256 the
-receipt names: exactly 600 random and 600 mint cards, each record once, the counts equal to the receipt's.
+receipt names: exactly 600 random and 1,200 mint cards, each record once, the counts equal to the receipt's.
 Review v9: --execute writes FOLD/unpause_intent.json (synced to disk) before its transaction, so a run that dies between
 the commit and unpaused.json still leaves la_fold.py treating the endpoint as unpaused; --pause-again holds FOLD/LOCK;
 --status prints the endpoint's ready_to_run and changes nothing (la_fold.py reads it before a rollback after unpause).
@@ -118,7 +118,7 @@ if ok.get("target") != "prod" or any(int(x) for x in ok["checks"].values()) or a
     sys.exit(f"refused: {okf} is not a fresh, clean production check ({ok}, {age:.0f} s old)")
 R["night_b"] = ok
 # review v12: the acceptance tests passed (ACCEPTANCE.md Tests 1-5 and 7's redirect part; Test 4 (b) sure copies at most
-# 20 of 600 in each judged stratum, never pooled); the session that ran them writes FOLD/acceptance_<night B>.json
+# 20 of 600 random records and 47 of 1,200 new works, never pooled); the session that ran them writes FOLD/acceptance_<night B>.json
 acc_f = os.path.join(FOLD, f"acceptance_{bst}.json")
 try:
     acc = json.load(open(acc_f))
@@ -130,8 +130,9 @@ if acc.get("night_b") != bst or not need <= set(acc.get("passed") or []):
              f"(missing {sorted(need - set(acc.get('passed') or []))}); the endpoint stays paused")
 # review v13: Test 4 (b) is recounted here from the judged rows themselves (one JSON object a line: stratum "random" or
 # "mint", native_id, sure_copy true or false), which must be a regular file whose sha256 the receipt names: exactly
-# 600 random and 600 mint cards, each record once, and in each stratum at most 20 sure copies, matching the receipt
-SIZES, SURE_MAX = {"random": 600, "mint": 600}, 20  # RULINGS § 3, 17 Dec 2026: 95% confident of at most 5 in 100
+# 600 random and 1,200 mint cards, each record once, and at most 20 and 47 sure copies, matching the receipt
+# RULINGS § 3, 17 Dec 2026: 95% confident of at most 5 in 100 (exact binomial: 3.2% and 4.5%)
+SIZES, SURE_MAX = {"random": 600, "mint": 1200}, {"random": 20, "mint": 47}
 jr = str(acc.get("judged_rows") or "")
 if not os.path.isfile(jr) or os.path.islink(jr):
     sys.exit(f"refused: the judged rows {jr!r} are not a regular file; the endpoint stays paused")
@@ -169,11 +170,11 @@ off = [k for k in SIZES if seen[k] != set(smp.get(k) or [])]
 if off:
     sys.exit(f"refused: the judged cards are not the sample in {off}; the endpoint stays paused")
 dups = acc.get("sure_copies") or {}
-bad = [k for k in SIZES if len(seen[k]) != SIZES[k] or sure[k] > SURE_MAX
+bad = [k for k in SIZES if len(seen[k]) != SIZES[k] or sure[k] > SURE_MAX[k]
        or dups.get(k) != [sure[k], SIZES[k]]]
 if bad:
     sys.exit(f"refused: Test 4 (b) recounted from {jr}: " + ", ".join(
-        f"{k} {sure[k]} sure of {len(seen[k])} cards (must be {SIZES[k]} cards, at most {SURE_MAX} sure; receipt says "
+        f"{k} {sure[k]} sure of {len(seen[k])} cards (must be {SIZES[k]} cards, at most {SURE_MAX[k]} sure; receipt says "
         f"{dups.get(k)})" for k in bad) + "; the endpoint stays paused")
 R["acceptance"] = acc
 
