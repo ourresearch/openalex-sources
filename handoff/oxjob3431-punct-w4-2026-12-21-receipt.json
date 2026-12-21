@@ -1,0 +1,1497 @@
+{
+ "run_at": "2026-12-21T13:55:44.910381+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 3431,
+ "approved_by": "Jason's standing authority for data-bugs (charter plans/data-bugs.md rule 3: reversible, bar passed on a fresh sample, under the cap); right = the publisher's own deposit (charter 'What right means' 2026-10-26); bar 4: #3431 evidence/bar4_summary.json",
+ "counts": {
+  "planned": 161,
+  "written": 161,
+  "skipped": 0
+ },
+ "skipped": [],
+ "renames": [
+  {
+   "id": 4210187594,
+   "before": {
+    "display_name": "Journal of Physics Conference Series"
+   },
+   "after": {
+    "display_name": "Journal of Physics: Conference Series"
+   }
+  },
+  {
+   "id": 145630073,
+   "before": {
+    "display_name": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment"
+   },
+   "after": {
+    "display_name": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+   }
+  },
+  {
+   "id": 154732359,
+   "before": {
+    "display_name": "Materials Science and Engineering A"
+   },
+   "after": {
+    "display_name": "Materials Science and Engineering: A"
+   }
+  },
+  {
+   "id": 34296711,
+   "before": {
+    "display_name": "Physica B Condensed Matter"
+   },
+   "after": {
+    "display_name": "Physica B: Condensed Matter"
+   }
+  },
+  {
+   "id": 190924190,
+   "before": {
+    "display_name": "Journal of Physics Condensed Matter"
+   },
+   "after": {
+    "display_name": "Journal of Physics: Condensed Matter"
+   }
+  },
+  {
+   "id": 113542562,
+   "before": {
+    "display_name": "Nuclear Instruments and Methods in Physics Research Section B Beam Interactions with Materials and Atoms"
+   },
+   "after": {
+    "display_name": "Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms"
+   }
+  },
+  {
+   "id": 111927887,
+   "before": {
+    "display_name": "Journal of Physics D Applied Physics"
+   },
+   "after": {
+    "display_name": "Journal of Physics D: Applied Physics"
+   }
+  },
+  {
+   "id": 2739064124,
+   "before": {
+    "display_name": "Research Society and Development"
+   },
+   "after": {
+    "display_name": "Research, Society and Development"
+   }
+  },
+  {
+   "id": 24688465,
+   "before": {
+    "display_name": "Physica A Statistical Mechanics and its Applications"
+   },
+   "after": {
+    "display_name": "Physica A: Statistical Mechanics and its Applications"
+   }
+  },
+  {
+   "id": 98010888,
+   "before": {
+    "display_name": "JNCI Journal of the National Cancer Institute"
+   },
+   "after": {
+    "display_name": "JNCI: Journal of the National Cancer Institute"
+   }
+  },
+  {
+   "id": 134773490,
+   "before": {
+    "display_name": "Journal of Neurology Neurosurgery & Psychiatry"
+   },
+   "after": {
+    "display_name": "Journal of Neurology, Neurosurgery & Psychiatry"
+   }
+  },
+  {
+   "id": 189509794,
+   "before": {
+    "display_name": "Journal of Materials Science Materials in Electronics"
+   },
+   "after": {
+    "display_name": "Journal of Materials Science: Materials in Electronics"
+   }
+  },
+  {
+   "id": 4210186100,
+   "before": {
+    "display_name": "Aleph UCLA Undergraduate Research Journal for the Humanities and Social Sciences"
+   },
+   "after": {
+    "display_name": "Aleph, UCLA Undergraduate Research Journal for the Humanities and Social Sciences"
+   }
+  },
+  {
+   "id": 96873385,
+   "before": {
+    "display_name": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy"
+   },
+   "after": {
+    "display_name": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
+   }
+  },
+  {
+   "id": 119123570,
+   "before": {
+    "display_name": "Heart Lung and Circulation"
+   },
+   "after": {
+    "display_name": "Heart, Lung and Circulation"
+   }
+  },
+  {
+   "id": 4210167992,
+   "before": {
+    "display_name": "Journal of Physics A Mathematical and General"
+   },
+   "after": {
+    "display_name": "Journal of Physics A: Mathematical and General"
+   }
+  },
+  {
+   "id": 84179801,
+   "before": {
+    "display_name": "Applied Catalysis A General"
+   },
+   "after": {
+    "display_name": "Applied Catalysis A: General"
+   }
+  },
+  {
+   "id": 92424588,
+   "before": {
+    "display_name": "Revue belge de philologie et d histoire"
+   },
+   "after": {
+    "display_name": "Revue belge de philologie et d'histoire"
+   }
+  },
+  {
+   "id": 93410275,
+   "before": {
+    "display_name": "Graefe s Archive for Clinical and Experimental Ophthalmology"
+   },
+   "after": {
+    "display_name": "Graefe's Archive for Clinical and Experimental Ophthalmology"
+   }
+  },
+  {
+   "id": 174332447,
+   "before": {
+    "display_name": "Annals of Otology Rhinology & Laryngology"
+   },
+   "after": {
+    "display_name": "Annals of Otology, Rhinology & Laryngology"
+   }
+  },
+  {
+   "id": 139143312,
+   "before": {
+    "display_name": "Annales Histoire Sciences Sociales"
+   },
+   "after": {
+    "display_name": "Annales. Histoire, Sciences Sociales"
+   }
+  },
+  {
+   "id": 108417319,
+   "before": {
+    "display_name": "Journal of Physics B Atomic Molecular and Optical Physics"
+   },
+   "after": {
+    "display_name": "Journal of Physics B: Atomic, Molecular and Optical Physics"
+   }
+  },
+  {
+   "id": 92465984,
+   "before": {
+    "display_name": "Journal of Polymer Science Part A Polymer Chemistry"
+   },
+   "after": {
+    "display_name": "Journal of Polymer Science Part A: Polymer Chemistry"
+   }
+  },
+  {
+   "id": 36114782,
+   "before": {
+    "display_name": "Journal of the Society of Materials Science Japan"
+   },
+   "after": {
+    "display_name": "Journal of the Society of Materials Science, Japan"
+   }
+  },
+  {
+   "id": 153558830,
+   "before": {
+    "display_name": "Annals of Allergy Asthma & Immunology"
+   },
+   "after": {
+    "display_name": "Annals of Allergy, Asthma & Immunology"
+   }
+  },
+  {
+   "id": 985209115,
+   "before": {
+    "display_name": "Oral Surgery Oral Medicine Oral Pathology and Oral Radiology"
+   },
+   "after": {
+    "display_name": "Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology"
+   }
+  },
+  {
+   "id": 79244937,
+   "before": {
+    "display_name": "Journal of Physics A Mathematical and Theoretical"
+   },
+   "after": {
+    "display_name": "Journal of Physics A: Mathematical and Theoretical"
+   }
+  },
+  {
+   "id": 94095188,
+   "before": {
+    "display_name": "Bioscience Biotechnology and Biochemistry"
+   },
+   "after": {
+    "display_name": "Bioscience, Biotechnology, and Biochemistry"
+   }
+  },
+  {
+   "id": 84414767,
+   "before": {
+    "display_name": "Annales d Endocrinologie"
+   },
+   "after": {
+    "display_name": "Annales d'Endocrinologie"
+   }
+  },
+  {
+   "id": 207713678,
+   "before": {
+    "display_name": "Journal of Molecular Structure THEOCHEM"
+   },
+   "after": {
+    "display_name": "Journal of Molecular Structure: THEOCHEM"
+   }
+  },
+  {
+   "id": 25155249,
+   "before": {
+    "display_name": "Journal of Alzheimer s Disease"
+   },
+   "after": {
+    "display_name": "Journal of Alzheimer's Disease"
+   }
+  },
+  {
+   "id": 2898598332,
+   "before": {
+    "display_name": "Hematology Transfusion and Cell Therapy"
+   },
+   "after": {
+    "display_name": "Hematology, Transfusion and Cell Therapy"
+   }
+  },
+  {
+   "id": 164261264,
+   "before": {
+    "display_name": "Journal of Physics C Solid State Physics"
+   },
+   "after": {
+    "display_name": "Journal of Physics C: Solid State Physics"
+   }
+  },
+  {
+   "id": 166990724,
+   "before": {
+    "display_name": "IEICE Transactions on Fundamentals of Electronics Communications and Computer Sciences"
+   },
+   "after": {
+    "display_name": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences"
+   }
+  },
+  {
+   "id": 23074404,
+   "before": {
+    "display_name": "Physica E Low-dimensional Systems and Nanostructures"
+   },
+   "after": {
+    "display_name": "Physica E: Low-dimensional Systems and Nanostructures"
+   }
+  },
+  {
+   "id": 23262770,
+   "before": {
+    "display_name": "Bibliothèque de l école des chartes"
+   },
+   "after": {
+    "display_name": "Bibliothèque de l'école des chartes"
+   }
+  },
+  {
+   "id": 59157177,
+   "before": {
+    "display_name": "Annales Françaises d Anesthésie et de Réanimation"
+   },
+   "after": {
+    "display_name": "Annales Françaises d'Anesthésie et de Réanimation"
+   }
+  },
+  {
+   "id": 185297315,
+   "before": {
+    "display_name": "Agriculture Ecosystems & Environment"
+   },
+   "after": {
+    "display_name": "Agriculture, Ecosystems & Environment"
+   }
+  },
+  {
+   "id": 23813625,
+   "before": {
+    "display_name": "Journal of Plastic Reconstructive & Aesthetic Surgery"
+   },
+   "after": {
+    "display_name": "Journal of Plastic, Reconstructive & Aesthetic Surgery"
+   }
+  },
+  {
+   "id": 52459750,
+   "before": {
+    "display_name": "Journal of Molecular Catalysis A Chemical"
+   },
+   "after": {
+    "display_name": "Journal of Molecular Catalysis A: Chemical"
+   }
+  },
+  {
+   "id": 179325419,
+   "before": {
+    "display_name": "Journal Français d Ophtalmologie"
+   },
+   "after": {
+    "display_name": "Journal Français d'Ophtalmologie"
+   }
+  },
+  {
+   "id": 92747870,
+   "before": {
+    "display_name": "Revue d Épidémiologie et de Santé Publique"
+   },
+   "after": {
+    "display_name": "Revue d'Épidémiologie et de Santé Publique"
+   }
+  },
+  {
+   "id": 187806540,
+   "before": {
+    "display_name": "Chaos An Interdisciplinary Journal of Nonlinear Science"
+   },
+   "after": {
+    "display_name": "Chaos: An Interdisciplinary Journal of Nonlinear Science"
+   }
+  },
+  {
+   "id": 103398315,
+   "before": {
+    "display_name": "Spectrochimica Acta Part B Atomic Spectroscopy"
+   },
+   "after": {
+    "display_name": "Spectrochimica Acta Part B: Atomic Spectroscopy"
+   }
+  },
+  {
+   "id": 121161810,
+   "before": {
+    "display_name": "Proteins Structure Function and Bioinformatics"
+   },
+   "after": {
+    "display_name": "Proteins: Structure, Function, and Bioinformatics"
+   }
+  },
+  {
+   "id": 25157213,
+   "before": {
+    "display_name": "Journal of Guidance Control and Dynamics"
+   },
+   "after": {
+    "display_name": "Journal of Guidance, Control, and Dynamics"
+   }
+  },
+  {
+   "id": 175770247,
+   "before": {
+    "display_name": "Journal of Polymer Science Part B Polymer Physics"
+   },
+   "after": {
+    "display_name": "Journal of Polymer Science Part B: Polymer Physics"
+   }
+  },
+  {
+   "id": 2755060417,
+   "before": {
+    "display_name": "Ear Nose & Throat Journal"
+   },
+   "after": {
+    "display_name": "Ear, Nose & Throat Journal"
+   }
+  },
+  {
+   "id": 78376336,
+   "before": {
+    "display_name": "Journal of Physics G Nuclear and Particle Physics"
+   },
+   "after": {
+    "display_name": "Journal of Physics G: Nuclear and Particle Physics"
+   }
+  },
+  {
+   "id": 18051569,
+   "before": {
+    "display_name": "Resources Conservation and Recycling"
+   },
+   "after": {
+    "display_name": "Resources, Conservation and Recycling"
+   }
+  },
+  {
+   "id": 4210230469,
+   "before": {
+    "display_name": "Izvestia Herzen University Journal of Humanities & Sciences"
+   },
+   "after": {
+    "display_name": "Izvestia: Herzen University Journal of Humanities & Sciences"
+   }
+  },
+  {
+   "id": 5458151,
+   "before": {
+    "display_name": "Combustion Explosion and Shock Waves"
+   },
+   "after": {
+    "display_name": "Combustion, Explosion and Shock Waves"
+   }
+  },
+  {
+   "id": 194945867,
+   "before": {
+    "display_name": "JONA The Journal of Nursing Administration"
+   },
+   "after": {
+    "display_name": "JONA: The Journal of Nursing Administration"
+   }
+  },
+  {
+   "id": 122731057,
+   "before": {
+    "display_name": "Pharmacotherapy The Journal of Human Pharmacology and Drug Therapy"
+   },
+   "after": {
+    "display_name": "Pharmacotherapy: The Journal of Human Pharmacology and Drug Therapy"
+   }
+  },
+  {
+   "id": 131387491,
+   "before": {
+    "display_name": "Journal of Wound Ostomy and Continence Nursing"
+   },
+   "after": {
+    "display_name": "Journal of Wound, Ostomy and Continence Nursing"
+   }
+  },
+  {
+   "id": 1044485955,
+   "before": {
+    "display_name": "Bulletin de l Académie vétérinaire de France"
+   },
+   "after": {
+    "display_name": "Bulletin de l'Académie vétérinaire de France"
+   }
+  },
+  {
+   "id": 147980290,
+   "before": {
+    "display_name": "Bulletin de l Académie Nationale de Médecine"
+   },
+   "after": {
+    "display_name": "Bulletin de l'Académie Nationale de Médecine"
+   }
+  },
+  {
+   "id": 36470231,
+   "before": {
+    "display_name": "Indian Journal of Dermatology Venereology and Leprology"
+   },
+   "after": {
+    "display_name": "Indian Journal of Dermatology, Venereology and Leprology"
+   }
+  },
+  {
+   "id": 4210222386,
+   "before": {
+    "display_name": "Vestnik of Lobachevsky State University of Nizhni Novgorod Series Social Sciences"
+   },
+   "after": {
+    "display_name": "Vestnik of Lobachevsky State University of Nizhni Novgorod. Series: Social Sciences"
+   }
+  },
+  {
+   "id": 128556326,
+   "before": {
+    "display_name": "Journal of Combinatorial Theory Series A"
+   },
+   "after": {
+    "display_name": "Journal of Combinatorial Theory, Series A"
+   }
+  },
+  {
+   "id": 72546408,
+   "before": {
+    "display_name": "Zentralblatt für Chirurgie - Zeitschrift für Allgemeine Viszeral- Thorax- und Gefäßchirurgie"
+   },
+   "after": {
+    "display_name": "Zentralblatt für Chirurgie - Zeitschrift für Allgemeine, Viszeral-, Thorax- und Gefäßchirurgie"
+   }
+  },
+  {
+   "id": 4210204620,
+   "before": {
+    "display_name": "Tambov University Reports Series Natural and Technical Sciences"
+   },
+   "after": {
+    "display_name": "Tambov University Reports. Series: Natural and Technical Sciences"
+   }
+  },
+  {
+   "id": 4210178661,
+   "before": {
+    "display_name": "Archives The Journal of the British Records Association"
+   },
+   "after": {
+    "display_name": "Archives: The Journal of the British Records Association"
+   }
+  },
+  {
+   "id": 181849574,
+   "before": {
+    "display_name": "Propellants Explosives Pyrotechnics"
+   },
+   "after": {
+    "display_name": "Propellants, Explosives, Pyrotechnics"
+   }
+  },
+  {
+   "id": 50222406,
+   "before": {
+    "display_name": "IEEE Transactions on Components Packaging and Manufacturing Technology"
+   },
+   "after": {
+    "display_name": "IEEE Transactions on Components, Packaging and Manufacturing Technology"
+   }
+  },
+  {
+   "id": 201045011,
+   "before": {
+    "display_name": "Veterinary Clinics of North America Small Animal Practice"
+   },
+   "after": {
+    "display_name": "Veterinary Clinics of North America: Small Animal Practice"
+   }
+  },
+  {
+   "id": 182325219,
+   "before": {
+    "display_name": "Annales Médico-psychologiques revue psychiatrique"
+   },
+   "after": {
+    "display_name": "Annales Médico-psychologiques, revue psychiatrique"
+   }
+  },
+  {
+   "id": 2898601235,
+   "before": {
+    "display_name": "Kinésithérapie la Revue"
+   },
+   "after": {
+    "display_name": "Kinésithérapie, la Revue"
+   }
+  },
+  {
+   "id": 129376536,
+   "before": {
+    "display_name": "JCR Journal of Clinical Rheumatology"
+   },
+   "after": {
+    "display_name": "JCR: Journal of Clinical Rheumatology"
+   }
+  },
+  {
+   "id": 183330462,
+   "before": {
+    "display_name": "L Homme"
+   },
+   "after": {
+    "display_name": "L'Homme"
+   }
+  },
+  {
+   "id": 122199241,
+   "before": {
+    "display_name": "Software Practice and Experience"
+   },
+   "after": {
+    "display_name": "Software: Practice and Experience"
+   }
+  },
+  {
+   "id": 157446210,
+   "before": {
+    "display_name": "Millennium Journal of International Studies"
+   },
+   "after": {
+    "display_name": "Millennium: Journal of International Studies"
+   }
+  },
+  {
+   "id": 4210223131,
+   "before": {
+    "display_name": "International Journal of Radiation Biology and Related Studies in Physics Chemistry and Medicine"
+   },
+   "after": {
+    "display_name": "International Journal of Radiation Biology and Related Studies in Physics, Chemistry and Medicine"
+   }
+  },
+  {
+   "id": 196369100,
+   "before": {
+    "display_name": "Revue philosophique de la France et de l étranger"
+   },
+   "after": {
+    "display_name": "Revue philosophique de la France et de l'étranger"
+   }
+  },
+  {
+   "id": 2737873557,
+   "before": {
+    "display_name": "Dilemas contemporáneos Educación Política y Valores"
+   },
+   "after": {
+    "display_name": "Dilemas contemporáneos: Educación, Política y Valores"
+   }
+  },
+  {
+   "id": 134891020,
+   "before": {
+    "display_name": "Annals of the Academy of Medicine Singapore"
+   },
+   "after": {
+    "display_name": "Annals of the Academy of Medicine, Singapore"
+   }
+  },
+  {
+   "id": 75298943,
+   "before": {
+    "display_name": "Environment Science and Policy for Sustainable Development"
+   },
+   "after": {
+    "display_name": "Environment: Science and Policy for Sustainable Development"
+   }
+  },
+  {
+   "id": 31518353,
+   "before": {
+    "display_name": "Tellus A Dynamic Meteorology and Oceanography"
+   },
+   "after": {
+    "display_name": "Tellus A: Dynamic Meteorology and Oceanography"
+   }
+  },
+  {
+   "id": 76152103,
+   "before": {
+    "display_name": "IEEE Transactions on Systems Man and Cybernetics"
+   },
+   "after": {
+    "display_name": "IEEE Transactions on Systems, Man, and Cybernetics"
+   }
+  },
+  {
+   "id": 84964104,
+   "before": {
+    "display_name": "Numerical Heat Transfer Part A Applications"
+   },
+   "after": {
+    "display_name": "Numerical Heat Transfer, Part A: Applications"
+   }
+  },
+  {
+   "id": 80729884,
+   "before": {
+    "display_name": "Nanomedicine Nanotechnology Biology and Medicine"
+   },
+   "after": {
+    "display_name": "Nanomedicine: Nanotechnology, Biology and Medicine"
+   }
+  },
+  {
+   "id": 2939117604,
+   "before": {
+    "display_name": "Journal of Combinatorial Theory Series B"
+   },
+   "after": {
+    "display_name": "Journal of Combinatorial Theory, Series B"
+   }
+  },
+  {
+   "id": 117649290,
+   "before": {
+    "display_name": "Revue d histoire littéraire de la France"
+   },
+   "after": {
+    "display_name": "Revue d'histoire littéraire de la France"
+   }
+  },
+  {
+   "id": 4210200752,
+   "before": {
+    "display_name": "Flow Turbulence and Combustion"
+   },
+   "after": {
+    "display_name": "Flow, Turbulence and Combustion"
+   }
+  },
+  {
+   "id": 2751888549,
+   "before": {
+    "display_name": "La Revue de l Infirmière"
+   },
+   "after": {
+    "display_name": "La Revue de l'Infirmière"
+   }
+  },
+  {
+   "id": 176975696,
+   "before": {
+    "display_name": "Cahiers d études africaines"
+   },
+   "after": {
+    "display_name": "Cahiers d'études africaines"
+   }
+  },
+  {
+   "id": 99404374,
+   "before": {
+    "display_name": "Neuropsychiatrie de l Enfance et de l Adolescence"
+   },
+   "after": {
+    "display_name": "Neuropsychiatrie de l'Enfance et de l'Adolescence"
+   }
+  },
+  {
+   "id": 69718200,
+   "before": {
+    "display_name": "Primary Care Clinics in Office Practice"
+   },
+   "after": {
+    "display_name": "Primary Care: Clinics in Office Practice"
+   }
+  },
+  {
+   "id": 91977350,
+   "before": {
+    "display_name": "Bulletins et Mémoires de la Société d anthropologie de Paris"
+   },
+   "after": {
+    "display_name": "Bulletins et Mémoires de la Société d'anthropologie de Paris"
+   }
+  },
+  {
+   "id": 4210238191,
+   "before": {
+    "display_name": "Chronique d Egypte"
+   },
+   "after": {
+    "display_name": "Chronique d'Egypte"
+   }
+  },
+  {
+   "id": 6931765,
+   "before": {
+    "display_name": "Scandinavian Journal of Work Environment & Health"
+   },
+   "after": {
+    "display_name": "Scandinavian Journal of Work, Environment & Health"
+   }
+  },
+  {
+   "id": 38657515,
+   "before": {
+    "display_name": "Anatomia Histologia Embryologia"
+   },
+   "after": {
+    "display_name": "Anatomia, Histologia, Embryologia"
+   }
+  },
+  {
+   "id": 148178125,
+   "before": {
+    "display_name": "Progress in Photovoltaics Research and Applications"
+   },
+   "after": {
+    "display_name": "Progress in Photovoltaics: Research and Applications"
+   }
+  },
+  {
+   "id": 124485727,
+   "before": {
+    "display_name": "Zeitschrift für Evidenz Fortbildung und Qualität im Gesundheitswesen"
+   },
+   "after": {
+    "display_name": "Zeitschrift für Evidenz, Fortbildung und Qualität im Gesundheitswesen"
+   }
+  },
+  {
+   "id": 74137783,
+   "before": {
+    "display_name": "Revue de l Art"
+   },
+   "after": {
+    "display_name": "Revue de l'Art"
+   }
+  },
+  {
+   "id": 2898300460,
+   "before": {
+    "display_name": "Annales françaises d Oto-rhino-laryngologie et de Pathologie Cervico-faciale"
+   },
+   "after": {
+    "display_name": "Annales françaises d'Oto-rhino-laryngologie et de Pathologie Cervico-faciale"
+   }
+  },
+  {
+   "id": 4306505502,
+   "before": {
+    "display_name": "Cahiers d Outre-Mer"
+   },
+   "after": {
+    "display_name": "Cahiers d'Outre-Mer"
+   }
+  },
+  {
+   "id": 4210188384,
+   "before": {
+    "display_name": "Earth Moon and Planets"
+   },
+   "after": {
+    "display_name": "Earth, Moon, and Planets"
+   }
+  },
+  {
+   "id": 4210189149,
+   "before": {
+    "display_name": "Revue Juridique de l Environnement"
+   },
+   "after": {
+    "display_name": "Revue Juridique de l'Environnement"
+   }
+  },
+  {
+   "id": 4210167574,
+   "before": {
+    "display_name": "Interface - Comunicação Saúde Educação"
+   },
+   "after": {
+    "display_name": "Interface - Comunicação, Saúde, Educação"
+   }
+  },
+  {
+   "id": 4210197794,
+   "before": {
+    "display_name": "Proceedings of the Japan Academy Series B"
+   },
+   "after": {
+    "display_name": "Proceedings of the Japan Academy, Series B"
+   }
+  },
+  {
+   "id": 118926362,
+   "before": {
+    "display_name": "Dialogues d histoire ancienne"
+   },
+   "after": {
+    "display_name": "Dialogues d'histoire ancienne"
+   }
+  },
+  {
+   "id": 4210223408,
+   "before": {
+    "display_name": "Bulletin de l Association Guillaume Budé"
+   },
+   "after": {
+    "display_name": "Bulletin de l'Association Guillaume Budé"
+   }
+  },
+  {
+   "id": 92758036,
+   "before": {
+    "display_name": "CIN Computers Informatics Nursing"
+   },
+   "after": {
+    "display_name": "CIN: Computers, Informatics, Nursing"
+   }
+  },
+  {
+   "id": 132801490,
+   "before": {
+    "display_name": "Annales de Cardiologie et d Angéiologie"
+   },
+   "after": {
+    "display_name": "Annales de Cardiologie et d'Angéiologie"
+   }
+  },
+  {
+   "id": 89900327,
+   "before": {
+    "display_name": "Sbornik Mathematics"
+   },
+   "after": {
+    "display_name": "Sbornik: Mathematics"
+   }
+  },
+  {
+   "id": 149798875,
+   "before": {
+    "display_name": "Fresenius Journal of Analytical Chemistry"
+   },
+   "after": {
+    "display_name": "Fresenius' Journal of Analytical Chemistry"
+   }
+  },
+  {
+   "id": 4306526848,
+   "before": {
+    "display_name": "Revista de la Academia Colombiana de Ciencias Exactas Físicas y Naturales"
+   },
+   "after": {
+    "display_name": "Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales"
+   }
+  },
+  {
+   "id": 2752726658,
+   "before": {
+    "display_name": "Grekov s Bulletin of Surgery"
+   },
+   "after": {
+    "display_name": "Grekov's Bulletin of Surgery"
+   }
+  },
+  {
+   "id": 108887460,
+   "before": {
+    "display_name": "ESAIM Mathematical Modelling and Numerical Analysis"
+   },
+   "after": {
+    "display_name": "ESAIM: Mathematical Modelling and Numerical Analysis"
+   }
+  },
+  {
+   "id": 2739370219,
+   "before": {
+    "display_name": "Psicologia Ciência e Profissão"
+   },
+   "after": {
+    "display_name": "Psicologia: Ciência e Profissão"
+   }
+  },
+  {
+   "id": 2764687017,
+   "before": {
+    "display_name": "Pedagogics psychology medical-biological problems of physical training and sports"
+   },
+   "after": {
+    "display_name": "Pedagogics, psychology, medical-biological problems of physical training and sports"
+   }
+  },
+  {
+   "id": 197087632,
+   "before": {
+    "display_name": "Photodermatology Photoimmunology & Photomedicine"
+   },
+   "after": {
+    "display_name": "Photodermatology, Photoimmunology & Photomedicine"
+   }
+  },
+  {
+   "id": 2898417141,
+   "before": {
+    "display_name": "Endocrinología Diabetes y Nutrición"
+   },
+   "after": {
+    "display_name": "Endocrinología, Diabetes y Nutrición"
+   }
+  },
+  {
+   "id": 131127159,
+   "before": {
+    "display_name": "Innovations Technology and Techniques in Cardiothoracic and Vascular Surgery"
+   },
+   "after": {
+    "display_name": "Innovations: Technology and Techniques in Cardiothoracic and Vascular Surgery"
+   }
+  },
+  {
+   "id": 4210187589,
+   "before": {
+    "display_name": "Archives of Women s Mental Health"
+   },
+   "after": {
+    "display_name": "Archives of Women's Mental Health"
+   }
+  },
+  {
+   "id": 968125320,
+   "before": {
+    "display_name": "Tierärztliche Praxis Ausgabe K Kleintiere / Heimtiere"
+   },
+   "after": {
+    "display_name": "Tierärztliche Praxis Ausgabe K: Kleintiere / Heimtiere"
+   }
+  },
+  {
+   "id": 4210234938,
+   "before": {
+    "display_name": "Vestnik Tomskogo gosudarstvennogo arkhitekturno-stroitel nogo universiteta JOURNAL of Construction and Architecture"
+   },
+   "after": {
+    "display_name": "Vestnik Tomskogo gosudarstvennogo arkhitekturno-stroitel'nogo universiteta. JOURNAL of Construction and Architecture"
+   }
+  },
+  {
+   "id": 84680275,
+   "before": {
+    "display_name": "Biofuels Bioproducts and Biorefining"
+   },
+   "after": {
+    "display_name": "Biofuels, Bioproducts and Biorefining"
+   }
+  },
+  {
+   "id": 4210183004,
+   "before": {
+    "display_name": "Revue d histoire du XIXe siècle"
+   },
+   "after": {
+    "display_name": "Revue d'histoire du XIXe siècle"
+   }
+  },
+  {
+   "id": 151209016,
+   "before": {
+    "display_name": "Journal of Health Population and Nutrition"
+   },
+   "after": {
+    "display_name": "Journal of Health, Population and Nutrition"
+   }
+  },
+  {
+   "id": 945769174,
+   "before": {
+    "display_name": "Revue d économie politique"
+   },
+   "after": {
+    "display_name": "Revue d'économie politique"
+   }
+  },
+  {
+   "id": 2737129748,
+   "before": {
+    "display_name": "Revista CIDOB d Afers Internacionals"
+   },
+   "after": {
+    "display_name": "Revista CIDOB d'Afers Internacionals"
+   }
+  },
+  {
+   "id": 111448270,
+   "before": {
+    "display_name": "Arctic Antarctic and Alpine Research"
+   },
+   "after": {
+    "display_name": "Arctic, Antarctic, and Alpine Research"
+   }
+  },
+  {
+   "id": 4210213972,
+   "before": {
+    "display_name": "South of Russia ecology development"
+   },
+   "after": {
+    "display_name": "South of Russia: ecology, development"
+   }
+  },
+  {
+   "id": 183103325,
+   "before": {
+    "display_name": "Seminars in Ultrasound CT and MRI"
+   },
+   "after": {
+    "display_name": "Seminars in Ultrasound, CT and MRI"
+   }
+  },
+  {
+   "id": 4210213742,
+   "before": {
+    "display_name": "The rule-of-law state theory and practice"
+   },
+   "after": {
+    "display_name": "The rule-of-law state: theory and practice"
+   }
+  },
+  {
+   "id": 4210215926,
+   "before": {
+    "display_name": "Tierärztliche Praxis Ausgabe G Großtiere / Nutztiere"
+   },
+   "after": {
+    "display_name": "Tierärztliche Praxis Ausgabe G: Großtiere / Nutztiere"
+   }
+  },
+  {
+   "id": 2764710965,
+   "before": {
+    "display_name": "RUDN Journal of Language Studies Semiotics and Semantics"
+   },
+   "after": {
+    "display_name": "RUDN Journal of Language Studies, Semiotics and Semantics"
+   }
+  },
+  {
+   "id": 2764440303,
+   "before": {
+    "display_name": "Ilha do Desterro A Journal of English Language Literatures in English and Cultural Studies"
+   },
+   "after": {
+    "display_name": "Ilha do Desterro A Journal of English Language, Literatures in English and Cultural Studies"
+   }
+  },
+  {
+   "id": 4210186060,
+   "before": {
+    "display_name": "Food Processing Techniques and Technology"
+   },
+   "after": {
+    "display_name": "Food Processing: Techniques and Technology"
+   }
+  },
+  {
+   "id": 4210208503,
+   "before": {
+    "display_name": "Documents d Anàlisi Geogràfica"
+   },
+   "after": {
+    "display_name": "Documents d'Anàlisi Geogràfica"
+   }
+  },
+  {
+   "id": 4210183012,
+   "before": {
+    "display_name": "Revue d économie industrielle"
+   },
+   "after": {
+    "display_name": "Revue d'économie industrielle"
+   }
+  },
+  {
+   "id": 23922572,
+   "before": {
+    "display_name": "African Journal of Traditional Complementary and Alternative Medicines"
+   },
+   "after": {
+    "display_name": "African Journal of Traditional, Complementary and Alternative Medicines"
+   }
+  },
+  {
+   "id": 95678177,
+   "before": {
+    "display_name": "Children s Literature in Education"
+   },
+   "after": {
+    "display_name": "Children's Literature in Education"
+   }
+  },
+  {
+   "id": 4210170806,
+   "before": {
+    "display_name": "Stroitel nye Materialy"
+   },
+   "after": {
+    "display_name": "Stroitel'nye Materialy"
+   }
+  },
+  {
+   "id": 174817601,
+   "before": {
+    "display_name": "Aviation Space and Environmental Medicine"
+   },
+   "after": {
+    "display_name": "Aviation, Space, and Environmental Medicine"
+   }
+  },
+  {
+   "id": 2764659605,
+   "before": {
+    "display_name": "Tulsa Studies in Women s Literature"
+   },
+   "after": {
+    "display_name": "Tulsa Studies in Women's Literature"
+   }
+  },
+  {
+   "id": 2898305168,
+   "before": {
+    "display_name": "Revista de Logopedia Foniatría y Audiología"
+   },
+   "after": {
+    "display_name": "Revista de Logopedia, Foniatría y Audiología"
+   }
+  },
+  {
+   "id": 4210178303,
+   "before": {
+    "display_name": "Carrefours de l éducation"
+   },
+   "after": {
+    "display_name": "Carrefours de l'éducation"
+   }
+  },
+  {
+   "id": 2737202060,
+   "before": {
+    "display_name": "Journal for Educators Teachers and Trainers"
+   },
+   "after": {
+    "display_name": "Journal for Educators, Teachers and Trainers"
+   }
+  },
+  {
+   "id": 4210175120,
+   "before": {
+    "display_name": "Educação Matemática Pesquisa Revista do Programa de Estudos Pós-Graduados em Educação Matemática"
+   },
+   "after": {
+    "display_name": "Educação Matemática Pesquisa: Revista do Programa de Estudos Pós-Graduados em Educação Matemática"
+   }
+  },
+  {
+   "id": 205266082,
+   "before": {
+    "display_name": "Organisationsberatung Supervision Coaching"
+   },
+   "after": {
+    "display_name": "Organisationsberatung, Supervision, Coaching"
+   }
+  },
+  {
+   "id": 107181468,
+   "before": {
+    "display_name": "Journal of Accounting Auditing & Finance"
+   },
+   "after": {
+    "display_name": "Journal of Accounting, Auditing & Finance"
+   }
+  },
+  {
+   "id": 2765061990,
+   "before": {
+    "display_name": "Journal of Astronomical Telescopes Instruments and Systems"
+   },
+   "after": {
+    "display_name": "Journal of Astronomical Telescopes, Instruments, and Systems"
+   }
+  },
+  {
+   "id": 1035754523,
+   "before": {
+    "display_name": "Signa Revista de la Asociación Española de Semiótica"
+   },
+   "after": {
+    "display_name": "Signa: Revista de la Asociación Española de Semiótica"
+   }
+  },
+  {
+   "id": 4210173881,
+   "before": {
+    "display_name": "Nanosystems Physics Chemistry Mathematics"
+   },
+   "after": {
+    "display_name": "Nanosystems: Physics, Chemistry, Mathematics"
+   }
+  },
+  {
+   "id": 4210201574,
+   "before": {
+    "display_name": "Russian Journal of Pediatric Surgery Anesthesia and Intensive Care"
+   },
+   "after": {
+    "display_name": "Russian Journal of Pediatric Surgery, Anesthesia and Intensive Care"
+   }
+  },
+  {
+   "id": 4210175494,
+   "before": {
+    "display_name": "Intercom Revista Brasileira de Ciências da Comunicação"
+   },
+   "after": {
+    "display_name": "Intercom: Revista Brasileira de Ciências da Comunicação"
+   }
+  },
+  {
+   "id": 2764918286,
+   "before": {
+    "display_name": "Ethics Medicine and Public Health"
+   },
+   "after": {
+    "display_name": "Ethics, Medicine and Public Health"
+   }
+  },
+  {
+   "id": 940616071,
+   "before": {
+    "display_name": "Early Modern Women An Interdisciplinary Journal"
+   },
+   "after": {
+    "display_name": "Early Modern Women: An Interdisciplinary Journal"
+   }
+  },
+  {
+   "id": 204951819,
+   "before": {
+    "display_name": "Journal of Aerospace Computing Information and Communication"
+   },
+   "after": {
+    "display_name": "Journal of Aerospace Computing, Information, and Communication"
+   }
+  },
+  {
+   "id": 2764626169,
+   "before": {
+    "display_name": "Environmental Nanotechnology Monitoring & Management"
+   },
+   "after": {
+    "display_name": "Environmental Nanotechnology, Monitoring & Management"
+   }
+  },
+  {
+   "id": 4210205895,
+   "before": {
+    "display_name": "Revue d intelligence artificielle"
+   },
+   "after": {
+    "display_name": "Revue d'intelligence artificielle"
+   }
+  },
+  {
+   "id": 51551445,
+   "before": {
+    "display_name": "Revue d Histoire Ecclésiastique"
+   },
+   "after": {
+    "display_name": "Revue d'Histoire Ecclésiastique"
+   }
+  },
+  {
+   "id": 2498826820,
+   "before": {
+    "display_name": "Annali dell Istituto Superiore di Sanità"
+   },
+   "after": {
+    "display_name": "Annali dell'Istituto Superiore di Sanità"
+   }
+  },
+  {
+   "id": 2737480470,
+   "before": {
+    "display_name": "Telos Revista de Estudios Interdisciplinarios en Ciencias Sociales"
+   },
+   "after": {
+    "display_name": "Telos: Revista de Estudios Interdisciplinarios en Ciencias Sociales"
+   }
+  },
+  {
+   "id": 4210232431,
+   "before": {
+    "display_name": "University Management Practice and Analysis"
+   },
+   "after": {
+    "display_name": "University Management: Practice and Analysis"
+   }
+  },
+  {
+   "id": 4210195490,
+   "before": {
+    "display_name": "L Année balzacienne"
+   },
+   "after": {
+    "display_name": "L'Année balzacienne"
+   }
+  },
+  {
+   "id": 956840341,
+   "before": {
+    "display_name": "Arte individuo y sociedad"
+   },
+   "after": {
+    "display_name": "Arte, individuo y sociedad"
+   }
+  },
+  {
+   "id": 4306540108,
+   "before": {
+    "display_name": "Регион Экономика и Социология"
+   },
+   "after": {
+    "display_name": "Регион: Экономика и Социология"
+   }
+  }
+ ],
+ "actions": [
+  "pre-image of 161 rows: /Users/jasonpriem/ox/openalex-sources/handoff/oxjob3431-punct-w4-2026-12-21-preimage.json",
+  "plan 161, to write 161, skipped 0",
+  "renamed 161 sources",
+  "  S4210187594: 'Journal of Physics Conference Series' -> 'Journal of Physics: Conference Series'",
+  "  S145630073: 'Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment' -> 'Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment'",
+  "  S154732359: 'Materials Science and Engineering A' -> 'Materials Science and Engineering: A'",
+  "  S34296711: 'Physica B Condensed Matter' -> 'Physica B: Condensed Matter'",
+  "  S190924190: 'Journal of Physics Condensed Matter' -> 'Journal of Physics: Condensed Matter'",
+  "COMMITTED"
+ ],
+ "waves": [
+  "4",
+  "4b"
+ ],
+ "held": [],
+ "csv_sha256": "5d89b9c7b97a7a024756be9775d853ae045b29060813139559e5e7b9563246ff",
+ "pins": {
+  "table": "openalex.sources.renamed_source_mag_copies",
+  "csv_sha256": "5d89b9c7b97a7a024756be9775d853ae045b29060813139559e5e7b9563246ff",
+  "table_version_before": 4,
+  "renamed_on": "2026-12-21",
+  "expected": 121171,
+  "listed_on_the_right_source": 121171,
+  "duplicate_native_ids_in_table": 0,
+  "table_rows_now": 311364,
+  "rows_of_this_job": 121171
+ },
+ "after_commit": {
+  "in_place": 161,
+  "not_in_place": [],
+  "other_sources_on_a_written_name": []
+ }
+}
