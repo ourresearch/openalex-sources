@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-29"
+APPROVED_REWRITE = "language-archive-dc-30"
 args = sys.argv[1:]
 
 
@@ -249,6 +249,9 @@ def deployed_rewrite_ok(code):
         '<Actor><FamilyName>김</FamilyName><GivenName>민</GivenName><Role>Speaker</Role><Anonymized>true</Anonymized>'
         '</Actor><Actor><FullName>김민</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-28
         '<Actor><FullName>Dr 岚 波</FullName><Role>Researcher</Role><Anonymized>false</Anonymized></Actor>'  # dc-29: a space
+        '<Actor><Name>P03</Name><FullName>Bo Ivanka</FullName><Role>Researcher</Role></Actor>'  # dc-30: a code, no flag
+        '<Actor><Name>Mother of Bo</Name><Role>Researcher</Role><Anonymized>Unspecified</Anonymized></Actor>'
+        '<Contributor><Name>bo@example.org</Name><Role>Researcher</Role></Contributor>'
         '</Actors></MDGroup></Session></Components></CMD></metadata></record>')
     if not mod.normalise(rec):
         return False
