@@ -21,6 +21,8 @@ Review v12: it also refuses without FOLD/acceptance_<night B>.json, the acceptan
 Test 4 (b)'s sure copies at most 20 in the random 600 and 47 in the 1,200 new works, the judged rows on disk).
 Review v13: Test 4 (b) is recounted from the judged rows (JSONL: stratum, native_id, sure_copy), whose sha256 the
 receipt names: exactly 600 random and 1,200 mint cards, each record once, the counts equal to the receipt's.
+Review v32: it also refuses unless names_watch.py --check, run now, finds no collection naming a person whom a record
+below it marks anonymised (about 5 minutes; it needs a whole walk of the feed begun within 9 days).
 Review v9: --execute writes FOLD/unpause_intent.json (synced to disk) before its transaction, so a run that dies between
 the commit and unpaused.json still leaves la_fold.py treating the endpoint as unpaused; --pause-again holds FOLD/LOCK;
 --status prints the endpoint's ready_to_run and changes nothing (la_fold.py reads it before a rollback after unpause).
@@ -98,6 +100,15 @@ print(v.stdout[-2000:], v.stderr[-2000:])
 okf = os.path.join(FOLD, f"verify_b_{bst}.ok")
 if v.returncode or not os.path.exists(okf):
     sys.exit(f"refused: la_fold.py verify-b --run {bst} did not pass")
+# review v32 (GPT): from here on the archive's changes arrive unread, and the rewrite sees one record at a time. So the
+# standing check of the collections (names_watch.py; the watch runs it twice a day) must have read the feed as it is now,
+# with the deployed rewrite, and found no collection that names a person whom a record below it marks anonymised
+nw = subprocess.run([os.path.expanduser("~/.venvs/desk/bin/python3"), "-I", os.path.join(os.path.dirname(LA_FOLD), "names_watch.py"),
+                     "--check"], capture_output=True, text=True)
+print(nw.stdout[-2000:], nw.stderr[-500:])
+if nw.returncode != 1 or not re.search(r"collections name one of them; open 0$", nw.stdout, re.M):
+    sys.exit("refused: a collection still shows the name of a person its records hide, or the check did not finish "
+             "(names_watch.py --read, then --hide); the endpoint stays paused")
 lockf = open(os.path.join(FOLD, "LOCK"), "w")  # held to the end: no fold step (a revert-b) runs from here to the commit
 try:
     fcntl.flock(lockf, fcntl.LOCK_EX | fcntl.LOCK_NB)
