@@ -1,0 +1,3 @@
+UPDATED S41416626: 'Harvard business review' -> 'Harvard Business Review'; homepage https://hbrarabic.com -> https://hbr.org
+COMMITTED
+RECEIPT {"run_at": "2026-12-21T22:19:14.503474+00:00", "execute": true, "job": 2571, "source_id": 41416626, "before": {"display_name": "Harvard business review", "display_name_before_override": null, "override_timestamp": "None", "homepage_url": "https://hbrarabic.com", "type": "journal"}, "after": {"display_name": "Harvard Business Review", "display_name_before_override": "Harvard business review", "override_timestamp": "2026-12-21 22:19:15.634524+00:00", "homepage_url": "https://hbr.org", "type": "journal"}}
