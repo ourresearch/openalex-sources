@@ -1,0 +1,3 @@
+MINTED 7407165073 'ERIC (Education Resources Information Center)' (repository, I1303391909); REGISTERED endpoint eric -> 7407165073
+COMMITTED
+RECEIPT {"run_at": "2026-12-21T18:32:27.856932+00:00", "execute": true, "source_id": 7407165073, "endpoint_id": "eric"}
