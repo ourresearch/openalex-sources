@@ -46,7 +46,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-30"
+APPROVED_REWRITE = "language-archive-dc-31"
 args = sys.argv[1:]
 
 
@@ -262,7 +262,10 @@ def deployed_rewrite_ok(code):
             and [e.text for e in rec.iter(dc + "title")] == ["Untitled session"]
             and [e.text for e in rec.iter(dc + "creator")] == ["Remi Bo"]
             # dc-26: a record that hides someone says so, so the nightly never fills a study's byline past it
-            and [e.text for e in rec.iter(dc + "relation")] == ["participants: anonymised"])
+            and [e.text for e in rec.iter(dc + "relation")] == ["participants: anonymised"]
+            # dc-31: the collections named for a participant whom their sessions anonymise get a neutral title, or no
+            # description (listed by hash of the record id: 334 titles, 16 descriptions)
+            and {f: len(x) for f, x in getattr(mod, "NAMES_SOMEONE_BELOW", {}).items()} == {"title": 334, "description": 16})
 
 
 if not deployed_rewrite_ok(la):
