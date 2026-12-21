@@ -48,7 +48,7 @@ class DryRun(Exception):
     pass
 
 
-APPROVED_REWRITE = "language-archive-dc-31"
+APPROVED_REWRITE = "language-archive-dc-32"
 args = sys.argv[1:]
 
 
@@ -280,7 +280,9 @@ def deployed_rewrite_ok(code):
             and [e.text for e in rec.iter(dc + "relation")] == ["participants: anonymised"]
             # dc-31: the collections named for a participant whom their sessions anonymise get a neutral title, or no
             # description (listed by hash of the record id: 334 titles, 16 descriptions)
-            and {f: len(x) for f, x in getattr(mod, "NAMES_SOMEONE_BELOW", {}).items()} == {"title": 334, "description": 16})
+            and {f: len(x) for f, x in getattr(mod, "NAMES_SOMEONE_BELOW", {}).items()} == {"title": 334, "description": 16}
+            # dc-32: six studies whose sessions credit someone that other sessions of the study hide carry the mark too
+            and len(getattr(mod, "CREDITS_SOMEONE_BELOW", ())) == 6)
 
 
 if not deployed_rewrite_ok(la):
