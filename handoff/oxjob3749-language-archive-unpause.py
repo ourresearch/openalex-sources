@@ -101,14 +101,17 @@ okf = os.path.join(FOLD, f"verify_b_{bst}.ok")
 if v.returncode or not os.path.exists(okf):
     sys.exit(f"refused: la_fold.py verify-b --run {bst} did not pass")
 # review v32 (GPT): from here on the archive's changes arrive unread, and the rewrite sees one record at a time. So the
-# standing check of the collections (names_watch.py; the watch runs it twice a day) must have read the feed as it is now,
-# with the deployed rewrite, and found no collection that names a person whom a record below it marks anonymised
+# standing check of the collections (names_watch.py; the watch runs it twice a day) reads the feed as it is now, with the
+# deployed rewrite, and (review v33, GPT) the titles and abstracts the API shows now: neither may name a person whom a
+# record below marks anonymised. A correction only filed is not enough: --clean waits until the API shows it
 nw = subprocess.run([os.path.expanduser("~/.venvs/desk/bin/python3"), "-I", os.path.join(os.path.dirname(LA_FOLD), "names_watch.py"),
-                     "--check"], capture_output=True, text=True)
+                     "--clean"], capture_output=True, text=True)
 print(nw.stdout[-2000:], nw.stderr[-500:])
-if nw.returncode != 1 or not re.search(r"collections name one of them; open 0$", nw.stdout, re.M):
-    sys.exit("refused: a collection still shows the name of a person its records hide, or the check did not finish "
-             "(names_watch.py --read, then --hide); the endpoint stays paused")
+read = re.search(r"the API's texts of (\d+) works read; \d+ records name one of them; open 0, waiting 0$", nw.stdout, re.M)
+if nw.returncode != 0 or not read or not int(read.group(1)):
+    sys.exit("refused: a collection still shows the name of a person its records hide, a correction is not live yet (the "
+             "next nightly applies it), or the check did not finish (names_watch.py --read, then --hide); the endpoint "
+             "stays paused")
 lockf = open(os.path.join(FOLD, "LOCK"), "w")  # held to the end: no fold step (a revert-b) runs from here to the commit
 try:
     fcntl.flock(lockf, fcntl.LOCK_EX | fcntl.LOCK_NB)
