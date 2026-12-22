@@ -134,7 +134,7 @@ def apply(conn):
         log(f"note: sources with a country rose by {total1 - total0}, rows written {len(todo)}")
     post = {r.id: r for r in got}
     assert all(post[t[0]].country == ISO_CODE_TO_NAME[t[1]] for t in todo), "guard: country text and code disagree"
-    receipt["filled"] = [{"id": s, "code": c, "country_filled": n, "country_before": b, "updated": post[s].updated_date}
+    receipt["filled"] = [{"id": s, "code": c, "country_filled": n, "country_before": b, "country_written": post[s].country, "updated": post[s].updated_date}
                          for s, c, n, b in todo]
     receipt["counts"] = {"planned": len(plan), "written": len(todo), "skipped": len(receipt["skipped"]),
                          "with_country_before": total0, "with_country_after": total1,
@@ -149,13 +149,14 @@ def revert(conn):
     assert "COMMITTED" in r["actions"], "receipt says PREPARED only: check by hand whether the write landed before reverting"
     conn.execute(text("SET LOCAL lock_timeout = '10s'"))
     f = r["filled"]
+    conn.execute(text("SELECT id FROM sources WHERE id = ANY(:i) ORDER BY id FOR UPDATE"), {"i": [x["id"] for x in f]}).fetchall()
     got = {x.id for x in conn.execute(text(
         "UPDATE sources s SET country_code = NULL, country = CASE WHEN v.named THEN v.was ELSE s.country END, updated_date = now() "
         "FROM unnest(CAST(:ids AS bigint[]), CAST(:codes AS text[]), CAST(:named AS boolean[]), CAST(:was AS text[]), "
         "CAST(:cnames AS text[])) AS v(id, code, named, was, cname) "
         "WHERE s.id = v.id AND s.country_code = v.code AND s.country = v.cname RETURNING s.id"),
         {"ids": [x["id"] for x in f], "codes": [x["code"] for x in f], "named": [x["country_filled"] for x in f],
-         "was": [x["country_before"] for x in f], "cnames": [ISO_CODE_TO_NAME[x["code"]] for x in f]})}
+         "was": [x["country_before"] for x in f], "cnames": [x["country_written"] for x in f]})}
     receipt["skipped"] = [{"id": x["id"], "why": "no longer holds the country this run wrote"} for x in f if x["id"] not in got]
     receipt["counts"] = {"reverted": len(got), "left": len(f) - len(got)}
     log(f"reverted {len(got)} of {len(f)}")
