@@ -1,0 +1,80 @@
+id,name,works,old_publisher_id,old_publisher_name,old_text,new_publisher_id,new_institution_id,action,witness
+2911331770,Arerugī/Arerugi,33612,4310320595,Wiley,Japanese Society of Allergology,4310313562,,set,registry text and ZDB: Japanese Society of Allergology
+2764978371,Science Technology and Engineering,12802,4310319389,Mahasarakham University,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 中国技术经济学会)
+2764568147,Zhongguo quanke yixue,10716,4310315859,ScienceOpen,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 中国医院协会;中国全科医学杂志社)
+2764737206,Soryushiron Kenkyu,10476,4310319965,Springer Nature,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764744338,Cailiao daobao,9852,4310319908,Nature Portfolio,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 重庆西南信息有限公司)
+2764979187,Zhongguo redai yixue,9645,4310315859,ScienceOpen,,4323253593,,set,page sponsor 中华预防医学会 Chinese Preventive Medicine Association
+2764401312,The Molecular Biology Society of Japan,7200,4310320595,Wiley,,,4405270504,set,the record is the society's own meeting programme (日本分子生物学会年会)
+2764700129,Microelectronics & Computer,6278,4322697011,IEEE,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764591071,Equipment Manufacturing Technology,5403,4310317839,Trans Tech Publications,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 广西机械工程学会)
+2764599426,Economic Research Guide,5309,4310316364,Michigan State University,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764782360,Известия Иркутской государственной экономической академии,4872,4310315761,Ball State University,Baikal State University,4310312830,,set,registry text: Baikal State University
+2764498162,Modern Machinery,4525,4320800667,University of Michigan Library,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764595429,Practical Preventive Medicine,4406,4310320259,American Medical Association,,4323253593,,set,page sponsor 中华预防医学会
+2765036365,Chemical Reagents,4388,4310320006,American Chemical Society,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764375101,Journal of Modern Oncology,4311,4320800547,Consilium Medicum,,4310311914,,set,page sponsor 中国抗癌协会 Chinese Anti-Cancer Association
+2764380666,Kongzhi yu juece,4198,4320800596,Northeastern University,,,9224756,set,"page sponsor 东北大学 Northeastern University, Shenyang"
+2764736581,Chinese Journal of General Practice,3967,4310315859,ScienceOpen,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764805055,Mechanical Engineer,3939,4320800628,CBS Publishers & Distributors Pvt Ltd,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 黑龙江省机械科学研究院)
+2764946761,Video Engineering,3938,4323253411,McGraw-Hill,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764536930,Cailiao baohu,3810,4320800784,NACE International,,,4210106446,set,page sponsor 武汉材料保护研究所 Wuhan Research Institute of Materials Protection
+2765052372,Control Engineering of China,3333,4320800596,Northeastern University,,,9224756,set,"page sponsor 东北大学 Northeastern University, Shenyang"
+2764826912,Logistics Engineering and Management,3256,4310319926,Pearson plc,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764675581,Journal of the Institute of Electronics Engineers of Korea,3145,4320800604,"Institute of Electronics, Information and Communication Engineers",,4366305964,,set,the journal is named for its society: Institute of Electronics Engineers of Korea
+2764895635,Medicine and Philosophy,2940,4328135223,ontos verlag,,4361730473,,set,page sponsor 中国自然辩证法研究会 Chinese Society for Dialectics of Nature
+2765005206,Yangtze River,2884,4310320144,Nova Publishers,,,2799997741,set,page sponsor 水利部长江水利委员会 Changjiang Water Resources Commission
+2764651309,Jianzhu jishu,2775,4310319847,Routledge,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 北京建工集团有限责任公司)
+2764852880,Japan Gastroenterological Endoscopy Soaciety,2686,4310320595,Wiley,,,4405253292,set,the journal is named for its society: Japan Gastroenterological Endoscopy Society
+2764868709,Construction Technology,2461,4310322659,Pearson Education,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764492700,Communications Standardization,2419,4310320990,Elsevier BV,,,4210107055,set,page sponsor 交通运输部科学研究院 China Academy of Transportation Sciences
+2764876134,Chinese Journal of Osteoporosis,2407,4310316229,"University of California, San Francisco",,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2765070656,Jianzhu jiegou xuebao,2405,4310320108,Springer Nature (Netherlands),,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 中国建筑学会)
+2764655765,Noise and Vibration Control,2360,4310319815,World Scientific,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764578571,Duanya jishu,2280,4310317968,University of Wollongong,,4324169685,,set,page sponsor 中国机械工程学会 (its plastic engineering branch) Chinese Mechanical Engineering Society
+2764510291,Vocational and Technical Education,2215,4310315882,United States Government Publishing Office,,,4210102505,set,page sponsor 吉林工程技术师范学院 Jilin Engineering Normal University
+2764824543,Gangtie yanjiu xuebao,2199,4310319900,Springer Science+Business Media,,,3019120426,set,page sponsor 中国钢研科技集团 China Iron and Steel Research Institute Group
+2764405727,Urban Problems,2072,4310319847,Routledge,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764624768,Science-technology and Management,2044,4310319847,Routledge,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764994459,Laser Technology,1940,4353059318,Southwest Technology Center,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764469928,Xiandai jiaoyu jishu,1890,4327988817,Motilal Banarsidass,,4353108601,,set,page sponsor 清华大学 Tsinghua University
+2764861241,Rock and Mineral Analysis,1810,4310320595,Wiley,,4362726016,,set,ZDB publisher: committee of the Geological Society of China
+2764785026,Yellow River,1743,4310319815,World Scientific,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764527519,The Journal of Clinical Anesthesiology,1686,4324147902,Hilaris,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 中华医学会南京分会)
+2764592793,Industrial Catalysis,1672,4310320595,Wiley,,,4210146963,set,page sponsor 西北化工研究院 Northwest Research Institute of Chemical Industry
+2764396195,Zhiwu yichuan ziyuan xuebao,1648,4362643896,Plant Genetic Resources,,,4210108619,set,page sponsor 中国农学会 China Association of Agricultural Science Societies
+2764971351,Seeking Truth,1364,4362726027,AuthorHouse,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764528292,Parenteral & Enteral Nutrition,1331,4362724870,American Society for Parenteral and Enteral Nutrition,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2765023890,Hoisting and Conveying Machinery,1318,4366065128,de Gruyter Oldenbourg,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2765074007,Flight Dynamics,1230,4310316492,Princeton University Press,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764534996,Journal of Clinical Hematology,1186,4323867245,Scientific Archives LLC,,,4210129222,set,page sponsor 华中科技大学同济医学院附属协和医院 Wuhan Union Hospital
+2764883670,Electric Drive,1182,4366305983,Mir Publishers,,,4210097143,set,page sponsor 天津电气科学研究院 Tianjin Research Institute of Electric Science
+2764541191,Mining and Metallurgy,1106,4310311648,Oxford University Press,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764391060,Shijie jianzhu,1090,4310319847,Routledge,,4353108601,,set,page sponsor 清华大学 Tsinghua University
+2765023810,Modern Cast Iron,1052,4366736682,Nature Publishing Group,,4324169685,,set,page sponsor 中国机械工程学会 Chinese Mechanical Engineering Society
+2764578724,Atsuryoku gijutsu,753,4310321320,American Society of Mechanical Engineers,,,4405255552,set,the journal is named for its society: High Pressure Institute of Japan
+465895,Yuriika,698,4310318533,Amsterdam University Press,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2756437661,Hokkaido Igaku Zasshi,659,4310320584,CRC Press,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764937036,Jinkō mondai kenkyū,629,4310311721,Cambridge University Press,,,60371626,set,"ZDB: the institute's own journal, National Institute of Population and Social Security Research"
+4210236876,Mechanical Engineering and Computer Science,526,4310318408,ANP Publishing,NPG Publishing,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2754882933,Nihon shinkei seishin yakurigaku zasshi,519,4310320990,Elsevier BV,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764934493,Journal of Marine Sciences,486,4310319869,Hindawi Publishing Corporation,,,4210109544,set,page sponsor 自然资源部第二海洋研究所 Second Institute of Oceanography
+2764625259,Review of automotive engineering,396,4310320990,Elsevier BV,,,4405256949,set,"ZDB publisher: JSAE, Society of Automotive Engineers of Japan"
+140643119,Accounting and Finance,373,4310320595,Wiley,,4323253483,,set,page sponsor 中南大学 Central South University
+2765029012,Kobe economic & business review,353,4310319847,Routledge,,,4405286835,set,"alternate title and ZDB: Research Institute for Economics and Business Administration, Kobe University"
+4306537582,مجلة اللغة العربية وآدابها,255,4310319162,University of Kufa,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764856835,Studia i Materiały Oceanologiczne,241,4310320108,Springer Nature (Netherlands),,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764564953,Keisou gijutsu,228,4324143687,Instrument Society of America,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2754280391,Emergency medical services,225,4310320595,Wiley,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764841303,Gann monograph on cancer research,177,4310319965,Springer Nature,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+147606451,Seikagaku,175,4310319965,Springer Nature,,,4405262534,set,ZDB publisher 日本生化学会 The Japanese Biochemical Society
+2765066370,International Journal of Safety,154,4310319811,Emerald Publishing Limited,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764482039,Water Engineering Research,121,4310319815,World Scientific,,4324392720,,set,Korea Water Resources Association's English journal
+2752469444,Vračebnoe delo,106,4310316510,Johns Hopkins University,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+4306514857,Japanese journal of physiological anthropology,101,4310320256,BioMed Central,,4404685318,,set,the journal is named for its society: Japan Society of Physiological Anthropology
+2764552413,"Research Reports of Automatic Control Laboratory, Faculty of Engineering, Nagoya University",88,4310319965,Springer Nature,,4310313379,,set,"title: Faculty of Engineering, Nagoya University"
+4306500845,Aerospace Engineering and Technology,78,4310320248,Russian Academy of Engineering,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2765018180,Kyouikugaku no kenkyuu to jissen,66,4310319847,Routledge,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+4210232407,Kaibogaku Zasshi,11,4310319900,Springer Science+Business Media,,,4405256699,set,ZDB publisher 日本解剖学会 The Japanese Association of Anatomists
+2764954658,"Roshia, Tōō kenkyū",6,4310319847,Routledge,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record
+2764845901,Pattern Recognition and Artificial Intelligence,2,4310319972,Springer International Publishing,,,,null,the credited publisher is a stranger to the journal; its own sponsor has no OpenAlex record (page sponsor 中国电子学会;中电新一代(北京)信息技术研究院)
