@@ -13,7 +13,8 @@ RULINGS.md § 3: a third party outside OpenAlex confirms the journal; charter da
   - the ISSN is its own linking ISSN in the ISSN International Centre's table (so issn_l = the ISSN, and two rows can't be
     one journal's print and online ISSNs), and no other source holds it or an ISSN linked to it;
   - no other journal of ours claims it (editions and duplicate records that share an ISSN are left for a merge step).
-Bar: oxjob #3851 BAR.md.
+Bar (oxjob #3851 BAR.md, pre-registered): blind judge on 100 random rows 98 right, 100 rows of the weakest rule 100 right, the 40
+biggest 40 right, 30 of 30 wrong ISSNs caught; both misses left with every row of their kind (108).
 
     INSERT source_issn (source_id, issn, is_issn_l true); UPDATE sources SET issn_l, issns = {issn}
 Fill only: a source that has any ISSN by now, or an ISSN any source holds by now, is skipped and listed in the receipt.
@@ -47,8 +48,8 @@ if not __debug__:
     sys.exit("refusing to run under python -O: the guards below are asserts")
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "oxjob3851-cn-issn-2026-12-22")
 CSV, RECEIPT = BASE + ".csv", BASE + "-receipt.json"
-MANIFEST_SHA256 = "c98e5a05e11a934dd7ab54d145b3c06329f3831473b2b552483cbe0b2c272cf4"
-EXPECTED_ROWS = 2766
+MANIFEST_SHA256 = "5f6f7a67e32717d67fdc12c9eda096cf5f0278f54ac12e0006d5d9248dbd3224"
+EXPECTED_ROWS = 3033
 MAX_SKIP_SHARE = 0.02
 
 
