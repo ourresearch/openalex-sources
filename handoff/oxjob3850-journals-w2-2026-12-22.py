@@ -48,7 +48,7 @@ def need(ok, why):
 def state(conn, ids):
     """Every field this job may change, as plain JSON values."""
     out = {}
-    for r in conn.execute(text("SELECT id, display_name, alternate_titles, issn_l, display_name_before_override, "
+    for r in conn.execute(text("SELECT id, display_name, type, alternate_titles, issn_l, display_name_before_override, "
                                "override_timestamp::text AS override_timestamp FROM sources WHERE id = ANY(:i) FOR UPDATE"),
                           {"i": ids}).mappings():
         d = dict(r)
@@ -73,6 +73,10 @@ def apply(conn, man):
     need(len(set(ids)) == len(ids), "one entry per source")
     ids = sorted(set(ids) | {m[k] for m in man["moves"] for k in ("frm", "to")})
     rec = {"oxjob": JOB, "before": state(conn, ids), "changed": {}, "skipped": {}, "minted": [], "refused": []}
+    for m in man["moves"]:
+        for k in ("frm", "to"):
+            b = rec["before"].get(str(m[k]))
+            need(b and b["display_name"] == m["expect_" + k] and b["type"] == "journal", f"move {m}: {k} is {b}")
     for frm in sorted({m["frm"] for m in man["moves"]}):
         mv = [m["issn"] for m in man["moves"] if m["frm"] == frm]
         need(set(mv) <= set(rec["before"][str(frm)]["issns"]), f"{mv} not all on {frm}")
@@ -98,6 +102,12 @@ def apply(conn, man):
         a = rec["after"][str(e["source_id"])]
         need(set(e["add_issns"]) <= set(a["issns"]) and a["display_name"] == e["set"].get("display_name", e["expect_name"]),
              f"{e['entry']} did not take: {a}")
+    for i in {str(m[k]) for m in man["moves"] for k in ("frm", "to")}:
+        want = (set(rec["before"][i]["issns"]) | {m["issn"] for m in man["moves"] if str(m["to"]) == i}) - {m["issn"] for m in man["moves"] if str(m["frm"]) == i}
+        got = rec["after"][i]
+        need(set(got["issns"]) == want and (got["issn_l"] in want if want else got["issn_l"] is None), f"move endpoint {i}: {got}, wanted {want}")
+    rec["mints_after"] = state(conn, [m["source_id"] for m in rec["minted"]])
+    rec["manifest"] = man
     print("listed_in rows changed", recompute_listed_in(conn), "| entries", len(rec["changed"]), "| minted", len(rec["minted"]))
     return rec
 
@@ -120,6 +130,9 @@ def undo(conn, rec, mints=True):
     back = state(conn, ids)
     need(all(back[i]["issns"] == rec["before"][i]["issns"] and back[i]["issn_l"] == rec["before"][i]["issn_l"] for i in back), "ISSNs did not come back")
     if mints:
+        have = state(conn, [m["source_id"] for m in rec["minted"]])
+        changed = [i for i, a in rec["mints_after"].items() if have.get(i) != a]
+        need(not changed, f"minted records changed since, keep them (--skip-mints): {changed}")
         for m in rec["minted"]:
             p = {"i": m["source_id"]}
             used = {t: conn.execute(text(q), p).scalar() for t, q in {
@@ -172,8 +185,12 @@ def main(argv):
         return
     if "--revert" not in flags:
         rec["committed"] = True
-        json.dump(rec, open(pending, "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
-        os.replace(pending, out)
+        with open(out + ".tmp", "w", encoding="utf-8") as fh:  # the pending receipt stays whole until this one is on disk
+            json.dump(rec, fh, ensure_ascii=False, indent=1, default=str)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(out + ".tmp", out)
+        os.remove(pending)
         print("receipt:", out)
 
 
