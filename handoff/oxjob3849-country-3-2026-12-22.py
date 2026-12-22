@@ -4,22 +4,22 @@ CiNii, J-STAGE, DBpia, yadda, CyberLeninka, ...) take that country (oxjob #3849,
 Why: MAG-era sources were created without a country, so primary_location.source.country_code filters lose them:
 language:zh journal articles 10,914,549, with country_code:CN 2,114,387. A source's country is its home country, typically its
 publisher's (docs). Rule, holds, controls and the per-country bars: #3849 README ("Rule and bar") BEFORE running.
-CSV columns: id, code, group, basis (reader | own_record | renamed), works, name. APPROVED_ROWS lists only what passed.
+CSV columns: id, code, group, basis (reader | own_record | renamed), works, name, issn (as reviewed). APPROVED_ROWS lists only what passed.
 
 FILL ONLY, in ONE transaction (dry run by default, rolled back): pre-image of every CSV row, then one
-  UPDATE sources SET country_code = code, country = COALESCE(country, ISO name), updated_date = now()
-  WHERE id = :id AND country_code IS NULL AND display_name = name
-A row is skipped (listed in the receipt) when it is gone, was renamed, or got a country since. Aborts if more than 5% skip.
+  UPDATE sources SET country_code = code, country = ISO name where empty, updated_date = now() WHERE country_code IS NULL
+A row is skipped (listed in the receipt) when it is gone, was renamed, got a country, or its ISSNs changed since review. Aborts if more than 5% skip.
 Works don't embed a source's country (the API joins it): 0 works re-stamped.
 
 Run on desk from the openalex-sources checkout:
     run-registry handoff/oxjob3849-country-3-2026-12-22.py            # dry run
     run-registry handoff/oxjob3849-country-3-2026-12-22.py --execute
 Receipt: handoff/oxjob3849-country-3-2026-12-22-receipt.json
-Revert: ... --revert [--execute]: country_code back to NULL (and country, where this run filled it), only on rows that still
-hold the code this run wrote.
+Revert: ... --revert [--execute]: country_code back to NULL (and country, where this run filled it), only on rows nobody
+has edited since this run (same code, same updated_date); the rest are listed.
 """
 import csv
+import fcntl
 import hashlib
 import json
 import os
@@ -36,6 +36,7 @@ from sources_lib import ISO_CODE_TO_NAME  # noqa: E402
 
 if not __debug__:
     sys.exit("refusing to run under python -O: the guards below are asserts")
+assert set(sys.argv[1:]) <= {"--execute", "--revert"}, f"unknown flag in {sys.argv[1:]}"
 EXECUTE = "--execute" in sys.argv
 REVERT = "--revert" in sys.argv
 JOB = 3849
@@ -46,10 +47,10 @@ CSV_PATH = BASE + ".csv"
 RECEIPT_PATH = BASE + "-receipt.json"
 PREIMAGE_PATH = BASE + "-preimage.json"
 REVERT_RECEIPT_PATH = BASE + "-revert-receipt.json"
-APPROVED_ROWS = {("CN", "reader"): 1433, ("CN", "own_record"): 377, ("CN", "renamed"): 1, ("DZ", "own_record"): 16, ("ES", "own_record"): 166, ("HR", "own_record"): 42, ("IQ", "own_record"): 13, ("JP", "own_record"): 159, ("KR", "own_record"): 52, ("KR", "renamed"): 2, ("PL", "own_record"): 48, ("RU", "own_record"): 106}
+APPROVED_ROWS = {("CN", "reader"): 1433, ("CN", "renamed"): 1, ("KR", "renamed"): 2}
 # (group, basis) -> rows: only these passed the bar. see README, third write
 CODE_OF = {c: c for c in ("CN", "JP", "KR", "PL", "RU", "ES", "DZ", "HR", "IQ")}
-CSV_SHA256 = "d717015f6b447072a1cc0ec50c82b06d9c93e0568adaf9c1c591fc2f7b2027bb"
+CSV_SHA256 = "63c8dccb530aa1141b348a6d739f3291325b929d54e53e71bbab857d8ec22844"
 HOLDS_CSV = os.path.join(os.path.dirname(HERE), "data", "host_country_holds.csv")
 MAX_SKIP_SHARE = 0.05
 
@@ -85,7 +86,7 @@ def load_plan():
     assert all(r["code"] == CODE_OF[r["group"]] for r in rows), "a code doesn't match its group"
     with open(HOLDS_CSV, newline="", encoding="utf-8") as fh:
         held = {int(r["source_id"]) for r in csv.DictReader(fh)}
-    plan = [(int(r["id"]), r["code"], r["name"]) for r in rows]
+    plan = [(int(r["id"]), r["code"], r["name"], r["issn"]) for r in rows]
     assert len({p[0] for p in plan}) == len(plan), "duplicate ids in the CSV"
     assert held & {p[0] for p in plan} == set(), "a held source is in the CSV"
     assert all(p[1] in ISO_CODE_TO_NAME for p in plan), "not an ISO 3166-1 code"
@@ -97,17 +98,18 @@ def apply(conn):
     plan = load_plan()
     conn.execute(text("SET LOCAL lock_timeout = '10s'"))
     cur = {r.id: r for r in conn.execute(text(
-        "SELECT id, display_name, country_code, country, updated_date FROM sources WHERE id = ANY(:i) ORDER BY id FOR UPDATE"),
+        "SELECT id, display_name, country_code, country, issn_l, updated_date FROM sources WHERE id = ANY(:i) ORDER BY id FOR UPDATE"),
         {"i": [p[0] for p in plan]})}
     if EXECUTE:
         write_json_atomic(PREIMAGE_PATH, [dict(r._mapping) for r in cur.values()])
     todo = []
-    for sid, code, name in plan:
+    for sid, code, name, issn in plan:
         row = cur.get(sid)
         why = ("gone (merged or deleted)" if row is None else
                f"has a country now: {row.country_code}" if row.country_code is not None else
                f"country text is another country: {row.country!r}" if row.country and row.country != ISO_CODE_TO_NAME[code] else
-               f"renamed since: {row.display_name!r}" if row.display_name != name else None)
+               f"renamed since: {row.display_name!r}" if row.display_name != name else
+               f"ISSN changed since review: {row.issn_l!r}" if (row.issn_l or "") != issn else None)
         if why:
             receipt["skipped"].append({"id": sid, "code": code, "why": why})
         else:
@@ -146,17 +148,20 @@ def revert(conn):
     got = {x.id for x in conn.execute(text(
         "UPDATE sources s SET country_code = NULL, country = CASE WHEN v.named THEN v.was ELSE s.country END, updated_date = now() "
         "FROM unnest(CAST(:ids AS bigint[]), CAST(:codes AS text[]), CAST(:named AS boolean[]), CAST(:was AS text[]), "
-        "CAST(:cnames AS text[])) AS v(id, code, named, was, cname) "
-        "WHERE s.id = v.id AND s.country_code = v.code AND s.country = v.cname RETURNING s.id"),
+        "CAST(:cnames AS text[]), CAST(:stamps AS timestamptz[])) AS v(id, code, named, was, cname, stamp) "
+        "WHERE s.id = v.id AND s.country_code = v.code AND s.country = v.cname AND s.updated_date = v.stamp RETURNING s.id"),
         {"ids": [x["id"] for x in f], "codes": [x["code"] for x in f], "named": [x["country_filled"] for x in f],
-         "was": [x["country_before"] for x in f], "cnames": [x["country_written"] for x in f]})}
-    receipt["skipped"] = [{"id": x["id"], "why": "no longer holds the country this run wrote"} for x in f if x["id"] not in got]
+         "was": [x["country_before"] for x in f], "cnames": [x["country_written"] for x in f],
+         "stamps": [x["updated"] for x in f]})}
+    receipt["skipped"] = [{"id": x["id"], "why": "edited since this run"} for x in f if x["id"] not in got]
     receipt["counts"] = {"reverted": len(got), "left": len(f) - len(got)}
     log(f"reverted {len(got)} of {len(f)}")
 
 
 def main():
     path = REVERT_RECEIPT_PATH if REVERT else RECEIPT_PATH
+    lock = open(BASE + ".lock", "w")  # one run at a time, so a second can't overwrite the pre-image
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     assert not os.path.exists(path), "an executed receipt exists already: refusing to run twice"
     try:
         with engine.begin() as conn:
