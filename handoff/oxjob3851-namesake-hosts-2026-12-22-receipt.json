@@ -1,0 +1,881 @@
+{
+ "run_at": "2026-12-22T11:14:55.658315+00:00",
+ "execute": true,
+ "revert_of": null,
+ "job": 3851,
+ "part": "hosts",
+ "status": "committed",
+ "manifest_sha256": "0ebde4f7424c37ffb38d5787169b0b8205c9fc643a169479fad35bf99f3b70d4",
+ "changed": {
+  "2911331770": {
+   "name": "Arerugī/Arerugi",
+   "publisher_id": [
+    4310320595,
+    4310313562
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764978371": {
+   "name": "Science Technology and Engineering",
+   "publisher_id": [
+    4310319389,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764568147": {
+   "name": "Zhongguo quanke yixue",
+   "publisher_id": [
+    4310315859,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764737206": {
+   "name": "Soryushiron Kenkyu",
+   "publisher_id": [
+    4310319965,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764744338": {
+   "name": "Cailiao daobao",
+   "publisher_id": [
+    4310319908,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764979187": {
+   "name": "Zhongguo redai yixue",
+   "publisher_id": [
+    4310315859,
+    4323253593
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764401312": {
+   "name": "The Molecular Biology Society of Japan",
+   "publisher_id": [
+    4310320595,
+    null
+   ],
+   "institution_id": [
+    null,
+    4405270504
+   ]
+  },
+  "2764700129": {
+   "name": "Microelectronics & Computer",
+   "publisher_id": [
+    4322697011,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764591071": {
+   "name": "Equipment Manufacturing Technology",
+   "publisher_id": [
+    4310317839,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764599426": {
+   "name": "Economic Research Guide",
+   "publisher_id": [
+    4310316364,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764782360": {
+   "name": "Известия Иркутской государственной экономической академии",
+   "publisher_id": [
+    4310315761,
+    4310312830
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764498162": {
+   "name": "Modern Machinery",
+   "publisher_id": [
+    4320800667,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764595429": {
+   "name": "Practical Preventive Medicine",
+   "publisher_id": [
+    4310320259,
+    4323253593
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765036365": {
+   "name": "Chemical Reagents",
+   "publisher_id": [
+    4310320006,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764375101": {
+   "name": "Journal of Modern Oncology",
+   "publisher_id": [
+    4320800547,
+    4310311914
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764380666": {
+   "name": "Kongzhi yu juece",
+   "publisher_id": [
+    4320800596,
+    null
+   ],
+   "institution_id": [
+    null,
+    9224756
+   ]
+  },
+  "2764736581": {
+   "name": "Chinese Journal of General Practice",
+   "publisher_id": [
+    4310315859,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764805055": {
+   "name": "Mechanical Engineer",
+   "publisher_id": [
+    4320800628,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764946761": {
+   "name": "Video Engineering",
+   "publisher_id": [
+    4323253411,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764536930": {
+   "name": "Cailiao baohu",
+   "publisher_id": [
+    4320800784,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210106446
+   ]
+  },
+  "2765052372": {
+   "name": "Control Engineering of China",
+   "publisher_id": [
+    4320800596,
+    null
+   ],
+   "institution_id": [
+    null,
+    9224756
+   ]
+  },
+  "2764826912": {
+   "name": "Logistics Engineering and Management",
+   "publisher_id": [
+    4310319926,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764675581": {
+   "name": "Journal of the Institute of Electronics Engineers of Korea",
+   "publisher_id": [
+    4320800604,
+    4366305964
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764895635": {
+   "name": "Medicine and Philosophy",
+   "publisher_id": [
+    4328135223,
+    4361730473
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765005206": {
+   "name": "Yangtze River",
+   "publisher_id": [
+    4310320144,
+    null
+   ],
+   "institution_id": [
+    null,
+    2799997741
+   ]
+  },
+  "2764651309": {
+   "name": "Jianzhu jishu",
+   "publisher_id": [
+    4310319847,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764852880": {
+   "name": "Japan Gastroenterological Endoscopy Soaciety",
+   "publisher_id": [
+    4310320595,
+    null
+   ],
+   "institution_id": [
+    null,
+    4405253292
+   ]
+  },
+  "2764868709": {
+   "name": "Construction Technology",
+   "publisher_id": [
+    4310322659,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764492700": {
+   "name": "Communications Standardization",
+   "publisher_id": [
+    4310320990,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210107055
+   ]
+  },
+  "2764876134": {
+   "name": "Chinese Journal of Osteoporosis",
+   "publisher_id": [
+    4310316229,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765070656": {
+   "name": "Jianzhu jiegou xuebao",
+   "publisher_id": [
+    4310320108,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764655765": {
+   "name": "Noise and Vibration Control",
+   "publisher_id": [
+    4310319815,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764578571": {
+   "name": "Duanya jishu",
+   "publisher_id": [
+    4310317968,
+    4324169685
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764510291": {
+   "name": "Vocational and Technical Education",
+   "publisher_id": [
+    4310315882,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210102505
+   ]
+  },
+  "2764824543": {
+   "name": "Gangtie yanjiu xuebao",
+   "publisher_id": [
+    4310319900,
+    null
+   ],
+   "institution_id": [
+    null,
+    3019120426
+   ]
+  },
+  "2764405727": {
+   "name": "Urban Problems",
+   "publisher_id": [
+    4310319847,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764624768": {
+   "name": "Science-technology and Management",
+   "publisher_id": [
+    4310319847,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764994459": {
+   "name": "Laser Technology",
+   "publisher_id": [
+    4353059318,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764469928": {
+   "name": "Xiandai jiaoyu jishu",
+   "publisher_id": [
+    4327988817,
+    4353108601
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764861241": {
+   "name": "Rock and Mineral Analysis",
+   "publisher_id": [
+    4310320595,
+    4362726016
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764785026": {
+   "name": "Yellow River",
+   "publisher_id": [
+    4310319815,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764527519": {
+   "name": "The Journal of Clinical Anesthesiology",
+   "publisher_id": [
+    4324147902,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764592793": {
+   "name": "Industrial Catalysis",
+   "publisher_id": [
+    4310320595,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210146963
+   ]
+  },
+  "2764396195": {
+   "name": "Zhiwu yichuan ziyuan xuebao",
+   "publisher_id": [
+    4362643896,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210108619
+   ]
+  },
+  "2764971351": {
+   "name": "Seeking Truth",
+   "publisher_id": [
+    4362726027,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764528292": {
+   "name": "Parenteral & Enteral Nutrition",
+   "publisher_id": [
+    4362724870,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765023890": {
+   "name": "Hoisting and Conveying Machinery",
+   "publisher_id": [
+    4366065128,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765074007": {
+   "name": "Flight Dynamics",
+   "publisher_id": [
+    4310316492,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764534996": {
+   "name": "Journal of Clinical Hematology",
+   "publisher_id": [
+    4323867245,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210129222
+   ]
+  },
+  "2764883670": {
+   "name": "Electric Drive",
+   "publisher_id": [
+    4366305983,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210097143
+   ]
+  },
+  "2764541191": {
+   "name": "Mining and Metallurgy",
+   "publisher_id": [
+    4310311648,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764391060": {
+   "name": "Shijie jianzhu",
+   "publisher_id": [
+    4310319847,
+    4353108601
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765023810": {
+   "name": "Modern Cast Iron",
+   "publisher_id": [
+    4366736682,
+    4324169685
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764578724": {
+   "name": "Atsuryoku gijutsu",
+   "publisher_id": [
+    4310321320,
+    null
+   ],
+   "institution_id": [
+    null,
+    4405255552
+   ]
+  },
+  "465895": {
+   "name": "Yuriika",
+   "publisher_id": [
+    4310318533,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2756437661": {
+   "name": "Hokkaido Igaku Zasshi",
+   "publisher_id": [
+    4310320584,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764937036": {
+   "name": "Jinkō mondai kenkyū",
+   "publisher_id": [
+    4310311721,
+    null
+   ],
+   "institution_id": [
+    null,
+    60371626
+   ]
+  },
+  "4210236876": {
+   "name": "Mechanical Engineering and Computer Science",
+   "publisher_id": [
+    4310318408,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2754882933": {
+   "name": "Nihon shinkei seishin yakurigaku zasshi",
+   "publisher_id": [
+    4310320990,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764934493": {
+   "name": "Journal of Marine Sciences",
+   "publisher_id": [
+    4310319869,
+    null
+   ],
+   "institution_id": [
+    null,
+    4210109544
+   ]
+  },
+  "2764625259": {
+   "name": "Review of automotive engineering",
+   "publisher_id": [
+    4310320990,
+    null
+   ],
+   "institution_id": [
+    null,
+    4405256949
+   ]
+  },
+  "140643119": {
+   "name": "Accounting and Finance",
+   "publisher_id": [
+    4310320595,
+    4323253483
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765029012": {
+   "name": "Kobe economic & business review",
+   "publisher_id": [
+    4310319847,
+    null
+   ],
+   "institution_id": [
+    null,
+    4405286835
+   ]
+  },
+  "4306537582": {
+   "name": "مجلة اللغة العربية وآدابها",
+   "publisher_id": [
+    4310319162,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764856835": {
+   "name": "Studia i Materiały Oceanologiczne",
+   "publisher_id": [
+    4310320108,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764564953": {
+   "name": "Keisou gijutsu",
+   "publisher_id": [
+    4324143687,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2754280391": {
+   "name": "Emergency medical services",
+   "publisher_id": [
+    4310320595,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764841303": {
+   "name": "Gann monograph on cancer research",
+   "publisher_id": [
+    4310319965,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "147606451": {
+   "name": "Seikagaku",
+   "publisher_id": [
+    4310319965,
+    null
+   ],
+   "institution_id": [
+    null,
+    4405262534
+   ]
+  },
+  "2765066370": {
+   "name": "International Journal of Safety",
+   "publisher_id": [
+    4310319811,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764482039": {
+   "name": "Water Engineering Research",
+   "publisher_id": [
+    4310319815,
+    4324392720
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2752469444": {
+   "name": "Vračebnoe delo",
+   "publisher_id": [
+    4310316510,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "4306514857": {
+   "name": "Japanese journal of physiological anthropology",
+   "publisher_id": [
+    4310320256,
+    4404685318
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764552413": {
+   "name": "Research Reports of Automatic Control Laboratory, Faculty of Engineering, Nagoya University",
+   "publisher_id": [
+    4310319965,
+    4310313379
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "4306500845": {
+   "name": "Aerospace Engineering and Technology",
+   "publisher_id": [
+    4310320248,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2765018180": {
+   "name": "Kyouikugaku no kenkyuu to jissen",
+   "publisher_id": [
+    4310319847,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "4210232407": {
+   "name": "Kaibogaku Zasshi",
+   "publisher_id": [
+    4310319900,
+    null
+   ],
+   "institution_id": [
+    null,
+    4405256699
+   ]
+  },
+  "2764954658": {
+   "name": "Roshia, Tōō kenkyū",
+   "publisher_id": [
+    4310319847,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  },
+  "2764845901": {
+   "name": "Pattern Recognition and Artificial Intelligence",
+   "publisher_id": [
+    4310319972,
+    null
+   ],
+   "institution_id": [
+    null,
+    null
+   ]
+  }
+ },
+ "skipped": {}
+}
