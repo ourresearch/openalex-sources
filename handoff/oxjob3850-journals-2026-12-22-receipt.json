@@ -1,0 +1,709 @@
+{
+ "oxjob": 3850,
+ "before": {
+  "2764507634": {
+   "id": 2764507634,
+   "display_name": "Chinese Journal of Orthodontics",
+   "alternate_titles": [
+    "中华口腔正畸学杂志",
+    "口腔正畸学"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "2764868428": {
+   "id": 2764868428,
+   "display_name": "Chinese Journal of Medical Education",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306494551": {
+   "id": 4306494551,
+   "display_name": "사회법연구",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306494936": {
+   "id": 4306494936,
+   "display_name": "노동경제논집",
+   "alternate_titles": [
+    "Korean Journal of Labor Economics"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306495024": {
+   "id": 4306495024,
+   "display_name": "상업교육연구",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306495589": {
+   "id": 4306495589,
+   "display_name": "디아스포라연구",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306495641": {
+   "id": 4306495641,
+   "display_name": "융합보안논문지",
+   "alternate_titles": [
+    "융합보안논문지 = Convergence security journal",
+    "Journal of convergence security"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306495647": {
+   "id": 4306495647,
+   "display_name": "이탈리아어문학",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306496015": {
+   "id": 4306496015,
+   "display_name": "대한피부과학회지",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306506098": {
+   "id": 4306506098,
+   "display_name": "Chin J Endocr Surg",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306544841": {
+   "id": 4306544841,
+   "display_name": "医療情報学",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306545877": {
+   "id": 4306545877,
+   "display_name": "国外医学（护理学分册）",
+   "alternate_titles": [
+    "Guoji Huli Xue Zazhi"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306546004": {
+   "id": 4306546004,
+   "display_name": "国际中医中药杂志",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306546021": {
+   "id": 4306546021,
+   "display_name": "国际外科学杂志",
+   "alternate_titles": [
+    "Surgery Foreign Medical Sciences",
+    "国外医学（外科学分册）"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306546039": {
+   "id": 4306546039,
+   "display_name": "国际泌尿系统杂志",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306547513": {
+   "id": 4306547513,
+   "display_name": "实用护理杂志",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306547626": {
+   "id": 4306547626,
+   "display_name": "家政学雑誌",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306550473": {
+   "id": 4306550473,
+   "display_name": "日本化学療法学会雑誌",
+   "alternate_titles": [
+    "Chemotherapy (Tokyo)",
+    "Nihon Kagaku Ryōhō Gakkai zasshi/Nihon Kagaku Ryoho Gakkai zasshi",
+    "日本化学療法学会雜誌 = Japanese journal of chemotherapy"
+   ],
+   "issn_l": "1340-7007",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1340-7007",
+    "1884-5886"
+   ]
+  },
+  "4306550521": {
+   "id": 4306550521,
+   "display_name": "日本印刷学会誌",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306550713": {
+   "id": 4306550713,
+   "display_name": "日本リモートセンシング学会誌",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306550736": {
+   "id": 4306550736,
+   "display_name": "日本家政学会誌",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306551152": {
+   "id": 4306551152,
+   "display_name": "日本消化器内視鏡学会雑誌",
+   "alternate_titles": [
+    "Gastroenterological Endoscopy (Web)"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306551464": {
+   "id": 4306551464,
+   "display_name": "日本航海学会誌",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  }
+ },
+ "changed": {
+  "4306547513": {
+   "display_name": [
+    "实用护理杂志",
+    "中国实用护理杂志"
+   ],
+   "alternate_titles_added": [
+    "实用护理杂志"
+   ],
+   "issns_added": [
+    "1672-7088"
+   ]
+  },
+  "4306545877": {
+   "display_name": [
+    "国外医学（护理学分册）",
+    "国际护理学杂志"
+   ],
+   "alternate_titles_added": [
+    "国外医学（护理学分册）"
+   ],
+   "issns_added": [
+    "1673-4351"
+   ]
+  },
+  "4306495024": {
+   "display_name": [
+    "상업교육연구",
+    "상업경영연구"
+   ],
+   "alternate_titles_added": [
+    "상업교육연구"
+   ],
+   "issns_added": [
+    "3059-1198",
+    "3091-6666"
+   ]
+  },
+  "4306495647": {
+   "display_name": [
+    "이탈리아어문학",
+    "이탈리아학"
+   ],
+   "alternate_titles_added": [
+    "이탈리아어문학"
+   ],
+   "issns_added": [
+    "1598-5598",
+    "2671-6968"
+   ]
+  },
+  "4306546004": {
+   "issns_added": [
+    "1673-4246"
+   ]
+  },
+  "4306546039": {
+   "issns_added": [
+    "1673-4416"
+   ]
+  },
+  "4306546021": {
+   "issns_added": [
+    "1673-4203"
+   ]
+  },
+  "2764868428": {
+   "issns_added": [
+    "1673-677X"
+   ]
+  },
+  "4306506098": {
+   "issns_added": [
+    "1674-6090"
+   ]
+  },
+  "2764507634": {
+   "issns_added": [
+    "1674-5760"
+   ]
+  },
+  "4306496015": {
+   "issns_added": [
+    "0494-4739",
+    "2713-7627"
+   ]
+  },
+  "4306551152": {
+   "issns_added": [
+    "0387-1207",
+    "1884-5738"
+   ]
+  },
+  "4306547626": {
+   "issns_added": [
+    "0449-9069",
+    "1884-7870"
+   ]
+  },
+  "4306550736": {
+   "issns_added": [
+    "0913-5227",
+    "1882-0352"
+   ]
+  },
+  "4306550713": {
+   "issns_added": [
+    "0289-7911",
+    "1883-1184"
+   ]
+  },
+  "4306550473": {
+   "issns_added": [
+    "0009-3165",
+    "1884-5894"
+   ]
+  },
+  "4306550521": {
+   "issns_added": [
+    "0914-3319",
+    "1882-4935"
+   ]
+  },
+  "4306551464": {
+   "issns_added": [
+    "0919-9985",
+    "2189-8073"
+   ]
+  },
+  "4306494551": {
+   "issns_added": [
+    "1738-1118",
+    "2733-9580"
+   ]
+  },
+  "4306495589": {
+   "issns_added": [
+    "1975-9908"
+   ]
+  },
+  "4306544841": {
+   "issns_added": [
+    "0289-8055",
+    "2188-8469"
+   ]
+  },
+  "4306495641": {
+   "issns_added": [
+    "2508-7460"
+   ]
+  },
+  "4306494936": {
+   "issns_added": [
+    "1229-6651",
+    "3140-1554"
+   ]
+  }
+ },
+ "skipped": {},
+ "minted": [
+  {
+   "source_id": 7407165111,
+   "name": "전자공학회논문지 - TC",
+   "issns": [
+    "1229-635X"
+   ]
+  },
+  {
+   "source_id": 7407165112,
+   "name": "전자공학회논문지 - SP",
+   "issns": [
+    "1229-6384"
+   ]
+  }
+ ],
+ "refused": [],
+ "after": {
+  "2764507634": {
+   "id": 2764507634,
+   "display_name": "Chinese Journal of Orthodontics",
+   "alternate_titles": [
+    "中华口腔正畸学杂志",
+    "口腔正畸学"
+   ],
+   "issn_l": "1674-5760",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1674-5760"
+   ]
+  },
+  "2764868428": {
+   "id": 2764868428,
+   "display_name": "Chinese Journal of Medical Education",
+   "alternate_titles": [],
+   "issn_l": "1673-677X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1673-677X"
+   ]
+  },
+  "4306494551": {
+   "id": 4306494551,
+   "display_name": "사회법연구",
+   "alternate_titles": [],
+   "issn_l": "1738-1118",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1738-1118",
+    "2733-9580"
+   ]
+  },
+  "4306494936": {
+   "id": 4306494936,
+   "display_name": "노동경제논집",
+   "alternate_titles": [
+    "Korean Journal of Labor Economics"
+   ],
+   "issn_l": "1229-6651",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1229-6651",
+    "3140-1554"
+   ]
+  },
+  "4306495024": {
+   "id": 4306495024,
+   "display_name": "상업경영연구",
+   "alternate_titles": [
+    "상업교육연구"
+   ],
+   "issn_l": "3059-1198",
+   "display_name_before_override": "상업교육연구",
+   "override_timestamp": "2026-12-22 10:55:03.150926+00",
+   "issns": [
+    "3059-1198",
+    "3091-6666"
+   ]
+  },
+  "4306495589": {
+   "id": 4306495589,
+   "display_name": "디아스포라연구",
+   "alternate_titles": [],
+   "issn_l": "1975-9908",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1975-9908"
+   ]
+  },
+  "4306495641": {
+   "id": 4306495641,
+   "display_name": "융합보안논문지",
+   "alternate_titles": [
+    "융합보안논문지 = Convergence security journal",
+    "Journal of convergence security"
+   ],
+   "issn_l": "2508-7460",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2508-7460"
+   ]
+  },
+  "4306495647": {
+   "id": 4306495647,
+   "display_name": "이탈리아학",
+   "alternate_titles": [
+    "이탈리아어문학"
+   ],
+   "issn_l": "1598-5598",
+   "display_name_before_override": "이탈리아어문학",
+   "override_timestamp": "2026-12-22 10:55:03.64048+00",
+   "issns": [
+    "1598-5598",
+    "2671-6968"
+   ]
+  },
+  "4306496015": {
+   "id": 4306496015,
+   "display_name": "대한피부과학회지",
+   "alternate_titles": [],
+   "issn_l": "0494-4739",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0494-4739",
+    "2713-7627"
+   ]
+  },
+  "4306506098": {
+   "id": 4306506098,
+   "display_name": "Chin J Endocr Surg",
+   "alternate_titles": [],
+   "issn_l": "1674-6090",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1674-6090"
+   ]
+  },
+  "4306544841": {
+   "id": 4306544841,
+   "display_name": "医療情報学",
+   "alternate_titles": [],
+   "issn_l": "0289-8055",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0289-8055",
+    "2188-8469"
+   ]
+  },
+  "4306545877": {
+   "id": 4306545877,
+   "display_name": "国际护理学杂志",
+   "alternate_titles": [
+    "Guoji Huli Xue Zazhi",
+    "国外医学（护理学分册）"
+   ],
+   "issn_l": "1673-4351",
+   "display_name_before_override": "国外医学（护理学分册）",
+   "override_timestamp": "2026-12-22 10:55:02.69663+00",
+   "issns": [
+    "1673-4351"
+   ]
+  },
+  "4306546004": {
+   "id": 4306546004,
+   "display_name": "国际中医中药杂志",
+   "alternate_titles": [],
+   "issn_l": "1673-4246",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1673-4246"
+   ]
+  },
+  "4306546021": {
+   "id": 4306546021,
+   "display_name": "国际外科学杂志",
+   "alternate_titles": [
+    "Surgery Foreign Medical Sciences",
+    "国外医学（外科学分册）"
+   ],
+   "issn_l": "1673-4203",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1673-4203"
+   ]
+  },
+  "4306546039": {
+   "id": 4306546039,
+   "display_name": "国际泌尿系统杂志",
+   "alternate_titles": [],
+   "issn_l": "1673-4416",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1673-4416"
+   ]
+  },
+  "4306547513": {
+   "id": 4306547513,
+   "display_name": "中国实用护理杂志",
+   "alternate_titles": [
+    "实用护理杂志"
+   ],
+   "issn_l": "1672-7088",
+   "display_name_before_override": "实用护理杂志",
+   "override_timestamp": "2026-12-22 10:55:02.236328+00",
+   "issns": [
+    "1672-7088"
+   ]
+  },
+  "4306547626": {
+   "id": 4306547626,
+   "display_name": "家政学雑誌",
+   "alternate_titles": [],
+   "issn_l": "0449-9069",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0449-9069",
+    "1884-7870"
+   ]
+  },
+  "4306550473": {
+   "id": 4306550473,
+   "display_name": "日本化学療法学会雑誌",
+   "alternate_titles": [
+    "Chemotherapy (Tokyo)",
+    "Nihon Kagaku Ryōhō Gakkai zasshi/Nihon Kagaku Ryoho Gakkai zasshi",
+    "日本化学療法学会雜誌 = Japanese journal of chemotherapy"
+   ],
+   "issn_l": "1340-7007",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0009-3165",
+    "1340-7007",
+    "1884-5886",
+    "1884-5894"
+   ]
+  },
+  "4306550521": {
+   "id": 4306550521,
+   "display_name": "日本印刷学会誌",
+   "alternate_titles": [],
+   "issn_l": "0914-3319",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0914-3319",
+    "1882-4935"
+   ]
+  },
+  "4306550713": {
+   "id": 4306550713,
+   "display_name": "日本リモートセンシング学会誌",
+   "alternate_titles": [],
+   "issn_l": "0289-7911",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0289-7911",
+    "1883-1184"
+   ]
+  },
+  "4306550736": {
+   "id": 4306550736,
+   "display_name": "日本家政学会誌",
+   "alternate_titles": [],
+   "issn_l": "0913-5227",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0913-5227",
+    "1882-0352"
+   ]
+  },
+  "4306551152": {
+   "id": 4306551152,
+   "display_name": "日本消化器内視鏡学会雑誌",
+   "alternate_titles": [
+    "Gastroenterological Endoscopy (Web)"
+   ],
+   "issn_l": "0387-1207",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-1207",
+    "1884-5738"
+   ]
+  },
+  "4306551464": {
+   "id": 4306551464,
+   "display_name": "日本航海学会誌",
+   "alternate_titles": [],
+   "issn_l": "0919-9985",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0919-9985",
+    "2189-8073"
+   ]
+  }
+ },
+ "run_at": "2026-12-22T10:55:19.291846+00:00",
+ "execute": true,
+ "committed": true
+}

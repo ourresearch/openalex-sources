@@ -1,0 +1,324 @@
+{
+ "entries": [
+  {
+   "entry": "S4306547513",
+   "source_id": 4306547513,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "实用护理杂志",
+   "set": {
+    "display_name": "中国实用护理杂志"
+   },
+   "before": {
+    "display_name": "实用护理杂志"
+   },
+   "alt_add": [
+    "实用护理杂志"
+   ],
+   "add_issns": [
+    "1672-7088"
+   ]
+  },
+  {
+   "entry": "S4306545877",
+   "source_id": 4306545877,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "国外医学（护理学分册）",
+   "set": {
+    "display_name": "国际护理学杂志"
+   },
+   "before": {
+    "display_name": "国外医学（护理学分册）"
+   },
+   "alt_add": [
+    "国外医学（护理学分册）"
+   ],
+   "add_issns": [
+    "1673-4351"
+   ]
+  },
+  {
+   "entry": "S4306495024",
+   "source_id": 4306495024,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "상업교육연구",
+   "set": {
+    "display_name": "상업경영연구"
+   },
+   "before": {
+    "display_name": "상업교육연구"
+   },
+   "alt_add": [
+    "상업교육연구"
+   ],
+   "add_issns": [
+    "3059-1198",
+    "3091-6666"
+   ]
+  },
+  {
+   "entry": "S4306495647",
+   "source_id": 4306495647,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "이탈리아어문학",
+   "set": {
+    "display_name": "이탈리아학"
+   },
+   "before": {
+    "display_name": "이탈리아어문학"
+   },
+   "alt_add": [
+    "이탈리아어문학"
+   ],
+   "add_issns": [
+    "1598-5598",
+    "2671-6968"
+   ]
+  },
+  {
+   "entry": "S4306546004",
+   "source_id": 4306546004,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "国际中医中药杂志",
+   "set": {},
+   "add_issns": [
+    "1673-4246"
+   ]
+  },
+  {
+   "entry": "S4306546039",
+   "source_id": 4306546039,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "国际泌尿系统杂志",
+   "set": {},
+   "add_issns": [
+    "1673-4416"
+   ]
+  },
+  {
+   "entry": "S4306546021",
+   "source_id": 4306546021,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "国际外科学杂志",
+   "set": {},
+   "add_issns": [
+    "1673-4203"
+   ]
+  },
+  {
+   "entry": "S2764868428",
+   "source_id": 2764868428,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "Chinese Journal of Medical Education",
+   "set": {},
+   "add_issns": [
+    "1673-677X"
+   ]
+  },
+  {
+   "entry": "S4306506098",
+   "source_id": 4306506098,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "Chin J Endocr Surg",
+   "set": {},
+   "add_issns": [
+    "1674-6090"
+   ]
+  },
+  {
+   "entry": "S2764507634",
+   "source_id": 2764507634,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "Chinese Journal of Orthodontics",
+   "set": {},
+   "add_issns": [
+    "1674-5760"
+   ]
+  },
+  {
+   "entry": "S4306496015",
+   "source_id": 4306496015,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "대한피부과학회지",
+   "set": {},
+   "add_issns": [
+    "0494-4739",
+    "2713-7627"
+   ]
+  },
+  {
+   "entry": "S4306551152",
+   "source_id": 4306551152,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "日本消化器内視鏡学会雑誌",
+   "set": {},
+   "add_issns": [
+    "0387-1207",
+    "1884-5738"
+   ]
+  },
+  {
+   "entry": "S4306547626",
+   "source_id": 4306547626,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "家政学雑誌",
+   "set": {},
+   "add_issns": [
+    "0449-9069",
+    "1884-7870"
+   ]
+  },
+  {
+   "entry": "S4306550736",
+   "source_id": 4306550736,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "日本家政学会誌",
+   "set": {},
+   "add_issns": [
+    "0913-5227",
+    "1882-0352"
+   ]
+  },
+  {
+   "entry": "S4306550713",
+   "source_id": 4306550713,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "日本リモートセンシング学会誌",
+   "set": {},
+   "add_issns": [
+    "0289-7911",
+    "1883-1184"
+   ]
+  },
+  {
+   "entry": "S4306550473",
+   "source_id": 4306550473,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "日本化学療法学会雑誌",
+   "set": {},
+   "add_issns": [
+    "0009-3165",
+    "1884-5894"
+   ]
+  },
+  {
+   "entry": "S4306550521",
+   "source_id": 4306550521,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "日本印刷学会誌",
+   "set": {},
+   "add_issns": [
+    "0914-3319",
+    "1882-4935"
+   ]
+  },
+  {
+   "entry": "S4306551464",
+   "source_id": 4306551464,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "日本航海学会誌",
+   "set": {},
+   "add_issns": [
+    "0919-9985",
+    "2189-8073"
+   ]
+  },
+  {
+   "entry": "S4306494551",
+   "source_id": 4306494551,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "사회법연구",
+   "set": {},
+   "add_issns": [
+    "1738-1118",
+    "2733-9580"
+   ]
+  },
+  {
+   "entry": "S4306495589",
+   "source_id": 4306495589,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "디아스포라연구",
+   "set": {},
+   "add_issns": [
+    "1975-9908"
+   ]
+  },
+  {
+   "entry": "S4306544841",
+   "source_id": 4306544841,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "医療情報学",
+   "set": {},
+   "add_issns": [
+    "0289-8055",
+    "2188-8469"
+   ]
+  },
+  {
+   "entry": "S4306495641",
+   "source_id": 4306495641,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "융합보안논문지",
+   "set": {},
+   "add_issns": [
+    "2508-7460"
+   ]
+  },
+  {
+   "entry": "S4306494936",
+   "source_id": 4306494936,
+   "type": "journal",
+   "tickets": [],
+   "expect_name": "노동경제논집",
+   "set": {},
+   "add_issns": [
+    "1229-6651",
+    "3140-1554"
+   ]
+  }
+ ],
+ "mints": [
+  {
+   "display_name": "전자공학회논문지 - TC",
+   "issns": [
+    "1229-635X"
+   ],
+   "publisher": "대한전자공학회",
+   "country_code": "KR",
+   "country": "Korea, Republic of",
+   "witness": "KCI journal record and DBpia article pages name the title and this ISSN"
+  },
+  {
+   "display_name": "전자공학회논문지 - SP",
+   "issns": [
+    "1229-6384"
+   ],
+   "publisher": "대한전자공학회",
+   "country_code": "KR",
+   "country": "Korea, Republic of",
+   "witness": "KCI journal record and DBpia article pages name the title and this ISSN"
+  }
+ ]
+}
