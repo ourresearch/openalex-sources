@@ -1,0 +1,128 @@
+{
+ "run_at": "2026-12-22T04:04:46.298429+00:00",
+ "execute": true,
+ "job": "oxjob #1855 publisher 2026 list prices, pricelists 2026 part 6b (28578 hybrid rows, is_oa false) (ZD 28578)",
+ "written": [
+  {
+   "id": 4210231999,
+   "name": "Chinese Public Administration Review",
+   "list": "sage_choice",
+   "apc_usd_before": 3650,
+   "apc_prices_before": [
+    {
+     "price": 3650,
+     "currency": "USD"
+    },
+    {
+     "price": 2676,
+     "currency": "GBP"
+    }
+   ],
+   "is_oa": false,
+   "apc_usd": 3910,
+   "apc_prices": [
+    {
+     "price": 3910,
+     "currency": "USD"
+    },
+    {
+     "price": 2867,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 4210185568,
+   "name": "Nursing & Midwifery Research Journal",
+   "list": "sage_choice",
+   "apc_usd_before": 3900,
+   "apc_prices_before": [
+    {
+     "price": 3900,
+     "currency": "USD"
+    },
+    {
+     "price": 2859,
+     "currency": "GBP"
+    }
+   ],
+   "is_oa": false,
+   "apc_usd": 4170,
+   "apc_prices": [
+    {
+     "price": 4170,
+     "currency": "USD"
+    },
+    {
+     "price": 3058,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 136099329,
+   "name": "Qualitative Research",
+   "list": "sage_choice",
+   "apc_usd_before": 3650,
+   "apc_prices_before": [
+    {
+     "price": 3650,
+     "currency": "USD"
+    },
+    {
+     "price": 2676,
+     "currency": "GBP"
+    }
+   ],
+   "is_oa": false,
+   "apc_usd": 3910,
+   "apc_prices": [
+    {
+     "price": 3910,
+     "currency": "USD"
+    },
+    {
+     "price": 2867,
+     "currency": "GBP"
+    }
+   ]
+  },
+  {
+   "id": 2764732480,
+   "name": "Vietnam Journal of Chemistry",
+   "list": "wiley_hyb",
+   "apc_usd_before": 3400,
+   "apc_prices_before": [
+    {
+     "price": 3400,
+     "currency": "USD"
+    },
+    {
+     "price": 2840,
+     "currency": "EUR"
+    },
+    {
+     "price": 2290,
+     "currency": "GBP"
+    }
+   ],
+   "is_oa": false,
+   "apc_usd": 3750,
+   "apc_prices": [
+    {
+     "price": 3750,
+     "currency": "USD"
+    },
+    {
+     "price": 3130,
+     "currency": "EUR"
+    },
+    {
+     "price": 2520,
+     "currency": "GBP"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}
