@@ -1,0 +1,1235 @@
+{
+ "run_at": "2026-12-22T09:57:31.354132+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 3431,
+ "approved_by": "Jason's standing authority for data-bugs (charter plans/data-bugs.md rule 3: reversible, bar passed on a fresh sample, under the cap); right = the publisher's own deposit (charter 'What right means' 2026-10-26); bar 5: #3431 evidence/bar5_summary.json",
+ "counts": {
+  "planned": 132,
+  "written": 132,
+  "skipped": 0
+ },
+ "skipped": [],
+ "renames": [
+  {
+   "id": 145575934,
+   "before": {
+    "display_name": "Transportation Research Record Journal of the Transportation Research Board"
+   },
+   "after": {
+    "display_name": "Transportation Research Record: Journal of the Transportation Research Board"
+   }
+  },
+  {
+   "id": 4210172064,
+   "before": {
+    "display_name": "The Proceedings of Mechanical Engineering Congress Japan"
+   },
+   "after": {
+    "display_name": "The Proceedings of Mechanical Engineering Congress, Japan"
+   }
+  },
+  {
+   "id": 4210190957,
+   "before": {
+    "display_name": "The Journal of the Society of Chemical Industry Japan"
+   },
+   "after": {
+    "display_name": "The Journal of the Society of Chemical Industry, Japan"
+   }
+  },
+  {
+   "id": 70718007,
+   "before": {
+    "display_name": "Chaos Solitons & Fractals"
+   },
+   "after": {
+    "display_name": "Chaos, Solitons & Fractals"
+   }
+  },
+  {
+   "id": 955628534,
+   "before": {
+    "display_name": "Journal of the Chemical Society Perkin Transactions 1"
+   },
+   "after": {
+    "display_name": "Journal of the Chemical Society, Perkin Transactions 1"
+   }
+  },
+  {
+   "id": 4210229140,
+   "before": {
+    "display_name": "Philology Theory & Practice"
+   },
+   "after": {
+    "display_name": "Philology. Theory & Practice"
+   }
+  },
+  {
+   "id": 8391440,
+   "before": {
+    "display_name": "Cancer Epidemiology Biomarkers & Prevention"
+   },
+   "after": {
+    "display_name": "Cancer Epidemiology, Biomarkers & Prevention"
+   }
+  },
+  {
+   "id": 2764782200,
+   "before": {
+    "display_name": "Journal of Wuhan University of Technology-Mater Sci Ed"
+   },
+   "after": {
+    "display_name": "Journal of Wuhan University of Technology-Mater. Sci. Ed."
+   }
+  },
+  {
+   "id": 4210201094,
+   "before": {
+    "display_name": "International Journal of Advanced Research in Science Communication and Technology"
+   },
+   "after": {
+    "display_name": "International Journal of Advanced Research in Science, Communication and Technology"
+   }
+  },
+  {
+   "id": 4210187049,
+   "before": {
+    "display_name": "Journal of the Chemical Society Perkin Transactions 2"
+   },
+   "after": {
+    "display_name": "Journal of the Chemical Society, Perkin Transactions 2"
+   }
+  },
+  {
+   "id": 2764799362,
+   "before": {
+    "display_name": "European Scientific Journal ESJ"
+   },
+   "after": {
+    "display_name": "European Scientific Journal, ESJ"
+   }
+  },
+  {
+   "id": 4210169477,
+   "before": {
+    "display_name": "Journal of Vacuum Science & Technology B Microelectronics and Nanometer Structures Processing Measurement and Phenomena"
+   },
+   "after": {
+    "display_name": "Journal of Vacuum Science & Technology B: Microelectronics and Nanometer Structures Processing, Measurement, and Phenomena"
+   }
+  },
+  {
+   "id": 2764987464,
+   "before": {
+    "display_name": "Taiikugaku kenkyu (Japan Journal of Physical Education Health and Sport Sciences)"
+   },
+   "after": {
+    "display_name": "Taiikugaku kenkyu (Japan Journal of Physical Education, Health and Sport Sciences)"
+   }
+  },
+  {
+   "id": 2764471703,
+   "before": {
+    "display_name": "IEEJ Transactions on Electronics Information and Systems"
+   },
+   "after": {
+    "display_name": "IEEJ Transactions on Electronics, Information and Systems"
+   }
+  },
+  {
+   "id": 4210210846,
+   "before": {
+    "display_name": "Acta Dermato Venereologica"
+   },
+   "after": {
+    "display_name": "Acta Dermato-Venereologica"
+   }
+  },
+  {
+   "id": 4387278942,
+   "before": {
+    "display_name": "Advances in Economics Management and Political Sciences"
+   },
+   "after": {
+    "display_name": "Advances in Economics, Management and Political Sciences"
+   }
+  },
+  {
+   "id": 172914827,
+   "before": {
+    "display_name": "Interpretation A Journal of Bible and Theology"
+   },
+   "after": {
+    "display_name": "Interpretation: A Journal of Bible and Theology"
+   }
+  },
+  {
+   "id": 2764910039,
+   "before": {
+    "display_name": "Journal of the Meteorological Society of Japan Ser II"
+   },
+   "after": {
+    "display_name": "Journal of the Meteorological Society of Japan. Ser. II"
+   }
+  },
+  {
+   "id": 4210185458,
+   "before": {
+    "display_name": "Royal United Services Institution Journal"
+   },
+   "after": {
+    "display_name": "Royal United Services Institution. Journal"
+   }
+  },
+  {
+   "id": 4210185993,
+   "before": {
+    "display_name": "Journal of Synthetic Organic Chemistry Japan"
+   },
+   "after": {
+    "display_name": "Journal of Synthetic Organic Chemistry, Japan"
+   }
+  },
+  {
+   "id": 82299809,
+   "before": {
+    "display_name": "Deep Sea Research Part B Oceanographic Literature Review"
+   },
+   "after": {
+    "display_name": "Deep Sea Research Part B. Oceanographic Literature Review"
+   }
+  },
+  {
+   "id": 148394532,
+   "before": {
+    "display_name": "Diabetes Obesity and Metabolism"
+   },
+   "after": {
+    "display_name": "Diabetes, Obesity and Metabolism"
+   }
+  },
+  {
+   "id": 972109613,
+   "before": {
+    "display_name": "Reports of Patent Design and Trade Mark Cases"
+   },
+   "after": {
+    "display_name": "Reports of Patent, Design and Trade Mark Cases"
+   }
+  },
+  {
+   "id": 32261165,
+   "before": {
+    "display_name": "Plant Cell Tissue and Organ Culture (PCTOC)"
+   },
+   "after": {
+    "display_name": "Plant Cell, Tissue and Organ Culture (PCTOC)"
+   }
+  },
+  {
+   "id": 110744938,
+   "before": {
+    "display_name": "Journal of Speech Language and Hearing Research"
+   },
+   "after": {
+    "display_name": "Journal of Speech, Language, and Hearing Research"
+   }
+  },
+  {
+   "id": 4210214955,
+   "before": {
+    "display_name": "ADLFI Archéologie de la France - Informations"
+   },
+   "after": {
+    "display_name": "ADLFI. Archéologie de la France - Informations"
+   }
+  },
+  {
+   "id": 2764537343,
+   "before": {
+    "display_name": "DEStech Transactions on Social Science Education and Human Science"
+   },
+   "after": {
+    "display_name": "DEStech Transactions on Social Science, Education and Human Science"
+   }
+  },
+  {
+   "id": 4210194755,
+   "before": {
+    "display_name": "Proceedings of the Japan Academy Series A Mathematical Sciences"
+   },
+   "after": {
+    "display_name": "Proceedings of the Japan Academy, Series A, Mathematical Sciences"
+   }
+  },
+  {
+   "id": 2755259892,
+   "before": {
+    "display_name": "Nippon Ronen Igakkai Zasshi Japanese Journal of Geriatrics"
+   },
+   "after": {
+    "display_name": "Nippon Ronen Igakkai Zasshi. Japanese Journal of Geriatrics"
+   }
+  },
+  {
+   "id": 14326618,
+   "before": {
+    "display_name": "Geochemistry Geophysics Geosystems"
+   },
+   "after": {
+    "display_name": "Geochemistry, Geophysics, Geosystems"
+   }
+  },
+  {
+   "id": 128122872,
+   "before": {
+    "display_name": "Comptes Rendus Mathématique"
+   },
+   "after": {
+    "display_name": "Comptes Rendus. Mathématique"
+   }
+  },
+  {
+   "id": 142765166,
+   "before": {
+    "display_name": "Infection Genetics and Evolution"
+   },
+   "after": {
+    "display_name": "Infection, Genetics and Evolution"
+   }
+  },
+  {
+   "id": 4455515,
+   "before": {
+    "display_name": "Nutrition Metabolism and Cardiovascular Diseases"
+   },
+   "after": {
+    "display_name": "Nutrition, Metabolism and Cardiovascular Diseases"
+   }
+  },
+  {
+   "id": 4210180854,
+   "before": {
+    "display_name": "Enseñanza de las Ciencias Revista de investigación y experiencias didácticas"
+   },
+   "after": {
+    "display_name": "Enseñanza de las Ciencias. Revista de investigación y experiencias didácticas"
+   }
+  },
+  {
+   "id": 5407045222,
+   "before": {
+    "display_name": "Qo‘qon DPI Ilmiy xabarlar jurnali"
+   },
+   "after": {
+    "display_name": "Qo‘qon DPI. Ilmiy xabarlar jurnali"
+   }
+  },
+  {
+   "id": 167602672,
+   "before": {
+    "display_name": "Journal of Circuits Systems and Computers"
+   },
+   "after": {
+    "display_name": "Journal of Circuits, Systems and Computers"
+   }
+  },
+  {
+   "id": 4210184698,
+   "before": {
+    "display_name": "Journal of Macromolecular Science Part A"
+   },
+   "after": {
+    "display_name": "Journal of Macromolecular Science, Part A"
+   }
+  },
+  {
+   "id": 4210167913,
+   "before": {
+    "display_name": "Journal of the Society of Powder Technology Japan"
+   },
+   "after": {
+    "display_name": "Journal of the Society of Powder Technology, Japan"
+   }
+  },
+  {
+   "id": 4210183236,
+   "before": {
+    "display_name": "Journal of Institute of Control Robotics and Systems"
+   },
+   "after": {
+    "display_name": "Journal of Institute of Control, Robotics and Systems"
+   }
+  },
+  {
+   "id": 4210181099,
+   "before": {
+    "display_name": "Asia-pacific Journal of Multimedia services convergent with Art Humanities and Sociology"
+   },
+   "after": {
+    "display_name": "Asia-pacific Journal of Multimedia services convergent with Art, Humanities, and Sociology"
+   }
+  },
+  {
+   "id": 115434995,
+   "before": {
+    "display_name": "Europe Asia Studies"
+   },
+   "after": {
+    "display_name": "Europe-Asia Studies"
+   }
+  },
+  {
+   "id": 200862508,
+   "before": {
+    "display_name": "Genes Chromosomes and Cancer"
+   },
+   "after": {
+    "display_name": "Genes, Chromosomes and Cancer"
+   }
+  },
+  {
+   "id": 47343090,
+   "before": {
+    "display_name": "Horticulture Environment and Biotechnology"
+   },
+   "after": {
+    "display_name": "Horticulture, Environment, and Biotechnology"
+   }
+  },
+  {
+   "id": 4210168340,
+   "before": {
+    "display_name": "Physics and Chemistry of the Earth Parts A/B/C"
+   },
+   "after": {
+    "display_name": "Physics and Chemistry of the Earth, Parts A/B/C"
+   }
+  },
+  {
+   "id": 77092102,
+   "before": {
+    "display_name": "Acta Mathematicae Applicatae Sinica English Series"
+   },
+   "after": {
+    "display_name": "Acta Mathematicae Applicatae Sinica, English Series"
+   }
+  },
+  {
+   "id": 4387278624,
+   "before": {
+    "display_name": "Ecology Environment and Conservation"
+   },
+   "after": {
+    "display_name": "Ecology, Environment and Conservation"
+   }
+  },
+  {
+   "id": 5927517,
+   "before": {
+    "display_name": "COMPEL The International Journal for Computation and Mathematics in Electrical and Electronic Engineering"
+   },
+   "after": {
+    "display_name": "COMPEL - The International Journal for Computation and Mathematics in Electrical and Electronic Engineering"
+   }
+  },
+  {
+   "id": 4210238512,
+   "before": {
+    "display_name": "Известия высших учебных заведений Радиоэлектроника"
+   },
+   "after": {
+    "display_name": "Известия высших учебных заведений. Радиоэлектроника"
+   }
+  },
+  {
+   "id": 60510972,
+   "before": {
+    "display_name": "Work Employment and Society"
+   },
+   "after": {
+    "display_name": "Work, Employment and Society"
+   }
+  },
+  {
+   "id": 4210230012,
+   "before": {
+    "display_name": "Attention Perception & Psychophysics"
+   },
+   "after": {
+    "display_name": "Attention, Perception, & Psychophysics"
+   }
+  },
+  {
+   "id": 176166730,
+   "before": {
+    "display_name": "Comptes Rendus Chimie"
+   },
+   "after": {
+    "display_name": "Comptes Rendus. Chimie"
+   }
+  },
+  {
+   "id": 4210210811,
+   "before": {
+    "display_name": "JOURNAL OF ELECTRONICS INFORMATION TECHNOLOGY"
+   },
+   "after": {
+    "display_name": "JOURNAL OF ELECTRONICS & INFORMATION TECHNOLOGY"
+   }
+  },
+  {
+   "id": 4210169079,
+   "before": {
+    "display_name": "Journal of Japan Society of Civil Engineers Ser B1 (Hydraulic Engineering)"
+   },
+   "after": {
+    "display_name": "Journal of Japan Society of Civil Engineers, Ser. B1 (Hydraulic Engineering)"
+   }
+  },
+  {
+   "id": 18522216,
+   "before": {
+    "display_name": "Media Culture & Society"
+   },
+   "after": {
+    "display_name": "Media, Culture & Society"
+   }
+  },
+  {
+   "id": 4210230540,
+   "before": {
+    "display_name": "Journal of Economics Finance and Management Studies"
+   },
+   "after": {
+    "display_name": "Journal of Economics, Finance and Management Studies"
+   }
+  },
+  {
+   "id": 207734429,
+   "before": {
+    "display_name": "Physikalische Medizin Rehabilitationsmedizin Kurortmedizin"
+   },
+   "after": {
+    "display_name": "Physikalische Medizin, Rehabilitationsmedizin, Kurortmedizin"
+   }
+  },
+  {
+   "id": 70010600,
+   "before": {
+    "display_name": "Information Communication & Society"
+   },
+   "after": {
+    "display_name": "Information, Communication & Society"
+   }
+  },
+  {
+   "id": 2764443953,
+   "before": {
+    "display_name": "International Journal of Learning Teaching and Educational Research"
+   },
+   "after": {
+    "display_name": "International Journal of Learning, Teaching and Educational Research"
+   }
+  },
+  {
+   "id": 4210218290,
+   "before": {
+    "display_name": "International Humanitarian University Herald Philology"
+   },
+   "after": {
+    "display_name": "International Humanitarian University Herald. Philology"
+   }
+  },
+  {
+   "id": 4387286287,
+   "before": {
+    "display_name": "Revista de Contabilidad y Tributación CEF"
+   },
+   "after": {
+    "display_name": "Revista de Contabilidad y Tributación. CEF"
+   }
+  },
+  {
+   "id": 2898153572,
+   "before": {
+    "display_name": "Problemas del Desarrollo Revista Latinoamericana de Economía"
+   },
+   "after": {
+    "display_name": "Problemas del Desarrollo. Revista Latinoamericana de Economía"
+   }
+  },
+  {
+   "id": 183588319,
+   "before": {
+    "display_name": "Blood Cells Molecules and Diseases"
+   },
+   "after": {
+    "display_name": "Blood Cells, Molecules, and Diseases"
+   }
+  },
+  {
+   "id": 4210238804,
+   "before": {
+    "display_name": "Frontiers in Business Economics and Management"
+   },
+   "after": {
+    "display_name": "Frontiers in Business, Economics and Management"
+   }
+  },
+  {
+   "id": 2764499365,
+   "before": {
+    "display_name": "Asian Journal of Agricultural Extension Economics & Sociology"
+   },
+   "after": {
+    "display_name": "Asian Journal of Agricultural Extension, Economics & Sociology"
+   }
+  },
+  {
+   "id": 4387287038,
+   "before": {
+    "display_name": "Eurasian Journal of Social Sciences Philosophy and Culture"
+   },
+   "after": {
+    "display_name": "Eurasian Journal of Social Sciences, Philosophy and Culture"
+   }
+  },
+  {
+   "id": 3569471,
+   "before": {
+    "display_name": "IET Radar Sonar & Navigation"
+   },
+   "after": {
+    "display_name": "IET Radar, Sonar & Navigation"
+   }
+  },
+  {
+   "id": 4306500580,
+   "before": {
+    "display_name": "Acta Universitatis Lodziensis Folia oeconomica"
+   },
+   "after": {
+    "display_name": "Acta Universitatis Lodziensis. Folia oeconomica"
+   }
+  },
+  {
+   "id": 4210187398,
+   "before": {
+    "display_name": "Journal of Architecture Planning and Environmental Engineering (Transactions of AIJ)"
+   },
+   "after": {
+    "display_name": "Journal of Architecture, Planning and Environmental Engineering (Transactions of AIJ)"
+   }
+  },
+  {
+   "id": 4210168553,
+   "before": {
+    "display_name": "Le Globe Revue genevoise de géographie"
+   },
+   "after": {
+    "display_name": "Le Globe. Revue genevoise de géographie"
+   }
+  },
+  {
+   "id": 4210188257,
+   "before": {
+    "display_name": "Practica oto-rhino-laryngologica Suppl"
+   },
+   "after": {
+    "display_name": "Practica oto-rhino-laryngologica. Suppl."
+   }
+  },
+  {
+   "id": 4210233510,
+   "before": {
+    "display_name": "al-Afkar Journal For Islamic Studies"
+   },
+   "after": {
+    "display_name": "al-Afkar, Journal For Islamic Studies"
+   }
+  },
+  {
+   "id": 2764555376,
+   "before": {
+    "display_name": "Journal of Economics Entrepreneurship and Law"
+   },
+   "after": {
+    "display_name": "Journal of Economics, Entrepreneurship and Law"
+   }
+  },
+  {
+   "id": 4210176592,
+   "before": {
+    "display_name": "SOCIETY INTEGRATION EDUCATION Proceedings of the International Scientific Conference"
+   },
+   "after": {
+    "display_name": "SOCIETY. INTEGRATION. EDUCATION. Proceedings of the International Scientific Conference"
+   }
+  },
+  {
+   "id": 2739265787,
+   "before": {
+    "display_name": "Pensamiento Revista de investigación e información filosófica"
+   },
+   "after": {
+    "display_name": "Pensamiento. Revista de investigación e información filosófica"
+   }
+  },
+  {
+   "id": 4210200294,
+   "before": {
+    "display_name": "KELM (Knowledge Education Law Management)"
+   },
+   "after": {
+    "display_name": "KELM (Knowledge, Education, Law, Management)"
+   }
+  },
+  {
+   "id": 4210237324,
+   "before": {
+    "display_name": "Herald of Khmelnytskyi National University Economic sciences"
+   },
+   "after": {
+    "display_name": "Herald of Khmelnytskyi National University. Economic sciences"
+   }
+  },
+  {
+   "id": 4210219219,
+   "before": {
+    "display_name": "WT Tijdschrift over de geschiedenis van de Vlaamse beweging"
+   },
+   "after": {
+    "display_name": "WT. Tijdschrift over de geschiedenis van de Vlaamse beweging"
+   }
+  },
+  {
+   "id": 5406930982,
+   "before": {
+    "display_name": "Dr med Mabuse"
+   },
+   "after": {
+    "display_name": "Dr. med. Mabuse"
+   }
+  },
+  {
+   "id": 4210204545,
+   "before": {
+    "display_name": "Research Quarterly American Association for Health Physical Education and Recreation"
+   },
+   "after": {
+    "display_name": "Research Quarterly. American Association for Health, Physical Education and Recreation"
+   }
+  },
+  {
+   "id": 4210198291,
+   "before": {
+    "display_name": "Revista da Faculdade de Direito Universidade de São Paulo"
+   },
+   "after": {
+    "display_name": "Revista da Faculdade de Direito, Universidade de São Paulo"
+   }
+  },
+  {
+   "id": 158069639,
+   "before": {
+    "display_name": "Plastics Additives and Compounding"
+   },
+   "after": {
+    "display_name": "Plastics, Additives and Compounding"
+   }
+  },
+  {
+   "id": 4210193431,
+   "before": {
+    "display_name": "Comptes Rendus Mécanique"
+   },
+   "after": {
+    "display_name": "Comptes Rendus. Mécanique"
+   }
+  },
+  {
+   "id": 9865381,
+   "before": {
+    "display_name": "Fullerenes Nanotubes and Carbon Nanostructures"
+   },
+   "after": {
+    "display_name": "Fullerenes, Nanotubes and Carbon Nanostructures"
+   }
+  },
+  {
+   "id": 147963656,
+   "before": {
+    "display_name": "Journal of the Faculty of Agriculture Kyushu University"
+   },
+   "after": {
+    "display_name": "Journal of the Faculty of Agriculture, Kyushu University"
+   }
+  },
+  {
+   "id": 119003425,
+   "before": {
+    "display_name": "Comptes Rendus Biologies"
+   },
+   "after": {
+    "display_name": "Comptes Rendus. Biologies"
+   }
+  },
+  {
+   "id": 4387284300,
+   "before": {
+    "display_name": "Revista de Trabajo y Seguridad Social CEF"
+   },
+   "after": {
+    "display_name": "Revista de Trabajo y Seguridad Social. CEF"
+   }
+  },
+  {
+   "id": 4210236471,
+   "before": {
+    "display_name": "Transactions of the Institute of Systems Control and Information Engineers"
+   },
+   "after": {
+    "display_name": "Transactions of the Institute of Systems, Control and Information Engineers"
+   }
+  },
+  {
+   "id": 120123482,
+   "before": {
+    "display_name": "Synthesis and Reactivity in Inorganic Metal-Organic and Nano-Metal Chemistry"
+   },
+   "after": {
+    "display_name": "Synthesis and Reactivity in Inorganic, Metal-Organic, and Nano-Metal Chemistry"
+   }
+  },
+  {
+   "id": 4210218947,
+   "before": {
+    "display_name": "AZIMUTH OF SCIENTIFIC RESEARCH ECONOMICS AND ADMINISTRATION"
+   },
+   "after": {
+    "display_name": "AZIMUTH OF SCIENTIFIC RESEARCH: ECONOMICS AND ADMINISTRATION"
+   }
+  },
+  {
+   "id": 26608901,
+   "before": {
+    "display_name": "Gender Place & Culture"
+   },
+   "after": {
+    "display_name": "Gender, Place & Culture"
+   }
+  },
+  {
+   "id": 2493549543,
+   "before": {
+    "display_name": "Sustainable Energy Grids and Networks"
+   },
+   "after": {
+    "display_name": "Sustainable Energy, Grids and Networks"
+   }
+  },
+  {
+   "id": 78284227,
+   "before": {
+    "display_name": "Comptes Rendus Physique"
+   },
+   "after": {
+    "display_name": "Comptes Rendus. Physique"
+   }
+  },
+  {
+   "id": 4210178220,
+   "before": {
+    "display_name": "GAZ WODA I TECHNIKA SANITARNA"
+   },
+   "after": {
+    "display_name": "GAZ, WODA I TECHNIKA SANITARNA"
+   }
+  },
+  {
+   "id": 2764751476,
+   "before": {
+    "display_name": "Nihon Shoni Arerugi Gakkaishi The Japanese Journal of Pediatric Allergy and Clinical Immunology"
+   },
+   "after": {
+    "display_name": "Nihon Shoni Arerugi Gakkaishi. The Japanese Journal of Pediatric Allergy and Clinical Immunology"
+   }
+  },
+  {
+   "id": 36614426,
+   "before": {
+    "display_name": "Scripta Nova Revista Electrónica de Geografía y Ciencias Sociales"
+   },
+   "after": {
+    "display_name": "Scripta Nova. Revista Electrónica de Geografía y Ciencias Sociales"
+   }
+  },
+  {
+   "id": 4210224324,
+   "before": {
+    "display_name": "Accounting Auditing & Accountability Journal"
+   },
+   "after": {
+    "display_name": "Accounting, Auditing & Accountability Journal"
+   }
+  },
+  {
+   "id": 113329220,
+   "before": {
+    "display_name": "Comptes Rendus Géoscience"
+   },
+   "after": {
+    "display_name": "Comptes Rendus. Géoscience"
+   }
+  },
+  {
+   "id": 4387292782,
+   "before": {
+    "display_name": "International Journal of Science Engineering and Technology"
+   },
+   "after": {
+    "display_name": "International Journal of Science, Engineering and Technology"
+   }
+  },
+  {
+   "id": 139051620,
+   "before": {
+    "display_name": "Materials Transactions JIM"
+   },
+   "after": {
+    "display_name": "Materials Transactions, JIM"
+   }
+  },
+  {
+   "id": 4210210567,
+   "before": {
+    "display_name": "Journal of Japan Society of Civil Engineers Ser B3 (Ocean Engineering)"
+   },
+   "after": {
+    "display_name": "Journal of Japan Society of Civil Engineers, Ser. B3 (Ocean Engineering)"
+   }
+  },
+  {
+   "id": 177918913,
+   "before": {
+    "display_name": "Families Systems & Health"
+   },
+   "after": {
+    "display_name": "Families, Systems, & Health"
+   }
+  },
+  {
+   "id": 4210211787,
+   "before": {
+    "display_name": "Papers Revista de Sociologia"
+   },
+   "after": {
+    "display_name": "Papers. Revista de Sociologia"
+   }
+  },
+  {
+   "id": 4210226134,
+   "before": {
+    "display_name": "Journal of Siberian Federal University Humanities & Social Sciences"
+   },
+   "after": {
+    "display_name": "Journal of Siberian Federal University. Humanities & Social Sciences"
+   }
+  },
+  {
+   "id": 2765049680,
+   "before": {
+    "display_name": "The Journal of the Japanese Association of Mineralogists Petrologists and Economic Geologists"
+   },
+   "after": {
+    "display_name": "The Journal of the Japanese Association of Mineralogists, Petrologists and Economic Geologists"
+   }
+  },
+  {
+   "id": 2754404867,
+   "before": {
+    "display_name": "Nowotwory Journal of Oncology"
+   },
+   "after": {
+    "display_name": "Nowotwory. Journal of Oncology"
+   }
+  },
+  {
+   "id": 4210203682,
+   "before": {
+    "display_name": "Bulletin of Miscellaneous Information (Royal Gardens Kew)"
+   },
+   "after": {
+    "display_name": "Bulletin of Miscellaneous Information (Royal Gardens, Kew)"
+   }
+  },
+  {
+   "id": 4210218115,
+   "before": {
+    "display_name": "Herald of Khmelnytskyi National University Technical sciences"
+   },
+   "after": {
+    "display_name": "Herald of Khmelnytskyi National University. Technical sciences"
+   }
+  },
+  {
+   "id": 4210232320,
+   "before": {
+    "display_name": "International Journal of Education Psychology and Counseling"
+   },
+   "after": {
+    "display_name": "International Journal of Education, Psychology and Counseling"
+   }
+  },
+  {
+   "id": 195337790,
+   "before": {
+    "display_name": "Journal of Veterinary Medicine Series B"
+   },
+   "after": {
+    "display_name": "Journal of Veterinary Medicine, Series B"
+   }
+  },
+  {
+   "id": 4210171787,
+   "before": {
+    "display_name": "Gefäßmedizin Scan - Zeitschrift für Angiologie Gefäßchirurgie diagnostische und interventionelle Radiologie"
+   },
+   "after": {
+    "display_name": "Gefäßmedizin Scan - Zeitschrift für Angiologie, Gefäßchirurgie, diagnostische und interventionelle Radiologie"
+   }
+  },
+  {
+   "id": 2764627290,
+   "before": {
+    "display_name": "Wind Engineers JAWE"
+   },
+   "after": {
+    "display_name": "Wind Engineers, JAWE"
+   }
+  },
+  {
+   "id": 129511265,
+   "before": {
+    "display_name": "Revista de la Real Academia de Ciencias Exactas Físicas y Naturales Serie A Matemáticas"
+   },
+   "after": {
+    "display_name": "Revista de la Real Academia de Ciencias Exactas, Físicas y Naturales. Serie A. Matemáticas"
+   }
+  },
+  {
+   "id": 4210232087,
+   "before": {
+    "display_name": "Journal of Micro/Nanopatterning Materials and Metrology"
+   },
+   "after": {
+    "display_name": "Journal of Micro/Nanopatterning, Materials, and Metrology"
+   }
+  },
+  {
+   "id": 2764886630,
+   "before": {
+    "display_name": "Journal of the Korean Society of Surveying Geodesy Photogrammetry and Cartography"
+   },
+   "after": {
+    "display_name": "Journal of the Korean Society of Surveying, Geodesy, Photogrammetry and Cartography"
+   }
+  },
+  {
+   "id": 4210231845,
+   "before": {
+    "display_name": "Neurology neuropsychiatry Psychosomatics"
+   },
+   "after": {
+    "display_name": "Neurology, neuropsychiatry, Psychosomatics"
+   }
+  },
+  {
+   "id": 4210221542,
+   "before": {
+    "display_name": "KGH – Klimatizacija grejanje hlađenje"
+   },
+   "after": {
+    "display_name": "KGH – Klimatizacija, grejanje, hlađenje"
+   }
+  },
+  {
+   "id": 4210169138,
+   "before": {
+    "display_name": "Humanities and Social Sciences Bulletin of the Financial University"
+   },
+   "after": {
+    "display_name": "Humanities and Social Sciences. Bulletin of the Financial University"
+   }
+  },
+  {
+   "id": 4210196273,
+   "before": {
+    "display_name": "Economy labor management in agriculture"
+   },
+   "after": {
+    "display_name": "Economy, labor, management in agriculture"
+   }
+  },
+  {
+   "id": 4210171846,
+   "before": {
+    "display_name": "PROKLA Zeitschrift für kritische Sozialwissenschaft"
+   },
+   "after": {
+    "display_name": "PROKLA. Zeitschrift für kritische Sozialwissenschaft"
+   }
+  },
+  {
+   "id": 4210198748,
+   "before": {
+    "display_name": "Jurnal Ilmiah Manajemen Ekonomi & Akuntansi (MEA)"
+   },
+   "after": {
+    "display_name": "Jurnal Ilmiah Manajemen, Ekonomi, & Akuntansi (MEA)"
+   }
+  },
+  {
+   "id": 4210189346,
+   "before": {
+    "display_name": "Journal of Japan Society of Civil Engineers Ser G (Environmental Research)"
+   },
+   "after": {
+    "display_name": "Journal of Japan Society of Civil Engineers, Ser. G (Environmental Research)"
+   }
+  },
+  {
+   "id": 4210216822,
+   "before": {
+    "display_name": "Réforme Humanisme Renaissance"
+   },
+   "after": {
+    "display_name": "Réforme, Humanisme, Renaissance"
+   }
+  },
+  {
+   "id": 83752769,
+   "before": {
+    "display_name": "Geomatics Natural Hazards and Risk"
+   },
+   "after": {
+    "display_name": "Geomatics, Natural Hazards and Risk"
+   }
+  },
+  {
+   "id": 4210180362,
+   "before": {
+    "display_name": "Rilce Revista de Filología Hispánica"
+   },
+   "after": {
+    "display_name": "Rilce. Revista de Filología Hispánica"
+   }
+  },
+  {
+   "id": 4210190144,
+   "before": {
+    "display_name": "Environment Technology Resources Proceedings of the International Scientific and Practical Conference"
+   },
+   "after": {
+    "display_name": "Environment. Technology. Resources. Proceedings of the International Scientific and Practical Conference"
+   }
+  },
+  {
+   "id": 151491554,
+   "before": {
+    "display_name": "The Geneva Papers on Risk and Insurance Issues and Practice"
+   },
+   "after": {
+    "display_name": "The Geneva Papers on Risk and Insurance - Issues and Practice"
+   }
+  },
+  {
+   "id": 18942856,
+   "before": {
+    "display_name": "Cognitive Affective & Behavioral Neuroscience"
+   },
+   "after": {
+    "display_name": "Cognitive, Affective, & Behavioral Neuroscience"
+   }
+  },
+  {
+   "id": 4210180547,
+   "before": {
+    "display_name": "Bulletin of Kyrgyz State University named after I Arabaev"
+   },
+   "after": {
+    "display_name": "Bulletin of Kyrgyz State University named after I. Arabaev"
+   }
+  },
+  {
+   "id": 4210175622,
+   "before": {
+    "display_name": "Proceedings of Southern Federal University Philology"
+   },
+   "after": {
+    "display_name": "Proceedings of Southern Federal University. Philology"
+   }
+  },
+  {
+   "id": 52863871,
+   "before": {
+    "display_name": "Comparative Studies of South Asia Africa and the Middle East"
+   },
+   "after": {
+    "display_name": "Comparative Studies of South Asia, Africa and the Middle East"
+   }
+  },
+  {
+   "id": 113745887,
+   "before": {
+    "display_name": "International Journal of Radiation Applications and Instrumentation Part C Radiation Physics and Chemistry"
+   },
+   "after": {
+    "display_name": "International Journal of Radiation Applications and Instrumentation. Part C. Radiation Physics and Chemistry"
+   }
+  },
+  {
+   "id": 198311341,
+   "before": {
+    "display_name": "International Journal of Radiation Applications and Instrumentation Part A Applied Radiation and Isotopes"
+   },
+   "after": {
+    "display_name": "International Journal of Radiation Applications and Instrumentation. Part A. Applied Radiation and Isotopes"
+   }
+  }
+ ],
+ "actions": [
+  "pre-image of 132 rows: /Users/jasonpriem/ox/openalex-sources/handoff/oxjob3431-punct-w5-2026-12-22-preimage.json",
+  "plan 132, to write 132, skipped 0",
+  "renamed 132 sources",
+  "  S145575934: 'Transportation Research Record Journal of the Transportation Research Board' -> 'Transportation Research Record: Journal of the Transportation Research Board'",
+  "  S4210172064: 'The Proceedings of Mechanical Engineering Congress Japan' -> 'The Proceedings of Mechanical Engineering Congress, Japan'",
+  "  S4210190957: 'The Journal of the Society of Chemical Industry Japan' -> 'The Journal of the Society of Chemical Industry, Japan'",
+  "  S70718007: 'Chaos Solitons & Fractals' -> 'Chaos, Solitons & Fractals'",
+  "  S955628534: 'Journal of the Chemical Society Perkin Transactions 1' -> 'Journal of the Chemical Society, Perkin Transactions 1'",
+  "COMMITTED"
+ ],
+ "waves": [
+  "5"
+ ],
+ "held": [],
+ "csv_sha256": "96e6dc006765ba1cacee71dbb4364115ab98be36f172be3bb40a116118c129f6",
+ "pins": {
+  "table": "openalex.sources.renamed_source_mag_copies",
+  "csv_sha256": "96e6dc006765ba1cacee71dbb4364115ab98be36f172be3bb40a116118c129f6",
+  "table_version_before": 5,
+  "renamed_on": "2026-12-22",
+  "expected": 60842,
+  "listed_on_the_right_source": 60842,
+  "duplicate_native_ids_in_table": 0,
+  "table_rows_now": 372206,
+  "rows_of_this_job": 60842
+ },
+ "after_commit": {
+  "in_place": 132,
+  "not_in_place": [],
+  "other_sources_on_a_written_name": []
+ }
+}
