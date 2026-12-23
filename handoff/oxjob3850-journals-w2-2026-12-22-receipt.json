@@ -1,0 +1,3934 @@
+{
+ "oxjob": 3850,
+ "before": {
+  "2764765565": {
+   "id": 2764765565,
+   "display_name": "Foreign affairs report",
+   "type": "journal",
+   "alternate_titles": [
+    "Forin afeazu ripoto",
+    "フォーリン・アフェアーズ・リポート"
+   ],
+   "issn_l": "1883-7093",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1883-7093"
+   ]
+  },
+  "4306493519": {
+   "id": 4306493519,
+   "display_name": "パン",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306495149": {
+   "id": 4306495149,
+   "display_name": "중국인문과학",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306495467": {
+   "id": 4306495467,
+   "display_name": "ストレングス&コンディショニング",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "1349-1172",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1349-1172"
+   ]
+  },
+  "4306495670": {
+   "id": 4306495670,
+   "display_name": "중국어문학논집",
+   "type": "journal",
+   "alternate_titles": [
+    "JOURNAL OF CHINESE HUMANITIES",
+    "The Journal of Chinese Language and Literature",
+    "Journal of Chinese language and literatur"
+   ],
+   "issn_l": "1225-3499",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1225-3499",
+    "1225-973X",
+    "2713-8593",
+    "2733-4503"
+   ]
+  },
+  "4306495958": {
+   "id": 4306495958,
+   "display_name": "ニューズウィーク",
+   "type": "journal",
+   "alternate_titles": [
+    "ニュ-ズウィ-ク",
+    "Newsweek = ニューズウィーク"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306495966": {
+   "id": 4306495966,
+   "display_name": "ビジネスレビュー",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306497002": {
+   "id": 4306497002,
+   "display_name": "ネットワークコンピューティング",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0918-4503",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0918-4503"
+   ]
+  },
+  "4306500867": {
+   "id": 4306500867,
+   "display_name": "aff農林省広報",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306507937": {
+   "id": 4306507937,
+   "display_name": "Diamondハーバード・ビジネス・レビュー",
+   "type": "journal",
+   "alternate_titles": [
+    "Diamondハーバード・ビジネス",
+    "Harvard business review = Diamondハーバード・ビジネス・レビュー"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306509233": {
+   "id": 4306509233,
+   "display_name": "EMC : Electro magnetic compatibility : 電磁環境工学情報",
+   "type": "journal",
+   "alternate_titles": [
+    "EMC : electro magnetic compatibility : solution technology : 電磁環境工学情報"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306512848": {
+   "id": 4306512848,
+   "display_name": "IEICE Technical Report; IEICE Tech. Rep.",
+   "type": "journal",
+   "alternate_titles": [
+    "信学技報",
+    "電子通信学会技術研究報告",
+    "電子情報通信学会技術研究報告",
+    "電子情報通信学会技術研究報告; 信学技報"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306516465": {
+   "id": 4306516465,
+   "display_name": "JRIレビュー = Japan Research Institute review",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "2187-459X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2187-459X"
+   ]
+  },
+  "4306533168": {
+   "id": 4306533168,
+   "display_name": "Transactions of the Japan Society of Refrigerating and Air Conditioning Engineers",
+   "type": "journal",
+   "alternate_titles": [
+    "日本冷凍空調学会論文集"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306541019": {
+   "id": 4306541019,
+   "display_name": "世界の農林水産",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306545205": {
+   "id": 4306545205,
+   "display_name": "原子力工業",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0433-4035",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0433-4035"
+   ]
+  },
+  "4306546130": {
+   "id": 4306546130,
+   "display_name": "国際経営論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306546214": {
+   "id": 4306546214,
+   "display_name": "地盤工学会誌",
+   "type": "journal",
+   "alternate_titles": [
+    "地盤工学会誌 = / the Japanese Geotechnical Society",
+    "地盤工学会誌 : 土と基礎",
+    "土と基礎",
+    "地盤工学会誌 = Geotechnical engineering magazine : 土と基礎"
+   ],
+   "issn_l": "1882-7276",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1882-7276",
+    "2435-5348"
+   ]
+  },
+  "4306546240": {
+   "id": 4306546240,
+   "display_name": "土木施工",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306546722": {
+   "id": 4306546722,
+   "display_name": "大東法学",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306548692": {
+   "id": 4306548692,
+   "display_name": "建設業界",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0386-2054",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0386-2054"
+   ]
+  },
+  "4306550436": {
+   "id": 4306550436,
+   "display_name": "日本内分泌・甲状腺外科学会雑誌",
+   "type": "journal",
+   "alternate_titles": [
+    "Official journal of the Japan Association of Endocrine Surgeons and the Japanese Society of Thyroid Surgery"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306551099": {
+   "id": 4306551099,
+   "display_name": "日本歯科保存学雑誌",
+   "type": "journal",
+   "alternate_titles": [
+    "日歯保誌",
+    "日歯保存誌"
+   ],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306551816": {
+   "id": 4306551816,
+   "display_name": "旬刊金融法務事情",
+   "type": "journal",
+   "alternate_titles": [
+    "金融法務事情"
+   ],
+   "issn_l": "0451-9787",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0451-9787",
+    "1346-5279"
+   ]
+  },
+  "4306552018": {
+   "id": 4306552018,
+   "display_name": "會計",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306552155": {
+   "id": 4306552155,
+   "display_name": "月刊細胞",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306552483": {
+   "id": 4306552483,
+   "display_name": "東北公益文科大学総合研究論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306552550": {
+   "id": 4306552550,
+   "display_name": "ロシア東欧貿易調査月報",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0918-6182",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0918-6182"
+   ]
+  },
+  "4306553036": {
+   "id": 4306553036,
+   "display_name": "歴史評論",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306554583": {
+   "id": 4306554583,
+   "display_name": "犯罪と非行",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306555070": {
+   "id": 4306555070,
+   "display_name": "生命倫理",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306555173": {
+   "id": 4306555173,
+   "display_name": "産業保健と看護",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306555466": {
+   "id": 4306555466,
+   "display_name": "白鴎女子短大論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306555564": {
+   "id": 4306555564,
+   "display_name": "眼科手術",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306555666": {
+   "id": 4306555666,
+   "display_name": "石膏と石灰",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0559-331X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0559-331X"
+   ]
+  },
+  "4306556649": {
+   "id": 4306556649,
+   "display_name": "細胞",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306556775": {
+   "id": 4306556775,
+   "display_name": "統計学",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306557280": {
+   "id": 4306557280,
+   "display_name": "膝",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306557363": {
+   "id": 4306557363,
+   "display_name": "臨牀と研究",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306557525": {
+   "id": 4306557525,
+   "display_name": "航海",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306558771": {
+   "id": 4306558771,
+   "display_name": "農業経済論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306559755": {
+   "id": 4306559755,
+   "display_name": "電子情報通信学会技術研究報告. PS, 光スイッチング",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0913-5685",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0913-5685",
+    "2432-6380"
+   ]
+  },
+  "4306560449": {
+   "id": 4306560449,
+   "display_name": "鳥取大學農學部紀要",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "7407142586": {
+   "id": 7407142586,
+   "display_name": "中国語中国文化",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1345-6873",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1345-6873"
+   ]
+  },
+  "7407145981": {
+   "id": 7407145981,
+   "display_name": "MS&AD基礎研review",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2185-5161",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2185-5161"
+   ]
+  },
+  "7407148204": {
+   "id": 7407148204,
+   "display_name": "Best regards",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2436-0023",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2436-0023"
+   ]
+  }
+ },
+ "changed": {
+  "7407148204": {
+   "issns_added": [
+    "0912-1552"
+   ]
+  },
+  "4306545205": {
+   "display_name": [
+    "原子力工業",
+    "原子力eye"
+   ],
+   "alternate_titles_added": [
+    "原子力工業"
+   ],
+   "issns_added": [
+    "1343-3563"
+   ]
+  },
+  "4306495958": {
+   "issns_added": [
+    "0912-2001"
+   ]
+  },
+  "4306509233": {
+   "issns_added": [
+    "0916-2275"
+   ]
+  },
+  "4306500867": {
+   "display_name": [
+    "aff農林省広報",
+    "aff (農林水産省)"
+   ],
+   "alternate_titles_added": [
+    "aff農林省広報"
+   ],
+   "issns_added": [
+    "0387-1452"
+   ]
+  },
+  "4306552550": {
+   "display_name": [
+    "ロシア東欧貿易調査月報",
+    "ロシアNIS調査月報"
+   ],
+   "alternate_titles_added": [
+    "ロシア東欧貿易調査月報"
+   ],
+   "issns_added": [
+    "1881-4425"
+   ]
+  },
+  "4306507937": {
+   "issns_added": [
+    "2432-3578"
+   ]
+  },
+  "4306551816": {
+   "issns_added": [
+    "2185-3223"
+   ]
+  },
+  "4306551099": {
+   "issns_added": [
+    "0387-2343"
+   ]
+  },
+  "4306548692": {
+   "display_name": [
+    "建設業界",
+    "ACe建設業界"
+   ],
+   "alternate_titles_added": [
+    "建設業界"
+   ],
+   "issns_added": [
+    "1349-2799"
+   ]
+  },
+  "4306497002": {
+   "display_name": [
+    "ネットワークコンピューティング",
+    "ソリューションIT"
+   ],
+   "alternate_titles_added": [
+    "ネットワークコンピューティング"
+   ],
+   "issns_added": [
+    "1346-1923"
+   ]
+  },
+  "4306546214": {
+   "issns_added": [
+    "0041-3798"
+   ]
+  },
+  "4306495467": {
+   "display_name": [
+    "ストレングス&コンディショニング",
+    "Strength & conditioning journal : 日本ストレングス&コンディショニング協会機関誌"
+   ],
+   "alternate_titles_added": [
+    "ストレングス&コンディショニング"
+   ],
+   "issns_added": [
+    "1883-4140"
+   ]
+  },
+  "4306555564": {
+   "issns_added": [
+    "0914-6806"
+   ]
+  },
+  "4306516465": {
+   "issns_added": [
+    "1880-3482"
+   ]
+  },
+  "4306553036": {
+   "issns_added": [
+    "0386-8907"
+   ]
+  },
+  "4306557363": {
+   "issns_added": [
+    "0021-4965"
+   ]
+  },
+  "2764765565": {
+   "issns_added": [
+    "1880-8786"
+   ]
+  },
+  "4306555173": {
+   "issns_added": [
+    "2188-7764"
+   ]
+  },
+  "4306550436": {
+   "issns_added": [
+    "0914-9953"
+   ]
+  },
+  "7407142586": {
+   "issns_added": [
+    "0288-2604"
+   ]
+  },
+  "4306556649": {
+   "issns_added": [
+    "1346-7557"
+   ]
+  },
+  "4306555666": {
+   "issns_added": [
+    "2185-4351"
+   ]
+  },
+  "4306546240": {
+   "issns_added": [
+    "0387-0790"
+   ]
+  },
+  "4306552018": {
+   "issns_added": [
+    "0387-2963"
+   ]
+  },
+  "4306554583": {
+   "issns_added": [
+    "0385-6518"
+   ]
+  },
+  "4306557280": {
+   "issns_added": [
+    "0911-1425"
+   ]
+  },
+  "4306493519": {
+   "issns_added": [
+    "0030-9451"
+   ]
+  },
+  "4306546130": {
+   "issns_added": [
+    "0915-7611"
+   ]
+  },
+  "4306557525": {
+   "issns_added": [
+    "0450-660X"
+   ]
+  },
+  "4306560449": {
+   "issns_added": [
+    "0082-5360"
+   ]
+  },
+  "7407145981": {
+   "issns_added": [
+    "1881-3674"
+   ]
+  },
+  "4306541019": {
+   "issns_added": [
+    "0387-4338"
+   ]
+  },
+  "4306555070": {
+   "issns_added": [
+    "1343-4063"
+   ]
+  },
+  "4306556775": {
+   "issns_added": [
+    "0387-3900"
+   ]
+  },
+  "4306533168": {
+   "issns_added": [
+    "1344-4905"
+   ]
+  },
+  "4306552155": {
+   "issns_added": [
+    "0386-4766"
+   ]
+  },
+  "4306495966": {
+   "issns_added": [
+    "0520-1241"
+   ]
+  },
+  "4306552483": {
+   "issns_added": [
+    "1880-6570"
+   ]
+  },
+  "4306558771": {
+   "issns_added": [
+    "0388-8363"
+   ]
+  },
+  "4306555466": {
+   "issns_added": [
+    "0387-4125"
+   ]
+  },
+  "4306546722": {
+   "issns_added": [
+    "0287-0940"
+   ]
+  }
+ },
+ "skipped": {},
+ "minted": [
+  {
+   "source_id": 7407165606,
+   "name": "日経systems",
+   "issns": [
+    "1881-1620"
+   ]
+  },
+  {
+   "source_id": 7407165607,
+   "name": "JACIC情報",
+   "issns": [
+    "0914-4528"
+   ]
+  },
+  {
+   "source_id": 7407165608,
+   "name": "病院・地域精神医学",
+   "issns": [
+    "0910-4798"
+   ]
+  },
+  {
+   "source_id": 7407165609,
+   "name": "Vascular medicine (先端医学社)",
+   "issns": [
+    "1880-2478"
+   ]
+  },
+  {
+   "source_id": 7407165610,
+   "name": "日経CG",
+   "issns": [
+    "0912-1609"
+   ]
+  },
+  {
+   "source_id": 7407165611,
+   "name": "日経network",
+   "issns": [
+    "1345-482X"
+   ]
+  },
+  {
+   "source_id": 7407165612,
+   "name": "JFE技報",
+   "issns": [
+    "1348-0669"
+   ]
+  },
+  {
+   "source_id": 7407165613,
+   "name": "M&A review (ポリグロットインターナショナル)",
+   "issns": [
+    "0915-6097"
+   ]
+  },
+  {
+   "source_id": 7407165614,
+   "name": "消化器・肝臓内科",
+   "issns": [
+    "2432-3446"
+   ]
+  },
+  {
+   "source_id": 7407165615,
+   "name": "Hospitalist = ホスピタリスト",
+   "issns": [
+    "2188-0409"
+   ]
+  },
+  {
+   "source_id": 7407165616,
+   "name": "Molecular medicine = モレキュラーメディシン",
+   "issns": [
+    "0918-6557"
+   ]
+  },
+  {
+   "source_id": 7407165617,
+   "name": "Structure (日本建築構造技術者協会)",
+   "issns": [
+    "0910-8270"
+   ]
+  },
+  {
+   "source_id": 7407165618,
+   "name": "Shock : 日本Shock学会雑誌",
+   "issns": [
+    "0919-8156"
+   ]
+  },
+  {
+   "source_id": 7407165619,
+   "name": "SMR (データスタジアム)",
+   "issns": [
+    "1881-3313"
+   ]
+  },
+  {
+   "source_id": 7407165620,
+   "name": "Prostate journal (医学図書出版)",
+   "issns": [
+    "2188-4978"
+   ]
+  },
+  {
+   "source_id": 7407165621,
+   "name": "Forbes (ぎょうせい)",
+   "issns": [
+    "0916-9903"
+   ]
+  },
+  {
+   "source_id": 7407165622,
+   "name": "Gallia (大阪大学フランス語フランス文学会)",
+   "issns": [
+    "0387-4486"
+   ]
+  },
+  {
+   "source_id": 7407165623,
+   "name": "CANCER (日本甲殻類学会)",
+   "issns": [
+    "0918-1989"
+   ]
+  },
+  {
+   "source_id": 7407165624,
+   "name": "JARTS (海外鉄道技術協力協会)",
+   "issns": [
+    "1343-7712"
+   ]
+  },
+  {
+   "source_id": 7407165625,
+   "name": "Mouseion : 立教大学博物館研究",
+   "issns": [
+    "0387-6721"
+   ]
+  },
+  {
+   "source_id": 7407165626,
+   "name": "Human studies (電通総研)",
+   "issns": [
+    "1343-8158"
+   ]
+  },
+  {
+   "source_id": 7407165627,
+   "name": "木の文化forum",
+   "issns": [
+    "2188-5567"
+   ]
+  },
+  {
+   "source_id": 7407165628,
+   "name": "Forum = 大学入試フォーラム",
+   "issns": [
+    "0288-2493"
+   ]
+  },
+  {
+   "source_id": 7407165629,
+   "name": "Intelligence = インテリジェンス",
+   "issns": [
+    "1347-2275"
+   ]
+  },
+  {
+   "source_id": 7407165630,
+   "name": "Foresight (新潮社)",
+   "issns": [
+    "1343-5213"
+   ]
+  },
+  {
+   "source_id": 7407165631,
+   "name": "Botany (熊本記念植物採集会)",
+   "issns": [
+    "0287-9794"
+   ]
+  },
+  {
+   "source_id": 7407165632,
+   "name": "Space : 月刊航空貨物専門誌",
+   "issns": [
+    "0389-4800"
+   ]
+  },
+  {
+   "source_id": 7407165633,
+   "name": "文化研究 (樟蔭女子短期大学学会)",
+   "issns": [
+    "0915-8227"
+   ]
+  },
+  {
+   "source_id": 7407165634,
+   "name": "Lexicon (岩崎研究会)",
+   "issns": [
+    "0385-566X"
+   ]
+  },
+  {
+   "source_id": 7407165635,
+   "name": "TAC report (電気通信高度化協会)",
+   "issns": [
+    "0914-157X"
+   ]
+  },
+  {
+   "source_id": 7407165636,
+   "name": "Bookbird = ブックバード日本版",
+   "issns": [
+    "1884-7862"
+   ]
+  },
+  {
+   "source_id": 7407165637,
+   "name": "腎臓内科",
+   "issns": [
+    "2435-1903"
+   ]
+  },
+  {
+   "source_id": 7407165638,
+   "name": "泌尿器科",
+   "issns": [
+    "2435-192X"
+   ]
+  },
+  {
+   "source_id": 7407165639,
+   "name": "JSL漢字学習研究会誌",
+   "issns": [
+    "1883-7964"
+   ]
+  },
+  {
+   "source_id": 7407165640,
+   "name": "Join : 公益社団法人日本劇団協議会機関誌",
+   "issns": [
+    "0919-1178"
+   ]
+  },
+  {
+   "source_id": 7407165641,
+   "name": "Signs : 地域の魅力をつくるサインデザイン専門誌",
+   "issns": [
+    "2187-7815"
+   ]
+  },
+  {
+   "source_id": 7407165642,
+   "name": "Diabetes (Blackwell Publishing, Tokyo)",
+   "issns": [
+    "1882-0417"
+   ]
+  },
+  {
+   "source_id": 7407165643,
+   "name": "Bio九州",
+   "issns": [
+    "1882-2193"
+   ]
+  },
+  {
+   "source_id": 7407165644,
+   "name": "Food function (国際食品機能学会)",
+   "issns": [
+    "2188-7349"
+   ]
+  },
+  {
+   "source_id": 7407165645,
+   "name": "Nursing care+ : エビデンスと臨床知",
+   "issns": [
+    "2433-9601"
+   ]
+  },
+  {
+   "source_id": 7407165646,
+   "name": "Soundings (サウンディングズ英語英米文学会)",
+   "issns": [
+    "0287-4024"
+   ]
+  },
+  {
+   "source_id": 7407165647,
+   "name": "Nature reviews. Cancer, clinical oncology (Nature Japan)",
+   "issns": [
+    "2185-8152"
+   ]
+  },
+  {
+   "source_id": 7407165648,
+   "name": "消化器の臨床 (ヴァンメディカル)",
+   "issns": [
+    "1344-3070"
+   ]
+  },
+  {
+   "source_id": 7407165649,
+   "name": "Ionics (アイオニクス)",
+   "issns": [
+    "0388-659X"
+   ]
+  },
+  {
+   "source_id": 7407165650,
+   "name": "ディサースリア臨床研究",
+   "issns": [
+    "2186-7186"
+   ]
+  },
+  {
+   "source_id": 7407165651,
+   "name": "ロシアNIS経済速報",
+   "issns": [
+    "1881-4417"
+   ]
+  },
+  {
+   "source_id": 7407165652,
+   "name": "Nature reviews. Endocrinology (Nature Asia-Pacific)",
+   "issns": [
+    "2185-4297"
+   ]
+  },
+  {
+   "source_id": 7407165653,
+   "name": "日本小児栄養消化器肝臓学会雑誌",
+   "issns": [
+    "1346-9037"
+   ]
+  },
+  {
+   "source_id": 7407165654,
+   "name": "e-Learning教育研究",
+   "issns": [
+    "1881-6711"
+   ]
+  },
+  {
+   "source_id": 7407165655,
+   "name": "コリアン・スタディーズ",
+   "issns": [
+    "2188-1022"
+   ]
+  },
+  {
+   "source_id": 7407165656,
+   "name": "農業普及研究Hokkaido",
+   "issns": [
+    "1882-3475"
+   ]
+  },
+  {
+   "source_id": 7407165657,
+   "name": "総合資料M&L",
+   "issns": [
+    "1343-5825"
+   ]
+  },
+  {
+   "source_id": 7407165658,
+   "name": "安全保障研究",
+   "issns": [
+    "2434-7892"
+   ]
+  },
+  {
+   "source_id": 7407165659,
+   "name": "Claritas (愛知教育大学英語英文学会)",
+   "issns": [
+    "1342-4505"
+   ]
+  },
+  {
+   "source_id": 7407165660,
+   "name": "保育文化研究",
+   "issns": [
+    "2189-4477"
+   ]
+  },
+  {
+   "source_id": 7407165661,
+   "name": "Etudes francaises (大阪大学外国語学部フランス語研究室)",
+   "issns": [
+    "0285-984X"
+   ]
+  },
+  {
+   "source_id": 7407165662,
+   "name": "Stroke (Blackwell Publishing, Tokyo)",
+   "issns": [
+    "1880-7461"
+   ]
+  },
+  {
+   "source_id": 7407165663,
+   "name": "Dialogue : TALK紀要",
+   "issns": [
+    "1349-5135"
+   ]
+  },
+  {
+   "source_id": 7407165664,
+   "name": "JASと食品表示",
+   "issns": [
+    "2435-7324"
+   ]
+  },
+  {
+   "source_id": 7407165665,
+   "name": "Language education : 江戸川大学語学教育研究所紀要",
+   "issns": [
+    "1349-8053"
+   ]
+  },
+  {
+   "source_id": 7407165666,
+   "name": "Informatio : 江戸川大学の情報教育と環境",
+   "issns": [
+    "1348-8287"
+   ]
+  }
+ ],
+ "refused": [],
+ "after": {
+  "2764765565": {
+   "id": 2764765565,
+   "display_name": "Foreign affairs report",
+   "type": "journal",
+   "alternate_titles": [
+    "Forin afeazu ripoto",
+    "フォーリン・アフェアーズ・リポート"
+   ],
+   "issn_l": "1883-7093",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1880-8786",
+    "1883-7093"
+   ]
+  },
+  "4306493519": {
+   "id": 4306493519,
+   "display_name": "パン",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0030-9451",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0030-9451"
+   ]
+  },
+  "4306495149": {
+   "id": 4306495149,
+   "display_name": "중국인문과학",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "1225-3499",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1225-3499",
+    "2713-8593"
+   ]
+  },
+  "4306495467": {
+   "id": 4306495467,
+   "display_name": "Strength & conditioning journal : 日本ストレングス&コンディショニング協会機関誌",
+   "type": "journal",
+   "alternate_titles": [
+    "ストレングス&コンディショニング"
+   ],
+   "issn_l": "1349-1172",
+   "display_name_before_override": "ストレングス&コンディショニング",
+   "override_timestamp": "2026-12-23 10:35:08.437232+00",
+   "issns": [
+    "1349-1172",
+    "1883-4140"
+   ]
+  },
+  "4306495670": {
+   "id": 4306495670,
+   "display_name": "중국어문학논집",
+   "type": "journal",
+   "alternate_titles": [
+    "JOURNAL OF CHINESE HUMANITIES",
+    "The Journal of Chinese Language and Literature",
+    "Journal of Chinese language and literatur"
+   ],
+   "issn_l": "1225-973X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1225-973X",
+    "2733-4503"
+   ]
+  },
+  "4306495958": {
+   "id": 4306495958,
+   "display_name": "ニューズウィーク",
+   "type": "journal",
+   "alternate_titles": [
+    "ニュ-ズウィ-ク",
+    "Newsweek = ニューズウィーク"
+   ],
+   "issn_l": "0912-2001",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0912-2001"
+   ]
+  },
+  "4306495966": {
+   "id": 4306495966,
+   "display_name": "ビジネスレビュー",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0520-1241",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0520-1241"
+   ]
+  },
+  "4306497002": {
+   "id": 4306497002,
+   "display_name": "ソリューションIT",
+   "type": "journal",
+   "alternate_titles": [
+    "ネットワークコンピューティング"
+   ],
+   "issn_l": "0918-4503",
+   "display_name_before_override": "ネットワークコンピューティング",
+   "override_timestamp": "2026-12-23 10:35:07.647058+00",
+   "issns": [
+    "0918-4503",
+    "1346-1923"
+   ]
+  },
+  "4306500867": {
+   "id": 4306500867,
+   "display_name": "aff (農林水産省)",
+   "type": "journal",
+   "alternate_titles": [
+    "aff農林省広報"
+   ],
+   "issn_l": "0387-1452",
+   "display_name_before_override": "aff農林省広報",
+   "override_timestamp": "2026-12-23 10:35:05.146942+00",
+   "issns": [
+    "0387-1452"
+   ]
+  },
+  "4306507937": {
+   "id": 4306507937,
+   "display_name": "Diamondハーバード・ビジネス・レビュー",
+   "type": "journal",
+   "alternate_titles": [
+    "Diamondハーバード・ビジネス",
+    "Harvard business review = Diamondハーバード・ビジネス・レビュー"
+   ],
+   "issn_l": "2432-3578",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2432-3578"
+   ]
+  },
+  "4306509233": {
+   "id": 4306509233,
+   "display_name": "EMC : Electro magnetic compatibility : 電磁環境工学情報",
+   "type": "journal",
+   "alternate_titles": [
+    "EMC : electro magnetic compatibility : solution technology : 電磁環境工学情報"
+   ],
+   "issn_l": "0916-2275",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0916-2275"
+   ]
+  },
+  "4306512848": {
+   "id": 4306512848,
+   "display_name": "IEICE Technical Report; IEICE Tech. Rep.",
+   "type": "journal",
+   "alternate_titles": [
+    "信学技報",
+    "電子通信学会技術研究報告",
+    "電子情報通信学会技術研究報告",
+    "電子情報通信学会技術研究報告; 信学技報"
+   ],
+   "issn_l": "0913-5685",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0913-5685",
+    "2432-6380"
+   ]
+  },
+  "4306516465": {
+   "id": 4306516465,
+   "display_name": "JRIレビュー = Japan Research Institute review",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "2187-459X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1880-3482",
+    "2187-459X"
+   ]
+  },
+  "4306533168": {
+   "id": 4306533168,
+   "display_name": "Transactions of the Japan Society of Refrigerating and Air Conditioning Engineers",
+   "type": "journal",
+   "alternate_titles": [
+    "日本冷凍空調学会論文集"
+   ],
+   "issn_l": "1344-4905",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1344-4905"
+   ]
+  },
+  "4306541019": {
+   "id": 4306541019,
+   "display_name": "世界の農林水産",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0387-4338",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-4338"
+   ]
+  },
+  "4306545205": {
+   "id": 4306545205,
+   "display_name": "原子力eye",
+   "type": "journal",
+   "alternate_titles": [
+    "原子力工業"
+   ],
+   "issn_l": "0433-4035",
+   "display_name_before_override": "原子力工業",
+   "override_timestamp": "2026-12-23 10:35:03.938025+00",
+   "issns": [
+    "0433-4035",
+    "1343-3563"
+   ]
+  },
+  "4306546130": {
+   "id": 4306546130,
+   "display_name": "国際経営論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0915-7611",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0915-7611"
+   ]
+  },
+  "4306546214": {
+   "id": 4306546214,
+   "display_name": "地盤工学会誌",
+   "type": "journal",
+   "alternate_titles": [
+    "地盤工学会誌 = / the Japanese Geotechnical Society",
+    "地盤工学会誌 : 土と基礎",
+    "土と基礎",
+    "地盤工学会誌 = Geotechnical engineering magazine : 土と基礎"
+   ],
+   "issn_l": "1882-7276",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0041-3798",
+    "1882-7276",
+    "2435-5348"
+   ]
+  },
+  "4306546240": {
+   "id": 4306546240,
+   "display_name": "土木施工",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0387-0790",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-0790"
+   ]
+  },
+  "4306546722": {
+   "id": 4306546722,
+   "display_name": "大東法学",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0287-0940",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0287-0940"
+   ]
+  },
+  "4306548692": {
+   "id": 4306548692,
+   "display_name": "ACe建設業界",
+   "type": "journal",
+   "alternate_titles": [
+    "建設業界"
+   ],
+   "issn_l": "0386-2054",
+   "display_name_before_override": "建設業界",
+   "override_timestamp": "2026-12-23 10:35:07.194274+00",
+   "issns": [
+    "0386-2054",
+    "1349-2799"
+   ]
+  },
+  "4306550436": {
+   "id": 4306550436,
+   "display_name": "日本内分泌・甲状腺外科学会雑誌",
+   "type": "journal",
+   "alternate_titles": [
+    "Official journal of the Japan Association of Endocrine Surgeons and the Japanese Society of Thyroid Surgery"
+   ],
+   "issn_l": "0914-9953",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0914-9953"
+   ]
+  },
+  "4306551099": {
+   "id": 4306551099,
+   "display_name": "日本歯科保存学雑誌",
+   "type": "journal",
+   "alternate_titles": [
+    "日歯保誌",
+    "日歯保存誌"
+   ],
+   "issn_l": "0387-2343",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-2343"
+   ]
+  },
+  "4306551816": {
+   "id": 4306551816,
+   "display_name": "旬刊金融法務事情",
+   "type": "journal",
+   "alternate_titles": [
+    "金融法務事情"
+   ],
+   "issn_l": "0451-9787",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0451-9787",
+    "1346-5279",
+    "2185-3223"
+   ]
+  },
+  "4306552018": {
+   "id": 4306552018,
+   "display_name": "會計",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0387-2963",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-2963"
+   ]
+  },
+  "4306552155": {
+   "id": 4306552155,
+   "display_name": "月刊細胞",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0386-4766",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0386-4766"
+   ]
+  },
+  "4306552483": {
+   "id": 4306552483,
+   "display_name": "東北公益文科大学総合研究論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "1880-6570",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1880-6570"
+   ]
+  },
+  "4306552550": {
+   "id": 4306552550,
+   "display_name": "ロシアNIS調査月報",
+   "type": "journal",
+   "alternate_titles": [
+    "ロシア東欧貿易調査月報"
+   ],
+   "issn_l": "0918-6182",
+   "display_name_before_override": "ロシア東欧貿易調査月報",
+   "override_timestamp": "2026-12-23 10:35:05.634875+00",
+   "issns": [
+    "0918-6182",
+    "1881-4425"
+   ]
+  },
+  "4306553036": {
+   "id": 4306553036,
+   "display_name": "歴史評論",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0386-8907",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0386-8907"
+   ]
+  },
+  "4306554583": {
+   "id": 4306554583,
+   "display_name": "犯罪と非行",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0385-6518",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0385-6518"
+   ]
+  },
+  "4306555070": {
+   "id": 4306555070,
+   "display_name": "生命倫理",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "1343-4063",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1343-4063"
+   ]
+  },
+  "4306555173": {
+   "id": 4306555173,
+   "display_name": "産業保健と看護",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "2188-7764",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2188-7764"
+   ]
+  },
+  "4306555466": {
+   "id": 4306555466,
+   "display_name": "白鴎女子短大論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0387-4125",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-4125"
+   ]
+  },
+  "4306555564": {
+   "id": 4306555564,
+   "display_name": "眼科手術",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0914-6806",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0914-6806"
+   ]
+  },
+  "4306555666": {
+   "id": 4306555666,
+   "display_name": "石膏と石灰",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0559-331X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0559-331X",
+    "2185-4351"
+   ]
+  },
+  "4306556649": {
+   "id": 4306556649,
+   "display_name": "細胞",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "1346-7557",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1346-7557"
+   ]
+  },
+  "4306556775": {
+   "id": 4306556775,
+   "display_name": "統計学",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0387-3900",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-3900"
+   ]
+  },
+  "4306557280": {
+   "id": 4306557280,
+   "display_name": "膝",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0911-1425",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0911-1425"
+   ]
+  },
+  "4306557363": {
+   "id": 4306557363,
+   "display_name": "臨牀と研究",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0021-4965",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0021-4965"
+   ]
+  },
+  "4306557525": {
+   "id": 4306557525,
+   "display_name": "航海",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0450-660X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0450-660X"
+   ]
+  },
+  "4306558771": {
+   "id": 4306558771,
+   "display_name": "農業経済論集",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0388-8363",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0388-8363"
+   ]
+  },
+  "4306559755": {
+   "id": 4306559755,
+   "display_name": "電子情報通信学会技術研究報告. PS, 光スイッチング",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": []
+  },
+  "4306560449": {
+   "id": 4306560449,
+   "display_name": "鳥取大學農學部紀要",
+   "type": "journal",
+   "alternate_titles": [],
+   "issn_l": "0082-5360",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0082-5360"
+   ]
+  },
+  "7407142586": {
+   "id": 7407142586,
+   "display_name": "中国語中国文化",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1345-6873",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0288-2604",
+    "1345-6873"
+   ]
+  },
+  "7407145981": {
+   "id": 7407145981,
+   "display_name": "MS&AD基礎研review",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2185-5161",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1881-3674",
+    "2185-5161"
+   ]
+  },
+  "7407148204": {
+   "id": 7407148204,
+   "display_name": "Best regards",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2436-0023",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0912-1552",
+    "2436-0023"
+   ]
+  }
+ },
+ "mints_after": {
+  "7407165610": {
+   "id": 7407165610,
+   "display_name": "日経CG",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0912-1609",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0912-1609"
+   ]
+  },
+  "7407165611": {
+   "id": 7407165611,
+   "display_name": "日経network",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1345-482X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1345-482X"
+   ]
+  },
+  "7407165612": {
+   "id": 7407165612,
+   "display_name": "JFE技報",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1348-0669",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1348-0669"
+   ]
+  },
+  "7407165613": {
+   "id": 7407165613,
+   "display_name": "M&A review (ポリグロットインターナショナル)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0915-6097",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0915-6097"
+   ]
+  },
+  "7407165614": {
+   "id": 7407165614,
+   "display_name": "消化器・肝臓内科",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2432-3446",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2432-3446"
+   ]
+  },
+  "7407165606": {
+   "id": 7407165606,
+   "display_name": "日経systems",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1881-1620",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1881-1620"
+   ]
+  },
+  "7407165607": {
+   "id": 7407165607,
+   "display_name": "JACIC情報",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0914-4528",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0914-4528"
+   ]
+  },
+  "7407165608": {
+   "id": 7407165608,
+   "display_name": "病院・地域精神医学",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0910-4798",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0910-4798"
+   ]
+  },
+  "7407165609": {
+   "id": 7407165609,
+   "display_name": "Vascular medicine (先端医学社)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1880-2478",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1880-2478"
+   ]
+  },
+  "7407165617": {
+   "id": 7407165617,
+   "display_name": "Structure (日本建築構造技術者協会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0910-8270",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0910-8270"
+   ]
+  },
+  "7407165618": {
+   "id": 7407165618,
+   "display_name": "Shock : 日本Shock学会雑誌",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0919-8156",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0919-8156"
+   ]
+  },
+  "7407165619": {
+   "id": 7407165619,
+   "display_name": "SMR (データスタジアム)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1881-3313",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1881-3313"
+   ]
+  },
+  "7407165615": {
+   "id": 7407165615,
+   "display_name": "Hospitalist = ホスピタリスト",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2188-0409",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2188-0409"
+   ]
+  },
+  "7407165616": {
+   "id": 7407165616,
+   "display_name": "Molecular medicine = モレキュラーメディシン",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0918-6557",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0918-6557"
+   ]
+  },
+  "7407165620": {
+   "id": 7407165620,
+   "display_name": "Prostate journal (医学図書出版)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2188-4978",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2188-4978"
+   ]
+  },
+  "7407165621": {
+   "id": 7407165621,
+   "display_name": "Forbes (ぎょうせい)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0916-9903",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0916-9903"
+   ]
+  },
+  "7407165626": {
+   "id": 7407165626,
+   "display_name": "Human studies (電通総研)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1343-8158",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1343-8158"
+   ]
+  },
+  "7407165627": {
+   "id": 7407165627,
+   "display_name": "木の文化forum",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2188-5567",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2188-5567"
+   ]
+  },
+  "7407165628": {
+   "id": 7407165628,
+   "display_name": "Forum = 大学入試フォーラム",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0288-2493",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0288-2493"
+   ]
+  },
+  "7407165629": {
+   "id": 7407165629,
+   "display_name": "Intelligence = インテリジェンス",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1347-2275",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1347-2275"
+   ]
+  },
+  "7407165630": {
+   "id": 7407165630,
+   "display_name": "Foresight (新潮社)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1343-5213",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1343-5213"
+   ]
+  },
+  "7407165631": {
+   "id": 7407165631,
+   "display_name": "Botany (熊本記念植物採集会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0287-9794",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0287-9794"
+   ]
+  },
+  "7407165632": {
+   "id": 7407165632,
+   "display_name": "Space : 月刊航空貨物専門誌",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0389-4800",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0389-4800"
+   ]
+  },
+  "7407165622": {
+   "id": 7407165622,
+   "display_name": "Gallia (大阪大学フランス語フランス文学会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0387-4486",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-4486"
+   ]
+  },
+  "7407165623": {
+   "id": 7407165623,
+   "display_name": "CANCER (日本甲殻類学会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0918-1989",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0918-1989"
+   ]
+  },
+  "7407165624": {
+   "id": 7407165624,
+   "display_name": "JARTS (海外鉄道技術協力協会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1343-7712",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1343-7712"
+   ]
+  },
+  "7407165625": {
+   "id": 7407165625,
+   "display_name": "Mouseion : 立教大学博物館研究",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0387-6721",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0387-6721"
+   ]
+  },
+  "7407165634": {
+   "id": 7407165634,
+   "display_name": "Lexicon (岩崎研究会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0385-566X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0385-566X"
+   ]
+  },
+  "7407165635": {
+   "id": 7407165635,
+   "display_name": "TAC report (電気通信高度化協会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0914-157X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0914-157X"
+   ]
+  },
+  "7407165636": {
+   "id": 7407165636,
+   "display_name": "Bookbird = ブックバード日本版",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1884-7862",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1884-7862"
+   ]
+  },
+  "7407165637": {
+   "id": 7407165637,
+   "display_name": "腎臓内科",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2435-1903",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2435-1903"
+   ]
+  },
+  "7407165633": {
+   "id": 7407165633,
+   "display_name": "文化研究 (樟蔭女子短期大学学会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0915-8227",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0915-8227"
+   ]
+  },
+  "7407165638": {
+   "id": 7407165638,
+   "display_name": "泌尿器科",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2435-192X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2435-192X"
+   ]
+  },
+  "7407165639": {
+   "id": 7407165639,
+   "display_name": "JSL漢字学習研究会誌",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1883-7964",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1883-7964"
+   ]
+  },
+  "7407165640": {
+   "id": 7407165640,
+   "display_name": "Join : 公益社団法人日本劇団協議会機関誌",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0919-1178",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0919-1178"
+   ]
+  },
+  "7407165641": {
+   "id": 7407165641,
+   "display_name": "Signs : 地域の魅力をつくるサインデザイン専門誌",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2187-7815",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2187-7815"
+   ]
+  },
+  "7407165642": {
+   "id": 7407165642,
+   "display_name": "Diabetes (Blackwell Publishing, Tokyo)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1882-0417",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1882-0417"
+   ]
+  },
+  "7407165643": {
+   "id": 7407165643,
+   "display_name": "Bio九州",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1882-2193",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1882-2193"
+   ]
+  },
+  "7407165644": {
+   "id": 7407165644,
+   "display_name": "Food function (国際食品機能学会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2188-7349",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2188-7349"
+   ]
+  },
+  "7407165645": {
+   "id": 7407165645,
+   "display_name": "Nursing care+ : エビデンスと臨床知",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2433-9601",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2433-9601"
+   ]
+  },
+  "7407165646": {
+   "id": 7407165646,
+   "display_name": "Soundings (サウンディングズ英語英米文学会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0287-4024",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0287-4024"
+   ]
+  },
+  "7407165647": {
+   "id": 7407165647,
+   "display_name": "Nature reviews. Cancer, clinical oncology (Nature Japan)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2185-8152",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2185-8152"
+   ]
+  },
+  "7407165648": {
+   "id": 7407165648,
+   "display_name": "消化器の臨床 (ヴァンメディカル)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1344-3070",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1344-3070"
+   ]
+  },
+  "7407165649": {
+   "id": 7407165649,
+   "display_name": "Ionics (アイオニクス)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0388-659X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0388-659X"
+   ]
+  },
+  "7407165650": {
+   "id": 7407165650,
+   "display_name": "ディサースリア臨床研究",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2186-7186",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2186-7186"
+   ]
+  },
+  "7407165657": {
+   "id": 7407165657,
+   "display_name": "総合資料M&L",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1343-5825",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1343-5825"
+   ]
+  },
+  "7407165651": {
+   "id": 7407165651,
+   "display_name": "ロシアNIS経済速報",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1881-4417",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1881-4417"
+   ]
+  },
+  "7407165652": {
+   "id": 7407165652,
+   "display_name": "Nature reviews. Endocrinology (Nature Asia-Pacific)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2185-4297",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2185-4297"
+   ]
+  },
+  "7407165653": {
+   "id": 7407165653,
+   "display_name": "日本小児栄養消化器肝臓学会雑誌",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1346-9037",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1346-9037"
+   ]
+  },
+  "7407165654": {
+   "id": 7407165654,
+   "display_name": "e-Learning教育研究",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1881-6711",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1881-6711"
+   ]
+  },
+  "7407165655": {
+   "id": 7407165655,
+   "display_name": "コリアン・スタディーズ",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2188-1022",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2188-1022"
+   ]
+  },
+  "7407165656": {
+   "id": 7407165656,
+   "display_name": "農業普及研究Hokkaido",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1882-3475",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1882-3475"
+   ]
+  },
+  "7407165658": {
+   "id": 7407165658,
+   "display_name": "安全保障研究",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2434-7892",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2434-7892"
+   ]
+  },
+  "7407165663": {
+   "id": 7407165663,
+   "display_name": "Dialogue : TALK紀要",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1349-5135",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1349-5135"
+   ]
+  },
+  "7407165664": {
+   "id": 7407165664,
+   "display_name": "JASと食品表示",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2435-7324",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2435-7324"
+   ]
+  },
+  "7407165665": {
+   "id": 7407165665,
+   "display_name": "Language education : 江戸川大学語学教育研究所紀要",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1349-8053",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1349-8053"
+   ]
+  },
+  "7407165666": {
+   "id": 7407165666,
+   "display_name": "Informatio : 江戸川大学の情報教育と環境",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1348-8287",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1348-8287"
+   ]
+  },
+  "7407165659": {
+   "id": 7407165659,
+   "display_name": "Claritas (愛知教育大学英語英文学会)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1342-4505",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1342-4505"
+   ]
+  },
+  "7407165660": {
+   "id": 7407165660,
+   "display_name": "保育文化研究",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "2189-4477",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "2189-4477"
+   ]
+  },
+  "7407165661": {
+   "id": 7407165661,
+   "display_name": "Etudes francaises (大阪大学外国語学部フランス語研究室)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "0285-984X",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "0285-984X"
+   ]
+  },
+  "7407165662": {
+   "id": 7407165662,
+   "display_name": "Stroke (Blackwell Publishing, Tokyo)",
+   "type": "journal",
+   "alternate_titles": null,
+   "issn_l": "1880-7461",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "issns": [
+    "1880-7461"
+   ]
+  }
+ },
+ "manifest": {
+  "entries": [
+   {
+    "entry": "S7407148204",
+    "source_id": 7407148204,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "Best regards",
+    "set": {},
+    "before": {
+     "display_name": "Best regards"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0912-1552"
+    ]
+   },
+   {
+    "entry": "S4306545205",
+    "source_id": 4306545205,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "原子力工業",
+    "set": {
+     "display_name": "原子力eye"
+    },
+    "before": {
+     "display_name": "原子力工業"
+    },
+    "alt_add": [
+     "原子力工業"
+    ],
+    "add_issns": [
+     "1343-3563"
+    ]
+   },
+   {
+    "entry": "S4306495958",
+    "source_id": 4306495958,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "ニューズウィーク",
+    "set": {},
+    "before": {
+     "display_name": "ニューズウィーク"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0912-2001"
+    ]
+   },
+   {
+    "entry": "S4306509233",
+    "source_id": 4306509233,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "EMC : Electro magnetic compatibility : 電磁環境工学情報",
+    "set": {},
+    "before": {
+     "display_name": "EMC : Electro magnetic compatibility : 電磁環境工学情報"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0916-2275"
+    ]
+   },
+   {
+    "entry": "S4306500867",
+    "source_id": 4306500867,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "aff農林省広報",
+    "set": {
+     "display_name": "aff (農林水産省)"
+    },
+    "before": {
+     "display_name": "aff農林省広報"
+    },
+    "alt_add": [
+     "aff農林省広報"
+    ],
+    "add_issns": [
+     "0387-1452"
+    ]
+   },
+   {
+    "entry": "S4306552550",
+    "source_id": 4306552550,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "ロシア東欧貿易調査月報",
+    "set": {
+     "display_name": "ロシアNIS調査月報"
+    },
+    "before": {
+     "display_name": "ロシア東欧貿易調査月報"
+    },
+    "alt_add": [
+     "ロシア東欧貿易調査月報"
+    ],
+    "add_issns": [
+     "1881-4425"
+    ]
+   },
+   {
+    "entry": "S4306507937",
+    "source_id": 4306507937,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "Diamondハーバード・ビジネス・レビュー",
+    "set": {},
+    "before": {
+     "display_name": "Diamondハーバード・ビジネス・レビュー"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "2432-3578"
+    ]
+   },
+   {
+    "entry": "S4306551816",
+    "source_id": 4306551816,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "旬刊金融法務事情",
+    "set": {},
+    "before": {
+     "display_name": "旬刊金融法務事情"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "2185-3223"
+    ]
+   },
+   {
+    "entry": "S4306551099",
+    "source_id": 4306551099,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "日本歯科保存学雑誌",
+    "set": {},
+    "before": {
+     "display_name": "日本歯科保存学雑誌"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0387-2343"
+    ]
+   },
+   {
+    "entry": "S4306548692",
+    "source_id": 4306548692,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "建設業界",
+    "set": {
+     "display_name": "ACe建設業界"
+    },
+    "before": {
+     "display_name": "建設業界"
+    },
+    "alt_add": [
+     "建設業界"
+    ],
+    "add_issns": [
+     "1349-2799"
+    ]
+   },
+   {
+    "entry": "S4306497002",
+    "source_id": 4306497002,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "ネットワークコンピューティング",
+    "set": {
+     "display_name": "ソリューションIT"
+    },
+    "before": {
+     "display_name": "ネットワークコンピューティング"
+    },
+    "alt_add": [
+     "ネットワークコンピューティング"
+    ],
+    "add_issns": [
+     "1346-1923"
+    ]
+   },
+   {
+    "entry": "S4306546214",
+    "source_id": 4306546214,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "地盤工学会誌",
+    "set": {},
+    "before": {
+     "display_name": "地盤工学会誌"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0041-3798"
+    ]
+   },
+   {
+    "entry": "S4306495467",
+    "source_id": 4306495467,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "ストレングス&コンディショニング",
+    "set": {
+     "display_name": "Strength & conditioning journal : 日本ストレングス&コンディショニング協会機関誌"
+    },
+    "before": {
+     "display_name": "ストレングス&コンディショニング"
+    },
+    "alt_add": [
+     "ストレングス&コンディショニング"
+    ],
+    "add_issns": [
+     "1883-4140"
+    ]
+   },
+   {
+    "entry": "S4306555564",
+    "source_id": 4306555564,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "眼科手術",
+    "set": {},
+    "before": {
+     "display_name": "眼科手術"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0914-6806"
+    ]
+   },
+   {
+    "entry": "S4306516465",
+    "source_id": 4306516465,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "JRIレビュー = Japan Research Institute review",
+    "set": {},
+    "before": {
+     "display_name": "JRIレビュー = Japan Research Institute review"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "1880-3482"
+    ]
+   },
+   {
+    "entry": "S4306553036",
+    "source_id": 4306553036,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "歴史評論",
+    "set": {},
+    "before": {
+     "display_name": "歴史評論"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0386-8907"
+    ]
+   },
+   {
+    "entry": "S4306557363",
+    "source_id": 4306557363,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "臨牀と研究",
+    "set": {},
+    "before": {
+     "display_name": "臨牀と研究"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0021-4965"
+    ]
+   },
+   {
+    "entry": "S2764765565",
+    "source_id": 2764765565,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "Foreign affairs report",
+    "set": {},
+    "before": {
+     "display_name": "Foreign affairs report"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "1880-8786"
+    ]
+   },
+   {
+    "entry": "S4306555173",
+    "source_id": 4306555173,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "産業保健と看護",
+    "set": {},
+    "before": {
+     "display_name": "産業保健と看護"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "2188-7764"
+    ]
+   },
+   {
+    "entry": "S4306550436",
+    "source_id": 4306550436,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "日本内分泌・甲状腺外科学会雑誌",
+    "set": {},
+    "before": {
+     "display_name": "日本内分泌・甲状腺外科学会雑誌"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0914-9953"
+    ]
+   },
+   {
+    "entry": "S7407142586",
+    "source_id": 7407142586,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "中国語中国文化",
+    "set": {},
+    "before": {
+     "display_name": "中国語中国文化"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0288-2604"
+    ]
+   },
+   {
+    "entry": "S4306556649",
+    "source_id": 4306556649,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "細胞",
+    "set": {},
+    "before": {
+     "display_name": "細胞"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "1346-7557"
+    ]
+   },
+   {
+    "entry": "S4306555666",
+    "source_id": 4306555666,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "石膏と石灰",
+    "set": {},
+    "before": {
+     "display_name": "石膏と石灰"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "2185-4351"
+    ]
+   },
+   {
+    "entry": "S4306546240",
+    "source_id": 4306546240,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "土木施工",
+    "set": {},
+    "before": {
+     "display_name": "土木施工"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0387-0790"
+    ]
+   },
+   {
+    "entry": "S4306552018",
+    "source_id": 4306552018,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "會計",
+    "set": {},
+    "before": {
+     "display_name": "會計"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0387-2963"
+    ]
+   },
+   {
+    "entry": "S4306554583",
+    "source_id": 4306554583,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "犯罪と非行",
+    "set": {},
+    "before": {
+     "display_name": "犯罪と非行"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0385-6518"
+    ]
+   },
+   {
+    "entry": "S4306557280",
+    "source_id": 4306557280,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "膝",
+    "set": {},
+    "before": {
+     "display_name": "膝"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0911-1425"
+    ]
+   },
+   {
+    "entry": "S4306493519",
+    "source_id": 4306493519,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "パン",
+    "set": {},
+    "before": {
+     "display_name": "パン"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0030-9451"
+    ]
+   },
+   {
+    "entry": "S4306546130",
+    "source_id": 4306546130,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "国際経営論集",
+    "set": {},
+    "before": {
+     "display_name": "国際経営論集"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0915-7611"
+    ]
+   },
+   {
+    "entry": "S4306557525",
+    "source_id": 4306557525,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "航海",
+    "set": {},
+    "before": {
+     "display_name": "航海"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0450-660X"
+    ]
+   },
+   {
+    "entry": "S4306560449",
+    "source_id": 4306560449,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "鳥取大學農學部紀要",
+    "set": {},
+    "before": {
+     "display_name": "鳥取大學農學部紀要"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0082-5360"
+    ]
+   },
+   {
+    "entry": "S7407145981",
+    "source_id": 7407145981,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "MS&AD基礎研review",
+    "set": {},
+    "before": {
+     "display_name": "MS&AD基礎研review"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "1881-3674"
+    ]
+   },
+   {
+    "entry": "S4306541019",
+    "source_id": 4306541019,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "世界の農林水産",
+    "set": {},
+    "before": {
+     "display_name": "世界の農林水産"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0387-4338"
+    ]
+   },
+   {
+    "entry": "S4306555070",
+    "source_id": 4306555070,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "生命倫理",
+    "set": {},
+    "before": {
+     "display_name": "生命倫理"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "1343-4063"
+    ]
+   },
+   {
+    "entry": "S4306556775",
+    "source_id": 4306556775,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "統計学",
+    "set": {},
+    "before": {
+     "display_name": "統計学"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0387-3900"
+    ]
+   },
+   {
+    "entry": "S4306533168",
+    "source_id": 4306533168,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "Transactions of the Japan Society of Refrigerating and Air Conditioning Engineers",
+    "set": {},
+    "before": {
+     "display_name": "Transactions of the Japan Society of Refrigerating and Air Conditioning Engineers"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "1344-4905"
+    ]
+   },
+   {
+    "entry": "S4306552155",
+    "source_id": 4306552155,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "月刊細胞",
+    "set": {},
+    "before": {
+     "display_name": "月刊細胞"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0386-4766"
+    ]
+   },
+   {
+    "entry": "S4306495966",
+    "source_id": 4306495966,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "ビジネスレビュー",
+    "set": {},
+    "before": {
+     "display_name": "ビジネスレビュー"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0520-1241"
+    ]
+   },
+   {
+    "entry": "S4306552483",
+    "source_id": 4306552483,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "東北公益文科大学総合研究論集",
+    "set": {},
+    "before": {
+     "display_name": "東北公益文科大学総合研究論集"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "1880-6570"
+    ]
+   },
+   {
+    "entry": "S4306558771",
+    "source_id": 4306558771,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "農業経済論集",
+    "set": {},
+    "before": {
+     "display_name": "農業経済論集"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0388-8363"
+    ]
+   },
+   {
+    "entry": "S4306555466",
+    "source_id": 4306555466,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "白鴎女子短大論集",
+    "set": {},
+    "before": {
+     "display_name": "白鴎女子短大論集"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0387-4125"
+    ]
+   },
+   {
+    "entry": "S4306546722",
+    "source_id": 4306546722,
+    "type": "journal",
+    "tickets": [],
+    "expect_name": "大東法学",
+    "set": {},
+    "before": {
+     "display_name": "大東法学"
+    },
+    "alt_add": [],
+    "add_issns": [
+     "0287-0940"
+    ]
+   }
+  ],
+  "mints": [
+   {
+    "display_name": "日経systems",
+    "issns": [
+     "1881-1620"
+    ],
+    "publisher": "日経BP社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 1204,
+    "witness": "NDL (National Diet Library) lists ISSN 1881-1620: 日経systems."
+   },
+   {
+    "display_name": "JACIC情報",
+    "issns": [
+     "0914-4528"
+    ],
+    "publisher": "日本建設情報総合センター",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 850,
+    "witness": "NDL (National Diet Library) lists ISSN 0914-4528: JACIC情報 : 時代を読む・未来を読む建設情報誌."
+   },
+   {
+    "display_name": "病院・地域精神医学",
+    "issns": [
+     "0910-4798"
+    ],
+    "publisher": "日本病院・地域精神医学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 652,
+    "witness": "CiNii Books (union catalogue) lists ISSN 0910-4798"
+   },
+   {
+    "display_name": "Vascular medicine (先端医学社)",
+    "issns": [
+     "1880-2478"
+    ],
+    "publisher": "先端医学社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 305,
+    "witness": "NDL (National Diet Library) lists ISSN 1880-2478: Vascular medicine : journal of vascular medicine / 「Vascular medicine」編集委員会 編."
+   },
+   {
+    "display_name": "日経CG",
+    "issns": [
+     "0912-1609"
+    ],
+    "publisher": "日経BP社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 297,
+    "witness": "NDL (National Diet Library) lists ISSN 0912-1609: 日経CG : Nikkei computer graphics."
+   },
+   {
+    "display_name": "日経network",
+    "issns": [
+     "1345-482X"
+    ],
+    "publisher": "日経BP社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 280,
+    "witness": "NDL (National Diet Library) lists ISSN 1345-482X: 日経network."
+   },
+   {
+    "display_name": "JFE技報",
+    "issns": [
+     "1348-0669"
+    ],
+    "publisher": "JFEホールディングス",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 246,
+    "witness": "NDL (National Diet Library) lists ISSN 1348-0669: JFE技報 / 川鉄テクノリサーチ株式会社知的財産・技術情報事業部, 日本鋼管テクノサービス株式会社情報サービス部 編."
+   },
+   {
+    "display_name": "M&A review (ポリグロットインターナショナル)",
+    "issns": [
+     "0915-6097"
+    ],
+    "publisher": "ポリグロットインターナショナル",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 239,
+    "witness": "NDL (National Diet Library) lists ISSN 0915-6097: M&A review / ポリグロットインターナショナル 編."
+   },
+   {
+    "display_name": "消化器・肝臓内科",
+    "issns": [
+     "2432-3446"
+    ],
+    "publisher": "科学評論社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 208,
+    "witness": "NDL (National Diet Library) lists ISSN 2432-3446: 消化器・肝臓内科 = Gastroenterology & hepatology / 消化器・肝臓内科編集委員会 編."
+   },
+   {
+    "display_name": "Hospitalist = ホスピタリスト",
+    "issns": [
+     "2188-0409"
+    ],
+    "publisher": "メディカル・サイエンス・インターナショナル",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 193,
+    "witness": "NDL (National Diet Library) lists ISSN 2188-0409: Hospitalist = ホスピタリスト."
+   },
+   {
+    "display_name": "Molecular medicine = モレキュラーメディシン",
+    "issns": [
+     "0918-6557"
+    ],
+    "publisher": "中山書店",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 183,
+    "witness": "NDL (National Diet Library) lists ISSN 0918-6557: Molecular medicine = モレキュラーメディシン : 分子医学を臨床へ"
+   },
+   {
+    "display_name": "Structure (日本建築構造技術者協会)",
+    "issns": [
+     "0910-8270"
+    ],
+    "publisher": "日本建築構造技術者協会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 175,
+    "witness": "NDL (National Diet Library) lists ISSN 0910-8270: Structure : Journal of Japan structural Consultants Association."
+   },
+   {
+    "display_name": "Shock : 日本Shock学会雑誌",
+    "issns": [
+     "0919-8156"
+    ],
+    "publisher": "日本Shock学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 174,
+    "witness": "NDL (National Diet Library) lists ISSN 0919-8156: Shock : 日本Shock学会雑誌"
+   },
+   {
+    "display_name": "SMR (データスタジアム)",
+    "issns": [
+     "1881-3313"
+    ],
+    "publisher": "データスタジアム",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 135,
+    "witness": "NDL (National Diet Library) lists ISSN 1881-3313: SMR : sport management review."
+   },
+   {
+    "display_name": "Prostate journal (医学図書出版)",
+    "issns": [
+     "2188-4978"
+    ],
+    "publisher": "医学図書出版",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 133,
+    "witness": "NDL (National Diet Library) lists ISSN 2188-4978: Prostate journal / Prostate journal編集委員会 編 ; 前立腺研究財団 監修."
+   },
+   {
+    "display_name": "Forbes (ぎょうせい)",
+    "issns": [
+     "0916-9903"
+    ],
+    "publisher": "ぎょうせい",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 132,
+    "witness": "NDL (National Diet Library) lists ISSN 0916-9903: Forbes."
+   },
+   {
+    "display_name": "Gallia (大阪大学フランス語フランス文学会)",
+    "issns": [
+     "0387-4486"
+    ],
+    "publisher": "大阪大学フランス語フランス文学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 112,
+    "witness": "NDL (National Diet Library) lists ISSN 0387-4486: Gallia : bulletin de la Société de Langue et Littérature Françaises, de l'Université d'Osa"
+   },
+   {
+    "display_name": "CANCER (日本甲殻類学会)",
+    "issns": [
+     "0918-1989"
+    ],
+    "publisher": "日本甲殻類学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 110,
+    "witness": "NDL (National Diet Library) lists ISSN 0918-1989: Cancer."
+   },
+   {
+    "display_name": "JARTS (海外鉄道技術協力協会)",
+    "issns": [
+     "1343-7712"
+    ],
+    "publisher": "海外鉄道技術協力協会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 104,
+    "witness": "NDL (National Diet Library) lists ISSN 1343-7712: JARTS / 海外鉄道技術協力協会 [編]."
+   },
+   {
+    "display_name": "Mouseion : 立教大学博物館研究",
+    "issns": [
+     "0387-6721"
+    ],
+    "publisher": "立教大学学校・社会教育講座",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 102,
+    "witness": "NDL (National Diet Library) lists ISSN 0387-6721: Mouseion : 立教大学博物館研究."
+   },
+   {
+    "display_name": "Human studies (電通総研)",
+    "issns": [
+     "1343-8158"
+    ],
+    "publisher": "電通総研",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 91,
+    "witness": "NDL (National Diet Library) lists ISSN 1343-8158: Human studies."
+   },
+   {
+    "display_name": "木の文化forum",
+    "issns": [
+     "2188-5567"
+    ],
+    "publisher": "木の文化フォーラム事務局",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 81,
+    "witness": "NDL (National Diet Library) lists ISSN 2188-5567: 木の文化forum / 木の文化フォーラム編集委員会 編."
+   },
+   {
+    "display_name": "Forum = 大学入試フォーラム",
+    "issns": [
+     "0288-2493"
+    ],
+    "publisher": "大学入試センター総務企画部",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 81,
+    "witness": "NDL (National Diet Library) lists ISSN 0288-2493: Forum = 大学入試フォーラム / 大学入試センター総務企画部情報課 編."
+   },
+   {
+    "display_name": "Intelligence = インテリジェンス",
+    "issns": [
+     "1347-2275"
+    ],
+    "publisher": "20世紀メディア研究所",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 79,
+    "witness": "NDL (National Diet Library) lists ISSN 1347-2275: Intelligence = インテリジェンス / 20世紀メディア研究所 編."
+   },
+   {
+    "display_name": "Foresight (新潮社)",
+    "issns": [
+     "1343-5213"
+    ],
+    "publisher": "新潮社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 76,
+    "witness": "NDL (National Diet Library) lists ISSN 1343-5213: Foresight / 新潮社 [編]."
+   },
+   {
+    "display_name": "Botany (熊本記念植物採集会)",
+    "issns": [
+     "0287-9794"
+    ],
+    "publisher": "熊本記念植物採集会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 74,
+    "witness": "NDL (National Diet Library) lists ISSN 0287-9794: Botany / 熊本記念植物採集会 [編]."
+   },
+   {
+    "display_name": "Space : 月刊航空貨物専門誌",
+    "issns": [
+     "0389-4800"
+    ],
+    "publisher": "ジャパンプレス社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 74,
+    "witness": "NDL (National Diet Library) lists ISSN 0389-4800: Space : 月刊航空貨物専門誌"
+   },
+   {
+    "display_name": "文化研究 (樟蔭女子短期大学学会)",
+    "issns": [
+     "0915-8227"
+    ],
+    "publisher": "樟蔭女子短期大学学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 72,
+    "witness": "NDL (National Diet Library) lists ISSN 0915-8227: 文化研究 : 樟蔭女子短期大学紀要 / 樟蔭女子短期大学学会 編."
+   },
+   {
+    "display_name": "Lexicon (岩崎研究会)",
+    "issns": [
+     "0385-566X"
+    ],
+    "publisher": "岩崎研究会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 70,
+    "witness": "NDL (National Diet Library) lists ISSN 0385-566X: Lexicon / 岩崎研究会 編."
+   },
+   {
+    "display_name": "TAC report (電気通信高度化協会)",
+    "issns": [
+     "0914-157X"
+    ],
+    "publisher": "電気通信高度化協会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 60,
+    "witness": "NDL (National Diet Library) lists ISSN 0914-157X: TAC report / 電気通信高度化協会 編."
+   },
+   {
+    "display_name": "Bookbird = ブックバード日本版",
+    "issns": [
+     "1884-7862"
+    ],
+    "publisher": "マイティブック",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 59,
+    "witness": "NDL (National Diet Library) lists ISSN 1884-7862: Bookbird = ブックバード日本版 : a journal of international children's literature / マイティブック 編."
+   },
+   {
+    "display_name": "腎臓内科",
+    "issns": [
+     "2435-1903"
+    ],
+    "publisher": "科学評論社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 59,
+    "witness": "NDL (National Diet Library) lists ISSN 2435-1903: 腎臓内科 = Nephrology / 腎臓内科編集委員会 編."
+   },
+   {
+    "display_name": "泌尿器科",
+    "issns": [
+     "2435-192X"
+    ],
+    "publisher": "科学評論社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 58,
+    "witness": "NDL (National Diet Library) lists ISSN 2435-192X: 泌尿器科 = Urology / 泌尿器科編集委員会 編."
+   },
+   {
+    "display_name": "JSL漢字学習研究会誌",
+    "issns": [
+     "1883-7964"
+    ],
+    "publisher": "JSL漢字学習研究会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 56,
+    "witness": "NDL (National Diet Library) lists ISSN 1883-7964: JSL漢字学習研究会誌 / JSL漢字学習研究会運営委員 編."
+   },
+   {
+    "display_name": "Join : 公益社団法人日本劇団協議会機関誌",
+    "issns": [
+     "0919-1178"
+    ],
+    "publisher": "日本劇団協議会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 55,
+    "witness": "NDL (National Diet Library) lists ISSN 0919-1178: Join : 公益社団法人日本劇団協議会機関誌 / 日本劇団協議会 編."
+   },
+   {
+    "display_name": "Signs : 地域の魅力をつくるサインデザイン専門誌",
+    "issns": [
+     "2187-7815"
+    ],
+    "publisher": "日本屋外広告業団体連合会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 55,
+    "witness": "NDL (National Diet Library) lists ISSN 2187-7815: Signs : 地域の魅力をつくるサインデザイン専門誌 / 日本サインデザイン協会 編."
+   },
+   {
+    "display_name": "Diabetes (Blackwell Publishing, Tokyo)",
+    "issns": [
+     "1882-0417"
+    ],
+    "publisher": "Blackwell Publishing, Tokyo",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 53,
+    "witness": "NDL (National Diet Library) lists ISSN 1882-0417: Diabetes : a journal of the American Diabetes Association."
+   },
+   {
+    "display_name": "Bio九州",
+    "issns": [
+     "1882-2193"
+    ],
+    "publisher": "九州バイオテクノロジー研究会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 51,
+    "witness": "NDL (National Diet Library) lists ISSN 1882-2193: Bio九州 / 九州バイオテクノロジー研究会 編."
+   },
+   {
+    "display_name": "Food function (国際食品機能学会)",
+    "issns": [
+     "2188-7349"
+    ],
+    "publisher": "国際食品機能学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 51,
+    "witness": "NDL (National Diet Library) lists ISSN 2188-7349: Food function."
+   },
+   {
+    "display_name": "Nursing care+ : エビデンスと臨床知",
+    "issns": [
+     "2433-9601"
+    ],
+    "publisher": "総合医学社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 51,
+    "witness": "NDL (National Diet Library) lists ISSN 2433-9601: Nursing care+ : エビデンスと臨床知."
+   },
+   {
+    "display_name": "Soundings (サウンディングズ英語英米文学会)",
+    "issns": [
+     "0287-4024"
+    ],
+    "publisher": "サウンディングズ英語英米文学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 50,
+    "witness": "NDL (National Diet Library) lists ISSN 0287-4024: Soundings / サウンディングズ英語英米文学会 編."
+   },
+   {
+    "display_name": "Nature reviews. Cancer, clinical oncology (Nature Japan)",
+    "issns": [
+     "2185-8152"
+    ],
+    "publisher": "Nature Japan",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 45,
+    "witness": "NDL (National Diet Library) lists ISSN 2185-8152: Nature reviews. Cancer, clinical oncology."
+   },
+   {
+    "display_name": "消化器の臨床 (ヴァンメディカル)",
+    "issns": [
+     "1344-3070"
+    ],
+    "publisher": "ヴァンメディカル",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 45,
+    "witness": "NDL (National Diet Library) lists ISSN 1344-3070: 消化器の臨床 = Clinics in gastroenterology."
+   },
+   {
+    "display_name": "Ionics (アイオニクス)",
+    "issns": [
+     "0388-659X"
+    ],
+    "publisher": "アイオニクス",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 43,
+    "witness": "NDL (National Diet Library) lists ISSN 0388-659X: Ionics : The Journal of ion science and technology."
+   },
+   {
+    "display_name": "ディサースリア臨床研究",
+    "issns": [
+     "2186-7186"
+    ],
+    "publisher": "日本ディサースリア臨床研究会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 41,
+    "witness": "NDL (National Diet Library) lists ISSN 2186-7186: ディサースリア臨床研究 = Japan journal of clinical research in dysarthria / 日本ディサースリア臨床研究会 編."
+   },
+   {
+    "display_name": "ロシアNIS経済速報",
+    "issns": [
+     "1881-4417"
+    ],
+    "publisher": "ロシアNIS貿易会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 40,
+    "witness": "NDL (National Diet Library) lists ISSN 1881-4417: ロシアNIS経済速報 / ロシアNIS経済研究所 編."
+   },
+   {
+    "display_name": "Nature reviews. Endocrinology (Nature Asia-Pacific)",
+    "issns": [
+     "2185-4297"
+    ],
+    "publisher": "Nature Asia-Pacific",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 39,
+    "witness": "NDL (National Diet Library) lists ISSN 2185-4297: Nature reviews. Endocrinology."
+   },
+   {
+    "display_name": "日本小児栄養消化器肝臓学会雑誌",
+    "issns": [
+     "1346-9037"
+    ],
+    "publisher": "日本小児栄養消化器肝臓学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 39,
+    "witness": "CiNii Books (union catalogue) lists ISSN 1346-9037"
+   },
+   {
+    "display_name": "e-Learning教育研究",
+    "issns": [
+     "1881-6711"
+    ],
+    "publisher": "e-Learning教育学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 39,
+    "witness": "NDL (National Diet Library) lists ISSN 1881-6711: e-Learning教育研究 / e-Learning教育学会 編."
+   },
+   {
+    "display_name": "コリアン・スタディーズ",
+    "issns": [
+     "2188-1022"
+    ],
+    "publisher": "国際高麗学会日本支部",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 39,
+    "witness": "NDL (National Diet Library) lists ISSN 2188-1022: コリアン・スタディーズ = Korean studies / 国際高麗学会日本支部 編."
+   },
+   {
+    "display_name": "農業普及研究Hokkaido",
+    "issns": [
+     "1882-3475"
+    ],
+    "publisher": "北海道農業普及学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 33,
+    "witness": "NDL (National Diet Library) lists ISSN 1882-3475: 農業普及研究Hokkaido : journal of agricultural extension research of Hokkaido / 北海道農業普及学会 編."
+   },
+   {
+    "display_name": "総合資料M&L",
+    "issns": [
+     "1343-5825"
+    ],
+    "publisher": "労働新聞社",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 32,
+    "witness": "NDL (National Diet Library) lists ISSN 1343-5825: 総合資料M&L / 日本労政調査会 編."
+   },
+   {
+    "display_name": "安全保障研究",
+    "issns": [
+     "2434-7892"
+    ],
+    "publisher": "鹿島平和研究所",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 32,
+    "witness": "NDL (National Diet Library) lists ISSN 2434-7892: 安全保障研究 = Security studies."
+   },
+   {
+    "display_name": "Claritas (愛知教育大学英語英文学会)",
+    "issns": [
+     "1342-4505"
+    ],
+    "publisher": "愛知教育大学英語英文学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 31,
+    "witness": "NDL (National Diet Library) lists ISSN 1342-4505: Claritas."
+   },
+   {
+    "display_name": "保育文化研究",
+    "issns": [
+     "2189-4477"
+    ],
+    "publisher": "日本保育文化学会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 31,
+    "witness": "NDL (National Diet Library) lists ISSN 2189-4477: 保育文化研究 = The journal of early childhood education and culture / 日本保育文化学会保育文化研究編集委員会 編."
+   },
+   {
+    "display_name": "Etudes francaises (大阪大学外国語学部フランス語研究室)",
+    "issns": [
+     "0285-984X"
+    ],
+    "publisher": "大阪大学外国語学部フランス語研究室",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 28,
+    "witness": "NDL (National Diet Library) lists ISSN 0285-984X: Etudes francaises / 大阪大学外国語学部フランス語研究室 編."
+   },
+   {
+    "display_name": "Stroke (Blackwell Publishing, Tokyo)",
+    "issns": [
+     "1880-7461"
+    ],
+    "publisher": "Blackwell Publishing, Tokyo",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 27,
+    "witness": "NDL (National Diet Library) lists ISSN 1880-7461: Stroke : journal of the American Heart Association."
+   },
+   {
+    "display_name": "Dialogue : TALK紀要",
+    "issns": [
+     "1349-5135"
+    ],
+    "publisher": "田辺英語教育学研究会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 26,
+    "witness": "NDL (National Diet Library) lists ISSN 1349-5135: Dialogue : TALK紀要 / 田辺英語教育学研究会 編."
+   },
+   {
+    "display_name": "JASと食品表示",
+    "issns": [
+     "2435-7324"
+    ],
+    "publisher": "日本農林規格協会",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 21,
+    "witness": "NDL (National Diet Library) lists ISSN 2435-7324: JASと食品表示."
+   },
+   {
+    "display_name": "Language education : 江戸川大学語学教育研究所紀要",
+    "issns": [
+     "1349-8053"
+    ],
+    "publisher": "江戸川大学",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 21,
+    "witness": "NDL (National Diet Library) lists ISSN 1349-8053: Language education : 江戸川大学語学教育研究所紀要."
+   },
+   {
+    "display_name": "Informatio : 江戸川大学の情報教育と環境",
+    "issns": [
+     "1348-8287"
+    ],
+    "publisher": "江戸川大学",
+    "country_code": "JP",
+    "country": "Japan",
+    "works": 20,
+    "witness": "NDL (National Diet Library) lists ISSN 1348-8287: Informatio : 江戸川大学の情報教育と環境 / 江戸川大学情報環境研究所 [監修]."
+   }
+  ],
+  "moves": [
+   {
+    "issn": "0913-5685",
+    "frm": 4306559755,
+    "to": 4306512848,
+    "expect_frm": "電子情報通信学会技術研究報告. PS, 光スイッチング",
+    "expect_to": "IEICE Technical Report; IEICE Tech. Rep."
+   },
+   {
+    "issn": "2432-6380",
+    "frm": 4306559755,
+    "to": 4306512848,
+    "expect_frm": "電子情報通信学会技術研究報告. PS, 光スイッチング",
+    "expect_to": "IEICE Technical Report; IEICE Tech. Rep."
+   },
+   {
+    "issn": "1225-3499",
+    "frm": 4306495670,
+    "to": 4306495149,
+    "expect_frm": "중국어문학논집",
+    "expect_to": "중국인문과학"
+   },
+   {
+    "issn": "2713-8593",
+    "frm": 4306495670,
+    "to": 4306495149,
+    "expect_frm": "중국어문학논집",
+    "expect_to": "중국인문과학"
+   }
+  ]
+ },
+ "run_at": "2026-12-23T10:35:44.994444+00:00",
+ "execute": true,
+ "committed": true
+}
