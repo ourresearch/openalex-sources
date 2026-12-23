@@ -1,0 +1,263 @@
+{
+ "run_at": "2026-12-23T10:19:00.622846+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 3431,
+ "approved_by": "Jason's standing authority for data-bugs (charter plans/data-bugs.md rule 3: reversible, bar passed on a fresh sample, under the cap); right = the publisher's own deposit (charter 'What right means' 2026-10-26); bar 5's re-judge: #3431 evidence/bar5r_summary.json",
+ "counts": {
+  "planned": 24,
+  "written": 24,
+  "skipped": 0
+ },
+ "skipped": [],
+ "renames": [
+  {
+   "id": 4210210551,
+   "before": {
+    "display_name": "Journal of the Chemical Society Dalton Transactions"
+   },
+   "after": {
+    "display_name": "Journal of the Chemical Society, Dalton Transactions"
+   }
+  },
+  {
+   "id": 17925005,
+   "before": {
+    "display_name": "Oral Surgery Oral Medicine Oral Pathology"
+   },
+   "after": {
+    "display_name": "Oral Surgery, Oral Medicine, Oral Pathology"
+   }
+  },
+  {
+   "id": 29311329,
+   "before": {
+    "display_name": "Geological Society London Special Publications"
+   },
+   "after": {
+    "display_name": "Geological Society, London, Special Publications"
+   }
+  },
+  {
+   "id": 4387281017,
+   "before": {
+    "display_name": "Highlights in Science Engineering and Technology"
+   },
+   "after": {
+    "display_name": "Highlights in Science, Engineering and Technology"
+   }
+  },
+  {
+   "id": 126223282,
+   "before": {
+    "display_name": "Oral Surgery Oral Medicine Oral Pathology Oral Radiology and Endodontology"
+   },
+   "after": {
+    "display_name": "Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology, and Endodontology"
+   }
+  },
+  {
+   "id": 3006183880,
+   "before": {
+    "display_name": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences"
+   },
+   "after": {
+    "display_name": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences"
+   }
+  },
+  {
+   "id": 4210230409,
+   "before": {
+    "display_name": "ПРАВО И ГОСУДАРСТВО ТЕОРИЯ И ПРАКТИКА"
+   },
+   "after": {
+    "display_name": "ПРАВО И ГОСУДАРСТВО: ТЕОРИЯ И ПРАКТИКА"
+   }
+  },
+  {
+   "id": 10145039,
+   "before": {
+    "display_name": "Journal of the Chemical Society Faraday Transactions"
+   },
+   "after": {
+    "display_name": "Journal of the Chemical Society, Faraday Transactions"
+   }
+  },
+  {
+   "id": 71857517,
+   "before": {
+    "display_name": "IET Generation Transmission & Distribution"
+   },
+   "after": {
+    "display_name": "IET Generation, Transmission & Distribution"
+   }
+  },
+  {
+   "id": 4393917029,
+   "before": {
+    "display_name": "Journal of Environmental Science and Health Part A"
+   },
+   "after": {
+    "display_name": "Journal of Environmental Science and Health, Part A"
+   }
+  },
+  {
+   "id": 4387285027,
+   "before": {
+    "display_name": "Highlights in Business Economics and Management"
+   },
+   "after": {
+    "display_name": "Highlights in Business, Economics and Management"
+   }
+  },
+  {
+   "id": 4210210137,
+   "before": {
+    "display_name": "Journal of the Chemical Society Abstracts"
+   },
+   "after": {
+    "display_name": "Journal of the Chemical Society, Abstracts"
+   }
+  },
+  {
+   "id": 118630506,
+   "before": {
+    "display_name": "Journal of Macromolecular Science Part B"
+   },
+   "after": {
+    "display_name": "Journal of Macromolecular Science, Part B"
+   }
+  },
+  {
+   "id": 4210206125,
+   "before": {
+    "display_name": "Общество философия история культура"
+   },
+   "after": {
+    "display_name": "Общество: философия, история, культура"
+   }
+  },
+  {
+   "id": 175163693,
+   "before": {
+    "display_name": "Journal of Environmental Science and Health Part B"
+   },
+   "after": {
+    "display_name": "Journal of Environmental Science and Health, Part B"
+   }
+  },
+  {
+   "id": 4210189148,
+   "before": {
+    "display_name": "Zeitschrift für Elektrochemie Berichte der Bunsengesellschaft für physikalische Chemie"
+   },
+   "after": {
+    "display_name": "Zeitschrift für Elektrochemie, Berichte der Bunsengesellschaft für physikalische Chemie"
+   }
+  },
+  {
+   "id": 4210218824,
+   "before": {
+    "display_name": "Proceedings of the Institution of Mechanical Engineers Conference Proceedings"
+   },
+   "after": {
+    "display_name": "Proceedings of the Institution of Mechanical Engineers, Conference Proceedings"
+   }
+  },
+  {
+   "id": 91987098,
+   "before": {
+    "display_name": "International Journal of Orthodontia Oral Surgery and Radiography"
+   },
+   "after": {
+    "display_name": "International Journal of Orthodontia, Oral Surgery and Radiography"
+   }
+  },
+  {
+   "id": 4210223683,
+   "before": {
+    "display_name": "Asian Journal of Economics Business and Accounting"
+   },
+   "after": {
+    "display_name": "Asian Journal of Economics, Business and Accounting"
+   }
+  },
+  {
+   "id": 2738259759,
+   "before": {
+    "display_name": "Bulletin of University of Agricultural Sciences and Veterinary Medicine Cluj-Napoca Horticulture"
+   },
+   "after": {
+    "display_name": "Bulletin of University of Agricultural Sciences and Veterinary Medicine Cluj-Napoca. Horticulture"
+   }
+  },
+  {
+   "id": 2764510487,
+   "before": {
+    "display_name": "Engineering Science and Technology an International Journal"
+   },
+   "after": {
+    "display_name": "Engineering Science and Technology, an International Journal"
+   }
+  },
+  {
+   "id": 69518169,
+   "before": {
+    "display_name": "International Journal of Uncertainty Fuzziness and Knowledge-Based Systems"
+   },
+   "after": {
+    "display_name": "International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems"
+   }
+  },
+  {
+   "id": 4210233116,
+   "before": {
+    "display_name": "Makromolekulare Chemie Macromolecular Symposia"
+   },
+   "after": {
+    "display_name": "Makromolekulare Chemie. Macromolecular Symposia"
+   }
+  },
+  {
+   "id": 4210180755,
+   "before": {
+    "display_name": "Seminare Poszukiwania naukowe"
+   },
+   "after": {
+    "display_name": "Seminare. Poszukiwania naukowe"
+   }
+  }
+ ],
+ "actions": [
+  "pre-image of 24 rows: /Users/jasonpriem/ox/openalex-sources/handoff/oxjob3431-punct-w5b-2026-12-23-preimage.json",
+  "plan 24, to write 24, skipped 0",
+  "renamed 24 sources",
+  "  S4210210551: 'Journal of the Chemical Society Dalton Transactions' -> 'Journal of the Chemical Society, Dalton Transactions'",
+  "  S17925005: 'Oral Surgery Oral Medicine Oral Pathology' -> 'Oral Surgery, Oral Medicine, Oral Pathology'",
+  "  S29311329: 'Geological Society London Special Publications' -> 'Geological Society, London, Special Publications'",
+  "  S4387281017: 'Highlights in Science Engineering and Technology' -> 'Highlights in Science, Engineering and Technology'",
+  "  S126223282: 'Oral Surgery Oral Medicine Oral Pathology Oral Radiology and Endodontology' -> 'Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology, and Endodontology'",
+  "COMMITTED"
+ ],
+ "waves": [
+  "5b"
+ ],
+ "held": [],
+ "csv_sha256": "06c0fdd1d678f0c4572d00a7e4e833af3999ab6adde48e1f2241fd78e5fb550f",
+ "pins": {
+  "table": "openalex.sources.renamed_source_mag_copies",
+  "csv_sha256": "06c0fdd1d678f0c4572d00a7e4e833af3999ab6adde48e1f2241fd78e5fb550f",
+  "table_version_before": 9,
+  "renamed_on": "2026-12-23",
+  "expected": 3758,
+  "listed_on_the_right_source": 3758,
+  "duplicate_native_ids_in_table": 0,
+  "table_rows_now": 383662,
+  "rows_of_this_job": 3758
+ },
+ "after_commit": {
+  "in_place": 24,
+  "not_in_place": [],
+  "other_sources_on_a_written_name": []
+ }
+}
