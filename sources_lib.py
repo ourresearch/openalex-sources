@@ -140,6 +140,24 @@ def loses_punctuation(feed_name, our_name):
     return any(_marks(o) - _marks(f) for o, f in zip(og, fg))
 
 
+def _cased_letters(name):
+    """A name's letters and digits in NFC, their case kept; apostrophe forms are marks (U+02BC too)."""
+    return "".join(c for c in unicodedata.normalize("NFC", name or "") if c.isalnum() and c not in _APOSTROPHES)
+
+
+def recases(feed_name, our_name):
+    """True when `feed_name` has our name's letters and digits (as loses_punctuation compares them) in another case, and
+    ours is in mixed case (oxjob #3764). Crossref's /journals list is no authority on case: it prints many titles in
+    capitals ('PLANT PHYSIOLOGY') or catalogue case, and raises what a journal lowers ('ELife', '... In ...'). So a
+    catalogue-case name of ours isn't raised by a refresh either: those are fixed in the registry, from the publishers'
+    pages. An ALL-CAPS or all-lowercase name of ours still takes the feed's case; other letters are a rename (False)."""
+    if _letters_and_gaps(feed_name)[0] != _letters_and_gaps(our_name)[0]:
+        return False
+    ours = _cased_letters(our_name)
+    mixed = any(c.islower() for c in ours) and any(c.isupper() for c in ours)
+    return mixed and ours != _cased_letters(feed_name)
+
+
 def normalize_name(name):
     """Diacritic/case/punctuation-insensitive form for exact-name comparison."""
     if not name:
@@ -447,13 +465,15 @@ def mint_source(conn, ctx, display_name, source_type="journal", issns=(),
 
 def enrich_journal(conn, ctx, sid, issns=(), display_name=None, publisher=None,
                    crossref_id=None, homepage_url=None, country_code=None, country=None,
-                   keep_punctuation=False, counts=None):
+                   keep_punctuation=False, counts=None, *, keep_case=False):
     """Feed-refresh of an ISSN-matched journal: attach missing ISSNs, refresh
     display_name unless curator-overridden (guts parity), fill publisher when we
     have no resolved publisher, fill crossref_id. homepage_url and country_code
     (with country) are fill-only: set when the source has none, never overwritten.
     keep_punctuation (a feed that strips punctuation: Crossref's /journals list, oxjob #3431): a display_name with
     our letters that lacks a mark we print (loses_punctuation) leaves ours as it is; counted in `counts` when given.
+    keep_case (the same feed, oxjob #3764): a display_name that only changes the case of a mixed-case name of ours
+    (recases) leaves ours as it is; counted as name_kept_case.
     Returns 'updated'/'unchanged'."""
     display_name, publisher = clean_control_chars(display_name), clean_control_chars(publisher)
     existing = {r[0] for r in conn.execute(
@@ -469,6 +489,9 @@ def enrich_journal(conn, ctx, sid, issns=(), display_name=None, publisher=None,
         if keep_punctuation and loses_punctuation(display_name, row.display_name):
             if counts is not None:
                 counts["name_kept_punctuation"] = counts.get("name_kept_punctuation", 0) + 1
+        elif keep_case and recases(display_name, row.display_name):
+            if counts is not None:
+                counts["name_kept_case"] = counts.get("name_kept_case", 0) + 1
         else:
             updates["display_name"] = display_name
     if publisher and row.publisher_id is None and not row.publisher:

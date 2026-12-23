@@ -12,6 +12,8 @@ the context is built without the name index, so no-match rows mint directly.
 Crossref's /journals titles come with their punctuation stripped ('Alzheimer s & Dementia', oxjob #3431), so a
 refresh never takes one that lacks a mark the registry prints (sources_lib.loses_punctuation; counted on its own
 line after the outcome summary). A title that only adds marks, or has other letters, still refreshes.
+Nor does a refresh recase a name we hold in mixed case (sources_lib.recases, oxjob #3764): 'PLANT PHYSIOLOGY' never
+replaces 'Plant Physiology'. An ALL-CAPS name of ours still takes the feed's case. Its own count line too.
 """
 import argparse
 from collections import Counter
@@ -58,8 +60,9 @@ def run(dry_run=False, limit=None, batch=500):
             kind, val = match_source(conn, ctx, issns, row.title, "crossref")
             if kind == "issn":
                 # Crossref's /journals list strips punctuation: its title never strips ours (oxjob #3431)
+                # ... nor recases a name we hold in mixed case: its case is no authority (oxjob #3764)
                 enrich_journal(conn, ctx, val, issns, display_name=row.title,
-                               publisher=row.publisher, keep_punctuation=True, counts=kept)
+                               publisher=row.publisher, keep_punctuation=True, keep_case=True, counts=kept)
             elif kind == "issn_multi":
                 park_multi_match(conn, "crossref", issns, val, row.title)
             else:  # 'none' -- no name fallback for crossref
@@ -84,6 +87,8 @@ def run(dry_run=False, limit=None, batch=500):
     print("outcome summary:", dict(counts))
     print(f"names kept with their punctuation (Crossref's title lacks a mark ours prints): "
           f"{kept['name_kept_punctuation']}")
+    print(f"names kept in their case (Crossref's title only changes the case of a mixed-case name of ours): "
+          f"{kept['name_kept_case']}")
     return counts
 
 
