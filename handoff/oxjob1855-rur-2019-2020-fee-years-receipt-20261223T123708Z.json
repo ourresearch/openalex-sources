@@ -1,0 +1,234 @@
+{
+ "run_at": "2026-12-23T12:37:07.764416+00:00",
+ "job": "oxjob #1855, RuR fee years 2019-2020",
+ "id": 63591620,
+ "note": "RuR fee years 2019-2020 = EUR 250 (Sciendo/De Gruyter era; OpenAPC paid EUR 250 / 250 + VAT; publisher's fee history), USD at the dataset's yearly rates",
+ "decision": "write",
+ "before": {
+  "id": 63591620,
+  "display_name": "Raumforschung und Raumordnung / Spatial Research and Planning",
+  "is_oa": true,
+  "is_in_doaj": true,
+  "apc_usd": 2760,
+  "apc_prices": [
+   {
+    "price": 2760,
+    "currency": "USD"
+   },
+   {
+    "price": 2240,
+    "currency": "EUR"
+   },
+   {
+    "price": 1890,
+    "currency": "GBP"
+   }
+  ],
+  "apc_usd_by_year": {
+   "2019": 2760,
+   "2021": 296,
+   "2022": 263,
+   "2023": 270,
+   "2024": 271,
+   "2025": 282,
+   "2026": 0,
+   "2027": 0
+  },
+  "apc_prices_by_year": {
+   "2019": [
+    {
+     "price": 2760,
+     "currency": "USD"
+    },
+    {
+     "price": 2240,
+     "currency": "EUR"
+    },
+    {
+     "price": 1890,
+     "currency": "GBP"
+    }
+   ],
+   "2021": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 296,
+     "currency": "USD"
+    }
+   ],
+   "2022": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 263,
+     "currency": "USD"
+    }
+   ],
+   "2023": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 270,
+     "currency": "USD"
+    }
+   ],
+   "2024": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 271,
+     "currency": "USD"
+    }
+   ],
+   "2025": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 282,
+     "currency": "USD"
+    }
+   ],
+   "2026": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2027": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ]
+  }
+ },
+ "after": {
+  "id": 63591620,
+  "display_name": "Raumforschung und Raumordnung / Spatial Research and Planning",
+  "is_oa": true,
+  "is_in_doaj": true,
+  "apc_usd": 2760,
+  "apc_prices": [
+   {
+    "price": 2760,
+    "currency": "USD"
+   },
+   {
+    "price": 2240,
+    "currency": "EUR"
+   },
+   {
+    "price": 1890,
+    "currency": "GBP"
+   }
+  ],
+  "apc_usd_by_year": {
+   "2019": 280,
+   "2020": 281,
+   "2021": 296,
+   "2022": 263,
+   "2023": 270,
+   "2024": 271,
+   "2025": 282,
+   "2026": 0,
+   "2027": 0
+  },
+  "apc_prices_by_year": {
+   "2019": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 280,
+     "currency": "USD"
+    }
+   ],
+   "2020": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 281,
+     "currency": "USD"
+    }
+   ],
+   "2021": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 296,
+     "currency": "USD"
+    }
+   ],
+   "2022": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 263,
+     "currency": "USD"
+    }
+   ],
+   "2023": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 270,
+     "currency": "USD"
+    }
+   ],
+   "2024": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 271,
+     "currency": "USD"
+    }
+   ],
+   "2025": [
+    {
+     "price": 250,
+     "currency": "EUR"
+    },
+    {
+     "price": 282,
+     "currency": "USD"
+    }
+   ],
+   "2026": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ],
+   "2027": [
+    {
+     "price": 0,
+     "currency": "USD"
+    }
+   ]
+  }
+ },
+ "written": 1,
+ "execute": true
+}
