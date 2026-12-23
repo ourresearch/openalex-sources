@@ -473,7 +473,7 @@ def enrich_journal(conn, ctx, sid, issns=(), display_name=None, publisher=None,
     keep_punctuation (a feed that strips punctuation: Crossref's /journals list, oxjob #3431): a display_name with
     our letters that lacks a mark we print (loses_punctuation) leaves ours as it is; counted in `counts` when given.
     keep_case (the same feed, oxjob #3764): a display_name that only changes the case of a mixed-case name of ours
-    (recases) leaves ours as it is; counted as name_kept_case.
+    (recases) leaves ours as it is, a mark it adds along with the new case too; counted as name_kept_case.
     Returns 'updated'/'unchanged'."""
     display_name, publisher = clean_control_chars(display_name), clean_control_chars(publisher)
     existing = {r[0] for r in conn.execute(
