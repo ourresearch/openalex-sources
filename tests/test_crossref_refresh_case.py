@@ -34,6 +34,7 @@ def test_not_a_recase():
     assert not recases("Women\u02bcs Health", "Women's Health")           # an apostrophe form is a mark, not a letter
     assert not recases("Annales de l'E\u0301cole", "Annales de l'École")  # NFD, same case
     assert not recases("", "Plant Physiology") and not recases("X", None)
+    assert not recases("Annales de l'École", "Annales de l'Ecole")        # an accent we lack is another letter: refreshes
 
 
 def test_no_ratchet_over_two_refreshes():
