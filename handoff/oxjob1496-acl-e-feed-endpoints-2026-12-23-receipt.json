@@ -1,0 +1,63 @@
+{
+ "run_at": "2026-12-24T08:05:25.811143+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 1496,
+ "before": {
+  "endpoints_on_host": [],
+  "GEM": {
+   "source": {
+    "id": 7407106858,
+    "display_name": "Workshop on Generation, Evaluation and Metrics (GEM)",
+    "type": "conference",
+    "homepage_url": null,
+    "is_oa": true
+   },
+   "endpoints_on_source": []
+  },
+  "INLG": {
+   "source": {
+    "id": 4306419715,
+    "display_name": "International Conference on Natural Language Generation",
+    "type": "conference",
+    "homepage_url": "https://inlgmeeting.github.io",
+    "is_oa": true
+   },
+   "endpoints_on_source": []
+  }
+ },
+ "actions": [
+  "REGISTERED endpoint dob3bsr5f1y317i8xm79 https://aclanthology.org/ set gem -> S7407106858 (GEM) is_journal_host true, ready_to_run false (files, not harvest)",
+  "REGISTERED endpoint u0ry0zzkss8evyilkgm9 https://aclanthology.org/ set inlg -> S4306419715 (INLG) is_journal_host true, ready_to_run false (files, not harvest)",
+  "COMMITTED"
+ ],
+ "after": {
+  "endpoints": [
+   {
+    "id": "u0ry0zzkss8evyilkgm9",
+    "pmh_url": "https://aclanthology.org/",
+    "pmh_set": "inlg",
+    "source_id": 4306419715,
+    "ready_to_run": false,
+    "in_walden": true,
+    "status": "active",
+    "is_journal_host": true,
+    "green_scrape": false
+   },
+   {
+    "id": "dob3bsr5f1y317i8xm79",
+    "pmh_url": "https://aclanthology.org/",
+    "pmh_set": "gem",
+    "source_id": 7407106858,
+    "ready_to_run": false,
+    "in_walden": true,
+    "status": "active",
+    "is_journal_host": true,
+    "green_scrape": false
+   }
+  ]
+ },
+ "revert": [
+  "DELETE FROM oai_pmh_endpoint WHERE id IN ('dob3bsr5f1y317i8xm79', 'u0ry0zzkss8evyilkgm9') AND pmh_url = 'https://aclanthology.org/';"
+ ]
+}
