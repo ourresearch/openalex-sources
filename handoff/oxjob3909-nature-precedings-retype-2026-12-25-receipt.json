@@ -1,0 +1,1 @@
+{"oxjob": 3909, "run_at": "2026-12-25T08:47:02.401387+00:00", "execute": true, "revert": false, "source_id": 48744551, "before": {"id": 48744551, "display_name": "Nature Precedings", "type": "journal", "is_preprint_repository": true, "publisher_id": 4310319908, "institution_id": null}, "after": {"id": 48744551, "type": "repository"}, "changed": 1}
