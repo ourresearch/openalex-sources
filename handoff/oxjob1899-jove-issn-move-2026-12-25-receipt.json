@@ -1,0 +1,71 @@
+{
+ "run_at": "2026-12-25T11:52:53.518198+00:00",
+ "execute": true,
+ "job": 1899,
+ "tickets": [
+  29027
+ ],
+ "before": {
+  "199738284": {
+   "id": 199738284,
+   "display_name": "Journal of Visualized Experiments",
+   "type": "journal",
+   "issn_l": "1940-087X",
+   "issns": [
+    "1940-087X",
+    "2834-8400"
+   ],
+   "publisher_id": 4310320416,
+   "publisher": "MyJoVE Corporation",
+   "institution_id": null,
+   "homepage_url": "http://www.jove.com/",
+   "country_code": "US",
+   "alternate_titles": [
+    "JoVE journal"
+   ],
+   "override_timestamp": null,
+   "display_name_before_override": null
+  }
+ },
+ "after": {
+  "199738284": {
+   "id": 199738284,
+   "display_name": "Journal of Visualized Experiments",
+   "type": "journal",
+   "issn_l": "1940-087X",
+   "issns": [
+    "1940-087X"
+   ],
+   "publisher_id": 4310320416,
+   "publisher": "MyJoVE Corporation",
+   "institution_id": null,
+   "homepage_url": "http://www.jove.com/",
+   "country_code": "US",
+   "alternate_titles": [
+    "JoVE journal"
+   ],
+   "override_timestamp": null,
+   "display_name_before_override": null
+  },
+  "7407165784": {
+   "id": 7407165784,
+   "display_name": "JoVE Encyclopedia of Experiments: Biological Techniques",
+   "type": "journal",
+   "issn_l": "2834-8400",
+   "issns": [
+    "2834-8400"
+   ],
+   "publisher_id": 4310320416,
+   "publisher": "MyJoVE Corporation",
+   "institution_id": null,
+   "homepage_url": "https://www.jove.com/encyclopedia-of-experiments/biological-techniques",
+   "country_code": "US",
+   "alternate_titles": [
+    "JoVE encyclopedia of experiments. Biological techniques"
+   ],
+   "override_timestamp": "2026-12-25 11:52:54.247507+00:00",
+   "display_name_before_override": "Journal of Visualized Experiments"
+  }
+ },
+ "minted": 7407165784
+}
