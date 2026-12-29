@@ -1,0 +1,49 @@
+{
+ "run_at": "2026-12-29T07:03:22.605262+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 4215,
+ "ticket": 31153,
+ "approved": "#1528 POLICY.md 2026-10-03 (the source is the series) and card D5 ruling (RULINGS § 3, 16 Nov 2026); standing authority (reversible)",
+ "before": {
+  "sources_naming_it": [],
+  "ieee_conference_sources": [
+   {
+    "n": 6294
+   }
+  ],
+  "catchall": [
+   {
+    "id": 4306419570,
+    "display_name": "International Conference on Information Technology",
+    "type": "conference"
+   }
+  ]
+ },
+ "actions": [
+  "MINTED S7407167644 conference 'International Conference on Information Technology (ICIT), Al-Zaytoonah University of Jordan' alt ['2017 8th International Conference on Information Technology (ICIT)', '2021 International Conference on Information Technology (ICIT)', '2023 International Conference on Information Technology (ICIT)', '2025 12th International Conference on Information Technology (ICIT)', 'ICIT Amman'] host P4310319808 homepage https://icit.zuj.edu.jo/ (ZD 31153)",
+  "COMMITTED"
+ ],
+ "after": {
+  "source": [
+   {
+    "id": 7407167644,
+    "display_name": "International Conference on Information Technology (ICIT), Al-Zaytoonah University of Jordan",
+    "type": "conference",
+    "publisher": "IEEE",
+    "publisher_id": 4310319808,
+    "homepage_url": "https://icit.zuj.edu.jo/",
+    "alternate_titles": [
+     "2017 8th International Conference on Information Technology (ICIT)",
+     "2021 International Conference on Information Technology (ICIT)",
+     "2023 International Conference on Information Technology (ICIT)",
+     "2025 12th International Conference on Information Technology (ICIT)",
+     "ICIT Amman"
+    ],
+    "country_code": "JO",
+    "is_oa": false
+   }
+  ]
+ },
+ "source_id": 7407167644
+}
