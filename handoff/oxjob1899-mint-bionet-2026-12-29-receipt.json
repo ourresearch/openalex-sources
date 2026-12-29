@@ -1,0 +1,44 @@
+{
+ "run_at": "2026-12-29T07:53:32.884931+00:00",
+ "execute": true,
+ "manifest": "--json /Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/add_journal_rows_2026-12-29_bionet.json",
+ "minted": [
+  {
+   "source_id": 7407167646,
+   "name": "BIONET: Journal of Biocentric Sciences",
+   "issns": [],
+   "ticket": "31471"
+  }
+ ],
+ "updated": [],
+ "endpoints": [],
+ "held": [],
+ "refused": [],
+ "actions": [
+  "MINTED 7407167646 'BIONET: Journal of Biocentric Sciences' []",
+  "minted 1, existing 0, endpoints 0, held 0, refused 0; listed_in rows changed 0",
+  "COMMITTED"
+ ],
+ "follow_up": [
+  {
+   "source_id": 7407167646,
+   "alternate_titles": [
+    "BIONET Journal of Biocentric Sciences",
+    "Journal of Biocentric Sciences",
+    "Bionet-Journal – Biocentric Sciences",
+    "BJBS",
+    "Biopsychological Basics of Life"
+   ],
+   "publisher_id": null
+  }
+ ],
+ "stdout": [
+  "MINTED 7407167646 'BIONET: Journal of Biocentric Sciences' []",
+  "minted 1, existing 0, endpoints 0, held 0, refused 0; listed_in rows changed 0",
+  "COMMITTED",
+  "RECEIPT",
+  "{\"run_at\": \"2026-12-29T07:53:32.884931+00:00\", \"execute\": true, \"manifest\": \"--json /Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/add_journal_rows_2026-12-29_bionet.json\", \"minted\": [{\"source_id\": 7407167646, \"name\": \"BIONET: Journal of Biocentric Sciences\", \"issns\": [], \"ticket\": \"31471\"}], \"updated\": [], \"endpoints\": [], \"held\": [], \"refused\": [], \"actions\": [\"MINTED 7407167646 'BIONET: Journal of Biocentric Sciences' []\", \"minted 1, existing 0, endpoints 0, held 0, refused 0; listed_in rows changed 0\", \"COMMITTED\"]}",
+  "FOLLOW-UP RECEIPT",
+  "[{\"source_id\": 7407167646, \"alternate_titles\": [\"BIONET Journal of Biocentric Sciences\", \"Journal of Biocentric Sciences\", \"Bionet-Journal – Biocentric Sciences\", \"BJBS\", \"Biopsychological Basics of Life\"], \"publisher_id\": null}]"
+ ]
+}
