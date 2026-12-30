@@ -1,0 +1,37 @@
+{
+ "receipt": {
+  "run_at": "2026-12-30T23:11:43.270816+00:00",
+  "execute": true,
+  "manifest": "--json /Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/add_journal_rows_2026-12-30_rdp.json",
+  "minted": [
+   {
+    "source_id": 7407167758,
+    "name": "Revista de Derecho Privado",
+    "issns": [
+     "0034-7922",
+     "2695-7264"
+    ],
+    "ticket": "31675"
+   }
+  ],
+  "updated": [],
+  "endpoints": [],
+  "held": [],
+  "refused": [],
+  "actions": [
+   "MINTED 7407167758 'Revista de Derecho Privado' ['0034-7922', '2695-7264']",
+   "minted 1, existing 0, endpoints 0, held 0, refused 0; listed_in rows changed 1",
+   "COMMITTED"
+  ]
+ },
+ "follow_up": [
+  {
+   "source_id": 7407167758,
+   "alternate_titles": [
+    "Revista de derecho privado (Madrid)"
+   ],
+   "publisher_id": 4310321190
+  }
+ ],
+ "revert": "DELETE FROM source_issn WHERE source_id = 7407167758; DELETE FROM sources WHERE id = 7407167758"
+}
