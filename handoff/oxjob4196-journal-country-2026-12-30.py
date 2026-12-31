@@ -13,7 +13,7 @@ Blind check (100 random journals, home country found by web search without seein
 Works don't store a source's country (the API joins it at query time): 0 works re-stamped.
 
 Only a NULL country_code is filled, and only while the source still has the ISSN-L and publisher the list was made from.
-country (the name) is filled only where NULL.
+A source with a country name but no code is left alone too.
 
 Run from this checkout, dry run first:
     python3 ~/ox/oxjobs/working/source-record-corrections-from-tickets/work/run_registry.py handoff/oxjob4196-journal-country-2026-12-30.py [--execute]
@@ -74,7 +74,7 @@ try:
             "WITH v AS (SELECT * FROM jsonb_to_recordset(CAST(:rows AS JSONB)) "
             "           AS v(id BIGINT, code TEXT, name TEXT, issn_l TEXT, publisher_id BIGINT)), "
             "old AS (SELECT s.id, v.code, v.name, s.country IS NULL AS named FROM sources s JOIN v ON v.id = s.id "
-            "        WHERE s.country_code IS NULL AND s.type = 'journal' AND s.issn_l IS NOT DISTINCT FROM v.issn_l "
+            "        WHERE s.country_code IS NULL AND s.country IS NULL AND s.type = 'journal' AND s.issn_l IS NOT DISTINCT FROM v.issn_l "
             "          AND s.publisher_id IS NOT DISTINCT FROM v.publisher_id ORDER BY s.id FOR UPDATE OF s) "
             "UPDATE sources s SET country_code = old.code, country = COALESCE(s.country, old.name), updated_date = now() "
             "FROM old WHERE s.id = old.id RETURNING s.id, old.code, old.name, old.named"), {"rows": json.dumps(L)}).fetchall()
