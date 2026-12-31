@@ -1,0 +1,109 @@
+{
+ "run_at": "2026-12-31T20:25:53.884667+00:00",
+ "execute": true,
+ "job": 1899,
+ "tickets": [
+  31842
+ ],
+ "before": {
+  "32498267": {
+   "id": 32498267,
+   "display_name": "Journal of Applied Linguistics",
+   "type": "journal",
+   "issn_l": "1479-7887",
+   "issns": [
+    "1479-7887",
+    "1743-1743",
+    "2809-1914",
+    "2809-1922"
+   ],
+   "publisher_id": 4310319109,
+   "publisher": "Equinox Publishing",
+   "institution_id": null,
+   "homepage_url": "http://jals.aliabadiau.ac.ir",
+   "country_code": "GB",
+   "country": "United Kingdom",
+   "alternate_titles": [
+    "JoAL"
+   ],
+   "override_timestamp": null,
+   "listed_in": [
+    "sinta-s4"
+   ],
+   "is_ojs": true,
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_oa_high_oa_rate": true,
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": false,
+   "is_in_scielo": false
+  }
+ },
+ "after": {
+  "32498267": {
+   "id": 32498267,
+   "display_name": "Journal of Applied Linguistics",
+   "type": "journal",
+   "issn_l": "1479-7887",
+   "issns": [
+    "1479-7887",
+    "1743-1743"
+   ],
+   "publisher_id": 4310319109,
+   "publisher": "Equinox Publishing",
+   "institution_id": null,
+   "homepage_url": "http://jals.aliabadiau.ac.ir",
+   "country_code": "GB",
+   "country": "United Kingdom",
+   "alternate_titles": [],
+   "override_timestamp": null,
+   "listed_in": null,
+   "is_ojs": false,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_oa_high_oa_rate": false,
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": false,
+   "is_in_scielo": false
+  },
+  "7407167831": {
+   "id": 7407167831,
+   "display_name": "Journal of Applied Linguistics",
+   "type": "journal",
+   "issn_l": "2809-1922",
+   "issns": [
+    "2809-1922",
+    "2809-1914"
+   ],
+   "publisher_id": null,
+   "publisher": "English Lecturers and Teachers Association (ELTA)",
+   "institution_id": null,
+   "homepage_url": "https://journal.eltaorganization.org/index.php/joal",
+   "country_code": "ID",
+   "country": "Indonesia",
+   "alternate_titles": [
+    "JoAL",
+    "Journal of Applied Linguistics (Medan)"
+   ],
+   "override_timestamp": null,
+   "listed_in": [
+    "sinta-s4"
+   ],
+   "is_ojs": true,
+   "is_oa": true,
+   "is_in_doaj": null,
+   "is_oa_high_oa_rate": true,
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": false,
+   "is_in_scielo": null
+  }
+ },
+ "minted": 7407167831,
+ "derived": {
+  "listed_in_rows": 2,
+  "is_ojs_rows": 2,
+  "oa_flag_rows": 2,
+  "is_oa_rows": 2
+ },
+ "mint_is_oa": true
+}
