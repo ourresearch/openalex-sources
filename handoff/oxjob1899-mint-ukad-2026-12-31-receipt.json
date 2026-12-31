@@ -1,0 +1,50 @@
+{
+ "receipt": {
+  "run_at": "2026-12-31T23:22:52.547428+00:00",
+  "execute": true,
+  "manifest": "--json /Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/add_journal_rows_2026-12-31_ukad.json",
+  "minted": [
+   {
+    "source_id": 7407167833,
+    "name": "Uluslararası Klinik Araştırmalar Dergisi",
+    "issns": [
+     "2148-0281"
+    ],
+    "ticket": "31867"
+   }
+  ],
+  "updated": [],
+  "endpoints": [],
+  "held": [],
+  "refused": [],
+  "actions": [
+   "MINTED 7407167833 'Uluslararası Klinik Araştırmalar Dergisi' ['2148-0281']",
+   "minted 1, existing 0, endpoints 0, held 0, refused 0; listed_in rows changed 0",
+   "COMMITTED"
+  ]
+ },
+ "follow_up": [
+  {
+   "source_id": 7407167833,
+   "alternate_titles": [
+    "International Journal of Clinical Research",
+    "IJCR"
+   ],
+   "publisher_id": 4310318335
+  }
+ ],
+ "committed": true,
+ "dergipark_slug_row": {
+  "table": "openalex.sources.dergipark_journal_sources",
+  "slug": "ukad",
+  "source_id": 7407167833,
+  "table_version_before": 0,
+  "table_version_after": 1,
+  "rows_before": 2430,
+  "rows_after": 2431,
+  "loaded_at": "2026-12-31T23:23:22Z",
+  "locations_matched": 124,
+  "statement_id": "01f20571-2962-1808-b531-3a3b9d3ff823"
+ },
+ "revert": "First: DELETE FROM openalex.sources.dergipark_journal_sources WHERE slug = 'ukad' AND source_id = 7407167833; then in the registry: DELETE FROM source_issn WHERE source_id = 7407167833; DELETE FROM sources WHERE id = 7407167833"
+}
