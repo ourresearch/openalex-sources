@@ -1,0 +1,98 @@
+{
+ "run_at": "2027-01-01T04:36:52.243116+00:00",
+ "execute": true,
+ "job": 1899,
+ "approved": "support factory #2254 (Jason 2026-11-15 yes); D12 2026-11-17 and D43 2026-11-30 (RULINGS.md § 3)",
+ "manifest": "/Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/registry_manifest_1899_2026-12-31_systech.json",
+ "before": {
+  "4220651766": {
+   "id": "4220651766",
+   "display_name": "Системные технологии",
+   "type": "journal",
+   "issn_l": "2227-5398",
+   "issns": "['2227-5398', '3033-9685']",
+   "alternate_titles": "[]",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Institute of System Technologies",
+   "publisher_id": "4404683397",
+   "institution_id": null,
+   "homepage_url": "https://thesystemtechnologies.com/index.php/st/ru",
+   "country": "Russian Federation",
+   "country_code": "RU",
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": "https://search.crossref.org/?q=+2227-5398",
+   "datacite_id": null,
+   "datacite_ids": "[]",
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": "[]",
+   "societies": "[]",
+   "is_society_journal": null,
+   "is_oa": "False",
+   "is_in_doaj": "False",
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": "False",
+   "is_ojs": "True",
+   "is_oa_high_oa_rate": "False",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": "False",
+   "is_preprint_repository": "False",
+   "created_date": "2022-03-10 18:58:18.089410+00:00",
+   "updated_date": "2026-11-19 16:30:38.598070+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": "['russia-white-list-4']",
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null,
+   "is_suspected_hijacked": "False",
+   "_issns": [
+    "2227-5398",
+    "3033-9685"
+   ],
+   "_endpoints": []
+  }
+ },
+ "actions": [
+  "UPDATE S4220651766 (tickets [31886]): homepage_url 'https://thesystemtechnologies.com/index.php/st/ru' -> 'https://thesystemtechnologies.com/index.php/st'",
+  "alternate_titles 4220651766 += ['The System Technologies']",
+  "entries 1 + merges 0: changed 1, skipped 0",
+  "COMMITTED"
+ ],
+ "decisions": {
+  "S4220651766": {
+   "homepage_url": [
+    "https://thesystemtechnologies.com/index.php/st/ru",
+    "https://thesystemtechnologies.com/index.php/st"
+   ],
+   "alternate_titles_added": [
+    "The System Technologies"
+   ]
+  }
+ },
+ "skipped": {},
+ "after": {
+  "4220651766": {
+   "id": "4220651766",
+   "display_name": "Системные технологии",
+   "type": "journal",
+   "issn_l": "2227-5398",
+   "issns": "['2227-5398', '3033-9685']",
+   "publisher_id": "4404683397",
+   "publisher": "Institute of System Technologies",
+   "institution_id": null,
+   "homepage_url": "https://thesystemtechnologies.com/index.php/st",
+   "alternate_titles": "['The System Technologies']",
+   "country_code": "RU",
+   "apc_usd": null,
+   "apc_prices": "[]"
+  }
+ },
+ "changed": [
+  "S4220651766"
+ ]
+}
