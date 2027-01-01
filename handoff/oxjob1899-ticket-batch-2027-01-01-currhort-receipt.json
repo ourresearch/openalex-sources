@@ -1,0 +1,111 @@
+{
+ "run_at": "2027-01-01T06:59:42.166206+00:00",
+ "execute": true,
+ "job": 1899,
+ "approved": "support factory #2254 (Jason 2026-11-15 yes); D12 2026-11-17 and D43 2026-11-30 (RULINGS.md § 3)",
+ "manifest": "/Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/registry_manifest_1899_2027-01-01_currhort.json",
+ "before": {
+  "4210177850": {
+   "id": "4210177850",
+   "display_name": "Current Horticulture",
+   "type": "journal",
+   "issn_l": "2347-7377",
+   "issns": "['2347-7377', '2455-7560']",
+   "alternate_titles": "['Modinagar :']",
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Diva Enterprises Private Limited",
+   "publisher_id": null,
+   "institution_id": null,
+   "homepage_url": "http://www.indianjournals.com/ijor.aspx?target=ijor:chr&type=home",
+   "country": "India",
+   "country_code": "IN",
+   "wikidata_id": "http://www.wikidata.org/entity/Q96704118",
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": "[]",
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": "[]",
+   "societies": "[]",
+   "is_society_journal": null,
+   "is_oa": "False",
+   "is_in_doaj": "False",
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": "False",
+   "is_ojs": "True",
+   "is_oa_high_oa_rate": "False",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": "False",
+   "is_preprint_repository": "False",
+   "created_date": "2022-02-03 22:06:57.786323+00:00",
+   "updated_date": "2024-07-22 22:42:33.683593+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": null,
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null,
+   "is_suspected_hijacked": "False",
+   "_issns": [
+    "2347-7377",
+    "2455-7560"
+   ],
+   "_endpoints": []
+  }
+ },
+ "actions": [
+  "UPDATE S4210177850 (tickets [31890]): homepage_url 'http://www.indianjournals.com/ijor.aspx?target=ijor:chr&type=home' -> 'https://currenthorticulture.com/index.php/CURHOR', apc_prices [] -> [{'price': 0, 'currency': 'USD'}], apc_usd None -> 0",
+  "alternate_titles 4210177850 -= ['Modinagar :']",
+  "entries 1 + merges 0: changed 1, skipped 0",
+  "COMMITTED"
+ ],
+ "decisions": {
+  "S4210177850": {
+   "homepage_url": [
+    "http://www.indianjournals.com/ijor.aspx?target=ijor:chr&type=home",
+    "https://currenthorticulture.com/index.php/CURHOR"
+   ],
+   "apc_prices": [
+    [],
+    [
+     {
+      "price": 0,
+      "currency": "USD"
+     }
+    ]
+   ],
+   "apc_usd": [
+    null,
+    0
+   ],
+   "alternate_titles_removed": [
+    "Modinagar :"
+   ]
+  }
+ },
+ "skipped": {},
+ "after": {
+  "4210177850": {
+   "id": "4210177850",
+   "display_name": "Current Horticulture",
+   "type": "journal",
+   "issn_l": "2347-7377",
+   "issns": "['2347-7377', '2455-7560']",
+   "publisher_id": null,
+   "publisher": "Diva Enterprises Private Limited",
+   "institution_id": null,
+   "homepage_url": "https://currenthorticulture.com/index.php/CURHOR",
+   "alternate_titles": "[]",
+   "country_code": "IN",
+   "apc_usd": "0",
+   "apc_prices": "[{'price': 0, 'currency': 'USD'}]"
+  }
+ },
+ "changed": [
+  "S4210177850"
+ ]
+}
