@@ -8,8 +8,8 @@ the ISSN stays, else the one with more works under its real name. The code stays
 CWTS list names ids, and ids merged since are skipped, #2478), not a code record's country, publisher or Wikidata id (EGUGA said Tunisia).
 Who decides: every pair read by hand, then by two outside models; bar in oxjob #4158 BAR.md.
 
-A row is written whole or not at all. It is skipped, and listed in the receipt, when: a record is gone, renamed or curated (override_timestamp) since; a code record holds
-an ISSN, an endpoint or any other row that hangs on a source; a new name is another live source's name. The run stops if over 3% of rows are skipped.
+The run stops when: a record is gone, renamed or curated (override_timestamp) since; a code record holds
+an ISSN, an endpoint or any other row that hangs on a source; a new name is another live source's name. One skipped row stops the run: copies filed under the wrong code go to another row's record, so the rows stand or fall together.
 
 Around it, outside the End 2 End window: oxjobs sources-named-with-ads-codes/work/sidetables.py stage (before), apply (after): the code records' copies follow them.
 
@@ -38,7 +38,6 @@ BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "oxjob4158-ads-c
 MANIFEST, RECEIPT = BASE + ".json", BASE + "-receipt.json"
 MANIFEST_SHA256 = "96f611e24fed2a78981de0cbdb870b59169bef3c8f143249f49e026776714ba0"
 JOB, RULE = 4158, "oxjob4158_ads_code_is_the_series"
-MAX_SKIP_SHARE = 0.03
 WCOLS = ["display_name", "alternate_titles"]
 DERIVED = ("source_works_count", "source_publication_years")   # rebuilt by jobs/refresh_source_stats.py; kept in the receipt all the same
 NOT_HANGING = DERIVED + ("source_merge",)
@@ -106,11 +105,13 @@ def hanging(conn, lose):
             "JOIN information_schema.tables b USING (table_schema, table_name) WHERE c.column_name = 'source_id' AND c.table_schema = 'public' AND b.table_type = 'BASE TABLE' ORDER BY 1")).fetchall():
         if t in NOT_HANGING:
             continue
-        if not readable:
-            print("cannot read", t, flush=True)
-            continue
+        assert readable, f"cannot read {t}: no way to tell what hangs on a code record"
         for (sid,) in conn.execute(text(f'SELECT DISTINCT source_id FROM "{t}" WHERE source_id::text = ANY(:i)'), {"i": [str(x) for x in lose]}):
             out.setdefault(int(sid), t)
+    other = [x for x in conn.execute(text(
+        "SELECT c.conrelid::regclass::text, a.attname FROM pg_constraint c JOIN pg_attribute a ON a.attrelid = c.conrelid AND a.attnum = ANY(c.conkey) "
+        "WHERE c.contype = 'f' AND c.confrelid = 'sources'::regclass AND a.attname <> 'source_id'")).fetchall()]
+    assert not other, ("tables that point at sources through another column", other)
     return out
 
 
@@ -126,8 +127,8 @@ def apply(conn, receipt):
     for sid, n in conn.execute(text("SELECT id, display_name FROM sources WHERE id <> ALL(:i)"), {"i": ids}):
         if normalize_name(n or "") in wanted:
             taken[normalize_name(n)] = sid
-    hangs = hanging(conn, lose)
     cur = rows_of(conn, ids, lock=True)
+    hangs = hanging(conn, lose)   # after the lock: a new row that points at a locked source waits for this to end
     todo, receipt["skipped"] = [], {}
     for g in groups:
         w, L = cur.get(g["winner"]), [cur.get(x["id"]) for x in g["losers"]]
@@ -146,7 +147,7 @@ def apply(conn, receipt):
             receipt["skipped"][str(g["winner"])] = why
         else:
             todo.append((g, w, L))
-    assert len(receipt["skipped"]) <= MAX_SKIP_SHARE * len(groups), ("too many skipped", len(receipt["skipped"]), list(receipt["skipped"].items())[:12])
+    assert not receipt["skipped"], ("rows that can't be written", len(receipt["skipped"]), list(receipt["skipped"].items())[:12])
     after = [dict(id=w["id"], **merged_values(w, g, L)) for g, w, L in todo]
     gone = [x["id"] for _, _, L in todo for x in L]
     receipt["before"] = {str(x["id"]): x for _, w, L in todo for x in [w] + L}
