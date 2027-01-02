@@ -1,0 +1,217 @@
+{
+ "run_at": "2027-01-02T02:10:03.842064+00:00",
+ "execute": true,
+ "job": 1899,
+ "approved": "support factory #2254 (Jason 2026-11-15 yes); D12 2026-11-17 and D43 2026-11-30 (RULINGS.md § 3)",
+ "manifest": "/Users/jasonpriem/ox/oxjobs/working/source-record-corrections-from-tickets/work/registry_manifest_1899_2027-01-01_aks_uptt.json",
+ "before": {
+  "7407161717": {
+   "id": "7407161717",
+   "display_name": "Journal of Innovative Education and Research",
+   "type": "journal",
+   "issn_l": "3164-3132",
+   "issns": "['3164-3132']",
+   "alternate_titles": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Institute of Advanced Knowledge and Science",
+   "publisher_id": null,
+   "institution_id": null,
+   "homepage_url": null,
+   "country": null,
+   "country_code": null,
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": null,
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": null,
+   "societies": null,
+   "is_society_journal": null,
+   "is_oa": "True",
+   "is_in_doaj": null,
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": null,
+   "is_ojs": "False",
+   "is_oa_high_oa_rate": "True",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": null,
+   "is_preprint_repository": null,
+   "created_date": "2026-12-18 06:05:32.944122+00:00",
+   "updated_date": "2027-01-02 02:00:10.700471+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": null,
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null,
+   "is_suspected_hijacked": "False",
+   "_issns": [
+    "3164-3132"
+   ],
+   "_endpoints": []
+  },
+  "7407162634": {
+   "id": "7407162634",
+   "display_name": "Nalar Data Jurnal Sains Data dan Pembelajaran Mesin",
+   "type": "journal",
+   "issn_l": "3164-3647",
+   "issns": "['3164-3647']",
+   "alternate_titles": null,
+   "display_name_before_override": null,
+   "override_timestamp": null,
+   "publisher": "Institute of Advanced Knowledge and Science",
+   "publisher_id": null,
+   "institution_id": null,
+   "homepage_url": null,
+   "country": null,
+   "country_code": null,
+   "wikidata_id": null,
+   "fatcat_id": null,
+   "crossref_id": null,
+   "datacite_id": null,
+   "datacite_ids": null,
+   "sample_pmh_record": null,
+   "apc_usd": null,
+   "apc_prices": null,
+   "societies": null,
+   "is_society_journal": null,
+   "is_oa": "True",
+   "is_in_doaj": null,
+   "is_in_doaj_start_year": null,
+   "doaj_license": null,
+   "is_in_scielo": null,
+   "is_ojs": "False",
+   "is_oa_high_oa_rate": "True",
+   "high_oa_rate_start_year": null,
+   "is_fully_open_in_jstage": "False",
+   "is_core": null,
+   "is_preprint_repository": null,
+   "created_date": "2026-12-19 06:04:38.584442+00:00",
+   "updated_date": "2027-01-02 02:00:10.700471+00:00",
+   "apc_usd_by_year": null,
+   "apc_prices_by_year": null,
+   "listed_in": null,
+   "free_to_read_start_year": null,
+   "free_to_read_end_year": null,
+   "free_to_read_doi_prefix": null,
+   "is_suspected_hijacked": "False",
+   "_issns": [
+    "3164-3647"
+   ],
+   "_endpoints": []
+  }
+ },
+ "actions": [
+  "P4310315283 already hosts 57 registry sources",
+  "UPDATE S7407161717 (tickets [31997]): publisher_id None -> 4310315283, homepage_url None -> 'https://jier.aks.or.id/index.php/jier', country_code None -> 'ID', country None -> 'Indonesia', apc_prices None -> [{'price': 0, 'currency': 'USD'}], apc_usd None -> 0, publisher 'Institute of Advanced Knowledge and Science' -> 'Universitas Pahlawan Tuanku Tambusai'",
+  "UPDATE S7407162634 (tickets [31997]): publisher_id None -> 4310315283, homepage_url None -> 'https://nalardata.org/index.php/nalardata', country_code None -> 'ID', country None -> 'Indonesia', apc_prices None -> [{'price': 0, 'currency': 'USD'}], apc_usd None -> 0, publisher 'Institute of Advanced Knowledge and Science' -> 'Universitas Pahlawan Tuanku Tambusai'",
+  "entries 2 + merges 0: changed 2, skipped 0",
+  "COMMITTED"
+ ],
+ "decisions": {
+  "S7407161717": {
+   "publisher_id": [
+    null,
+    4310315283
+   ],
+   "homepage_url": [
+    null,
+    "https://jier.aks.or.id/index.php/jier"
+   ],
+   "country_code": [
+    null,
+    "ID"
+   ],
+   "country": [
+    null,
+    "Indonesia"
+   ],
+   "apc_prices": [
+    null,
+    [
+     {
+      "price": 0,
+      "currency": "USD"
+     }
+    ]
+   ],
+   "apc_usd": [
+    null,
+    0
+   ]
+  },
+  "S7407162634": {
+   "publisher_id": [
+    null,
+    4310315283
+   ],
+   "homepage_url": [
+    null,
+    "https://nalardata.org/index.php/nalardata"
+   ],
+   "country_code": [
+    null,
+    "ID"
+   ],
+   "country": [
+    null,
+    "Indonesia"
+   ],
+   "apc_prices": [
+    null,
+    [
+     {
+      "price": 0,
+      "currency": "USD"
+     }
+    ]
+   ],
+   "apc_usd": [
+    null,
+    0
+   ]
+  }
+ },
+ "skipped": {},
+ "after": {
+  "7407161717": {
+   "id": "7407161717",
+   "display_name": "Journal of Innovative Education and Research",
+   "type": "journal",
+   "issn_l": "3164-3132",
+   "issns": "['3164-3132']",
+   "publisher_id": "4310315283",
+   "publisher": "Universitas Pahlawan Tuanku Tambusai",
+   "institution_id": null,
+   "homepage_url": "https://jier.aks.or.id/index.php/jier",
+   "alternate_titles": null,
+   "country_code": "ID",
+   "apc_usd": "0",
+   "apc_prices": "[{'price': 0, 'currency': 'USD'}]"
+  },
+  "7407162634": {
+   "id": "7407162634",
+   "display_name": "Nalar Data Jurnal Sains Data dan Pembelajaran Mesin",
+   "type": "journal",
+   "issn_l": "3164-3647",
+   "issns": "['3164-3647']",
+   "publisher_id": "4310315283",
+   "publisher": "Universitas Pahlawan Tuanku Tambusai",
+   "institution_id": null,
+   "homepage_url": "https://nalardata.org/index.php/nalardata",
+   "alternate_titles": null,
+   "country_code": "ID",
+   "apc_usd": "0",
+   "apc_prices": "[{'price': 0, 'currency': 'USD'}]"
+  }
+ },
+ "changed": [
+  "S7407161717",
+  "S7407162634"
+ ]
+}
