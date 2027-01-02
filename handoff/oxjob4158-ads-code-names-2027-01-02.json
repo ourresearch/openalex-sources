@@ -1,0 +1,2640 @@
+[
+{
+"winner": 4306501062,
+"name": "AGU Fall Meeting Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306501063,
+"name": "AGUFM"
+}
+]
+},
+{
+"winner": 4306508951,
+"name": "EGU General Assembly Conference Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306508950,
+"name": "EGUGA"
+}
+]
+},
+{
+"winner": 4306502662,
+"name": "APS Meeting Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306502653,
+"name": "APS"
+}
+]
+},
+{
+"winner": 4306501536,
+"name": "American Astronomical Society Meeting Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306499932,
+"name": "AAS"
+}
+]
+},
+{
+"winner": 4306518943,
+"name": "Lunar and Planetary Science Conference",
+"new_name": null,
+"losers": [
+{
+"id": 4306518891,
+"name": "LPI"
+},
+{
+"id": 4306518894,
+"name": "LPSC"
+}
+]
+},
+{
+"winner": 4210180682,
+"name": "ESA SP",
+"new_name": null,
+"losers": [
+{
+"id": 4306509711,
+"name": "ESASP"
+}
+]
+},
+{
+"winner": 4306520500,
+"name": "NASA STI/Recon Technical Report N",
+"new_name": null,
+"losers": [
+{
+"id": 4306530908,
+"name": "STIN"
+}
+]
+},
+{
+"winner": 4306513839,
+"name": "International Cosmic Ray Conference",
+"new_name": null,
+"losers": [
+{
+"id": 4306512700,
+"name": "ICRC"
+}
+]
+},
+{
+"winner": 4306499939,
+"name": "AAS/Division for Planetary Sciences Meeting Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306508392,
+"name": "DPS"
+}
+]
+},
+{
+"winner": 4306508944,
+"name": "EGS - AGU - EUG Joint Assembly",
+"new_name": null,
+"losers": [
+{
+"id": 4306508511,
+"name": "EAEJA"
+}
+]
+},
+{
+"winner": 179713424,
+"name": "Optics and Spectroscopy",
+"new_name": null,
+"losers": [
+{
+"id": 4306521605,
+"name": "OptSp"
+}
+]
+},
+{
+"winner": 4306530189,
+"name": "Sky and Telescope",
+"new_name": null,
+"losers": [
+{
+"id": 4306530828,
+"name": "S&T"
+}
+]
+},
+{
+"winner": 2764661041,
+"name": "Soviet physics. Doklady",
+"new_name": null,
+"losers": [
+{
+"id": 4306530721,
+"name": "SPhD"
+}
+]
+},
+{
+"winner": 56029513,
+"name": "Journal of the British Astronomical Association",
+"new_name": null,
+"losers": [
+{
+"id": 4306514915,
+"name": "JBAA"
+}
+]
+},
+{
+"winner": 4306506211,
+"name": "Ciel et Terre",
+"new_name": null,
+"losers": [
+{
+"id": 4306507211,
+"name": "C&T"
+}
+]
+},
+{
+"winner": 4306518230,
+"name": "L'Astronomie",
+"new_name": null,
+"losers": [
+{
+"id": 4306518229,
+"name": "LAstr"
+},
+{
+"id": 4306504980,
+"name": "BSAFR"
+}
+]
+},
+{
+"winner": 4306519735,
+"name": "Memorie della Societa Astronomica Italiana",
+"new_name": null,
+"losers": [
+{
+"id": 4306520089,
+"name": "MmSAI"
+}
+]
+},
+{
+"winner": 4306508946,
+"name": "EGS General Assembly Conference Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306508945,
+"name": "EGSGA"
+}
+]
+},
+{
+"winner": 4306499966,
+"name": "AAS/High Energy Astrophysics Division",
+"new_name": null,
+"losers": [
+{
+"id": 4306511951,
+"name": "HEAD"
+}
+]
+},
+{
+"winner": 4306519817,
+"name": "Meteoritics and Planetary Science Supplement",
+"new_name": null,
+"losers": [
+{
+"id": 4306520298,
+"name": "M&PSA"
+}
+]
+},
+{
+"winner": 4306522826,
+"name": "Popular Astronomy",
+"new_name": null,
+"losers": [
+{
+"id": 4363604191,
+"name": "PA"
+}
+]
+},
+{
+"winner": 4306511255,
+"name": "Geochimica et Cosmochimica Acta Supplement",
+"new_name": null,
+"losers": [
+{
+"id": 4306511187,
+"name": "GeCAS"
+}
+]
+},
+{
+"winner": 2764674714,
+"name": "The Scientific monthly/Scientific monthly",
+"new_name": null,
+"losers": [
+{
+"id": 4306529355,
+"name": "SciMo"
+}
+]
+},
+{
+"winner": 119930252,
+"name": "Journal of Experimental and Theoretical Physics Letters",
+"new_name": null,
+"losers": [
+{
+"id": 4306514964,
+"name": "JETPL"
+}
+]
+},
+{
+"winner": 4306503620,
+"name": "Astronomicheskij Tsirkulyar",
+"new_name": null,
+"losers": [
+{
+"id": 4306503726,
+"name": "ATsir"
+}
+]
+},
+{
+"winner": 4210206848,
+"name": "Meteoritics",
+"new_name": null,
+"losers": [
+{
+"id": 4306519824,
+"name": "Metic"
+}
+]
+},
+{
+"winner": 4306525297,
+"name": "Radiotekhnika i Elektronika",
+"new_name": null,
+"losers": [
+{
+"id": 4306525308,
+"name": "RaEl"
+}
+]
+},
+{
+"winner": 4306520042,
+"name": "Mitteilungen der Astronomischen Gesellschaft Hamburg",
+"new_name": null,
+"losers": [
+{
+"id": 4306520031,
+"name": "MitAG"
+}
+]
+},
+{
+"winner": 86016426,
+"name": "Soviet Journal of Quantum Electronics",
+"new_name": null,
+"losers": [
+{
+"id": 4306517914,
+"name": "KvanE"
+}
+]
+},
+{
+"winner": 4306520225,
+"name": "Monthly Notes of the Astronomical Society of South Africa",
+"new_name": null,
+"losers": [
+{
+"id": 4306520100,
+"name": "MNSSA"
+}
+]
+},
+{
+"winner": 4306512592,
+"name": "IAU Joint Discussion",
+"new_name": null,
+"losers": [
+{
+"id": 4306512591,
+"name": "IAUJD"
+}
+]
+},
+{
+"winner": 4306533206,
+"name": "Transient Name Server Discovery Report",
+"new_name": null,
+"losers": [
+{
+"id": 4306533013,
+"name": "TNSTR"
+}
+]
+},
+{
+"winner": 4306503623,
+"name": "Astronomische Gesellschaft Abstract Series",
+"new_name": null,
+"losers": [
+{
+"id": 4306500912,
+"name": "AGAb"
+}
+]
+},
+{
+"winner": 100543851,
+"name": "Cosmic Research",
+"new_name": null,
+"losers": [
+{
+"id": 4306517811,
+"name": "KosIs"
+}
+]
+},
+{
+"winner": 4210238512,
+"name": "Известия высших учебных заведений. Радиоэлектроника",
+"new_name": null,
+"losers": [
+{
+"id": 4306525264,
+"name": "Radel"
+}
+]
+},
+{
+"winner": 4306510159,
+"name": "European Southern Observatory Conference and Workshop Proceedings",
+"new_name": null,
+"losers": [
+{
+"id": 4306509744,
+"name": "ESOC"
+}
+]
+},
+{
+"winner": 27809940,
+"name": "Доклады Академии наук",
+"new_name": null,
+"losers": [
+{
+"id": 4306508373,
+"name": "DoSSR"
+}
+]
+},
+{
+"winner": 138373423,
+"name": "Bulletin of the Russian Academy of Sciences: Physics",
+"new_name": null,
+"losers": [
+{
+"id": 4306514742,
+"name": "IzSSR"
+}
+]
+},
+{
+"winner": 4306535563,
+"name": "Zeitschrift fur Astrophysik",
+"new_name": null,
+"losers": [
+{
+"id": 4363604410,
+"name": "ZA"
+}
+]
+},
+{
+"winner": 4306520499,
+"name": "NASA STI/Recon Technical Report A",
+"new_name": null,
+"losers": [
+{
+"id": 4306530891,
+"name": "STIA"
+}
+]
+},
+{
+"winner": 143725931,
+"name": "Radiophysics and Quantum Electronics",
+"new_name": null,
+"losers": [
+{
+"id": 4306525311,
+"name": "RaF"
+},
+{
+"id": 4306514769,
+"name": "IzVUZ"
+}
+]
+},
+{
+"winner": 4306524992,
+"name": "Publications of the American Astronomical Society",
+"new_name": null,
+"losers": [
+{
+"id": 4306521875,
+"name": "PAAS"
+}
+]
+},
+{
+"winner": 131967590,
+"name": "Acta Physica Polonica B",
+"new_name": null,
+"losers": [
+{
+"id": 4306500176,
+"name": "AcPPB"
+}
+]
+},
+{
+"winner": 4306524981,
+"name": "Publications de l'Observatoire Astronomique de Beograd",
+"new_name": null,
+"losers": [
+{
+"id": 4306522662,
+"name": "POBeo"
+}
+]
+},
+{
+"winner": 4306518666,
+"name": "Liege International Astrophysical Colloquia",
+"new_name": null,
+"losers": [
+{
+"id": 4306518620,
+"name": "LIACo"
+}
+]
+},
+{
+"winner": 4306503629,
+"name": "Astronomy Now",
+"new_name": null,
+"losers": [
+{
+"id": 4306503533,
+"name": "AsNow"
+}
+]
+},
+{
+"winner": 4306499965,
+"name": "AAS/Division of Dynamical Astronomy Meeting",
+"new_name": null,
+"losers": [
+{
+"id": 4306507600,
+"name": "DDA"
+}
+]
+},
+{
+"winner": 4306524309,
+"name": "Proceedings of the Royal Society of London Series I",
+"new_name": null,
+"losers": [
+{
+"id": 4306528866,
+"name": "RSPS"
+}
+]
+},
+{
+"winner": 4306530516,
+"name": "Soviet Astronomy Letters",
+"new_name": null,
+"losers": [
+{
+"id": 4306531392,
+"name": "SvAL"
+}
+]
+},
+{
+"winner": 4306515225,
+"name": "Journal des Observateurs",
+"new_name": null,
+"losers": [
+{
+"id": 4363604510,
+"name": "JO"
+}
+]
+},
+{
+"winner": 4306517546,
+"name": "Koninklijke Nederlandse Akademie van Wetenschappen Proceedings Series B Physical Sciences",
+"new_name": null,
+"losers": [
+{
+"id": 4306517474,
+"name": "KNAB"
+}
+]
+},
+{
+"winner": 1070115,
+"name": "Physics of the Solid State",
+"new_name": null,
+"losers": [
+{
+"id": 4306522482,
+"name": "PhSS"
+}
+]
+},
+{
+"winner": 4306534737,
+"name": "WGN, Journal of the International Meteor Organization",
+"new_name": null,
+"losers": [
+{
+"id": 4306515038,
+"name": "JIMO"
+}
+]
+},
+{
+"winner": 158301738,
+"name": "Technical Physics Letters",
+"new_name": null,
+"losers": [
+{
+"id": 4306531850,
+"name": "TePhL"
+}
+]
+},
+{
+"winner": 4306505347,
+"name": "Byulletin Solnechnye Dannye Akademie Nauk SSSR",
+"new_name": null,
+"losers": [
+{
+"id": 4306504984,
+"name": "BSolD"
+}
+]
+},
+{
+"winner": 4306533205,
+"name": "Transient Name Server Classification Report",
+"new_name": null,
+"losers": [
+{
+"id": 4306533012,
+"name": "TNSCR"
+}
+]
+},
+{
+"winner": 4306511687,
+"name": "Greenwich Observations in Astronomy, Magnetism and Meteorology made at the Royal Observatory, Series 2",
+"new_name": null,
+"losers": [
+{
+"id": 4306511577,
+"name": "GOAMM"
+}
+]
+},
+{
+"winner": 4306503614,
+"name": "Astronomical register",
+"new_name": null,
+"losers": [
+{
+"id": 4306503002,
+"name": "AReg"
+}
+]
+},
+{
+"winner": 20255291,
+"name": "Physics of Atomic Nuclei",
+"new_name": null,
+"losers": [
+{
+"id": 4306521955,
+"name": "PAN"
+}
+]
+},
+{
+"winner": 4306530515,
+"name": "Soviet Astronomy",
+"new_name": null,
+"losers": [
+{
+"id": 4306531391,
+"name": "SvA"
+}
+]
+},
+{
+"winner": 4306527709,
+"name": "Revista Mexicana de Astronomia y Astrofisica Conference Series",
+"new_name": null,
+"losers": [
+{
+"id": 4306528704,
+"name": "RMxAC"
+}
+]
+},
+{
+"winner": 2764840579,
+"name": "Soviet physics. Technical physics",
+"new_name": null,
+"losers": [
+{
+"id": 4306530799,
+"name": "SPTP"
+}
+]
+},
+{
+"winner": 4306525296,
+"name": "Radiotekhnika",
+"new_name": null,
+"losers": [
+{
+"id": 4306525377,
+"name": "RaT"
+}
+]
+},
+{
+"winner": 4306504067,
+"name": "BAV Rundbrief - Mitteilungsblatt der Berliner Arbeits-gemeinschaft fuer Veraenderliche Sterne",
+"new_name": null,
+"losers": [
+{
+"id": 4306504068,
+"name": "BAVSR"
+}
+]
+},
+{
+"winner": 4306532081,
+"name": "The Astronomer",
+"new_name": null,
+"losers": [
+{
+"id": 4306503591,
+"name": "Astr"
+}
+]
+},
+{
+"winner": 4306511927,
+"name": "Harvard College Observatory Bulletin",
+"new_name": null,
+"losers": [
+{
+"id": 4306504221,
+"name": "BHarO"
+}
+]
+},
+{
+"winner": 4306516128,
+"name": "Journal of the Association of Lunar and Planetary Observers, the Strolling Astronomer",
+"new_name": null,
+"losers": [
+{
+"id": 4306514808,
+"name": "JALPO"
+},
+{
+"id": 4306530852,
+"name": "StAst"
+}
+]
+},
+{
+"winner": 4306525269,
+"name": "Radiant, Journal of the Dutch Meteor Society",
+"new_name": null,
+"losers": [
+{
+"id": 951843001,
+"name": "Rad"
+}
+]
+},
+{
+"winner": 186307442,
+"name": "Bulletin of the Crimean Astrophysical Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306514734,
+"name": "IzKry"
+}
+]
+},
+{
+"winner": 4306522282,
+"name": "Peremennye Zvezdy",
+"new_name": null,
+"losers": [
+{
+"id": 4363604749,
+"name": "PZ"
+}
+]
+},
+{
+"winner": 4306499938,
+"name": "AAS/Division for Extreme Solar Systems Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306509802,
+"name": "ESS"
+}
+]
+},
+{
+"winner": 138162688,
+"name": "Solar System Research",
+"new_name": null,
+"losers": [
+{
+"id": 4306503898,
+"name": "AVest"
+},
+{
+"id": 4306530468,
+"name": "SoSyR"
+}
+]
+},
+{
+"winner": 4210185924,
+"name": "Astrophysics",
+"new_name": null,
+"losers": [
+{
+"id": 4306500908,
+"name": "Afz"
+}
+]
+},
+{
+"winner": 133650065,
+"name": "Microwave journal",
+"new_name": null,
+"losers": [
+{
+"id": 4306519922,
+"name": "MiJo"
+}
+]
+},
+{
+"winner": 51590157,
+"name": "Contributions of the Astronomical Observatory Skalnaté Pleso",
+"new_name": null,
+"losers": [
+{
+"id": 4306507092,
+"name": "CoSka"
+}
+]
+},
+{
+"winner": 4306502156,
+"name": "Annales d'Astrophysique",
+"new_name": null,
+"losers": [
+{
+"id": 4306502059,
+"name": "AnAp"
+}
+]
+},
+{
+"winner": 4306525004,
+"name": "Publications of the Yunnan Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306525063,
+"name": "PYunO"
+}
+]
+},
+{
+"winner": 207226196,
+"name": "Acoustical Physics",
+"new_name": null,
+"losers": [
+{
+"id": 4306502588,
+"name": "APhy"
+}
+]
+},
+{
+"winner": 4306534008,
+"name": "USSR Rept Electron Elec Eng JPRS UEE",
+"new_name": null,
+"losers": [
+{
+"id": 4306528851,
+"name": "RpEEE"
+}
+]
+},
+{
+"winner": 4306505043,
+"name": "Bulletin Astronomique, Serie I",
+"new_name": null,
+"losers": [
+{
+"id": 4306504989,
+"name": "BuAsI"
+}
+]
+},
+{
+"winner": 133798273,
+"name": "Astronomy Reports",
+"new_name": null,
+"losers": [
+{
+"id": 4306503009,
+"name": "ARep"
+}
+]
+},
+{
+"winner": 4306502169,
+"name": "Annales de Geophysique",
+"new_name": null,
+"losers": [
+{
+"id": 4306502103,
+"name": "AnG"
+}
+]
+},
+{
+"winner": 4306520493,
+"name": "NASA conference publication",
+"new_name": null,
+"losers": [
+{
+"id": 4306520510,
+"name": "NASCP"
+}
+]
+},
+{
+"winner": 66392791,
+"name": "Semiconductors",
+"new_name": null,
+"losers": [
+{
+"id": 4306529529,
+"name": "Semic"
+}
+]
+},
+{
+"winner": 4306517459,
+"name": "Kleinheubacher Berichte",
+"new_name": null,
+"losers": [
+{
+"id": 4306517458,
+"name": "KlBer"
+}
+]
+},
+{
+"winner": 26249124,
+"name": "Comptes Rendus De L Academie Bulgare Des Sciences",
+"new_name": null,
+"losers": [
+{
+"id": 4306507122,
+"name": "CRABS"
+},
+{
+"id": 4306504516,
+"name": "BlDok"
+}
+]
+},
+{
+"winner": 4306520606,
+"name": "Nauchnye Informatsii",
+"new_name": null,
+"losers": [
+{
+"id": 4306520875,
+"name": "NInfo"
+}
+]
+},
+{
+"winner": 165361988,
+"name": "Fluid Dynamics",
+"new_name": null,
+"losers": [
+{
+"id": 4306514739,
+"name": "IzMZG"
+}
+]
+},
+{
+"winner": 4306503616,
+"name": "Astronomical Society of India Conference Series",
+"new_name": null,
+"losers": [
+{
+"id": 4306503322,
+"name": "ASInC"
+}
+]
+},
+{
+"winner": 4306503603,
+"name": "Astrometriia i Astrofizika",
+"new_name": null,
+"losers": [
+{
+"id": 4306499923,
+"name": "AAfz"
+}
+]
+},
+{
+"winner": 117741244,
+"name": "Plasma Physics Reports",
+"new_name": null,
+"losers": [
+{
+"id": 4306522643,
+"name": "PlPhR"
+}
+]
+},
+{
+"winner": 4306508005,
+"name": "Die Sterne",
+"new_name": null,
+"losers": [
+{
+"id": 4306530889,
+"name": "Stern"
+}
+]
+},
+{
+"winner": 4306503624,
+"name": "Astronomische Gesellschaft Meeting Abstracts",
+"new_name": null,
+"losers": [
+{
+"id": 4306500924,
+"name": "AGM"
+}
+]
+},
+{
+"winner": 4306500355,
+"name": "Acta historica astronomiae",
+"new_name": null,
+"losers": [
+{
+"id": 4306500149,
+"name": "AcHA"
+}
+]
+},
+{
+"winner": 4306525001,
+"name": "Publications of the Purple Mountain Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306522930,
+"name": "PPMtO"
+}
+]
+},
+{
+"winner": 4306505161,
+"name": "Bulletin d'Information du Centre de Donnees Stellaires",
+"new_name": null,
+"losers": [
+{
+"id": 4306504299,
+"name": "BICDS"
+}
+]
+},
+{
+"winner": 4306534010,
+"name": "USSR Rept Phys Math JPRS UPM",
+"new_name": null,
+"losers": [
+{
+"id": 4306528856,
+"name": "RpPhM"
+}
+]
+},
+{
+"winner": 2764677594,
+"name": "Progress in Astronomy",
+"new_name": null,
+"losers": [
+{
+"id": 4306521876,
+"name": "PABei"
+}
+]
+},
+{
+"winner": 4306533953,
+"name": "Urania (Krakow)",
+"new_name": null,
+"losers": [
+{
+"id": 4306533952,
+"name": "Urani"
+}
+]
+},
+{
+"winner": 4306504795,
+"name": "Boletin mensual del Observatorio del Ebro",
+"new_name": null,
+"losers": [
+{
+"id": 4306504556,
+"name": "BMOE"
+}
+]
+},
+{
+"winner": 4306530499,
+"name": "Southern Stars",
+"new_name": null,
+"losers": [
+{
+"id": 4306530480,
+"name": "SouSt"
+}
+]
+},
+{
+"winner": 4306520254,
+"name": "Moscow Izdatel Nauka",
+"new_name": null,
+"losers": [
+{
+"id": 4306520145,
+"name": "MoIzN"
+}
+]
+},
+{
+"winner": 4306534428,
+"name": "VizieR Online Data Catalog",
+"new_name": null,
+"losers": [
+{
+"id": 4306535371,
+"name": "yCatp"
+}
+]
+},
+{
+"winner": 4210193849,
+"name": "Journal of Engineering Physics and Thermophysics",
+"new_name": null,
+"losers": [
+{
+"id": 4306513216,
+"name": "InFiZ"
+}
+]
+},
+{
+"winner": 4306529767,
+"name": "Shanghai Observatory Annals",
+"new_name": null,
+"losers": [
+{
+"id": 4306502373,
+"name": "AnShO"
+}
+]
+},
+{
+"winner": 4306519737,
+"name": "Memorie della Societa Degli Spettroscopisti Italiani",
+"new_name": null,
+"losers": [
+{
+"id": 4306520091,
+"name": "MmSSI"
+}
+]
+},
+{
+"winner": 118794974,
+"name": "Geomagnetism and Aeronomy",
+"new_name": null,
+"losers": [
+{
+"id": 4306511182,
+"name": "GeA"
+}
+]
+},
+{
+"winner": 4306507026,
+"name": "Contributions from the Mount Wilson Observatory / Carnegie Institution of Washington",
+"new_name": null,
+"losers": [
+{
+"id": 4306506459,
+"name": "CMWCI"
+}
+]
+},
+{
+"winner": 4306533375,
+"name": "Tsirkulyar Tashkentskoj Astronomicheskoj Observatorii",
+"new_name": null,
+"losers": [
+{
+"id": 4306533383,
+"name": "TsTas"
+}
+]
+},
+{
+"winner": 4306528562,
+"name": "Rise Hvezd",
+"new_name": null,
+"losers": [
+{
+"id": 4306528561,
+"name": "Rise"
+}
+]
+},
+{
+"winner": 53148533,
+"name": "Crystallography Reports",
+"new_name": null,
+"losers": [
+{
+"id": 4306507198,
+"name": "CryRp"
+}
+]
+},
+{
+"winner": 4210225483,
+"name": "Priroda",
+"new_name": null,
+"losers": [
+{
+"id": 4306523191,
+"name": "Prir"
+}
+]
+},
+{
+"winner": 4306536297,
+"name": "Zvaigsnota Debess",
+"new_name": null,
+"losers": [
+{
+"id": 4306536298,
+"name": "ZvDeb"
+}
+]
+},
+{
+"winner": 100695177,
+"name": "The Astronomical Journal",
+"new_name": null,
+"losers": [
+{
+"id": 4363605478,
+"name": "AJ"
+}
+]
+},
+{
+"winner": 2764751824,
+"name": "Astrophysics and Space Science Library",
+"new_name": null,
+"losers": [
+{
+"id": 4306503565,
+"name": "ASSL"
+}
+]
+},
+{
+"winner": 182455754,
+"name": "Magnetohydrodynamics",
+"new_name": null,
+"losers": [
+{
+"id": 4306519043,
+"name": "MagGi"
+}
+]
+},
+{
+"winner": 4306505072,
+"name": "Bulletin de la Societe Belge d'Astronomie",
+"new_name": null,
+"losers": [
+{
+"id": 4306504982,
+"name": "BSBA"
+}
+]
+},
+{
+"winner": 4306517519,
+"name": "Kometnyj Tsirkulyar",
+"new_name": null,
+"losers": [
+{
+"id": 4306517524,
+"name": "KomTs"
+}
+]
+},
+{
+"winner": 4306505226,
+"name": "Bulletin of the Astronomical Society of Brazil",
+"new_name": null,
+"losers": [
+{
+"id": 4306504039,
+"name": "BASBr"
+}
+]
+},
+{
+"winner": 4306534006,
+"name": "USSR Report Earth Sciences JPRS UES",
+"new_name": null,
+"losers": [
+{
+"id": 4306528852,
+"name": "RpESc"
+}
+]
+},
+{
+"winner": 4306507632,
+"name": "Deep Space Network Progress Report",
+"new_name": null,
+"losers": [
+{
+"id": 4306508461,
+"name": "DSNPR"
+}
+]
+},
+{
+"winner": 155686367,
+"name": "Electronics and Communications in Japan",
+"new_name": null,
+"losers": [
+{
+"id": 4306514942,
+"name": "JElCo"
+}
+]
+},
+{
+"winner": 32402742,
+"name": "Moscow University Physics Bulletin",
+"new_name": null,
+"losers": [
+{
+"id": 4306520410,
+"name": "MVSFA"
+}
+]
+},
+{
+"winner": 4306503599,
+"name": "Astrofizicheskie Issledovaniia Izvestiya Spetsial'noj Astrofizicheskoj Observatorii",
+"new_name": null,
+"losers": [
+{
+"id": 4306501217,
+"name": "AISAO"
+}
+]
+},
+{
+"winner": 4210173273,
+"name": "Journal of Applied Mathematics and Mechanics",
+"new_name": null,
+"losers": [
+{
+"id": 4306523175,
+"name": "PriMM"
+}
+]
+},
+{
+"winner": 4306520808,
+"name": "News Letter of the Astronomical Society of New York",
+"new_name": null,
+"losers": [
+{
+"id": 4306503534,
+"name": "ASNYN"
+}
+]
+},
+{
+"winner": 4393912396,
+"name": "Spaceflight",
+"new_name": null,
+"losers": [
+{
+"id": 4306530719,
+"name": "SpFl"
+}
+]
+},
+{
+"winner": 4306517428,
+"name": "Kinematika i Fizika Nebesnykh Tel",
+"new_name": null,
+"losers": [
+{
+"id": 4306517391,
+"name": "KFNT"
+}
+]
+},
+{
+"winner": 4306500002,
+"name": "Abastumanskaia Astrofizicheskaia Observatoriia Byulleten",
+"new_name": null,
+"losers": [
+{
+"id": 4306500000,
+"name": "AbaOB"
+}
+]
+},
+{
+"winner": 4210168924,
+"name": "Zeitschrift für Naturforschung A",
+"new_name": null,
+"losers": [
+{
+"id": 4306536256,
+"name": "ZNatA"
+}
+]
+},
+{
+"winner": 4306533357,
+"name": "Trudy Gosudarstvennogo Astronomicheskogo Instituta",
+"new_name": null,
+"losers": [
+{
+"id": 4306533352,
+"name": "TrSht"
+}
+]
+},
+{
+"winner": 4306505251,
+"name": "Bulletin of the Special Astrophysics Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306504981,
+"name": "BSAO"
+}
+]
+},
+{
+"winner": 4306512587,
+"name": "IAU Commission on Double Stars",
+"new_name": null,
+"losers": [
+{
+"id": 4306512588,
+"name": "IAUDS"
+}
+]
+},
+{
+"winner": 4306500260,
+"name": "Acta Astrophysica Sinica",
+"new_name": null,
+"losers": [
+{
+"id": 4306500128,
+"name": "AcApS"
+}
+]
+},
+{
+"winner": 4306518311,
+"name": "Leaflet of the Astronomical Society of the Pacific",
+"new_name": null,
+"losers": [
+{
+"id": 4306503550,
+"name": "ASPL"
+}
+]
+},
+{
+"winner": 4306514521,
+"name": "Issledovaniia Geomagnetizmu Aeronomii i Fizike Solntsa",
+"new_name": null,
+"losers": [
+{
+"id": 4306512887,
+"name": "IGAFS"
+}
+]
+},
+{
+"winner": 4306530439,
+"name": "Soobshcheniya Gosudarstvennogo Astronomicheskogo Instituta",
+"new_name": null,
+"losers": [
+{
+"id": 4306530449,
+"name": "SoSht"
+}
+]
+},
+{
+"winner": 4306503625,
+"name": "Astronomische Nachrichten Supplement",
+"new_name": null,
+"losers": [
+{
+"id": 4306502371,
+"name": "ANS"
+}
+]
+},
+{
+"winner": 4306512594,
+"name": "IAU Special Session",
+"new_name": null,
+"losers": [
+{
+"id": 4306512595,
+"name": "IAUSS"
+}
+]
+},
+{
+"winner": 4306515224,
+"name": "Journal des Astronomes Francais",
+"new_name": null,
+"losers": [
+{
+"id": 4306514784,
+"name": "JAF"
+}
+]
+},
+{
+"winner": 4306511144,
+"name": "Gazette Astronomique",
+"new_name": null,
+"losers": [
+{
+"id": 4306511135,
+"name": "GazA"
+}
+]
+},
+{
+"winner": 4306524996,
+"name": "Publications of the Beijing Astronomical Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306522127,
+"name": "PBeiO"
+}
+]
+},
+{
+"winner": 4306511474,
+"name": "Giornale di Astronomia",
+"new_name": null,
+"losers": [
+{
+"id": 4306511116,
+"name": "GAst"
+}
+]
+},
+{
+"winner": 81006798,
+"name": "Gravitation and Cosmology",
+"new_name": null,
+"losers": [
+{
+"id": 4306511680,
+"name": "GrCo"
+}
+]
+},
+{
+"winner": 4306524993,
+"name": "Publications of the Astronomical Institute of the Czechoslovak Academy of Sciences",
+"new_name": null,
+"losers": [
+{
+"id": 4306521900,
+"name": "PAICz"
+}
+]
+},
+{
+"winner": 104920066,
+"name": "The New Scientist",
+"new_name": null,
+"losers": [
+{
+"id": 4306520801,
+"name": "NewSc"
+}
+]
+},
+{
+"winner": 4306522874,
+"name": "Postepy Astronomii Krakow",
+"new_name": null,
+"losers": [
+{
+"id": 4306522661,
+"name": "PoAst"
+}
+]
+},
+{
+"winner": 4306503606,
+"name": "Astronomia. La rivista dell' Unione Astrofili Italiani",
+"new_name": null,
+"losers": [
+{
+"id": 4306503637,
+"name": "AsUAI"
+},
+{
+"id": 4306503589,
+"name": "Astnm"
+}
+]
+},
+{
+"winner": 4306530324,
+"name": "Society for Astronomical Sciences Annual Symposium",
+"new_name": null,
+"losers": [
+{
+"id": 4306529136,
+"name": "SASS"
+}
+]
+},
+{
+"winner": 4306502802,
+"name": "Archiv Elektronik und Uebertragungstechnik",
+"new_name": null,
+"losers": [
+{
+"id": 4306503005,
+"name": "ArElU"
+}
+]
+},
+{
+"winner": 4306519700,
+"name": "Memoirs of the Royal Astronomical Society",
+"new_name": null,
+"losers": [
+{
+"id": 4306520088,
+"name": "MmRAS"
+}
+]
+},
+{
+"winner": 4210201274,
+"name": "Известия Российской академии наук Механика твердого тела",
+"new_name": null,
+"losers": [
+{
+"id": 4306519668,
+"name": "MekTT"
+}
+]
+},
+{
+"winner": 4306506320,
+"name": "Circular of the Union Observatory Johannesburg",
+"new_name": null,
+"losers": [
+{
+"id": 4306506352,
+"name": "CiUO"
+}
+]
+},
+{
+"winner": 4306518436,
+"name": "Leningradskii Universitet Vestnik Matematika Mekhanika Astronomiia",
+"new_name": null,
+"losers": [
+{
+"id": 4306534096,
+"name": "VeLen"
+}
+]
+},
+{
+"winner": 4210173527,
+"name": "TsAGI science journal",
+"new_name": null,
+"losers": [
+{
+"id": 4306535504,
+"name": "ZaTsA"
+}
+]
+},
+{
+"winner": 4306519818,
+"name": "Meteoritika",
+"new_name": null,
+"losers": [
+{
+"id": 4306519826,
+"name": "Metik"
+}
+]
+},
+{
+"winner": 4306503903,
+"name": "Aviatsionnaia Tekhnika",
+"new_name": null,
+"losers": [
+{
+"id": 4306503913,
+"name": "AvTek"
+}
+]
+},
+{
+"winner": 4306518326,
+"name": "Le Ciel",
+"new_name": null,
+"losers": [
+{
+"id": 4306506208,
+"name": "Ciel"
+}
+]
+},
+{
+"winner": 4306502289,
+"name": "Annals of Harvard College Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306502118,
+"name": "AnHar"
+}
+]
+},
+{
+"winner": 4306499992,
+"name": "AAVSO Alert Notice",
+"new_name": null,
+"losers": [
+{
+"id": 4306499925,
+"name": "AAN"
+}
+]
+},
+{
+"winner": 4306529953,
+"name": "Sidereal Messenger",
+"new_name": null,
+"losers": [
+{
+"id": 4306529954,
+"name": "SidM"
+}
+]
+},
+{
+"winner": 4306522283,
+"name": "Peremennye Zvezdy Prilozhenie",
+"new_name": null,
+"losers": [
+{
+"id": 4306525066,
+"name": "PZP"
+}
+]
+},
+{
+"winner": 137773608,
+"name": "Nature",
+"new_name": null,
+"losers": [
+{
+"id": 4306520574,
+"name": "Natur"
+}
+]
+},
+{
+"winner": 162601632,
+"name": "High Temperature",
+"new_name": null,
+"losers": [
+{
+"id": 4306531854,
+"name": "TepVT"
+}
+]
+},
+{
+"winner": 4306511928,
+"name": "Harvard College Observatory Circular",
+"new_name": null,
+"losers": [
+{
+"id": 4306511915,
+"name": "HarCi"
+}
+]
+},
+{
+"winner": 4306535686,
+"name": "Zentralinstitut fuer Astrophysik Sternwarte Sonneberg Mitteilungen ueber Veraenderliche Sterne",
+"new_name": null,
+"losers": [
+{
+"id": 4306520067,
+"name": "MitVS"
+}
+]
+},
+{
+"winner": 4306529117,
+"name": "SAO Special Report",
+"new_name": null,
+"losers": [
+{
+"id": 4306529118,
+"name": "SAOSR"
+}
+]
+},
+{
+"winner": 4306530440,
+"name": "Soobshcheniya Spetsial'noj Astrofizicheskoj Observatorii",
+"new_name": null,
+"losers": [
+{
+"id": 4306530447,
+"name": "SoSAO"
+}
+]
+},
+{
+"winner": 4306534007,
+"name": "USSR Report Space",
+"new_name": null,
+"losers": [
+{
+"id": 4306528858,
+"name": "RpSpR"
+}
+]
+},
+{
+"winner": 4306503626,
+"name": "Astronomisk tidsskrift",
+"new_name": null,
+"losers": [
+{
+"id": 4306503691,
+"name": "ATi"
+}
+]
+},
+{
+"winner": 4306500121,
+"name": "Academie des Sciences Paris Comptes Rendus Serie Sciences Mathematiques",
+"new_name": null,
+"losers": [
+{
+"id": 4306507125,
+"name": "CRASM"
+}
+]
+},
+{
+"winner": 4306510563,
+"name": "Fizika",
+"new_name": null,
+"losers": [
+{
+"id": 4306510558,
+"name": "Fiz"
+}
+]
+},
+{
+"winner": 4306516454,
+"name": "JPRS Report Science Technology USSR Space",
+"new_name": null,
+"losers": [
+{
+"id": 4306528857,
+"name": "RpScT"
+}
+]
+},
+{
+"winner": 4306534167,
+"name": "Vestnik Kievskogo Universiteta Seriya Astronomii",
+"new_name": null,
+"losers": [
+{
+"id": 4306534093,
+"name": "VeKie"
+}
+]
+},
+{
+"winner": 4306534063,
+"name": "Vasiona",
+"new_name": null,
+"losers": [
+{
+"id": 4306534062,
+"name": "Vasio"
+}
+]
+},
+{
+"winner": 4306502209,
+"name": "Annales Francaises de Chronometrie",
+"new_name": null,
+"losers": [
+{
+"id": 4306500862,
+"name": "AFChr"
+}
+]
+},
+{
+"winner": 4306501249,
+"name": "Akademiia Nauk Ukrains koi RSR Dopovidi Seriia Fiziko Matematichni ta Tekhnichni Nauki",
+"new_name": null,
+"losers": [
+{
+"id": 4306508379,
+"name": "DoUkr"
+}
+]
+},
+{
+"winner": 4306502304,
+"name": "Annals of the Israel Physical Society",
+"new_name": null,
+"losers": [
+{
+"id": 4306502133,
+"name": "AnIPS"
+}
+]
+},
+{
+"winner": 4306520496,
+"name": "NASA Planetary Data System",
+"new_name": null,
+"losers": [
+{
+"id": 4306522145,
+"name": "PDSS"
+}
+]
+},
+{
+"winner": 4306525000,
+"name": "Publications of the Observatoire Haute-Provence",
+"new_name": null,
+"losers": [
+{
+"id": 4306522692,
+"name": "POHP"
+}
+]
+},
+{
+"winner": 131706786,
+"name": "Artificial Satellites",
+"new_name": null,
+"losers": [
+{
+"id": 4306503206,
+"name": "ArtSa"
+}
+]
+},
+{
+"winner": 4306512503,
+"name": "Hvar Observatory Bulletin",
+"new_name": null,
+"losers": [
+{
+"id": 4306512502,
+"name": "HvaOB"
+}
+]
+},
+{
+"winner": 2764397089,
+"name": "Bulletin of the Astronomical Institutes of the Netherlands",
+"new_name": null,
+"losers": [
+{
+"id": 4306503996,
+"name": "BAN"
+}
+]
+},
+{
+"winner": 4306534355,
+"name": "Vilnius Astronomijos Observatorijos Biuletenis",
+"new_name": null,
+"losers": [
+{
+"id": 4306534356,
+"name": "VilOB"
+}
+]
+},
+{
+"winner": 4306525002,
+"name": "Publications of the Shaanxi Astronomy Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306524824,
+"name": "PShaO"
+}
+]
+},
+{
+"winner": 207852612,
+"name": "Low Temperature Physics",
+"new_name": null,
+"losers": [
+{
+"id": 4306510576,
+"name": "FizNT"
+},
+{
+"id": 4306518899,
+"name": "LTP"
+}
+]
+},
+{
+"winner": 4306521289,
+"name": "Observations et Travaux",
+"new_name": null,
+"losers": [
+{
+"id": 4306521737,
+"name": "O&T"
+}
+]
+},
+{
+"winner": 4306514575,
+"name": "Istoriko-Astronomicheskie Issledovaniya",
+"new_name": null,
+"losers": [
+{
+"id": 4306512564,
+"name": "IAIss"
+}
+]
+},
+{
+"winner": 4306520055,
+"name": "Mitteilungen der Nikolai-Hauptsternwarte zu Pulkowo",
+"new_name": null,
+"losers": [
+{
+"id": 4306519999,
+"name": "MiPul"
+}
+]
+},
+{
+"winner": 4306533354,
+"name": "Trudy Astrofizicheskogo Instituta Alma-Ata",
+"new_name": null,
+"losers": [
+{
+"id": 4306533134,
+"name": "TrAlm"
+}
+]
+},
+{
+"winner": 4306502389,
+"name": "Antenny",
+"new_name": null,
+"losers": [
+{
+"id": 4306502380,
+"name": "Anten"
+}
+]
+},
+{
+"winner": 4306525003,
+"name": "Publications of the Tartu Astrofizica Observatory",
+"new_name": null,
+"losers": [
+{
+"id": 4306524935,
+"name": "PTarO"
+}
+]
+},
+{
+"winner": 4306505583,
+"name": "Cambridge Workshop on Cool Stars, Stellar Systems, and the Sun",
+"new_name": null,
+"losers": [
+{
+"id": 4306507209,
+"name": "csss"
+}
+]
+},
+{
+"winner": 4306530849,
+"name": "Starlink User Note",
+"new_name": null,
+"losers": [
+{
+"id": 4306530874,
+"name": "StaUN"
+}
+]
+},
+{
+"winner": 4306535895,
+"name": "ZhETF Pisma Redaktsiiu",
+"new_name": null,
+"losers": [
+{
+"id": 4306536194,
+"name": "ZhPmR"
+}
+]
+},
+{
+"winner": 4306511274,
+"name": "Geodeziia i Kartografiia",
+"new_name": null,
+"losers": [
+{
+"id": 4306511197,
+"name": "GeKar"
+}
+]
+},
+{
+"winner": 4306521316,
+"name": "Occultation Newsletter, International Occultation Timing Association (IOTA)",
+"new_name": null,
+"losers": [
+{
+"id": 4306521315,
+"name": "OccN"
+}
+]
+},
+{
+"winner": 4306509653,
+"name": "eRadiant, Journal of the Dutch Meteor Society",
+"new_name": null,
+"losers": [
+{
+"id": 4306509652,
+"name": "eRad"
+}
+]
+},
+{
+"winner": 4306501469,
+"name": "Alta Frequenza",
+"new_name": null,
+"losers": [
+{
+"id": 4306501365,
+"name": "AlFr"
+}
+]
+},
+{
+"winner": 4306506616,
+"name": "Commmunications of the Konkoly Observatory Hungary",
+"new_name": null,
+"losers": [
+{
+"id": 4306506532,
+"name": "CoKon"
+}
+]
+},
+{
+"winner": 4306509255,
+"name": "eMeteorNews",
+"new_name": null,
+"losers": [
+{
+"id": 4306509256,
+"name": "eMetN"
+}
+]
+},
+{
+"winner": 4306530848,
+"name": "Starlink Bulletin",
+"new_name": null,
+"losers": [
+{
+"id": 4306530846,
+"name": "StarB"
+}
+]
+},
+{
+"winner": 2764615467,
+"name": "Highlights of Astronomy",
+"new_name": null,
+"losers": [
+{
+"id": 4306512102,
+"name": "HiA"
+}
+]
+},
+{
+"winner": 4306511273,
+"name": "Geodeziia i Aerofotos",
+"new_name": null,
+"losers": [
+{
+"id": 4306511185,
+"name": "GeAer"
+}
+]
+},
+{
+"winner": 4306505344,
+"name": "Byulleten' Instituta Teoreticheskoj Astronomii (Leningrad)",
+"new_name": null,
+"losers": [
+{
+"id": 4306504466,
+"name": "BITA"
+}
+]
+},
+{
+"winner": 4210213260,
+"name": "Open European Journal on Variable stars",
+"new_name": null,
+"losers": [
+{
+"id": 4306521365,
+"name": "OEJV"
+}
+]
+},
+{
+"winner": 142173848,
+"name": "Progress in physics",
+"new_name": null,
+"losers": [
+{
+"id": 4306524755,
+"name": "PrPh"
+}
+]
+},
+{
+"winner": 4306503621,
+"name": "Astronomie in der Schule",
+"new_name": null,
+"losers": [
+{
+"id": 4306503557,
+"name": "AsSch"
+}
+]
+},
+{
+"winner": 4306524997,
+"name": "Publications of the Dominion Astrophysical Observatory Victoria",
+"new_name": null,
+"losers": [
+{
+"id": 4306522141,
+"name": "PDAO"
+}
+]
+},
+{
+"winner": 4306511412,
+"name": "Gesellschaft angewandte Mathematik und Mechanik Jahrestagung Goettingen West Germany Zeitschrift Flugwissenschaften",
+"new_name": null,
+"losers": [
+{
+"id": 4306511572,
+"name": "GMMWJ"
+}
+]
+},
+{
+"winner": 4306520255,
+"name": "Moscow Izdatel Radio Sviaz",
+"new_name": null,
+"losers": [
+{
+"id": 4306520073,
+"name": "MIzRS"
+}
+]
+},
+{
+"winner": 4210168944,
+"name": "Оптика и спектроскопия",
+"new_name": null,
+"losers": [
+{
+"id": 4306521556,
+"name": "OpSp"
+}
+]
+},
+{
+"winner": 4306503613,
+"name": "Astronomical Observations made at the Royal Observatory at Greenwich",
+"new_name": null,
+"losers": [
+{
+"id": 4306528503,
+"name": "RGAO"
+}
+]
+},
+{
+"winner": 4210168287,
+"name": "Il Nuovo cimento della Società italiana di fisica. B/Il Nuovo cimento B",
+"new_name": null,
+"losers": [
+{
+"id": 4306520644,
+"name": "NCimB"
+}
+]
+},
+{
+"winner": 207254130,
+"name": "The Journal of the Astronautical Sciences",
+"new_name": null,
+"losers": [
+{
+"id": 4306514818,
+"name": "JAnSc"
+}
+]
+},
+{
+"winner": 3794950,
+"name": "La Recherche",
+"new_name": null,
+"losers": [
+{
+"id": 4306525454,
+"name": "Rech"
+}
+]
+},
+{
+"winner": 4306520502,
+"name": "NASA Technical Memo",
+"new_name": null,
+"losers": [
+{
+"id": 4306520522,
+"name": "NASTM"
+}
+]
+},
+{
+"winner": 4306531594,
+"name": "Tartu Astrofuusika Observatoorium Teated",
+"new_name": null,
+"losers": [
+{
+"id": 4306531592,
+"name": "TarOT"
+}
+]
+},
+{
+"winner": 145370212,
+"name": "Kinematics and Physics of Celestial Bodies",
+"new_name": null,
+"losers": [
+{
+"id": 4306517821,
+"name": "KPCB"
+}
+]
+},
+{
+"winner": 162015448,
+"name": "Journal of Cosmology",
+"new_name": null,
+"losers": [
+{
+"id": 4306514930,
+"name": "JCos"
+}
+]
+},
+{
+"winner": 182449769,
+"name": "Lecture Notes in Physics",
+"new_name": null,
+"losers": [
+{
+"id": 4306518829,
+"name": "LNP"
+}
+]
+},
+{
+"winner": 164128033,
+"name": "Science News",
+"new_name": null,
+"losers": [
+{
+"id": 4306529356,
+"name": "SciN"
+}
+]
+},
+{
+"winner": 4210232839,
+"name": "Reviews in modern astronomy",
+"new_name": null,
+"losers": [
+{
+"id": 4306528926,
+"name": "RvMA"
+}
+]
+},
+{
+"winner": 4306517429,
+"name": "Kinematika i Fizika Nebesnykh Tel Supplement",
+"new_name": null,
+"losers": [
+{
+"id": 4306517392,
+"name": "KFNTS"
+}
+]
+},
+{
+"winner": 4306510565,
+"name": "Fizika B",
+"new_name": null,
+"losers": [
+{
+"id": 4306510561,
+"name": "FizB"
+}
+]
+},
+{
+"winner": 55001385,
+"name": "History of Science",
+"new_name": null,
+"losers": [
+{
+"id": 4306512168,
+"name": "HisSc"
+}
+]
+},
+{
+"winner": 164884734,
+"name": "Annals of Telecommunications",
+"new_name": null,
+"losers": [
+{
+"id": 4306502379,
+"name": "AnTel"
+}
+]
+},
+{
+"winner": 12390406,
+"name": "Publications of the Astronomical Society of Japan",
+"new_name": null,
+"losers": [
+{
+"id": 4306522086,
+"name": "PASJ"
+}
+]
+},
+{
+"winner": 4210230702,
+"name": "Odessa Astronomical Publications",
+"new_name": null,
+"losers": [
+{
+"id": 4306521270,
+"name": "OAP"
+}
+]
+},
+{
+"winner": 87530196,
+"name": "Il Nuovo Cimento C",
+"new_name": null,
+"losers": [
+{
+"id": 4306520645,
+"name": "NCimC"
+}
+]
+},
+{
+"winner": 4306510564,
+"name": "Fizika A",
+"new_name": null,
+"losers": [
+{
+"id": 4306510559,
+"name": "FizA"
+}
+]
+},
+{
+"winner": 2764670411,
+"name": "Chinese Journal of Space Science",
+"new_name": null,
+"losers": [
+{
+"id": 4306506146,
+"name": "ChJSS"
+}
+]
+},
+{
+"winner": 4306522422,
+"name": "PhDT",
+"new_name": "NASA ADS theses",
+"losers": []
+},
+{
+"winner": 4306507096,
+"name": "cosp",
+"new_name": "COSPAR Scientific Assembly",
+"losers": []
+},
+{
+"winner": 4306503539,
+"name": "ASPC",
+"new_name": "Astronomical Society of the Pacific Conference Series",
+"losers": []
+},
+{
+"winner": 4306518892,
+"name": "LPICo",
+"new_name": "LPI Contributions",
+"losers": []
+},
+{
+"winner": 4306509627,
+"name": "epsc",
+"new_name": "European Planetary Science Congress",
+"losers": []
+},
+{
+"winner": 4306501064,
+"name": "AGUOS",
+"new_name": "American Geophysical Union, Ocean Sciences Meeting",
+"losers": []
+},
+{
+"winner": 4306530593,
+"name": "SPD",
+"new_name": "AAS/Solar Physics Division Meeting",
+"losers": []
+},
+{
+"winner": 4306519762,
+"name": "Mercu",
+"new_name": "Mercury (Astronomical Society of the Pacific)",
+"losers": []
+},
+{
+"winner": 4306503994,
+"name": "BaltA",
+"new_name": "Baltic Astronomy",
+"losers": []
+}
+]
