@@ -1,0 +1,51 @@
+{
+ "run_at": "2027-01-02T01:03:25.046768+00:00",
+ "execute": true,
+ "mode": "apply",
+ "job": 4557,
+ "before": {
+  "endpoints_on_host": [
+   {
+    "id": "lnawi0afpj4siqsb4ob6",
+    "pmh_url": "https://www.usenix.org/",
+    "pmh_set": "usenixsecurity",
+    "source_id": 4306421123,
+    "status": "active"
+   }
+  ],
+  "ATC": {
+   "source": {
+    "id": 4306421113,
+    "display_name": "USENIX Annual Technical Conference",
+    "type": "conference",
+    "homepage_url": null,
+    "is_oa": false
+   },
+   "endpoints_on_source": []
+  }
+ },
+ "actions": [
+  "REGISTERED endpoint exw9n5mrg32x3lyvrafx https://www.usenix.org/ set atc -> S4306421113 (ATC) is_journal_host true, ready_to_run false (files, not harvest)",
+  "homepage_url S4306421113 NULL -> https://www.usenix.org/conferences/byname/131",
+  "COMMITTED"
+ ],
+ "after": {
+  "endpoints": [
+   {
+    "id": "exw9n5mrg32x3lyvrafx",
+    "pmh_url": "https://www.usenix.org/",
+    "pmh_set": "atc",
+    "source_id": 4306421113,
+    "ready_to_run": false,
+    "in_walden": true,
+    "status": "active",
+    "is_journal_host": true,
+    "green_scrape": false
+   }
+  ]
+ },
+ "revert": [
+  "UPDATE sources SET homepage_url = NULL WHERE id = 4306421113 AND homepage_url = 'https://www.usenix.org/conferences/byname/131';",
+  "DELETE FROM oai_pmh_endpoint WHERE id IN ('exw9n5mrg32x3lyvrafx') AND pmh_url = 'https://www.usenix.org/';"
+ ]
+}
